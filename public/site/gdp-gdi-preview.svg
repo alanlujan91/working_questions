@@ -20,13 +20,13 @@
   </marker>
 </defs>
 <style>
-  text{font-family:Jost,Arial,sans-serif;fill:#16191d}
-  .lbl{font-size:15.5px;font-weight:600}
-  .lbl-r{font-size:15.5px;font-weight:600;text-anchor:end}
+  text{font-family:Jost,Arial,sans-serif}
+  .lbl{font-size:15.5px;font-weight:600;fill:#16191d}
+  .lbl-r{font-size:15.5px;font-weight:600;text-anchor:end;fill:#16191d}
   .loop-lbl{font-size:17px;font-weight:600;text-anchor:middle}
-  .hub-title{font-family:Newsreader,Georgia,serif;font-size:40px;font-weight:600;text-anchor:middle;fill:#16191d}
+  .hub-title{font-family:Newsreader,Georgia,serif;font-size:40px;font-weight:600;text-anchor:middle}
   .hub-val{font-size:19px;font-weight:600;text-anchor:middle}
-  .hub-sub{font-size:12.5px;font-weight:400;text-anchor:middle;fill:#4e5c5e}
+  .hub-sub{font-size:12.5px;font-weight:400;text-anchor:middle}
   .dash-in{fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:6 18;animation:flowForward 2.2s linear infinite}
   .dash-in-dark{fill:none;stroke:#16191d;stroke-width:1.8;opacity:.45;stroke-linecap:round;stroke-dasharray:6 18;animation:flowForward 2.2s linear infinite}
   .dash-loop{fill:none;stroke-width:2.2;opacity:.45;stroke-linecap:round;stroke-dasharray:7 22;animation:flowForward 2.8s linear infinite}

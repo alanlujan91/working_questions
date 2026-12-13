@@ -9,7 +9,7 @@ button{cursor:pointer}
 .banner{background:var(--warn-bg);color:var(--warn-ink);font-weight:600;padding:8px 16px;text-align:center;font-size:14px}
 h1{font-family:var(--display);font-weight:500;font-size:clamp(26px,4.5vw,38px);line-height:1.15;margin:28px 0 6px}
 .dateline{color:var(--muted);font-size:14px;margin:0 0 18px}
-.assessment{font:17px/1.65 var(--prose);max-width:46em;margin:0 0 20px}
+.assessment{font:18.5px/1.65 var(--prose);max-width:46em;margin:0 0 20px}
 .assessment.draft{color:var(--muted);font-style:italic}
 ul.findings{margin:0 0 28px;padding-left:20px;max-width:46em}
 .chart-card{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:18px 18px 14px;margin:0 0 22px}
@@ -160,7 +160,7 @@ footer.site{border-top:1px solid var(--rule);margin-top:36px;padding:18px 0 40px
 .fig-drawer-dl:hover{color:var(--ink)}
 .fig-drawer .lift-dd>button{font:500 12.5px/1.2 var(--body);padding:4px 9px;border:1px solid var(--rule);border-radius:var(--radius);background:var(--surface);color:var(--ink)}
 .fig-drawer .lift-dd>button:hover{border-color:var(--accent);color:var(--accent)}
-.briefing .prose{font:17px/1.7 var(--prose);max-width:680px;margin:0 0 22px}
+.briefing .prose{font:18.5px/1.66 var(--prose);max-width:680px;margin:0 0 22px}
 .briefing-figure + .briefing-figure{margin-top:42px}
 
 .chart-downloads a{text-decoration:none}

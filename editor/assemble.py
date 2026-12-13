@@ -261,7 +261,7 @@ def _shell(*, title, body, ver, mode, home_href, footer, scripts, rehearsal=Fals
     v = vendor_href or a                       # published pages load d3 and Plot straight from public/site/vendor/
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{robots}'
             f'<title>{esc(title)}</title><link rel="stylesheet" href="{a}/theme.css"><link rel="stylesheet" href="{a}/style.css"></head><body>{banner}'
-            f'<header class="site"{edition_attrs(editions)}><div class="wrap"><a class="brand" href="{esc(home_href)}"><img class="brand-mark" src="{a}/mike-workbench.png" width="76" height="51" alt=""><span class="brand-name">Macro Desk</span></a>{_site_nav(home_href)}{edition_select(editions)}'
+            f'<header class="site"{edition_attrs(editions)}><div class="wrap"><a class="brand" href="{esc(home_href)}"><img class="brand-mark" src="{a}/mike-workbench.png" width="72" height="53" alt=""><span class="brand-name">Macro Desk</span></a>{_site_nav(home_href)}{edition_select(editions)}'
             f'</div></header><main class="wrap">{body}</main>'
             + (f'<footer class="site"><div class="wrap">{footer}</div></footer>' if footer else '')
             + (f'<script src="{v}/d3-7.9.0.min.js"></script><script src="{v}/plot-0.6.16.umd.min.js"></script><script src="{a}/png-export.js"></script><script src="{a}/video-export.js"></script><script src="{a}/renderer.js"></script>' if libs else '') + (f'<script src="{a}/editions.js"></script>' if editions and editions.get("section") != "questions" else '') + f'{scripts}</body></html>')
