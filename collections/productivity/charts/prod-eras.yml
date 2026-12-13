@@ -1,0 +1,22 @@
+id: prod-eras
+title_neutral: 'Productivity growth by era, nonfarm business'
+topics: [productivity, trend]
+tier: core
+refresh: every_release
+status: migrated
+calc: prod_eras
+seasonal: SA
+units: percent, average annual (compound)
+basket: Nonfarm business output per hour of all persons, index (PRS85006093)
+horizon: compound annual growth between fourth quarters; the last two eras end at the reference quarter
+params:
+  # Golden age, slowdown, IT boom, post-2004 slowdown, then two windows that end at the reference quarter (Mike, 2026-12-13: show both 2019 to now and 2023 to now).
+  eras:
+    - {from: '1948-12-01', to: '1973-12-01'}
+    - {from: '1973-12-01', to: '1995-12-01'}
+    - {from: '1995-12-01', to: '2004-12-01'}
+    - {from: '2004-12-01', to: '2019-12-01'}
+    - {from: '2019-12-01', to: latest}
+    - {from: '2022-12-01', to: latest}
+section: '01'
+seq: 2

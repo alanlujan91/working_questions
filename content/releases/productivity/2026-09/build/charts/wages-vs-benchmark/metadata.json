@@ -1,0 +1,29 @@
+{
+  "id": "wages-vs-benchmark",
+  "calc": "wages_vs_benchmark",
+  "params": {
+    "display_start": "2007-03-01"
+  },
+  "seasonal": "SA",
+  "units": "percent",
+  "basket": "Nonfarm business hourly compensation (PRS85006103), ECI private wages and salaries index (CIS2020000000000I), average hourly earnings, total private (CES0500000003, quarterly average)",
+  "denominator": null,
+  "horizon": "four-quarter change; benchmarks = 2 percent plus productivity growth 2007 Q4 to 2019 Q4, and 2 percent plus productivity growth since 2019 Q4",
+  "source": null,
+  "series": {
+    "nfb_hourly_comp": "PRS85006103",
+    "eci_wages_private": "CIS2020000000000I",
+    "ahe_private": "CES0500000003",
+    "nfb_productivity": "PRS85006093"
+  },
+  "run_id": "run-20261213T225451Z-528f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "comp_yoy_pct": 4.204,
+    "eci_yoy_pct": 3.117,
+    "ahe_yoy_pct": 3.179,
+    "benchmark_pre_pandemic_trend_pct": 3.518,
+    "benchmark_since_2019_pct": 4.272
+  }
+}

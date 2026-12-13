@@ -1,0 +1,27 @@
+{
+  "id": "ulc-vs-prices",
+  "calc": "ulc_vs_prices",
+  "params": null,
+  "seasonal": "SA",
+  "units": "index, 2019 Q4 = 100",
+  "basket": "Nonfarm business unit labor costs (PRS85006113) and output price deflator (PRS85006143)",
+  "denominator": null,
+  "horizon": "levels rebased to 2019 Q4",
+  "source": {
+    "note": "Modeled on Furman and Powell, 'Will slower wage growth dampen inflation?' (PIIE, November 2022), which indexes the same two nonfarm business series to 2019 Q4. Their GDI-adjusted 'optimistic' series is not drawn."
+  },
+  "series": {
+    "nfb_ulc": "PRS85006113",
+    "nfb_deflator": "PRS85006143"
+  },
+  "run_id": "run-20261213T225451Z-528f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "ulc_index": 119.516,
+    "price_index": 127.602,
+    "ulc_annualized_pct": 2.676,
+    "price_annualized_pct": 3.677,
+    "implied_labor_share_change_pct": -6.337
+  }
+}

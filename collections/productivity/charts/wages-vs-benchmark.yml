@@ -1,0 +1,15 @@
+id: wages-vs-benchmark
+title_neutral: 'Wage growth against the pace consistent with 2 percent inflation'
+topics: [wages, labor-costs, inflation]
+tier: core
+refresh: every_release
+status: migrated
+calc: wages_vs_benchmark
+seasonal: SA
+units: percent
+basket: Nonfarm business hourly compensation (PRS85006103), ECI private wages and salaries index (CIS2020000000000I), average hourly earnings, total private (CES0500000003, quarterly average)
+horizon: four-quarter change; benchmarks = 2 percent plus productivity growth 2007 Q4 to 2019 Q4, and 2 percent plus productivity growth since 2019 Q4
+params:
+  display_start: '2007-03-01'
+section: '02'
+seq: 5

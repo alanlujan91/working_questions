@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "id": "ulc-vs-prices",
+  "type": "line",
+  "title": "Unit labor costs and prices since the pandemic",
+  "subtitle": "Nonfarm business. Index, last quarter before the pandemic = 100.",
+  "caption": "BLS, Productivity and Costs, seasonally adjusted. Through 2026 Q3 (revised). Mike Konczal.",
+  "series": [
+    {
+      "key": "ulc",
+      "label": "Unit labor costs",
+      "color": "#2D779C"
+    },
+    {
+      "key": "price",
+      "label": "Output prices",
+      "color": "#ff8361"
+    }
+  ],
+  "y": {
+    "decimals": 1
+  },
+  "show_latest": true,
+  "ref_lines": [
+    {
+      "value": 100,
+      "color": "#caccd4"
+    }
+  ],
+  "windows": [
+    {
+      "id": "max",
+      "label": "Since 2019 Q4",
+      "start": null
+    }
+  ],
+  "default_window": "max",
+  "data": [
+    {
+      "date": "2019-12-01",
+      "ulc": 100,
+      "price": 100
+    },
+    {
+      "date": "2020-03-01",
+      "ulc": 102.7683,
+      "price": 100.1829
+    },
+    {
+      "date": "2020-06-01",
+      "ulc": 103.7455,
+      "price": 99.1596
+    },
+    {
+      "date": "2020-09-01",
+      "ulc": 100.6418,
+      "price": 100.2233
+    },
+    {
+      "date": "2020-12-01",
+      "ulc": 104.0287,
+      "price": 100.7807
+    },
+    {
+      "date": "2021-03-01",
+      "ulc": 103.1762,
+      "price": 102.2333
+    },
+    {
+      "date": "2021-06-01",
+      "ulc": 104.5835,
+      "price": 103.8389
+    },
+    {
+      "date": "2021-09-01",
+      "ulc": 106.6694,
+      "price": 105.4426
+    },
+    {
+      "date": "2021-12-01",
+      "ulc": 107.4698,
+      "price": 107.6143
+    },
+    {
+      "date": "2022-03-01",
+      "ulc": 109.4996,
+      "price": 109.9736
+    },
+    {
+      "date": "2022-06-01",
+      "ulc": 110.3753,
+      "price": 112.7681
+    },
+    {
+      "date": "2022-09-01",
+      "ulc": 112.3017,
+      "price": 113.9492
+    },
+    {
+      "date": "2022-12-01",
+      "ulc": 111.9132,
+      "price": 114.9705
+    },
+    {
+      "date": "2023-03-01",
+      "ulc": 112.5482,
+      "price": 116.0082
+    },
+    {
+      "date": "2023-06-01",
+      "ulc": 113.4394,
+      "price": 116.5483
+    },
+    {
+      "date": "2023-09-01",
+      "ulc": 113.8328,
+      "price": 117.3973
+    },
+    {
+      "date": "2023-12-01",
+      "ulc": 114.0483,
+      "price": 117.9344
+    },
+    {
+      "date": "2024-03-01",
+      "ulc": 115.2479,
+      "price": 118.6997
+    },
+    {
+      "date": "2024-06-01",
+      "ulc": 115.4702,
+      "price": 119.3562
+    },
+    {
+      "date": "2024-09-01",
+      "ulc": 115.7457,
+      "price": 119.5497
+    },
+    {
+      "date": "2024-12-01",
+      "ulc": 116.2647,
+      "price": 120.1744
+    },
+    {
+      "date": "2025-03-01",
+      "ulc": 117.7368,
+      "price": 121.0533
+    },
+    {
+      "date": "2025-06-01",
+      "ulc": 117.4159,
+      "price": 121.6626
+    },
+    {
+      "date": "2025-09-01",
+      "ulc": 117.4343,
+      "price": 122.7783
+    },
+    {
+      "date": "2025-12-01",
+      "ulc": 118.7972,
+      "price": 123.6995
+    },
+    {
+      "date": "2026-03-01",
+      "ulc": 119.874,
+      "price": 124.9836
+    },
+    {
+      "date": "2026-06-01",
+      "ulc": 120.1359,
+      "price": 127.1081
+    },
+    {
+      "date": "2026-09-01",
+      "ulc": 119.5163,
+      "price": 127.6019
+    }
+  ]
+}

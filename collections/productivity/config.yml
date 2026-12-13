@@ -1,0 +1,66 @@
+# Productivity and Costs release defaults. No credentials here: BLS_KEY comes from the environment (or ~/.Renviron) and is never written to disk.
+# QUARTERLY, keyed by the last month of the quarter (2026 Q3 = 2026-09), like ECI and GDP. BLS publishes each quarter twice: a PRELIMINARY
+# estimate about five weeks after the quarter ends and a REVISED estimate about a month later. Both share one edition key; the refresh records
+# which estimate it pulled (--estimate preliminary|revised).
+release: productivity
+timezone: America/New_York
+bls:
+  base_url: https://api.bls.gov/publicAPI/v2/timeseries/data/
+  max_tries: 3
+  start_year: 1947        # the nonfarm business series start in 1947 Q1; nonfinancial corporations, ECI and AHE start later
+# Every series the charts need, pinned by ID. Labor Productivity and Costs (LPC) IDs: PRS + sector (85006 nonfarm business,
+# 88003 nonfinancial corporations) + measure (two digits) + duration (1 = percent change from the same quarter a year ago,
+# 2 = percent change from the previous quarter at an annual rate, 3 = index, 2017 = 100). Each ID and title was checked against the
+# API catalog on 2026-12-13 (DECISIONS.md). `family` decides the calendar a series must fill: lpc and eci are quarterly, ces monthly.
+series:
+  lpc:
+    nfb_productivity_qq:  {id: PRS85006092, label: "Labor productivity, nonfarm business, % change from previous quarter, annual rate"}
+    nfb_productivity:     {id: PRS85006093, label: "Labor productivity, nonfarm business, index 2017=100"}
+    nfb_output:           {id: PRS85006043, label: "Real value-added output, nonfarm business, index 2017=100"}
+    nfb_hours:            {id: PRS85006033, label: "Hours worked, nonfarm business, index 2017=100"}
+    nfb_hourly_comp:      {id: PRS85006103, label: "Hourly compensation, nonfarm business, index 2017=100"}
+    nfb_real_hourly_comp: {id: PRS85006153, label: "Real hourly compensation (consumer prices), nonfarm business, index 2017=100"}
+    nfb_ulc_qq:           {id: PRS85006112, label: "Unit labor costs, nonfarm business, % change from previous quarter, annual rate"}
+    nfb_ulc:              {id: PRS85006113, label: "Unit labor costs, nonfarm business, index 2017=100"}
+    nfb_deflator:         {id: PRS85006143, label: "Value-added output price deflator, nonfarm business, index 2017=100"}
+    nfb_labor_share:      {id: PRS85006173, label: "Labor share, nonfarm business, index 2017=100"}
+    nfc_ulc:              {id: PRS88003113, label: "Unit labor costs, nonfinancial corporations, index 2017=100"}
+    nfc_unlc:             {id: PRS88003123, label: "Unit nonlabor costs, nonfinancial corporations, index 2017=100"}
+    nfc_unit_profits:     {id: PRS88003193, label: "Unit profits, nonfinancial corporations, index 2017=100"}
+    nfc_deflator:         {id: PRS88003143, label: "Value-added output price deflator, nonfinancial corporations, index 2017=100"}
+    nfc_labor_share:      {id: PRS88003173, label: "Labor share, nonfinancial corporations, index 2017=100"}
+  eci:
+    eci_wages_private:    {id: CIS2020000000000I, label: "ECI wages and salaries, private industry, index, SA"}
+  ces:
+    ahe_private:          {id: CES0500000003, label: "Average hourly earnings, all employees, total private, SA"}
+display:
+  palette: {navy: "#2c3254", green: "#70ad8f", coral: "#ff8361", cream: "#f4f2e4", gold: "#ebc382", pink: "#ffbfa7", grey: "#caccd4", blue: "#2D779C", purple: "#5b6180"}
+  byline: "Mike Konczal"
+# Quarters or months with legitimately no value. None known: a missing period is an error until confirmed on bls.gov.
+known_gaps:
+  lpc: []
+  eci: []
+  ces: []
+# Shared reference periods, quarter-end months. The pre-pandemic trend and the "trend productivity" in the wage benchmark use the last full
+# business cycle before the pandemic, peak to peak (2007 Q4 to 2019 Q4), so neither starts in a recession or a recovery.
+periods:
+  trend_start: '2007-12-01'
+  trend_end: '2019-12-01'
+  pandemic_base: '2019-12-01'
+
+# "All graphics" page (collections/_shared/R/chartbook.R). Each chart YAML names its `section` (a key below) and `seq`.
+library:
+  title: All productivity graphics
+  dateline_label: Productivity and Costs
+  sections:
+    '01': Productivity
+    '02': Labor costs and prices
+    '03': Who gets the gains
+
+# Editor adapter (editor/adapters/base.py).
+editor:
+  library_title: All productivity graphics
+  allow_rehearsal_preview: true
+  data_source: BLS
+  header_source: "BLS Productivity and Costs through {period}"
+  period: quarterly

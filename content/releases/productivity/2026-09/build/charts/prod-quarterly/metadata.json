@@ -1,0 +1,22 @@
+{
+  "id": "prod-quarterly",
+  "calc": "prod_quarterly",
+  "params": null,
+  "seasonal": "SA",
+  "units": "percent",
+  "basket": "Nonfarm business output per hour of all persons (PRS85006092 bars; PRS85006093 index for the line)",
+  "denominator": null,
+  "horizon": "bars = BLS's quarterly change at an annual rate; line = four-quarter change in the index",
+  "source": null,
+  "series": {
+    "nfb_productivity_qq": "PRS85006092",
+    "nfb_productivity": "PRS85006093"
+  },
+  "run_id": "run-20261213T225451Z-528f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "qq_annualized_pct": 4.9,
+    "yoy_pct": 2.388
+  }
+}

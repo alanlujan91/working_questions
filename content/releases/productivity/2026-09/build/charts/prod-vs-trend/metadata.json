@@ -1,0 +1,23 @@
+{
+  "id": "prod-vs-trend",
+  "calc": "prod_vs_trend",
+  "params": null,
+  "seasonal": "SA",
+  "units": "index, 2019 Q4 = 100",
+  "basket": "Nonfarm business output per hour of all persons, index (PRS85006093)",
+  "denominator": null,
+  "horizon": "trend = compound annual growth 2007 Q4 to 2019 Q4 (config.yml periods), anchored at 2019 Q4",
+  "source": null,
+  "series": {
+    "nfb_productivity": "PRS85006093"
+  },
+  "run_id": "run-20261213T225451Z-528f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "trend_growth_pct": 1.518,
+    "actual_index": 116.378,
+    "trend_index": 110.707,
+    "gap_vs_trend_pct": 5.122
+  }
+}

@@ -1,0 +1,13 @@
+id: labor-share
+title_neutral: "Labor's share of income"
+topics: [labor-share]
+tier: core
+refresh: every_release
+status: migrated
+calc: labor_share
+seasonal: SA
+units: index, 2017 = 100
+basket: Labor share, nonfarm business (PRS85006173) and nonfinancial corporations (PRS88003173)
+horizon: quarterly level
+section: '03'
+seq: 8

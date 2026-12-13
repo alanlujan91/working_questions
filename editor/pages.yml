@@ -7,6 +7,7 @@ collections:
   jolts: {}
   gdp: {}
   eci: {}
+  productivity: {}
   ipums: {}
   cex: {}
   affordability: {}
@@ -67,6 +68,15 @@ pages:
     story: content/releases/eci/story.md
     collections: [eci]
     library_title: All ECI graphics
+    frequency: quarterly            # the homepage and calendar print the quarter (2026 Q3), not the month
+  - id: productivity
+    title: Productivity Briefing
+    heading: "{period} Productivity and Costs"
+    kind: update
+    route: releases/productivity    # quarterly: the edition key is the last month of the quarter (2026 Q3 = 2026-09); preliminary and revised share it
+    story: content/releases/productivity/story.md
+    collections: [productivity]
+    library_title: All productivity graphics
     frequency: quarterly            # the homepage and calendar print the quarter (2026 Q3), not the month
   - id: ipums
     title: IPUMS

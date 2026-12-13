@@ -1,0 +1,28 @@
+{
+  "id": "prod-vs-pay",
+  "calc": "prod_vs_pay",
+  "params": {
+    "base_quarter": "1973-12-01"
+  },
+  "seasonal": "SA",
+  "units": "index, 1973 Q4 = 100",
+  "basket": "Nonfarm business output per hour (PRS85006093), real hourly compensation (PRS85006153), hourly compensation (PRS85006103) over the output price deflator (PRS85006143)",
+  "denominator": null,
+  "horizon": "levels rebased to 1973 Q4",
+  "source": null,
+  "series": {
+    "nfb_productivity": "PRS85006093",
+    "nfb_real_hourly_comp": "PRS85006153",
+    "nfb_hourly_comp": "PRS85006103",
+    "nfb_deflator": "PRS85006143"
+  },
+  "run_id": "run-20261213T225451Z-528f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "base": "1973 Q4",
+    "prod_index": 268.42,
+    "pay_output_index": 220.69,
+    "pay_cpi_index": 166.17
+  }
+}

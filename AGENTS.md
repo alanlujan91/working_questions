@@ -20,5 +20,6 @@ Project skills live in `.agents/skills/<name>/SKILL.md`, with identical copies i
 - `monthly-data-writeup`: write the release briefing text from Mike's notes and publish it.
 - `chart-text`: titles, subtitles and captions for any chart.
 - `add-question`: add a Working Questions editorial question.
+- `add-data`: add a new recurring data release (collection, briefing page, release-day pipeline, calendar link), and the map of how releases are wired.
 
 Gemini also reads `GEMINI.md` (which adds the local preview policy).

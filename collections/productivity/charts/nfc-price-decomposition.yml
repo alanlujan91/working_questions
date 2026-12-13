@@ -1,0 +1,15 @@
+id: nfc-price-decomposition
+title_neutral: 'What is driving corporate prices: labor costs, other costs or profits'
+topics: [profits, inflation, labor-costs]
+tier: core
+refresh: every_release
+status: migrated
+calc: nfc_decomposition
+seasonal: SA
+units: percentage points
+basket: Nonfinancial corporations, unit labor costs (PRS88003113), unit nonlabor costs (PRS88003123), unit profits (PRS88003193), output price deflator (PRS88003143)
+horizon: four-quarter change; contributions use 2017 dollar shares recovered from the identity price = ULC + unit nonlabor costs + unit profits
+params:
+  recent_base: '2022-12-01'
+section: '02'
+seq: 7

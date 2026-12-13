@@ -1,0 +1,52 @@
+{
+  "id": "prod-eras",
+  "calc": "prod_eras",
+  "params": {
+    "eras": [
+      {
+        "from": "1948-12-01",
+        "to": "1973-12-01"
+      },
+      {
+        "from": "1973-12-01",
+        "to": "1995-12-01"
+      },
+      {
+        "from": "1995-12-01",
+        "to": "2004-12-01"
+      },
+      {
+        "from": "2004-12-01",
+        "to": "2019-12-01"
+      },
+      {
+        "from": "2019-12-01",
+        "to": "latest"
+      },
+      {
+        "from": "2022-12-01",
+        "to": "latest"
+      }
+    ]
+  },
+  "seasonal": "SA",
+  "units": "percent, average annual (compound)",
+  "basket": "Nonfarm business output per hour of all persons, index (PRS85006093)",
+  "denominator": null,
+  "horizon": "compound annual growth between fourth quarters; the last two eras end at the reference quarter",
+  "source": null,
+  "series": {
+    "nfb_productivity": "PRS85006093"
+  },
+  "run_id": "run-20261213T225451Z-528f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "X1948.Q4.to.1973.Q4": 2.744,
+    "X1973.Q4.to.1995.Q4": 1.503,
+    "X1995.Q4.to.2004.Q4": 3.121,
+    "X2004.Q4.to.2019.Q4": 1.551,
+    "X2019.Q4.to.now": 2.272,
+    "X2022.Q4.to.now": 2.816
+  }
+}

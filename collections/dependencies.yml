@@ -115,6 +115,19 @@ eci:
     - name: labormarket             # ECI wages from the newest complete ECI run
       build_cmd: python3 collections/labormarket/scripts/build.py
 
+productivity:
+  # BLS Productivity and Costs: quarterly, two releases per quarter. --estimate preliminary|revised is required (the API does not say which);
+  # both share the quarter's edition key, so the revised release republishes that edition's existing text with the new build (as GDP does).
+  frequency: quarterly
+  period_flag: --reference-month   # quarter-end month
+  needs_env: [BLS_KEY]
+  wait: true
+  refresh_cmd: Rscript collections/productivity/scripts/refresh.R --reference-month {period_month} --estimate={estimate} {rehearsal}
+  build_cmd: Rscript collections/productivity/scripts/build.R --run-id {run_id}
+  editor_pages: [productivity]
+  lab_artifacts: []                # labor-share reads BLS's workbook (content/lab/labor-share/scripts/import_bls_share.R): run by hand
+  downstream_collections: []
+
 jolts:
   frequency: monthly
   period_flag: --reference-month

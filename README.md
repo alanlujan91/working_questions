@@ -5,7 +5,7 @@ Economics release briefings, ongoing questions, and interactive data visualizati
 ## The model
 
 - **Collections (`collections/<name>/`)** produce frozen chart specs and CSV data. `refresh` (the only networked step) saves a raw vintage under `data/runs/` (gitignored; back up separately). `build` (offline) writes `work/builds/<build-id>/{manifest.json, SHA256SUMS, charts/<id>/{spec.json, data.csv, metadata.json}}`.
-  - **Recurring release collections:** `cpi`, `jobs`, `pce`, `jolts`, `gdp`, `eci`, `ipums`
+  - **Recurring release collections:** `cpi`, `jobs`, `pce`, `jolts`, `gdp`, `eci`, `productivity`, `ipums`
   - **Question-supporting collections:** `affordability`, `cex`, `immigration`, `inflation`, `rates`, `wageprices`
 - **Briefings (`content/releases/<collection>/`)** are monthly/quarterly release pages with a `story.md` placing charts via `{{chart <collection>/<chart-id>}}`. Published editions are frozen under `content/releases/<collection>/<YYYY-MM>/` and served at `public/releases/<collection>/<YYYY-MM>/` (with `public/releases/<collection>/index.html` always mirroring the newest edition).
 - **Questions (`content/questions/<slug>/`)** are dated snapshots (`<YYYY-MM-DD>/`) that can draw charts from multiple collections. Homepage placement and metadata live in `content/questions/questions.yml` and each `story.md` front matter.
@@ -48,12 +48,13 @@ collections/pce/scripts/release.sh 2026-09                  # public BEA flat fi
 collections/jolts/scripts/release.sh 2026-09                # BLS_KEY
 collections/gdp/scripts/release.sh 2026-09 advance          # quarterly (2026-09 = 2026 Q3)
 collections/eci/scripts/release.sh 2026-09                  # quarterly; BLS_KEY
+scripts/release.sh productivity 2026-Q3 --estimate revised  # quarterly, preliminary|revised; BLS_KEY
 ```
 
 Each collection's runbook is `collections/<name>/README.md`. To write or edit a briefing locally:
 
 ```sh
-python3 -m editor --open cpi    # or jobs, pce, jolts, gdp, eci; see editor/README.md for setup
+python3 -m editor --open cpi    # or jobs, pce, jolts, gdp, eci, productivity; see editor/README.md for setup
 ```
 
 Publish is one click in the editor. It writes `public/releases/<collection>/<YYYY-MM>/`, freezes the edition under `content/releases/<collection>/<YYYY-MM>/`, refreshes `public/releases/<collection>/index.html` and `library.html`, and updates `public/releases/index.json`.
@@ -88,6 +89,7 @@ Rscript collections/pce/tests/run_tests.R
 Rscript collections/jolts/tests/run_tests.R
 Rscript collections/gdp/tests/run_tests.R
 Rscript collections/eci/tests/run_tests.R
+Rscript collections/productivity/tests/run_tests.R
 Rscript collections/immigration/tests/run_tests.R
 Rscript calendar/tests/run_tests.R
 ```

@@ -1,0 +1,3 @@
+# Default figure selection and order for a NEW productivity briefing story (used by `editor rollover` only when a new quarter starts with no story).
+# After that the story file is the source of truth.
+charts: [prod-quarterly, prod-eras, prod-vs-trend, ulc-growth, wages-vs-benchmark, ulc-vs-prices, nfc-price-decomposition, labor-share, prod-vs-pay]

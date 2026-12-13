@@ -1,0 +1,13 @@
+id: ulc-growth
+title_neutral: 'Unit labor cost growth against the 2 percent pace'
+topics: [labor-costs, inflation]
+tier: core
+refresh: every_release
+status: migrated
+calc: ulc_growth
+seasonal: SA
+units: percent
+basket: Nonfarm business unit labor costs (PRS85006112 bars; PRS85006113 index for the line)
+horizon: bars = BLS's quarterly change at an annual rate; line = four-quarter change in the index
+section: '02'
+seq: 4

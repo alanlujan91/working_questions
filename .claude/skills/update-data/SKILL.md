@@ -25,6 +25,7 @@ Run `python3 -m editor status` and `TZ=America/New_York date` to see what is cur
 | jolts | `jolts` | two months back, `YYYY-MM` | — | 10:00 | none | none |
 | eci | `eci` | quarter, `YYYY-Qn` | — | 8:30 | none | inflation, wageprices, labormarket |
 | gdp | `gdp` | quarter, `YYYY-Qn` | `--estimate advance\|second\|third` | 8:30 | none | none |
+| productivity | `productivity` | quarter, `YYYY-Qn` | `--estimate preliminary\|revised` | 8:30 | none | none |
 | month-end | `month-end` | current month, `YYYY-MM` | — | PCE afternoon or a few days after | none | affordability |
 
 - Confirm the reference month against `calendar/` if anything looks ambiguous. Never pull a reference month older than the currently published month.
@@ -39,10 +40,10 @@ Run it with `run_in_background` and wait for the exit notification (do not poll)
 scripts/release.sh <collection> <period> --wait-timeout 600
 ```
 
-Add `--release-date <YYYY-MM-DD>` for `jobs`, or `--estimate advance|second|third` for `gdp`. Examples: `scripts/release.sh cpi 2026-11 --wait-timeout 600`, `scripts/release.sh gdp 2026-Q3 --estimate second --wait-timeout 600`.
+Add `--release-date <YYYY-MM-DD>` for `jobs`, `--estimate advance|second|third` for `gdp`, or `--estimate preliminary|revised` for `productivity`. Examples: `scripts/release.sh cpi 2026-11 --wait-timeout 600`, `scripts/release.sh gdp 2026-Q3 --estimate second --wait-timeout 600`.
 
 In order, every step timed in the log:
-1. **Refresh.** The refresh script polls the agency (capped backoff, up to `--wait-timeout` seconds, default 300) until the month is posted, including the 8:30–8:32 BLS stagger. A GDP second or third estimate also waits for a BEA file modified after 08:25 today, and stops if the download is identical to the earlier estimate's.
+1. **Refresh.** The refresh script polls the agency (capped backoff, up to `--wait-timeout` seconds, default 300) until the month is posted, including the 8:30–8:32 BLS stagger. A GDP second or third estimate also waits for a BEA file modified after 08:25 today, and stops if the download is identical to the earlier estimate's. A productivity revised estimate waits until a headline value for the quarter differs from the saved preliminary run.
 2. **Build** the charts offline and write `collections/<collection>/work/latest.txt`.
 3. **Publish the briefing first** (rollover, then `publish-graphics`), so no downstream failure can hold it back. On a same-month re-run (GDP second or third estimate), it republishes that edition's existing text with the new build.
 4. **Lab pieces** fed by the release are updated and published.

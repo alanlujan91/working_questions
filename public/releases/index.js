@@ -67,6 +67,15 @@ window.RELEASES_INDEX = {
         "2026-09"
       ],
       "frequency": "monthly"
+    },
+    "productivity": {
+      "title": "Productivity Briefing",
+      "latest": "2026-09",
+      "last_published_at": "2026-12-13T23:36:16Z",
+      "months": [
+        "2026-09"
+      ],
+      "frequency": "quarterly"
     }
   }
 };

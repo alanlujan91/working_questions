@@ -598,6 +598,9 @@ class Release:
         return rc or (1 if self.warnings else 0)
 
 
+ESTIMATES = {"gdp": ("advance", "second", "third"), "productivity": ("preliminary", "revised")}   # releases published more than once per period
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="scripts/release.sh", description="Release-day graphics pipeline (no text step).")
     ap.add_argument("collection")
@@ -610,7 +613,8 @@ def main(argv=None) -> int:
     ap.add_argument("--dry-run", action="store_true", help="print the commands without running them")
     ap.add_argument("--run-id", help="build this existing run instead of refreshing (manual imports, re-runs)")
     ap.add_argument("--input", help="input path for manual imports ({input} in dependencies.yml)")
-    ap.add_argument("--estimate", choices=["advance", "second", "third"], help="GDP estimate")
+    ap.add_argument("--estimate", choices=["advance", "second", "third", "preliminary", "revised"],
+                    help="GDP: advance|second|third; productivity: preliminary|revised")
     ap.add_argument("--release-date", help="agency release date YYYY-MM-DD (jobs)")
     a = ap.parse_args(argv)
     deps = yaml.safe_load((ROOT / "collections" / "dependencies.yml").read_text()) or {}
@@ -632,7 +636,11 @@ def main(argv=None) -> int:
             print(f"release: {a.run_id} is a REHEARSAL run; a real release cannot be built from it. Add --rehearsal or name a real run.", file=sys.stderr)
             return 2
     if "{estimate}" in (spec.get("refresh_cmd") or "") and not a.run_id and not a.estimate:
-        print(f"release: {a.collection} needs --estimate advance|second|third (the BEA file does not say which estimate it holds).", file=sys.stderr)
+        print(f"release: {a.collection} needs --estimate {'|'.join(ESTIMATES.get(a.collection, ESTIMATES['gdp']))} "
+              "(the agency's data do not say which estimate they hold).", file=sys.stderr)
+        return 2
+    if a.estimate and a.collection in ESTIMATES and a.estimate not in ESTIMATES[a.collection]:
+        print(f"release: {a.collection} estimates are {', '.join(ESTIMATES[a.collection])}, not {a.estimate!r}.", file=sys.stderr)
         return 2
     if a.rehearsal:
         # A rehearsal of a month newer than the newest real build would become that collection's "newest" build in the editor, and every

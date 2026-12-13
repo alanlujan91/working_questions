@@ -1,0 +1,13 @@
+id: prod-vs-trend
+title_neutral: 'Productivity against its pre-pandemic trend'
+topics: [productivity, trend]
+tier: core
+refresh: every_release
+status: migrated
+calc: prod_vs_trend
+seasonal: SA
+units: index, 2019 Q4 = 100
+basket: Nonfarm business output per hour of all persons, index (PRS85006093)
+horizon: trend = compound annual growth 2007 Q4 to 2019 Q4 (config.yml periods), anchored at 2019 Q4
+section: '01'
+seq: 3

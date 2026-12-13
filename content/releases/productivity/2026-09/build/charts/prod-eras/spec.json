@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "prod-eras",
+  "type": "category_bar",
+  "title": "Productivity growth by era, nonfarm business",
+  "subtitle": "Nonfarm business output per hour. Average annual percent change, compounded.",
+  "caption": "BLS, Productivity and Costs, seasonally adjusted. Through 2026 Q3 (revised). Mike Konczal.",
+  "groups": [
+    {
+      "id": "nfb",
+      "label": ""
+    }
+  ],
+  "margin_left": 150,
+  "panel_columns": 1,
+  "row_height": 34,
+  "color": "#2D779C",
+  "y": {
+    "suffix": "%",
+    "decimals": 1
+  },
+  "data": [
+    {
+      "group": "nfb",
+      "name": "1948 Q4 to 1973 Q4",
+      "order": 1,
+      "value": 2.7439,
+      "tip": "1948 Q4 to 1973 Q4: 2.74% a year"
+    },
+    {
+      "group": "nfb",
+      "name": "1973 Q4 to 1995 Q4",
+      "order": 2,
+      "value": 1.5031,
+      "tip": "1973 Q4 to 1995 Q4: 1.50% a year"
+    },
+    {
+      "group": "nfb",
+      "name": "1995 Q4 to 2004 Q4",
+      "order": 3,
+      "value": 3.1207,
+      "tip": "1995 Q4 to 2004 Q4: 3.12% a year"
+    },
+    {
+      "group": "nfb",
+      "name": "2004 Q4 to 2019 Q4",
+      "order": 4,
+      "value": 1.5512,
+      "tip": "2004 Q4 to 2019 Q4: 1.55% a year"
+    },
+    {
+      "group": "nfb",
+      "name": "2019 Q4 to now",
+      "order": 5,
+      "value": 2.2725,
+      "tip": "2019 Q4 to 2026 Q3: 2.27% a year"
+    },
+    {
+      "group": "nfb",
+      "name": "2022 Q4 to now",
+      "order": 6,
+      "value": 2.8162,
+      "tip": "2022 Q4 to 2026 Q3: 2.82% a year"
+    }
+  ]
+}

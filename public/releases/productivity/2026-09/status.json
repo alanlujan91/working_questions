@@ -1,0 +1,16 @@
+{
+  "page": "productivity",
+  "collection": "productivity",
+  "state": "published",
+  "reference_month": "2026-09",
+  "first_published_at": "2026-12-13T23:35:49Z",
+  "published_at": "2026-12-13T23:36:16Z",
+  "run_id": "run-20261213T225451Z-528f",
+  "build_id": "build-20261213T230106Z-859d",
+  "edition_id": null,
+  "story_revision": "21c94140d84727a2",
+  "assets": "b97061c6f0",
+  "content_hash": "6c09c948d2f9be7b920a27e7f8b24fa727a6b70844bf5b98c3300718521bf1eb",
+  "built_at": "2026-12-13T23:01:07Z",
+  "retrieved_at": "2026-12-13T22:54:51Z"
+}

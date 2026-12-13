@@ -1,0 +1,25 @@
+{
+  "id": "labor-share",
+  "calc": "labor_share",
+  "params": null,
+  "seasonal": "SA",
+  "units": "index, 2017 = 100",
+  "basket": "Labor share, nonfarm business (PRS85006173) and nonfinancial corporations (PRS88003173)",
+  "denominator": null,
+  "horizon": "quarterly level",
+  "source": null,
+  "series": {
+    "nfb_labor_share": "PRS85006173",
+    "nfc_labor_share": "PRS88003173"
+  },
+  "run_id": "run-20261213T225451Z-528f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "nfb_index": 93.279,
+    "nfc_index": 92.06,
+    "nfb_change_since_2019q4_pct": -6.335,
+    "nfb_min_index": 93.279,
+    "nfb_min_quarter": "2026 Q3"
+  }
+}

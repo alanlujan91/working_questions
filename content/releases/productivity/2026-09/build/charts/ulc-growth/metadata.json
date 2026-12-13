@@ -1,0 +1,22 @@
+{
+  "id": "ulc-growth",
+  "calc": "ulc_growth",
+  "params": null,
+  "seasonal": "SA",
+  "units": "percent",
+  "basket": "Nonfarm business unit labor costs (PRS85006112 bars; PRS85006113 index for the line)",
+  "denominator": null,
+  "horizon": "bars = BLS's quarterly change at an annual rate; line = four-quarter change in the index",
+  "source": null,
+  "series": {
+    "nfb_ulc_qq": "PRS85006112",
+    "nfb_ulc": "PRS85006113"
+  },
+  "run_id": "run-20261213T225451Z-528f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "qq_annualized_pct": -2,
+    "yoy_pct": 1.773
+  }
+}

@@ -116,10 +116,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-11-06T22:22:31Z",
       "snapshot_id": "snap-20261106T222230Z-bls-2026",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:december-2025",
@@ -534,10 +534,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-11-06T22:22:31Z",
       "snapshot_id": "snap-20261106T222230Z-bls-2026",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:producer-price-index:december-2025",
@@ -1018,10 +1018,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-11-06T22:22:31Z",
       "snapshot_id": "snap-20261106T222230Z-bls-2026",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:u-s-import-and-export-price-indexes:january-2026",
@@ -1326,10 +1326,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-11-06T22:22:31Z",
       "snapshot_id": "snap-20261106T222230Z-bls-2026",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bea:international-transactions-iip:4th-quarter-and-year-2025",
@@ -1942,10 +1942,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-11-06T22:22:31Z",
       "snapshot_id": "snap-20261106T222230Z-bls-2026",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:april-2026",
@@ -2338,10 +2338,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-11-06T22:22:31Z",
       "snapshot_id": "snap-20261106T222230Z-bls-2026",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:may-2026",
@@ -3240,10 +3240,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-11-06T22:22:31Z",
       "snapshot_id": "snap-20261106T222230Z-bls-2026",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:july-2026",
@@ -3680,10 +3680,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-11-06T22:22:31Z",
       "snapshot_id": "snap-20261106T222230Z-bls-2026",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:august-2026",
@@ -4428,10 +4428,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-11-06T22:22:31Z",
       "snapshot_id": "snap-20261106T222230Z-bls-2026",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:october-2026",
@@ -4868,10 +4868,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-11-06T22:22:31Z",
       "snapshot_id": "snap-20261106T222230Z-bls-2026",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bea:real-pce-by-state:2025",
@@ -5572,10 +5572,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-12-11T04:38:56Z",
       "snapshot_id": "snap-20261211T043856Z-bls-2027",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:january-2027",
@@ -5792,10 +5792,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-12-11T04:38:56Z",
       "snapshot_id": "snap-20261211T043856Z-bls-2027",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:february-2027",
@@ -6628,10 +6628,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-12-11T04:38:56Z",
       "snapshot_id": "snap-20261211T043856Z-bls-2027",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:april-2027",
@@ -6914,10 +6914,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-12-11T04:38:56Z",
       "snapshot_id": "snap-20261211T043856Z-bls-2027",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:may-2027",
@@ -7640,10 +7640,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-12-11T04:38:56Z",
       "snapshot_id": "snap-20261211T043856Z-bls-2027",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:july-2027",
@@ -7992,10 +7992,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-12-11T04:38:56Z",
       "snapshot_id": "snap-20261211T043856Z-bls-2027",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:august-2027",
@@ -8674,10 +8674,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-12-11T04:38:56Z",
       "snapshot_id": "snap-20261211T043856Z-bls-2027",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:employment-situation:october-2027",
@@ -9026,10 +9026,10 @@ window.CALENDAR_DATA =
       "source_kind": "release",
       "retrieved_at": "2026-12-11T04:38:56Z",
       "snapshot_id": "snap-20261211T043856Z-bls-2027",
-      "covered": false,
-      "display_name": null,
-      "analysis_url": null,
-      "analysis_label": null
+      "covered": true,
+      "display_name": "Productivity and Costs",
+      "analysis_url": "releases/productivity/index.html",
+      "analysis_label": "Latest available analysis: 2026 Q3 (revised estimate) · Published"
     },
     {
       "event_id": "bls:county-employment-and-wages:second-quarter-2027",
@@ -9384,6 +9384,6 @@ window.CALENDAR_DATA =
       "analysis_label": null
     }
   ],
-  "content_hash": "4cfd9ab91d486e7ccc630a1a6988f7d201833ecd81c2a5ff246baa8f2f5c0937"
+  "content_hash": "4d819b27671165a830dfb58a0e5378dc3495316e8e4057252af3903195d328ca"
 }
 ;

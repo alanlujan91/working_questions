@@ -1,0 +1,15 @@
+id: ulc-vs-prices
+title_neutral: 'Unit labor costs and prices since the pandemic'
+topics: [labor-costs, inflation, labor-share]
+tier: core
+refresh: every_release
+status: migrated
+calc: ulc_vs_prices
+seasonal: SA
+units: index, 2019 Q4 = 100
+basket: Nonfarm business unit labor costs (PRS85006113) and output price deflator (PRS85006143)
+horizon: levels rebased to 2019 Q4
+source:
+  note: "Modeled on Furman and Powell, 'Will slower wage growth dampen inflation?' (PIIE, November 2022), which indexes the same two nonfarm business series to 2019 Q4. Their GDI-adjusted 'optimistic' series is not drawn."
+section: '02'
+seq: 6

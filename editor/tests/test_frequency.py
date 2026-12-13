@@ -57,7 +57,7 @@ class FrequencyTests(unittest.TestCase):
 
     def test_real_pages(self):
         pages = registry.load()[0]
-        self.assertEqual({k: v.frequency for k, v in pages.items() if v.kind == "update"}, {"jobs": "monthly", "cpi": "monthly", "pce": "monthly", "jolts": "monthly", "gdp": "quarterly", "eci": "quarterly", "ipums": "monthly"})
+        self.assertEqual({k: v.frequency for k, v in pages.items() if v.kind == "update"}, {"jobs": "monthly", "cpi": "monthly", "pce": "monthly", "jolts": "monthly", "gdp": "quarterly", "eci": "quarterly", "productivity": "quarterly", "ipums": "monthly"})
 
 
 if __name__ == "__main__":

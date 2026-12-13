@@ -1,0 +1,57 @@
+{
+  "id": "nfc-price-decomposition",
+  "calc": "nfc_decomposition",
+  "params": {
+    "recent_base": "2022-12-01"
+  },
+  "seasonal": "SA",
+  "units": "percentage points",
+  "basket": "Nonfinancial corporations, unit labor costs (PRS88003113), unit nonlabor costs (PRS88003123), unit profits (PRS88003193), output price deflator (PRS88003143)",
+  "denominator": null,
+  "horizon": "four-quarter change; contributions use 2017 dollar shares recovered from the identity price = ULC + unit nonlabor costs + unit profits",
+  "source": null,
+  "series": {
+    "nfc_deflator": "PRS88003143",
+    "nfc_ulc": "PRS88003113",
+    "nfc_unlc": "PRS88003123",
+    "nfc_unit_profits": "PRS88003193"
+  },
+  "run_id": "run-20261213T225451Z-528f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "price_yoy_pct": 2.595,
+    "labor_pp": -0.472,
+    "nonlabor_pp": -0.099,
+    "profits_pp": 3.166,
+    "shares_2017": {
+      "labor": 0.58616,
+      "nonlabor": 0.28452,
+      "profits": 0.12932
+    },
+    "identity_max_resid": 0.000852,
+    "since_2019q4_pct": {
+      "labor": 9.946,
+      "nonlabor": 5.593,
+      "profits": 11.473,
+      "price": 27.012
+    },
+    "since_2019q4_share_of_price_pct": {
+      "labor": 36.82,
+      "nonlabor": 20.71,
+      "profits": 42.47
+    },
+    "since_recent_base_pct": {
+      "labor": 3.471,
+      "nonlabor": 2.952,
+      "profits": 4.401,
+      "price": 10.824
+    },
+    "since_recent_base_share_of_price_pct": {
+      "labor": 32.07,
+      "nonlabor": 27.27,
+      "profits": 40.66
+    },
+    "recent_base": "2022 Q4"
+  }
+}

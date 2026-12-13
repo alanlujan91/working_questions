@@ -1,0 +1,15 @@
+id: prod-vs-pay
+title_neutral: 'Productivity and pay'
+topics: [productivity, wages, labor-share]
+tier: core
+refresh: every_release
+status: migrated
+calc: prod_vs_pay
+seasonal: SA
+units: index, 1973 Q4 = 100
+basket: Nonfarm business output per hour (PRS85006093), real hourly compensation (PRS85006153), hourly compensation (PRS85006103) over the output price deflator (PRS85006143)
+horizon: levels rebased to 1973 Q4
+params:
+  base_quarter: '1973-12-01'
+section: '03'
+seq: 9

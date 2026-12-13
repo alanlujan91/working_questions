@@ -1,0 +1,13 @@
+id: prod-quarterly
+title_neutral: 'Labor productivity growth, nonfarm business'
+topics: [productivity]
+tier: core
+refresh: every_release
+status: migrated
+calc: prod_quarterly
+seasonal: SA
+units: percent
+basket: Nonfarm business output per hour of all persons (PRS85006092 bars; PRS85006093 index for the line)
+horizon: bars = BLS's quarterly change at an annual rate; line = four-quarter change in the index
+section: '01'
+seq: 1
