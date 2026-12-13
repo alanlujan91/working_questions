@@ -1,0 +1,6161 @@
+{
+  "schema": 1,
+  "id": "rates-components",
+  "type": "line",
+  "title": "Real yields and inflation compensation",
+  "subtitle": "Ten-year Treasury real yield and breakeven inflation, percent.",
+  "caption": "Federal Reserve Board via FRED, daily. Mike Konczal.",
+  "data": [
+    {
+      "date": "2022-01-03",
+      "real": -0.97,
+      "breakeven": 2.6
+    },
+    {
+      "date": "2022-01-04",
+      "real": -0.91,
+      "breakeven": 2.57
+    },
+    {
+      "date": "2022-01-05",
+      "real": -0.82,
+      "breakeven": 2.53
+    },
+    {
+      "date": "2022-01-06",
+      "real": -0.73,
+      "breakeven": 2.46
+    },
+    {
+      "date": "2022-01-07",
+      "real": -0.72,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2022-01-10",
+      "real": -0.7,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2022-01-11",
+      "real": -0.79,
+      "breakeven": 2.54
+    },
+    {
+      "date": "2022-01-12",
+      "real": -0.74,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2022-01-13",
+      "real": -0.73,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2022-01-14",
+      "real": -0.66,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2022-01-18",
+      "real": -0.59,
+      "breakeven": 2.46
+    },
+    {
+      "date": "2022-01-19",
+      "real": -0.57,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2022-01-20",
+      "real": -0.5,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2022-01-21",
+      "real": -0.59,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2022-01-24",
+      "real": -0.63,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2022-01-25",
+      "real": -0.63,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2022-01-26",
+      "real": -0.53,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2022-01-27",
+      "real": -0.59,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2022-01-28",
+      "real": -0.66,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2022-01-31",
+      "real": -0.65,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2022-02-01",
+      "real": -0.62,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2022-02-02",
+      "real": -0.63,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2022-02-03",
+      "real": -0.56,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2022-02-04",
+      "real": -0.48,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2022-02-07",
+      "real": -0.48,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2022-02-08",
+      "real": -0.46,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2022-02-09",
+      "real": -0.48,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2022-02-10",
+      "real": -0.42,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2022-02-11",
+      "real": -0.51,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2022-02-14",
+      "real": -0.5,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2022-02-15",
+      "real": -0.43,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2022-02-16",
+      "real": -0.43,
+      "breakeven": 2.46
+    },
+    {
+      "date": "2022-02-17",
+      "real": -0.46,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2022-02-18",
+      "real": -0.49,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2022-02-22",
+      "real": -0.51,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2022-02-23",
+      "real": -0.54,
+      "breakeven": 2.53
+    },
+    {
+      "date": "2022-02-24",
+      "real": -0.59,
+      "breakeven": 2.55
+    },
+    {
+      "date": "2022-02-25",
+      "real": -0.57,
+      "breakeven": 2.54
+    },
+    {
+      "date": "2022-02-28",
+      "real": -0.79,
+      "breakeven": 2.62
+    },
+    {
+      "date": "2022-03-01",
+      "real": -0.9,
+      "breakeven": 2.62
+    },
+    {
+      "date": "2022-03-02",
+      "real": -0.85,
+      "breakeven": 2.71
+    },
+    {
+      "date": "2022-03-03",
+      "real": -0.83,
+      "breakeven": 2.69
+    },
+    {
+      "date": "2022-03-04",
+      "real": -0.93,
+      "breakeven": 2.67
+    },
+    {
+      "date": "2022-03-07",
+      "real": -0.99,
+      "breakeven": 2.77
+    },
+    {
+      "date": "2022-03-08",
+      "real": -1.04,
+      "breakeven": 2.9
+    },
+    {
+      "date": "2022-03-09",
+      "real": -0.9,
+      "breakeven": 2.84
+    },
+    {
+      "date": "2022-03-10",
+      "real": -0.88,
+      "breakeven": 2.86
+    },
+    {
+      "date": "2022-03-11",
+      "real": -0.94,
+      "breakeven": 2.94
+    },
+    {
+      "date": "2022-03-14",
+      "real": -0.79,
+      "breakeven": 2.93
+    },
+    {
+      "date": "2022-03-15",
+      "real": -0.69,
+      "breakeven": 2.84
+    },
+    {
+      "date": "2022-03-16",
+      "real": -0.61,
+      "breakeven": 2.8
+    },
+    {
+      "date": "2022-03-17",
+      "real": -0.71,
+      "breakeven": 2.91
+    },
+    {
+      "date": "2022-03-18",
+      "real": -0.72,
+      "breakeven": 2.86
+    },
+    {
+      "date": "2022-03-21",
+      "real": -0.58,
+      "breakeven": 2.9
+    },
+    {
+      "date": "2022-03-22",
+      "real": -0.53,
+      "breakeven": 2.91
+    },
+    {
+      "date": "2022-03-23",
+      "real": -0.62,
+      "breakeven": 2.94
+    },
+    {
+      "date": "2022-03-24",
+      "real": -0.58,
+      "breakeven": 2.92
+    },
+    {
+      "date": "2022-03-25",
+      "real": -0.47,
+      "breakeven": 2.95
+    },
+    {
+      "date": "2022-03-28",
+      "real": -0.49,
+      "breakeven": 2.95
+    },
+    {
+      "date": "2022-03-29",
+      "real": -0.45,
+      "breakeven": 2.86
+    },
+    {
+      "date": "2022-03-30",
+      "real": -0.51,
+      "breakeven": 2.86
+    },
+    {
+      "date": "2022-03-31",
+      "real": -0.52,
+      "breakeven": 2.84
+    },
+    {
+      "date": "2022-04-01",
+      "real": -0.41,
+      "breakeven": 2.8
+    },
+    {
+      "date": "2022-04-04",
+      "real": -0.38,
+      "breakeven": 2.8
+    },
+    {
+      "date": "2022-04-05",
+      "real": -0.3,
+      "breakeven": 2.84
+    },
+    {
+      "date": "2022-04-06",
+      "real": -0.22,
+      "breakeven": 2.83
+    },
+    {
+      "date": "2022-04-07",
+      "real": -0.16,
+      "breakeven": 2.82
+    },
+    {
+      "date": "2022-04-08",
+      "real": -0.15,
+      "breakeven": 2.87
+    },
+    {
+      "date": "2022-04-11",
+      "real": -0.12,
+      "breakeven": 2.91
+    },
+    {
+      "date": "2022-04-12",
+      "real": -0.14,
+      "breakeven": 2.86
+    },
+    {
+      "date": "2022-04-13",
+      "real": -0.1,
+      "breakeven": 2.8
+    },
+    {
+      "date": "2022-04-14",
+      "real": -0.06,
+      "breakeven": 2.89
+    },
+    {
+      "date": "2022-04-18",
+      "real": -0.07,
+      "breakeven": 2.92
+    },
+    {
+      "date": "2022-04-19",
+      "real": 0,
+      "breakeven": 2.93
+    },
+    {
+      "date": "2022-04-20",
+      "real": -0.07,
+      "breakeven": 2.92
+    },
+    {
+      "date": "2022-04-21",
+      "real": -0.12,
+      "breakeven": 3.02
+    },
+    {
+      "date": "2022-04-22",
+      "real": -0.08,
+      "breakeven": 2.98
+    },
+    {
+      "date": "2022-04-25",
+      "real": -0.1,
+      "breakeven": 2.91
+    },
+    {
+      "date": "2022-04-26",
+      "real": -0.08,
+      "breakeven": 2.85
+    },
+    {
+      "date": "2022-04-27",
+      "real": -0.06,
+      "breakeven": 2.88
+    },
+    {
+      "date": "2022-04-28",
+      "real": -0.12,
+      "breakeven": 2.97
+    },
+    {
+      "date": "2022-04-29",
+      "real": 0.01,
+      "breakeven": 2.88
+    },
+    {
+      "date": "2022-05-02",
+      "real": 0.18,
+      "breakeven": 2.81
+    },
+    {
+      "date": "2022-05-03",
+      "real": 0.14,
+      "breakeven": 2.83
+    },
+    {
+      "date": "2022-05-04",
+      "real": 0.07,
+      "breakeven": 2.86
+    },
+    {
+      "date": "2022-05-05",
+      "real": 0.18,
+      "breakeven": 2.87
+    },
+    {
+      "date": "2022-05-06",
+      "real": 0.26,
+      "breakeven": 2.86
+    },
+    {
+      "date": "2022-05-09",
+      "real": 0.3,
+      "breakeven": 2.75
+    },
+    {
+      "date": "2022-05-10",
+      "real": 0.34,
+      "breakeven": 2.65
+    },
+    {
+      "date": "2022-05-11",
+      "real": 0.21,
+      "breakeven": 2.7
+    },
+    {
+      "date": "2022-05-12",
+      "real": 0.25,
+      "breakeven": 2.59
+    },
+    {
+      "date": "2022-05-13",
+      "real": 0.24,
+      "breakeven": 2.69
+    },
+    {
+      "date": "2022-05-16",
+      "real": 0.2,
+      "breakeven": 2.68
+    },
+    {
+      "date": "2022-05-17",
+      "real": 0.27,
+      "breakeven": 2.71
+    },
+    {
+      "date": "2022-05-18",
+      "real": 0.17,
+      "breakeven": 2.72
+    },
+    {
+      "date": "2022-05-19",
+      "real": 0.25,
+      "breakeven": 2.59
+    },
+    {
+      "date": "2022-05-20",
+      "real": 0.23,
+      "breakeven": 2.55
+    },
+    {
+      "date": "2022-05-23",
+      "real": 0.26,
+      "breakeven": 2.6
+    },
+    {
+      "date": "2022-05-24",
+      "real": 0.21,
+      "breakeven": 2.55
+    },
+    {
+      "date": "2022-05-25",
+      "real": 0.19,
+      "breakeven": 2.56
+    },
+    {
+      "date": "2022-05-26",
+      "real": 0.13,
+      "breakeven": 2.62
+    },
+    {
+      "date": "2022-05-27",
+      "real": 0.11,
+      "breakeven": 2.63
+    },
+    {
+      "date": "2022-05-31",
+      "real": 0.21,
+      "breakeven": 2.64
+    },
+    {
+      "date": "2022-06-01",
+      "real": 0.29,
+      "breakeven": 2.65
+    },
+    {
+      "date": "2022-06-02",
+      "real": 0.26,
+      "breakeven": 2.66
+    },
+    {
+      "date": "2022-06-03",
+      "real": 0.22,
+      "breakeven": 2.74
+    },
+    {
+      "date": "2022-06-06",
+      "real": 0.28,
+      "breakeven": 2.76
+    },
+    {
+      "date": "2022-06-07",
+      "real": 0.25,
+      "breakeven": 2.73
+    },
+    {
+      "date": "2022-06-08",
+      "real": 0.28,
+      "breakeven": 2.75
+    },
+    {
+      "date": "2022-06-09",
+      "real": 0.29,
+      "breakeven": 2.75
+    },
+    {
+      "date": "2022-06-10",
+      "real": 0.39,
+      "breakeven": 2.76
+    },
+    {
+      "date": "2022-06-13",
+      "real": 0.69,
+      "breakeven": 2.74
+    },
+    {
+      "date": "2022-06-14",
+      "real": 0.89,
+      "breakeven": 2.6
+    },
+    {
+      "date": "2022-06-15",
+      "real": 0.63,
+      "breakeven": 2.7
+    },
+    {
+      "date": "2022-06-16",
+      "real": 0.66,
+      "breakeven": 2.62
+    },
+    {
+      "date": "2022-06-17",
+      "real": 0.67,
+      "breakeven": 2.58
+    },
+    {
+      "date": "2022-06-21",
+      "real": 0.7,
+      "breakeven": 2.61
+    },
+    {
+      "date": "2022-06-22",
+      "real": 0.62,
+      "breakeven": 2.54
+    },
+    {
+      "date": "2022-06-23",
+      "real": 0.59,
+      "breakeven": 2.5
+    },
+    {
+      "date": "2022-06-24",
+      "real": 0.57,
+      "breakeven": 2.56
+    },
+    {
+      "date": "2022-06-27",
+      "real": 0.65,
+      "breakeven": 2.55
+    },
+    {
+      "date": "2022-06-28",
+      "real": 0.72,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2022-06-29",
+      "real": 0.74,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2022-06-30",
+      "real": 0.65,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2022-07-01",
+      "real": 0.54,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2022-07-05",
+      "real": 0.52,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2022-07-06",
+      "real": 0.64,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2022-07-07",
+      "real": 0.68,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2022-07-08",
+      "real": 0.72,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2022-07-11",
+      "real": 0.67,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2022-07-12",
+      "real": 0.64,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2022-07-13",
+      "real": 0.6,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2022-07-14",
+      "real": 0.62,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2022-07-15",
+      "real": 0.57,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2022-07-18",
+      "real": 0.59,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2022-07-19",
+      "real": 0.62,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2022-07-20",
+      "real": 0.66,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2022-07-21",
+      "real": 0.58,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2022-07-22",
+      "real": 0.43,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2022-07-25",
+      "real": 0.45,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2022-07-26",
+      "real": 0.45,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2022-07-27",
+      "real": 0.36,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2022-07-28",
+      "real": 0.2,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2022-07-29",
+      "real": 0.14,
+      "breakeven": 2.53
+    },
+    {
+      "date": "2022-08-01",
+      "real": 0.09,
+      "breakeven": 2.51
+    },
+    {
+      "date": "2022-08-02",
+      "real": 0.27,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2022-08-03",
+      "real": 0.23,
+      "breakeven": 2.5
+    },
+    {
+      "date": "2022-08-04",
+      "real": 0.22,
+      "breakeven": 2.46
+    },
+    {
+      "date": "2022-08-05",
+      "real": 0.37,
+      "breakeven": 2.46
+    },
+    {
+      "date": "2022-08-08",
+      "real": 0.29,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2022-08-09",
+      "real": 0.33,
+      "breakeven": 2.47
+    },
+    {
+      "date": "2022-08-10",
+      "real": 0.35,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2022-08-11",
+      "real": 0.4,
+      "breakeven": 2.47
+    },
+    {
+      "date": "2022-08-12",
+      "real": 0.37,
+      "breakeven": 2.47
+    },
+    {
+      "date": "2022-08-15",
+      "real": 0.35,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2022-08-16",
+      "real": 0.38,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2022-08-17",
+      "real": 0.43,
+      "breakeven": 2.46
+    },
+    {
+      "date": "2022-08-18",
+      "real": 0.36,
+      "breakeven": 2.52
+    },
+    {
+      "date": "2022-08-19",
+      "real": 0.43,
+      "breakeven": 2.55
+    },
+    {
+      "date": "2022-08-22",
+      "real": 0.46,
+      "breakeven": 2.57
+    },
+    {
+      "date": "2022-08-23",
+      "real": 0.47,
+      "breakeven": 2.58
+    },
+    {
+      "date": "2022-08-24",
+      "real": 0.49,
+      "breakeven": 2.62
+    },
+    {
+      "date": "2022-08-25",
+      "real": 0.43,
+      "breakeven": 2.6
+    },
+    {
+      "date": "2022-08-26",
+      "real": 0.47,
+      "breakeven": 2.57
+    },
+    {
+      "date": "2022-08-29",
+      "real": 0.54,
+      "breakeven": 2.58
+    },
+    {
+      "date": "2022-08-30",
+      "real": 0.56,
+      "breakeven": 2.55
+    },
+    {
+      "date": "2022-08-31",
+      "real": 0.67,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2022-09-01",
+      "real": 0.81,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2022-09-02",
+      "real": 0.73,
+      "breakeven": 2.47
+    },
+    {
+      "date": "2022-09-06",
+      "real": 0.85,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2022-09-07",
+      "real": 0.82,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2022-09-08",
+      "real": 0.88,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2022-09-09",
+      "real": 0.91,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2022-09-12",
+      "real": 0.95,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2022-09-13",
+      "real": 0.98,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2022-09-14",
+      "real": 0.95,
+      "breakeven": 2.46
+    },
+    {
+      "date": "2022-09-15",
+      "real": 1.02,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2022-09-16",
+      "real": 1.07,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2022-09-19",
+      "real": 1.15,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2022-09-20",
+      "real": 1.17,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2022-09-21",
+      "real": 1.13,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2022-09-22",
+      "real": 1.29,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2022-09-23",
+      "real": 1.32,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2022-09-26",
+      "real": 1.56,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2022-09-27",
+      "real": 1.64,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2022-09-28",
+      "real": 1.39,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2022-09-29",
+      "real": 1.57,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2022-09-30",
+      "real": 1.68,
+      "breakeven": 2.15
+    },
+    {
+      "date": "2022-10-03",
+      "real": 1.43,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2022-10-04",
+      "real": 1.38,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2022-10-05",
+      "real": 1.54,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2022-10-06",
+      "real": 1.61,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2022-10-07",
+      "real": 1.62,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2022-10-11",
+      "real": 1.62,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2022-10-12",
+      "real": 1.62,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2022-10-13",
+      "real": 1.63,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2022-10-14",
+      "real": 1.59,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2022-10-17",
+      "real": 1.57,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2022-10-18",
+      "real": 1.6,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2022-10-19",
+      "real": 1.72,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2022-10-20",
+      "real": 1.73,
+      "breakeven": 2.51
+    },
+    {
+      "date": "2022-10-21",
+      "real": 1.69,
+      "breakeven": 2.52
+    },
+    {
+      "date": "2022-10-24",
+      "real": 1.66,
+      "breakeven": 2.59
+    },
+    {
+      "date": "2022-10-25",
+      "real": 1.59,
+      "breakeven": 2.51
+    },
+    {
+      "date": "2022-10-26",
+      "real": 1.6,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2022-10-27",
+      "real": 1.51,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2022-10-28",
+      "real": 1.51,
+      "breakeven": 2.51
+    },
+    {
+      "date": "2022-10-31",
+      "real": 1.58,
+      "breakeven": 2.52
+    },
+    {
+      "date": "2022-11-01",
+      "real": 1.56,
+      "breakeven": 2.51
+    },
+    {
+      "date": "2022-11-02",
+      "real": 1.57,
+      "breakeven": 2.53
+    },
+    {
+      "date": "2022-11-03",
+      "real": 1.74,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2022-11-04",
+      "real": 1.69,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2022-11-07",
+      "real": 1.69,
+      "breakeven": 2.53
+    },
+    {
+      "date": "2022-11-08",
+      "real": 1.64,
+      "breakeven": 2.5
+    },
+    {
+      "date": "2022-11-09",
+      "real": 1.7,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2022-11-10",
+      "real": 1.43,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2022-11-14",
+      "real": 1.51,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2022-11-15",
+      "real": 1.45,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2022-11-16",
+      "real": 1.38,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2022-11-17",
+      "real": 1.49,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2022-11-18",
+      "real": 1.57,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2022-11-21",
+      "real": 1.52,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2022-11-22",
+      "real": 1.44,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2022-11-23",
+      "real": 1.39,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2022-11-25",
+      "real": 1.36,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2022-11-28",
+      "real": 1.43,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2022-11-29",
+      "real": 1.5,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2022-11-30",
+      "real": 1.34,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2022-12-01",
+      "real": 1.17,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2022-12-02",
+      "real": 1.08,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2022-12-05",
+      "real": 1.21,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2022-12-06",
+      "real": 1.2,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2022-12-07",
+      "real": 1.16,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2022-12-08",
+      "real": 1.2,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2022-12-09",
+      "real": 1.31,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2022-12-12",
+      "real": 1.33,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2022-12-13",
+      "real": 1.27,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2022-12-14",
+      "real": 1.3,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2022-12-15",
+      "real": 1.28,
+      "breakeven": 2.16
+    },
+    {
+      "date": "2022-12-16",
+      "real": 1.35,
+      "breakeven": 2.13
+    },
+    {
+      "date": "2022-12-19",
+      "real": 1.42,
+      "breakeven": 2.15
+    },
+    {
+      "date": "2022-12-20",
+      "real": 1.45,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2022-12-21",
+      "real": 1.41,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2022-12-22",
+      "real": 1.48,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2022-12-23",
+      "real": 1.55,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2022-12-27",
+      "real": 1.58,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2022-12-28",
+      "real": 1.6,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2022-12-29",
+      "real": 1.56,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2022-12-30",
+      "real": 1.58,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2023-01-03",
+      "real": 1.53,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2023-01-04",
+      "real": 1.47,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-01-05",
+      "real": 1.49,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-01-06",
+      "real": 1.34,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-01-09",
+      "real": 1.31,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-01-10",
+      "real": 1.37,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2023-01-11",
+      "real": 1.31,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2023-01-12",
+      "real": 1.22,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-01-13",
+      "real": 1.31,
+      "breakeven": 2.18
+    },
+    {
+      "date": "2023-01-17",
+      "real": 1.36,
+      "breakeven": 2.17
+    },
+    {
+      "date": "2023-01-18",
+      "real": 1.25,
+      "breakeven": 2.12
+    },
+    {
+      "date": "2023-01-19",
+      "real": 1.19,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2023-01-20",
+      "real": 1.25,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2023-01-23",
+      "real": 1.24,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2023-01-24",
+      "real": 1.19,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2023-01-25",
+      "real": 1.17,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2023-01-26",
+      "real": 1.16,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2023-01-27",
+      "real": 1.19,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2023-01-30",
+      "real": 1.26,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2023-01-31",
+      "real": 1.28,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2023-02-01",
+      "real": 1.14,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2023-02-02",
+      "real": 1.18,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-02-03",
+      "real": 1.31,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-02-06",
+      "real": 1.38,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2023-02-07",
+      "real": 1.36,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2023-02-08",
+      "real": 1.29,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2023-02-09",
+      "real": 1.34,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2023-02-10",
+      "real": 1.41,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2023-02-13",
+      "real": 1.41,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2023-02-14",
+      "real": 1.46,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2023-02-15",
+      "real": 1.46,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2023-02-16",
+      "real": 1.49,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2023-02-17",
+      "real": 1.46,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2023-02-21",
+      "real": 1.53,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2023-02-22",
+      "real": 1.52,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2023-02-23",
+      "real": 1.49,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2023-02-24",
+      "real": 1.57,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2023-02-27",
+      "real": 1.56,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2023-02-28",
+      "real": 1.49,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2023-03-01",
+      "real": 1.57,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2023-03-02",
+      "real": 1.6,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2023-03-03",
+      "real": 1.45,
+      "breakeven": 2.52
+    },
+    {
+      "date": "2023-03-06",
+      "real": 1.49,
+      "breakeven": 2.49
+    },
+    {
+      "date": "2023-03-07",
+      "real": 1.59,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2023-03-08",
+      "real": 1.66,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2023-03-09",
+      "real": 1.63,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2023-03-10",
+      "real": 1.44,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2023-03-13",
+      "real": 1.31,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2023-03-14",
+      "real": 1.33,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2023-03-15",
+      "real": 1.22,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2023-03-16",
+      "real": 1.34,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-03-17",
+      "real": 1.29,
+      "breakeven": 2.1
+    },
+    {
+      "date": "2023-03-20",
+      "real": 1.33,
+      "breakeven": 2.14
+    },
+    {
+      "date": "2023-03-21",
+      "real": 1.36,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2023-03-22",
+      "real": 1.2,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2023-03-23",
+      "real": 1.19,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2023-03-24",
+      "real": 1.16,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-03-27",
+      "real": 1.29,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2023-03-28",
+      "real": 1.24,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2023-03-29",
+      "real": 1.24,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2023-03-30",
+      "real": 1.21,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2023-03-31",
+      "real": 1.16,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2023-04-03",
+      "real": 1.14,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2023-04-04",
+      "real": 1.1,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2023-04-05",
+      "real": 1.07,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2023-04-06",
+      "real": 1.06,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2023-04-07",
+      "real": 1.14,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2023-04-10",
+      "real": 1.14,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2023-04-11",
+      "real": 1.14,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2023-04-12",
+      "real": 1.14,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2023-04-13",
+      "real": 1.16,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2023-04-14",
+      "real": 1.22,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2023-04-17",
+      "real": 1.28,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2023-04-18",
+      "real": 1.3,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2023-04-19",
+      "real": 1.32,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2023-04-20",
+      "real": 1.28,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2023-04-21",
+      "real": 1.29,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2023-04-24",
+      "real": 1.24,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2023-04-25",
+      "real": 1.15,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2023-04-26",
+      "real": 1.18,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2023-04-27",
+      "real": 1.26,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2023-04-28",
+      "real": 1.26,
+      "breakeven": 2.18
+    },
+    {
+      "date": "2023-05-01",
+      "real": 1.36,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2023-05-02",
+      "real": 1.24,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2023-05-03",
+      "real": 1.18,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2023-05-04",
+      "real": 1.18,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2023-05-05",
+      "real": 1.23,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-05-08",
+      "real": 1.29,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2023-05-09",
+      "real": 1.3,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2023-05-10",
+      "real": 1.26,
+      "breakeven": 2.17
+    },
+    {
+      "date": "2023-05-11",
+      "real": 1.23,
+      "breakeven": 2.16
+    },
+    {
+      "date": "2023-05-12",
+      "real": 1.28,
+      "breakeven": 2.18
+    },
+    {
+      "date": "2023-05-15",
+      "real": 1.31,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2023-05-16",
+      "real": 1.35,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2023-05-17",
+      "real": 1.35,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-05-18",
+      "real": 1.42,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2023-05-19",
+      "real": 1.46,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2023-05-22",
+      "real": 1.48,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2023-05-23",
+      "real": 1.44,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2023-05-24",
+      "real": 1.48,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2023-05-25",
+      "real": 1.58,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2023-05-26",
+      "real": 1.57,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2023-05-30",
+      "real": 1.47,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-05-31",
+      "real": 1.46,
+      "breakeven": 2.18
+    },
+    {
+      "date": "2023-06-01",
+      "real": 1.45,
+      "breakeven": 2.16
+    },
+    {
+      "date": "2023-06-02",
+      "real": 1.51,
+      "breakeven": 2.18
+    },
+    {
+      "date": "2023-06-05",
+      "real": 1.5,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2023-06-06",
+      "real": 1.5,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2023-06-07",
+      "real": 1.58,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-06-08",
+      "real": 1.53,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2023-06-09",
+      "real": 1.55,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2023-06-12",
+      "real": 1.56,
+      "breakeven": 2.17
+    },
+    {
+      "date": "2023-06-13",
+      "real": 1.64,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2023-06-14",
+      "real": 1.62,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-06-15",
+      "real": 1.51,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-06-16",
+      "real": 1.55,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-06-20",
+      "real": 1.52,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-06-21",
+      "real": 1.51,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-06-22",
+      "real": 1.56,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2023-06-23",
+      "real": 1.53,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-06-26",
+      "real": 1.54,
+      "breakeven": 2.18
+    },
+    {
+      "date": "2023-06-27",
+      "real": 1.57,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2023-06-28",
+      "real": 1.53,
+      "breakeven": 2.18
+    },
+    {
+      "date": "2023-06-29",
+      "real": 1.65,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2023-06-30",
+      "real": 1.59,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-07-03",
+      "real": 1.61,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2023-07-05",
+      "real": 1.69,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2023-07-06",
+      "real": 1.78,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2023-07-07",
+      "real": 1.79,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2023-07-10",
+      "real": 1.76,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2023-07-11",
+      "real": 1.75,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2023-07-12",
+      "real": 1.6,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2023-07-13",
+      "real": 1.52,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2023-07-14",
+      "real": 1.59,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2023-07-17",
+      "real": 1.56,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2023-07-18",
+      "real": 1.57,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2023-07-19",
+      "real": 1.53,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-07-20",
+      "real": 1.5,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2023-07-21",
+      "real": 1.49,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2023-07-24",
+      "real": 1.48,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2023-07-25",
+      "real": 1.52,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2023-07-26",
+      "real": 1.5,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2023-07-27",
+      "real": 1.64,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2023-07-28",
+      "real": 1.58,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2023-07-31",
+      "real": 1.6,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2023-08-01",
+      "real": 1.68,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2023-08-02",
+      "real": 1.72,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2023-08-03",
+      "real": 1.83,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2023-08-04",
+      "real": 1.67,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2023-08-07",
+      "real": 1.68,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2023-08-08",
+      "real": 1.66,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2023-08-09",
+      "real": 1.66,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2023-08-10",
+      "real": 1.76,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2023-08-11",
+      "real": 1.8,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2023-08-14",
+      "real": 1.83,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2023-08-15",
+      "real": 1.89,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2023-08-16",
+      "real": 1.96,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2023-08-17",
+      "real": 1.97,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2023-08-18",
+      "real": 1.94,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2023-08-21",
+      "real": 2,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2023-08-22",
+      "real": 1.99,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2023-08-23",
+      "real": 1.84,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2023-08-24",
+      "real": 1.91,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2023-08-25",
+      "real": 1.92,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2023-08-28",
+      "real": 1.9,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2023-08-29",
+      "real": 1.83,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2023-08-30",
+      "real": 1.86,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2023-08-31",
+      "real": 1.85,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2023-09-01",
+      "real": 1.92,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2023-09-05",
+      "real": 1.98,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2023-09-06",
+      "real": 2,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2023-09-07",
+      "real": 1.95,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2023-09-08",
+      "real": 1.93,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2023-09-11",
+      "real": 1.94,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2023-09-12",
+      "real": 1.93,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2023-09-13",
+      "real": 1.9,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2023-09-14",
+      "real": 1.95,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2023-09-15",
+      "real": 1.98,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2023-09-18",
+      "real": 1.96,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2023-09-19",
+      "real": 2,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2023-09-20",
+      "real": 2,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2023-09-21",
+      "real": 2.11,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2023-09-22",
+      "real": 2.07,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2023-09-25",
+      "real": 2.18,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2023-09-26",
+      "real": 2.23,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2023-09-27",
+      "real": 2.27,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2023-09-28",
+      "real": 2.2,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2023-09-29",
+      "real": 2.24,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2023-10-02",
+      "real": 2.34,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2023-10-03",
+      "real": 2.45,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2023-10-04",
+      "real": 2.4,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2023-10-05",
+      "real": 2.41,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2023-10-06",
+      "real": 2.47,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2023-10-10",
+      "real": 2.34,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2023-10-11",
+      "real": 2.26,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2023-10-12",
+      "real": 2.36,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2023-10-13",
+      "real": 2.29,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2023-10-16",
+      "real": 2.33,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2023-10-17",
+      "real": 2.42,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2023-10-18",
+      "real": 2.47,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2023-10-19",
+      "real": 2.49,
+      "breakeven": 2.49
+    },
+    {
+      "date": "2023-10-20",
+      "real": 2.46,
+      "breakeven": 2.47
+    },
+    {
+      "date": "2023-10-23",
+      "real": 2.45,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2023-10-24",
+      "real": 2.43,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2023-10-25",
+      "real": 2.52,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2023-10-26",
+      "real": 2.44,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2023-10-27",
+      "real": 2.42,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2023-10-30",
+      "real": 2.44,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2023-10-31",
+      "real": 2.46,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2023-11-01",
+      "real": 2.36,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2023-11-02",
+      "real": 2.27,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2023-11-03",
+      "real": 2.18,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2023-11-06",
+      "real": 2.25,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2023-11-07",
+      "real": 2.19,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2023-11-08",
+      "real": 2.15,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2023-11-09",
+      "real": 2.29,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2023-11-10",
+      "real": 2.29,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2023-11-13",
+      "real": 2.32,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2023-11-14",
+      "real": 2.16,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2023-11-15",
+      "real": 2.22,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2023-11-16",
+      "real": 2.18,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2023-11-17",
+      "real": 2.16,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2023-11-20",
+      "real": 2.12,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2023-11-21",
+      "real": 2.16,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2023-11-22",
+      "real": 2.16,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2023-11-24",
+      "real": 2.21,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2023-11-27",
+      "real": 2.18,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-11-28",
+      "real": 2.12,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-11-29",
+      "real": 2.06,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-11-30",
+      "real": 2.14,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2023-12-01",
+      "real": 2,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-12-04",
+      "real": 2.07,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-12-05",
+      "real": 2.01,
+      "breakeven": 2.17
+    },
+    {
+      "date": "2023-12-06",
+      "real": 1.98,
+      "breakeven": 2.14
+    },
+    {
+      "date": "2023-12-07",
+      "real": 1.97,
+      "breakeven": 2.17
+    },
+    {
+      "date": "2023-12-08",
+      "real": 2.02,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-12-11",
+      "real": 2.04,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2023-12-12",
+      "real": 2.04,
+      "breakeven": 2.16
+    },
+    {
+      "date": "2023-12-13",
+      "real": 1.88,
+      "breakeven": 2.16
+    },
+    {
+      "date": "2023-12-14",
+      "real": 1.7,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-12-15",
+      "real": 1.69,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2023-12-18",
+      "real": 1.74,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2023-12-19",
+      "real": 1.74,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2023-12-20",
+      "real": 1.67,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2023-12-21",
+      "real": 1.7,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2023-12-22",
+      "real": 1.71,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2023-12-26",
+      "real": 1.71,
+      "breakeven": 2.18
+    },
+    {
+      "date": "2023-12-27",
+      "real": 1.64,
+      "breakeven": 2.15
+    },
+    {
+      "date": "2023-12-28",
+      "real": 1.68,
+      "breakeven": 2.16
+    },
+    {
+      "date": "2023-12-29",
+      "real": 1.72,
+      "breakeven": 2.16
+    },
+    {
+      "date": "2024-01-02",
+      "real": 1.74,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2024-01-03",
+      "real": 1.71,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2024-01-04",
+      "real": 1.77,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2024-01-05",
+      "real": 1.83,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2024-01-08",
+      "real": 1.79,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2024-01-09",
+      "real": 1.8,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2024-01-10",
+      "real": 1.82,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2024-01-11",
+      "real": 1.76,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2024-01-12",
+      "real": 1.69,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-01-16",
+      "real": 1.77,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-01-17",
+      "real": 1.8,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-01-18",
+      "real": 1.8,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-01-19",
+      "real": 1.81,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-01-22",
+      "real": 1.8,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-01-23",
+      "real": 1.85,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2024-01-24",
+      "real": 1.88,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-01-25",
+      "real": 1.85,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2024-01-26",
+      "real": 1.85,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-01-29",
+      "real": 1.78,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-01-30",
+      "real": 1.8,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2024-01-31",
+      "real": 1.73,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2024-02-01",
+      "real": 1.68,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2024-02-02",
+      "real": 1.82,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2024-02-05",
+      "real": 1.9,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-02-06",
+      "real": 1.85,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2024-02-07",
+      "real": 1.86,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2024-02-08",
+      "real": 1.91,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2024-02-09",
+      "real": 1.92,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2024-02-12",
+      "real": 1.93,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2024-02-13",
+      "real": 2.02,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2024-02-14",
+      "real": 1.97,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-02-15",
+      "real": 1.94,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-02-16",
+      "real": 1.97,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-02-20",
+      "real": 1.95,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-02-21",
+      "real": 1.98,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-02-22",
+      "real": 2.02,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-02-23",
+      "real": 1.96,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-02-26",
+      "real": 1.97,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-02-27",
+      "real": 1.99,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-02-28",
+      "real": 1.94,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-02-29",
+      "real": 1.92,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-03-01",
+      "real": 1.87,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-03-04",
+      "real": 1.88,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-03-05",
+      "real": 1.81,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-03-06",
+      "real": 1.81,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-03-07",
+      "real": 1.81,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2024-03-08",
+      "real": 1.81,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2024-03-11",
+      "real": 1.83,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-03-12",
+      "real": 1.86,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-03-13",
+      "real": 1.89,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-03-14",
+      "real": 1.99,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-03-15",
+      "real": 1.99,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-03-18",
+      "real": 2.03,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-03-19",
+      "real": 2,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-03-20",
+      "real": 1.96,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-03-21",
+      "real": 1.93,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-03-22",
+      "real": 1.87,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2024-03-25",
+      "real": 1.92,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-03-26",
+      "real": 1.92,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-03-27",
+      "real": 1.88,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-03-28",
+      "real": 1.88,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-04-01",
+      "real": 1.98,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2024-04-02",
+      "real": 2,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2024-04-03",
+      "real": 2,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2024-04-04",
+      "real": 1.97,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-04-05",
+      "real": 2.02,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2024-04-08",
+      "real": 2.04,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2024-04-09",
+      "real": 2,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2024-04-10",
+      "real": 2.15,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2024-04-11",
+      "real": 2.16,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2024-04-12",
+      "real": 2.11,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2024-04-15",
+      "real": 2.2,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2024-04-16",
+      "real": 2.24,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2024-04-17",
+      "real": 2.2,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2024-04-18",
+      "real": 2.24,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2024-04-19",
+      "real": 2.21,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2024-04-22",
+      "real": 2.21,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2024-04-23",
+      "real": 2.2,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2024-04-24",
+      "real": 2.24,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2024-04-25",
+      "real": 2.28,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2024-04-26",
+      "real": 2.24,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2024-04-29",
+      "real": 2.22,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2024-04-30",
+      "real": 2.28,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2024-05-01",
+      "real": 2.25,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2024-05-02",
+      "real": 2.21,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2024-05-03",
+      "real": 2.15,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2024-05-06",
+      "real": 2.14,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2024-05-07",
+      "real": 2.15,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-05-08",
+      "real": 2.17,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-05-09",
+      "real": 2.13,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-05-10",
+      "real": 2.16,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-05-13",
+      "real": 2.15,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-05-14",
+      "real": 2.12,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-05-15",
+      "real": 2.05,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-05-16",
+      "real": 2.07,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-05-17",
+      "real": 2.1,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-05-20",
+      "real": 2.11,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-05-21",
+      "real": 2.09,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-05-22",
+      "real": 2.1,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-05-23",
+      "real": 2.17,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-05-24",
+      "real": 2.14,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-05-28",
+      "real": 2.2,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-05-29",
+      "real": 2.25,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2024-05-30",
+      "real": 2.19,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2024-05-31",
+      "real": 2.16,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2024-06-03",
+      "real": 2.08,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-06-04",
+      "real": 2.02,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-06-05",
+      "real": 1.99,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-06-06",
+      "real": 2,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2024-06-07",
+      "real": 2.13,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-06-10",
+      "real": 2.16,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-06-11",
+      "real": 2.12,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-06-12",
+      "real": 2.09,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2024-06-13",
+      "real": 2.03,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2024-06-14",
+      "real": 2.03,
+      "breakeven": 2.17
+    },
+    {
+      "date": "2024-06-17",
+      "real": 2.06,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2024-06-18",
+      "real": 2.01,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2024-06-20",
+      "real": 2,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2024-06-21",
+      "real": 2.02,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2024-06-24",
+      "real": 2.03,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2024-06-25",
+      "real": 2.01,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2024-06-26",
+      "real": 2.06,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2024-06-27",
+      "real": 2.03,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2024-06-28",
+      "real": 2.08,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2024-07-01",
+      "real": 2.16,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-07-02",
+      "real": 2.13,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-07-03",
+      "real": 2.09,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-07-05",
+      "real": 2,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2024-07-08",
+      "real": 2.01,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-07-09",
+      "real": 2.04,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2024-07-10",
+      "real": 2.01,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-07-11",
+      "real": 1.95,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2024-07-12",
+      "real": 1.94,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2024-07-15",
+      "real": 1.96,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-07-16",
+      "real": 1.91,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2024-07-17",
+      "real": 1.9,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2024-07-18",
+      "real": 1.89,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-07-19",
+      "real": 1.93,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-07-22",
+      "real": 1.96,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-07-23",
+      "real": 1.96,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2024-07-24",
+      "real": 2,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2024-07-25",
+      "real": 1.99,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2024-07-26",
+      "real": 1.93,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-07-29",
+      "real": 1.92,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2024-07-30",
+      "real": 1.9,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2024-07-31",
+      "real": 1.85,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2024-08-01",
+      "real": 1.79,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2024-08-02",
+      "real": 1.76,
+      "breakeven": 2.04
+    },
+    {
+      "date": "2024-08-05",
+      "real": 1.71,
+      "breakeven": 2.07
+    },
+    {
+      "date": "2024-08-06",
+      "real": 1.78,
+      "breakeven": 2.12
+    },
+    {
+      "date": "2024-08-07",
+      "real": 1.85,
+      "breakeven": 2.11
+    },
+    {
+      "date": "2024-08-08",
+      "real": 1.87,
+      "breakeven": 2.12
+    },
+    {
+      "date": "2024-08-09",
+      "real": 1.84,
+      "breakeven": 2.1
+    },
+    {
+      "date": "2024-08-12",
+      "real": 1.79,
+      "breakeven": 2.11
+    },
+    {
+      "date": "2024-08-13",
+      "real": 1.76,
+      "breakeven": 2.09
+    },
+    {
+      "date": "2024-08-14",
+      "real": 1.77,
+      "breakeven": 2.06
+    },
+    {
+      "date": "2024-08-15",
+      "real": 1.8,
+      "breakeven": 2.12
+    },
+    {
+      "date": "2024-08-16",
+      "real": 1.81,
+      "breakeven": 2.08
+    },
+    {
+      "date": "2024-08-19",
+      "real": 1.79,
+      "breakeven": 2.07
+    },
+    {
+      "date": "2024-08-20",
+      "real": 1.75,
+      "breakeven": 2.07
+    },
+    {
+      "date": "2024-08-21",
+      "real": 1.72,
+      "breakeven": 2.07
+    },
+    {
+      "date": "2024-08-22",
+      "real": 1.76,
+      "breakeven": 2.1
+    },
+    {
+      "date": "2024-08-23",
+      "real": 1.68,
+      "breakeven": 2.13
+    },
+    {
+      "date": "2024-08-26",
+      "real": 1.67,
+      "breakeven": 2.15
+    },
+    {
+      "date": "2024-08-27",
+      "real": 1.68,
+      "breakeven": 2.15
+    },
+    {
+      "date": "2024-08-28",
+      "real": 1.69,
+      "breakeven": 2.15
+    },
+    {
+      "date": "2024-08-29",
+      "real": 1.71,
+      "breakeven": 2.16
+    },
+    {
+      "date": "2024-08-30",
+      "real": 1.76,
+      "breakeven": 2.15
+    },
+    {
+      "date": "2024-09-03",
+      "real": 1.73,
+      "breakeven": 2.11
+    },
+    {
+      "date": "2024-09-04",
+      "real": 1.7,
+      "breakeven": 2.07
+    },
+    {
+      "date": "2024-09-05",
+      "real": 1.7,
+      "breakeven": 2.03
+    },
+    {
+      "date": "2024-09-06",
+      "real": 1.69,
+      "breakeven": 2.03
+    },
+    {
+      "date": "2024-09-09",
+      "real": 1.66,
+      "breakeven": 2.04
+    },
+    {
+      "date": "2024-09-10",
+      "real": 1.63,
+      "breakeven": 2.02
+    },
+    {
+      "date": "2024-09-11",
+      "real": 1.61,
+      "breakeven": 2.04
+    },
+    {
+      "date": "2024-09-12",
+      "real": 1.63,
+      "breakeven": 2.05
+    },
+    {
+      "date": "2024-09-13",
+      "real": 1.58,
+      "breakeven": 2.08
+    },
+    {
+      "date": "2024-09-16",
+      "real": 1.54,
+      "breakeven": 2.09
+    },
+    {
+      "date": "2024-09-17",
+      "real": 1.53,
+      "breakeven": 2.12
+    },
+    {
+      "date": "2024-09-18",
+      "real": 1.58,
+      "breakeven": 2.12
+    },
+    {
+      "date": "2024-09-19",
+      "real": 1.56,
+      "breakeven": 2.17
+    },
+    {
+      "date": "2024-09-20",
+      "real": 1.58,
+      "breakeven": 2.15
+    },
+    {
+      "date": "2024-09-23",
+      "real": 1.58,
+      "breakeven": 2.17
+    },
+    {
+      "date": "2024-09-24",
+      "real": 1.55,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2024-09-25",
+      "real": 1.61,
+      "breakeven": 2.18
+    },
+    {
+      "date": "2024-09-26",
+      "real": 1.63,
+      "breakeven": 2.16
+    },
+    {
+      "date": "2024-09-27",
+      "real": 1.6,
+      "breakeven": 2.15
+    },
+    {
+      "date": "2024-09-30",
+      "real": 1.63,
+      "breakeven": 2.18
+    },
+    {
+      "date": "2024-10-01",
+      "real": 1.55,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2024-10-02",
+      "real": 1.58,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2024-10-03",
+      "real": 1.64,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2024-10-04",
+      "real": 1.75,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2024-10-07",
+      "real": 1.76,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-10-08",
+      "real": 1.77,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-10-09",
+      "real": 1.77,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2024-10-10",
+      "real": 1.76,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-10-11",
+      "real": 1.75,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-10-15",
+      "real": 1.75,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2024-10-16",
+      "real": 1.75,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-10-17",
+      "real": 1.79,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-10-18",
+      "real": 1.77,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-10-21",
+      "real": 1.88,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-10-22",
+      "real": 1.87,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-10-23",
+      "real": 1.93,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-10-24",
+      "real": 1.91,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-10-25",
+      "real": 1.96,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2024-10-28",
+      "real": 1.99,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2024-10-29",
+      "real": 1.98,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-10-30",
+      "real": 1.95,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-10-31",
+      "real": 1.95,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-11-01",
+      "real": 2.04,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-11-04",
+      "real": 2.03,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2024-11-05",
+      "real": 1.99,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-11-06",
+      "real": 2.04,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2024-11-07",
+      "real": 1.98,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-11-08",
+      "real": 1.95,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2024-11-12",
+      "real": 2.08,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2024-11-13",
+      "real": 2.09,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2024-11-14",
+      "real": 2.1,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-11-15",
+      "real": 2.1,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-11-18",
+      "real": 2.08,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-11-19",
+      "real": 2.05,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-11-20",
+      "real": 2.06,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2024-11-21",
+      "real": 2.09,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-11-22",
+      "real": 2.07,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-11-25",
+      "real": 1.98,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2024-11-26",
+      "real": 2.02,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2024-11-27",
+      "real": 1.99,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2024-11-29",
+      "real": 1.92,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2024-12-02",
+      "real": 1.93,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2024-12-03",
+      "real": 1.95,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2024-12-04",
+      "real": 1.9,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2024-12-05",
+      "real": 1.92,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2024-12-06",
+      "real": 1.91,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2024-12-09",
+      "real": 1.93,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2024-12-10",
+      "real": 1.93,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2024-12-11",
+      "real": 1.96,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2024-12-12",
+      "real": 2,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-12-13",
+      "real": 2.07,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2024-12-16",
+      "real": 2.07,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-12-17",
+      "real": 2.09,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-12-18",
+      "real": 2.18,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-12-19",
+      "real": 2.28,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2024-12-20",
+      "real": 2.23,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2024-12-23",
+      "real": 2.27,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2024-12-24",
+      "real": 2.24,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2024-12-26",
+      "real": 2.23,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2024-12-27",
+      "real": 2.28,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2024-12-30",
+      "real": 2.24,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2024-12-31",
+      "real": 2.24,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-01-02",
+      "real": 2.23,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-01-03",
+      "real": 2.26,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-01-06",
+      "real": 2.28,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-01-07",
+      "real": 2.29,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-01-08",
+      "real": 2.27,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2025-01-09",
+      "real": 2.29,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2025-01-10",
+      "real": 2.34,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2025-01-13",
+      "real": 2.34,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2025-01-14",
+      "real": 2.34,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2025-01-15",
+      "real": 2.24,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2025-01-16",
+      "real": 2.19,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2025-01-17",
+      "real": 2.2,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2025-01-21",
+      "real": 2.19,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-01-22",
+      "real": 2.2,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2025-01-23",
+      "real": 2.23,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2025-01-24",
+      "real": 2.2,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2025-01-27",
+      "real": 2.13,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2025-01-28",
+      "real": 2.13,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2025-01-29",
+      "real": 2.15,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2025-01-30",
+      "real": 2.14,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-01-31",
+      "real": 2.16,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2025-02-03",
+      "real": 2.09,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2025-02-04",
+      "real": 2.08,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2025-02-05",
+      "real": 2.01,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2025-02-06",
+      "real": 2.03,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2025-02-07",
+      "real": 2.07,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2025-02-10",
+      "real": 2.07,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2025-02-11",
+      "real": 2.08,
+      "breakeven": 2.46
+    },
+    {
+      "date": "2025-02-12",
+      "real": 2.16,
+      "breakeven": 2.46
+    },
+    {
+      "date": "2025-02-13",
+      "real": 2.08,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2025-02-14",
+      "real": 2.04,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2025-02-18",
+      "real": 2.1,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2025-02-19",
+      "real": 2.08,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2025-02-20",
+      "real": 2.05,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2025-02-21",
+      "real": 2,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2025-02-24",
+      "real": 1.98,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2025-02-25",
+      "real": 1.92,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-02-26",
+      "real": 1.89,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2025-02-27",
+      "real": 1.92,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-02-28",
+      "real": 1.86,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-03-03",
+      "real": 1.8,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2025-03-04",
+      "real": 1.87,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-03-05",
+      "real": 1.94,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-03-06",
+      "real": 1.95,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-03-07",
+      "real": 1.99,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2025-03-10",
+      "real": 1.91,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2025-03-11",
+      "real": 1.97,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2025-03-12",
+      "real": 1.99,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2025-03-13",
+      "real": 1.98,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-03-14",
+      "real": 2.01,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2025-03-17",
+      "real": 2.02,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-03-18",
+      "real": 1.99,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2025-03-19",
+      "real": 1.94,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2025-03-20",
+      "real": 1.93,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2025-03-21",
+      "real": 1.92,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2025-03-24",
+      "real": 1.98,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2025-03-25",
+      "real": 1.96,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-03-26",
+      "real": 1.98,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-03-27",
+      "real": 1.99,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2025-03-28",
+      "real": 1.9,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-03-31",
+      "real": 1.85,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-04-01",
+      "real": 1.84,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2025-04-02",
+      "real": 1.88,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2025-04-03",
+      "real": 1.78,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-04-04",
+      "real": 1.83,
+      "breakeven": 2.18
+    },
+    {
+      "date": "2025-04-07",
+      "real": 1.96,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2025-04-08",
+      "real": 2.04,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2025-04-09",
+      "real": 2.07,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2025-04-10",
+      "real": 2.21,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2025-04-11",
+      "real": 2.28,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2025-04-14",
+      "real": 2.15,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2025-04-15",
+      "real": 2.16,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2025-04-16",
+      "real": 2.12,
+      "breakeven": 2.17
+    },
+    {
+      "date": "2025-04-17",
+      "real": 2.11,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2025-04-21",
+      "real": 2.2,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2025-04-22",
+      "real": 2.14,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2025-04-23",
+      "real": 2.11,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-04-24",
+      "real": 2.02,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2025-04-25",
+      "real": 2.02,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2025-04-28",
+      "real": 1.98,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2025-04-29",
+      "real": 1.96,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2025-04-30",
+      "real": 1.94,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2025-05-01",
+      "real": 2,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2025-05-02",
+      "real": 2.06,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2025-05-05",
+      "real": 2.08,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-05-06",
+      "real": 2.04,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2025-05-07",
+      "real": 2.01,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2025-05-08",
+      "real": 2.08,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-05-09",
+      "real": 2.08,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-05-12",
+      "real": 2.16,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-05-13",
+      "real": 2.17,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2025-05-14",
+      "real": 2.16,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-05-15",
+      "real": 2.11,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-05-16",
+      "real": 2.09,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-05-19",
+      "real": 2.1,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2025-05-20",
+      "real": 2.13,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-05-21",
+      "real": 2.23,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-05-22",
+      "real": 2.2,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-05-23",
+      "real": 2.18,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2025-05-27",
+      "real": 2.11,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2025-05-28",
+      "real": 2.15,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2025-05-29",
+      "real": 2.11,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2025-05-30",
+      "real": 2.07,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-06-02",
+      "real": 2.13,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2025-06-03",
+      "real": 2.14,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2025-06-04",
+      "real": 2.06,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2025-06-05",
+      "real": 2.11,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-06-06",
+      "real": 2.2,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2025-06-09",
+      "real": 2.18,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2025-06-10",
+      "real": 2.18,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-06-11",
+      "real": 2.14,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2025-06-12",
+      "real": 2.11,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2025-06-13",
+      "real": 2.13,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-06-16",
+      "real": 2.16,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2025-06-17",
+      "real": 2.08,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2025-06-18",
+      "real": 2.07,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2025-06-20",
+      "real": 2.05,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2025-06-23",
+      "real": 2.04,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2025-06-24",
+      "real": 2.01,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-06-25",
+      "real": 2.01,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-06-26",
+      "real": 1.98,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-06-27",
+      "real": 2,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-06-30",
+      "real": 1.95,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-07-01",
+      "real": 1.97,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-07-02",
+      "real": 2,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2025-07-03",
+      "real": 2.02,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2025-07-07",
+      "real": 2.05,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-07-08",
+      "real": 2.07,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-07-09",
+      "real": 2.01,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2025-07-10",
+      "real": 2.01,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-07-11",
+      "real": 2.06,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-07-14",
+      "real": 2.04,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2025-07-15",
+      "real": 2.09,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2025-07-16",
+      "real": 2.05,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2025-07-17",
+      "real": 2.04,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2025-07-18",
+      "real": 2.03,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2025-07-21",
+      "real": 1.98,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2025-07-22",
+      "real": 1.96,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2025-07-23",
+      "real": 2.03,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-07-24",
+      "real": 1.98,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2025-07-25",
+      "real": 1.96,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2025-07-28",
+      "real": 1.98,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2025-07-29",
+      "real": 1.91,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2025-07-30",
+      "real": 1.96,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2025-07-31",
+      "real": 1.98,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2025-08-01",
+      "real": 1.9,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2025-08-04",
+      "real": 1.85,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-08-05",
+      "real": 1.86,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2025-08-06",
+      "real": 1.88,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-08-07",
+      "real": 1.88,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-08-08",
+      "real": 1.88,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2025-08-11",
+      "real": 1.87,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2025-08-12",
+      "real": 1.91,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-08-13",
+      "real": 1.87,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-08-14",
+      "real": 1.9,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2025-08-15",
+      "real": 1.95,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-08-18",
+      "real": 1.96,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-08-19",
+      "real": 1.95,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-08-20",
+      "real": 1.94,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-08-21",
+      "real": 1.94,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2025-08-22",
+      "real": 1.85,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2025-08-25",
+      "real": 1.87,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2025-08-26",
+      "real": 1.84,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2025-08-27",
+      "real": 1.81,
+      "breakeven": 2.43
+    },
+    {
+      "date": "2025-08-28",
+      "real": 1.81,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2025-08-29",
+      "real": 1.82,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2025-09-02",
+      "real": 1.87,
+      "breakeven": 2.41
+    },
+    {
+      "date": "2025-09-03",
+      "real": 1.82,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2025-09-04",
+      "real": 1.79,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-09-05",
+      "real": 1.73,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-09-08",
+      "real": 1.7,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-09-09",
+      "real": 1.72,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2025-09-10",
+      "real": 1.69,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-09-11",
+      "real": 1.67,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-09-12",
+      "real": 1.7,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2025-09-15",
+      "real": 1.68,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-09-16",
+      "real": 1.67,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-09-17",
+      "real": 1.68,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-09-18",
+      "real": 1.73,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-09-19",
+      "real": 1.75,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2025-09-22",
+      "real": 1.78,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-09-23",
+      "real": 1.75,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2025-09-24",
+      "real": 1.78,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-09-25",
+      "real": 1.8,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-09-26",
+      "real": 1.82,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2025-09-29",
+      "real": 1.8,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-09-30",
+      "real": 1.8,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2025-10-01",
+      "real": 1.77,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-10-02",
+      "real": 1.76,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-10-03",
+      "real": 1.8,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2025-10-06",
+      "real": 1.84,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-10-07",
+      "real": 1.79,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-10-08",
+      "real": 1.78,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2025-10-09",
+      "real": 1.8,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2025-10-10",
+      "real": 1.75,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2025-10-14",
+      "real": 1.73,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2025-10-15",
+      "real": 1.76,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-10-16",
+      "real": 1.71,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-10-17",
+      "real": 1.75,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2025-10-20",
+      "real": 1.74,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2025-10-21",
+      "real": 1.7,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-10-22",
+      "real": 1.68,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-10-23",
+      "real": 1.71,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2025-10-24",
+      "real": 1.73,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-10-27",
+      "real": 1.73,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-10-28",
+      "real": 1.71,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-10-29",
+      "real": 1.78,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2025-10-30",
+      "real": 1.82,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-10-31",
+      "real": 1.81,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2025-11-03",
+      "real": 1.82,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2025-11-04",
+      "real": 1.81,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-11-05",
+      "real": 1.87,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2025-11-06",
+      "real": 1.83,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-11-07",
+      "real": 1.83,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-11-10",
+      "real": 1.84,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2025-11-12",
+      "real": 1.81,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2025-11-13",
+      "real": 1.83,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-11-14",
+      "real": 1.86,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-11-17",
+      "real": 1.85,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2025-11-18",
+      "real": 1.85,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2025-11-19",
+      "real": 1.86,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2025-11-20",
+      "real": 1.86,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2025-11-21",
+      "real": 1.82,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2025-11-24",
+      "real": 1.81,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2025-11-25",
+      "real": 1.79,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2025-11-26",
+      "real": 1.77,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2025-11-28",
+      "real": 1.79,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2025-12-01",
+      "real": 1.85,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2025-12-02",
+      "real": 1.85,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2025-12-03",
+      "real": 1.82,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2025-12-04",
+      "real": 1.85,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2025-12-05",
+      "real": 1.88,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2025-12-08",
+      "real": 1.91,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2025-12-09",
+      "real": 1.92,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2025-12-10",
+      "real": 1.88,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2025-12-11",
+      "real": 1.89,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2025-12-12",
+      "real": 1.93,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2025-12-15",
+      "real": 1.93,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2025-12-16",
+      "real": 1.92,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2025-12-17",
+      "real": 1.92,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2025-12-18",
+      "real": 1.88,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2025-12-19",
+      "real": 1.92,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2025-12-22",
+      "real": 1.94,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2025-12-23",
+      "real": 1.94,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2025-12-24",
+      "real": 1.91,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2025-12-26",
+      "real": 1.91,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2025-12-29",
+      "real": 1.9,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2025-12-30",
+      "real": 1.9,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2025-12-31",
+      "real": 1.93,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2026-01-02",
+      "real": 1.94,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2026-01-05",
+      "real": 1.91,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2026-01-06",
+      "real": 1.91,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2026-01-07",
+      "real": 1.88,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2026-01-08",
+      "real": 1.92,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2026-01-09",
+      "real": 1.9,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2026-01-12",
+      "real": 1.9,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-01-13",
+      "real": 1.88,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2026-01-14",
+      "real": 1.86,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-01-15",
+      "real": 1.88,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-01-16",
+      "real": 1.91,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-01-20",
+      "real": 1.97,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-01-21",
+      "real": 1.92,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-01-22",
+      "real": 1.95,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2026-01-23",
+      "real": 1.92,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2026-01-26",
+      "real": 1.9,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2026-01-27",
+      "real": 1.9,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-01-28",
+      "real": 1.9,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-01-29",
+      "real": 1.89,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-01-30",
+      "real": 1.9,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-02-02",
+      "real": 1.94,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-02-03",
+      "real": 1.92,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-02-04",
+      "real": 1.94,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-02-05",
+      "real": 1.89,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2026-02-06",
+      "real": 1.88,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-02-09",
+      "real": 1.87,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-02-10",
+      "real": 1.84,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2026-02-11",
+      "real": 1.86,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2026-02-12",
+      "real": 1.8,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-02-13",
+      "real": 1.77,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2026-02-17",
+      "real": 1.79,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2026-02-18",
+      "real": 1.8,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-02-19",
+      "real": 1.79,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-02-20",
+      "real": 1.8,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2026-02-23",
+      "real": 1.77,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2026-02-24",
+      "real": 1.78,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2026-02-25",
+      "real": 1.77,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2026-02-26",
+      "real": 1.74,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2026-02-27",
+      "real": 1.72,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2026-03-02",
+      "real": 1.76,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-03-03",
+      "real": 1.77,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-03-04",
+      "real": 1.8,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-03-05",
+      "real": 1.82,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2026-03-06",
+      "real": 1.8,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-03-09",
+      "real": 1.78,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-03-10",
+      "real": 1.82,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-03-11",
+      "real": 1.85,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-03-12",
+      "real": 1.89,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2026-03-13",
+      "real": 1.92,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-03-16",
+      "real": 1.87,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-03-17",
+      "real": 1.83,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2026-03-18",
+      "real": 1.86,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2026-03-19",
+      "real": 1.88,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2026-03-20",
+      "real": 2.01,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2026-03-23",
+      "real": 2.01,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-03-24",
+      "real": 2.06,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-03-25",
+      "real": 2.02,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2026-03-26",
+      "real": 2.08,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-03-27",
+      "real": 2.13,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2026-03-30",
+      "real": 2.04,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2026-03-31",
+      "real": 2,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2026-04-01",
+      "real": 2.02,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2026-04-02",
+      "real": 1.97,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-04-03",
+      "real": 1.99,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-04-06",
+      "real": 1.98,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-04-07",
+      "real": 1.96,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2026-04-08",
+      "real": 1.96,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-04-09",
+      "real": 1.95,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-04-10",
+      "real": 1.95,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-04-13",
+      "real": 1.92,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2026-04-14",
+      "real": 1.89,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2026-04-15",
+      "real": 1.9,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2026-04-16",
+      "real": 1.93,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2026-04-17",
+      "real": 1.9,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-04-20",
+      "real": 1.91,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-04-21",
+      "real": 1.92,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2026-04-22",
+      "real": 1.92,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2026-04-23",
+      "real": 1.92,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2026-04-24",
+      "real": 1.89,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2026-04-27",
+      "real": 1.91,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2026-04-28",
+      "real": 1.92,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2026-04-29",
+      "real": 1.96,
+      "breakeven": 2.46
+    },
+    {
+      "date": "2026-04-30",
+      "real": 1.94,
+      "breakeven": 2.46
+    },
+    {
+      "date": "2026-05-01",
+      "real": 1.91,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2026-05-04",
+      "real": 1.95,
+      "breakeven": 2.5
+    },
+    {
+      "date": "2026-05-05",
+      "real": 1.96,
+      "breakeven": 2.47
+    },
+    {
+      "date": "2026-05-06",
+      "real": 1.94,
+      "breakeven": 2.42
+    },
+    {
+      "date": "2026-05-07",
+      "real": 1.96,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2026-05-08",
+      "real": 1.93,
+      "breakeven": 2.45
+    },
+    {
+      "date": "2026-05-11",
+      "real": 1.95,
+      "breakeven": 2.47
+    },
+    {
+      "date": "2026-05-12",
+      "real": 1.99,
+      "breakeven": 2.47
+    },
+    {
+      "date": "2026-05-13",
+      "real": 1.99,
+      "breakeven": 2.47
+    },
+    {
+      "date": "2026-05-14",
+      "real": 2,
+      "breakeven": 2.47
+    },
+    {
+      "date": "2026-05-15",
+      "real": 2.1,
+      "breakeven": 2.49
+    },
+    {
+      "date": "2026-05-18",
+      "real": 2.13,
+      "breakeven": 2.48
+    },
+    {
+      "date": "2026-05-19",
+      "real": 2.18,
+      "breakeven": 2.49
+    },
+    {
+      "date": "2026-05-20",
+      "real": 2.13,
+      "breakeven": 2.44
+    },
+    {
+      "date": "2026-05-21",
+      "real": 2.18,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2026-05-22",
+      "real": 2.16,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2026-05-26",
+      "real": 2.1,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2026-05-27",
+      "real": 2.09,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2026-05-28",
+      "real": 2.06,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2026-05-29",
+      "real": 2.07,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2026-06-01",
+      "real": 2.07,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2026-06-02",
+      "real": 2.07,
+      "breakeven": 2.39
+    },
+    {
+      "date": "2026-06-03",
+      "real": 2.11,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2026-06-04",
+      "real": 2.11,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-06-05",
+      "real": 2.19,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-06-08",
+      "real": 2.21,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-06-09",
+      "real": 2.2,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-06-10",
+      "real": 2.21,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-06-11",
+      "real": 2.16,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-06-12",
+      "real": 2.17,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2026-06-15",
+      "real": 2.15,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2026-06-16",
+      "real": 2.14,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-06-17",
+      "real": 2.23,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2026-06-18",
+      "real": 2.21,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2026-06-22",
+      "real": 2.28,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2026-06-23",
+      "real": 2.29,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2026-06-24",
+      "real": 2.23,
+      "breakeven": 2.18
+    },
+    {
+      "date": "2026-06-25",
+      "real": 2.19,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2026-06-26",
+      "real": 2.18,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2026-06-29",
+      "real": 2.16,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2026-06-30",
+      "real": 2.2,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2026-07-01",
+      "real": 2.25,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2026-07-02",
+      "real": 2.26,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2026-07-06",
+      "real": 2.24,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2026-07-07",
+      "real": 2.3,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2026-07-08",
+      "real": 2.31,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2026-07-09",
+      "real": 2.31,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2026-07-10",
+      "real": 2.32,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2026-07-13",
+      "real": 2.36,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2026-07-14",
+      "real": 2.33,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2026-07-15",
+      "real": 2.32,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2026-07-16",
+      "real": 2.35,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2026-07-17",
+      "real": 2.31,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2026-07-20",
+      "real": 2.35,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2026-07-21",
+      "real": 2.37,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2026-07-22",
+      "real": 2.39,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2026-07-23",
+      "real": 2.43,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2026-07-24",
+      "real": 2.43,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2026-07-27",
+      "real": 2.44,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2026-07-28",
+      "real": 2.41,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2026-07-29",
+      "real": 2.41,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2026-07-30",
+      "real": 2.41,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2026-07-31",
+      "real": 2.47,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2026-08-03",
+      "real": 2.43,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2026-08-04",
+      "real": 2.4,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2026-08-05",
+      "real": 2.41,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2026-08-06",
+      "real": 2.43,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2026-08-07",
+      "real": 2.4,
+      "breakeven": 2.25
+    },
+    {
+      "date": "2026-08-10",
+      "real": 2.43,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-08-11",
+      "real": 2.43,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2026-08-12",
+      "real": 2.42,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2026-08-13",
+      "real": 2.39,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2026-08-14",
+      "real": 2.41,
+      "breakeven": 2.27
+    },
+    {
+      "date": "2026-08-17",
+      "real": 2.44,
+      "breakeven": 2.28
+    },
+    {
+      "date": "2026-08-18",
+      "real": 2.41,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2026-08-19",
+      "real": 2.35,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2026-08-20",
+      "real": 2.35,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-08-21",
+      "real": 2.4,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-08-24",
+      "real": 2.38,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2026-08-25",
+      "real": 2.32,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2026-08-26",
+      "real": 2.34,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2026-08-27",
+      "real": 2.34,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-08-28",
+      "real": 2.42,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2026-08-31",
+      "real": 2.44,
+      "breakeven": 2.31
+    },
+    {
+      "date": "2026-09-01",
+      "real": 2.44,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-09-02",
+      "real": 2.45,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-09-03",
+      "real": 2.42,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-09-04",
+      "real": 2.43,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-09-08",
+      "real": 2.43,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2026-09-09",
+      "real": 2.46,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2026-09-10",
+      "real": 2.55,
+      "breakeven": 2.4
+    },
+    {
+      "date": "2026-09-11",
+      "real": 2.6,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-09-14",
+      "real": 2.6,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2026-09-15",
+      "real": 2.62,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2026-09-16",
+      "real": 2.68,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-09-17",
+      "real": 2.61,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-09-18",
+      "real": 2.68,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-09-21",
+      "real": 2.62,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-09-22",
+      "real": 2.63,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-09-23",
+      "real": 2.76,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-09-24",
+      "real": 2.85,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-09-25",
+      "real": 2.83,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-09-28",
+      "real": 2.9,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-09-29",
+      "real": 2.91,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-09-30",
+      "real": 2.93,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-10-01",
+      "real": 2.88,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-10-02",
+      "real": 2.92,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-10-05",
+      "real": 2.95,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-10-06",
+      "real": 2.91,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-10-07",
+      "real": 2.92,
+      "breakeven": 2.36
+    },
+    {
+      "date": "2026-10-08",
+      "real": 2.87,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-10-09",
+      "real": 2.91,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-10-13",
+      "real": 2.88,
+      "breakeven": 2.33
+    },
+    {
+      "date": "2026-10-14",
+      "real": 2.84,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-10-15",
+      "real": 2.78,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2026-10-16",
+      "real": 2.74,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-10-19",
+      "real": 2.8,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-10-20",
+      "real": 2.77,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-10-21",
+      "real": 2.76,
+      "breakeven": 2.37
+    },
+    {
+      "date": "2026-10-22",
+      "real": 2.64,
+      "breakeven": 2.32
+    },
+    {
+      "date": "2026-10-23",
+      "real": 2.66,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-10-26",
+      "real": 2.66,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-10-27",
+      "real": 2.64,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-10-28",
+      "real": 2.67,
+      "breakeven": 2.38
+    },
+    {
+      "date": "2026-10-29",
+      "real": 2.63,
+      "breakeven": 2.35
+    },
+    {
+      "date": "2026-10-30",
+      "real": 2.6,
+      "breakeven": 2.34
+    },
+    {
+      "date": "2026-11-02",
+      "real": 2.62,
+      "breakeven": 2.29
+    },
+    {
+      "date": "2026-11-03",
+      "real": 2.65,
+      "breakeven": 2.3
+    },
+    {
+      "date": "2026-11-04",
+      "real": 2.64,
+      "breakeven": 2.26
+    },
+    {
+      "date": "2026-11-05",
+      "real": 2.6,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2026-11-06",
+      "real": 2.63,
+      "breakeven": 2.23
+    },
+    {
+      "date": "2026-11-09",
+      "real": 2.66,
+      "breakeven": 2.22
+    },
+    {
+      "date": "2026-11-10",
+      "real": 2.78,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2026-11-12",
+      "real": 2.86,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2026-11-13",
+      "real": 2.91,
+      "breakeven": 2.24
+    },
+    {
+      "date": "2026-11-16",
+      "real": 2.92,
+      "breakeven": 2.2
+    },
+    {
+      "date": "2026-11-17",
+      "real": 2.89,
+      "breakeven": 2.21
+    },
+    {
+      "date": "2026-11-18",
+      "real": 2.88,
+      "breakeven": 2.19
+    },
+    {
+      "date": "2026-11-19",
+      "real": 2.88,
+      "breakeven": 2.16
+    },
+    {
+      "date": "2026-11-20",
+      "real": 2.77,
+      "breakeven": 2.15
+    },
+    {
+      "date": "2026-11-23",
+      "real": 2.79,
+      "breakeven": 2.13
+    },
+    {
+      "date": "2026-11-24",
+      "real": 2.79,
+      "breakeven": 2.12
+    },
+    {
+      "date": "2026-11-25",
+      "real": 2.73,
+      "breakeven": 2.12
+    },
+    {
+      "date": "2026-11-27",
+      "real": 2.79,
+      "breakeven": 2.15
+    },
+    {
+      "date": "2026-11-30",
+      "real": 2.78,
+      "breakeven": 2.15
+    },
+    {
+      "date": "2026-12-01",
+      "real": 2.88,
+      "breakeven": 2.18
+    }
+  ],
+  "series": [
+    {
+      "key": "real",
+      "label": "Real yield",
+      "color": "#0f5c66"
+    },
+    {
+      "key": "breakeven",
+      "label": "Inflation compensation",
+      "color": "#d55e00"
+    }
+  ],
+  "y": {
+    "decimals": 2,
+    "suffix": "%"
+  }
+}

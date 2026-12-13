@@ -1,0 +1,527 @@
+{
+  "schema": 1,
+  "id": "cpi-core-services-breakdown",
+  "type": "stacked_column",
+  "title": "Core services: contribution to inflation by component",
+  "subtitle": "Contribution to all-items inflation, annualized percentage points.",
+  "caption": "BLS, CPI-U, seasonally adjusted. Missing values interpolated. Mike Konczal.",
+  "series": [
+    {
+      "key": "Shelter",
+      "label": "Shelter",
+      "color": "#490062"
+    },
+    {
+      "key": "Medical care services",
+      "label": "Medical care services",
+      "color": "#AA1C97"
+    },
+    {
+      "key": "Transportation services",
+      "label": "Transportation services",
+      "color": "#ED70A9"
+    },
+    {
+      "key": "Rest of Variable",
+      "label": "Rest of Variable",
+      "color": "#FFC0C0"
+    },
+    {
+      "key": "Food away from home",
+      "label": "Food away from home",
+      "color": "#FCF5F2"
+    }
+  ],
+  "y": {
+    "suffix": " pp",
+    "decimals": 1,
+    "signed": true
+  },
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2y",
+      "label": "2 Years",
+      "months": 24
+    },
+    {
+      "id": "3y",
+      "label": "3 Years",
+      "months": 36
+    },
+    {
+      "id": "max",
+      "label": "Max",
+      "start": null
+    }
+  ],
+  "default_window": "3y",
+  "data": [
+    {
+      "date": "2022-01-01",
+      "Shelter": 1.0771,
+      "Medical care services": 0.54,
+      "Transportation services": 0.5072,
+      "Rest of Variable": 0.6388,
+      "Food away from home": 0.4139
+    },
+    {
+      "date": "2022-02-01",
+      "Shelter": 2.1412,
+      "Medical care services": 0.2972,
+      "Transportation services": 0.7114,
+      "Rest of Variable": 0.585,
+      "Food away from home": 0.2753
+    },
+    {
+      "date": "2022-03-01",
+      "Shelter": 1.9417,
+      "Medical care services": 0.4302,
+      "Transportation services": 1.0914,
+      "Rest of Variable": 0.1744,
+      "Food away from home": 0.1566
+    },
+    {
+      "date": "2022-04-01",
+      "Shelter": 2.0814,
+      "Medical care services": 0.4244,
+      "Transportation services": 2.1336,
+      "Rest of Variable": 0.4994,
+      "Food away from home": 0.3575
+    },
+    {
+      "date": "2022-05-01",
+      "Shelter": 2.2289,
+      "Medical care services": 0.3575,
+      "Transportation services": 0.6637,
+      "Rest of Variable": 0.6458,
+      "Food away from home": 0.4551
+    },
+    {
+      "date": "2022-06-01",
+      "Shelter": 2.7012,
+      "Medical care services": 0.5176,
+      "Transportation services": 1.627,
+      "Rest of Variable": 0.462,
+      "Food away from home": 0.5799
+    },
+    {
+      "date": "2022-07-01",
+      "Shelter": 2.2757,
+      "Medical care services": 0.4585,
+      "Transportation services": 0.0755,
+      "Rest of Variable": 0.3438,
+      "Food away from home": 0.4284
+    },
+    {
+      "date": "2022-08-01",
+      "Shelter": 2.6144,
+      "Medical care services": 0.5102,
+      "Transportation services": 0.2965,
+      "Rest of Variable": 0.3609,
+      "Food away from home": 0.5327
+    },
+    {
+      "date": "2022-09-01",
+      "Shelter": 2.8219,
+      "Medical care services": 0.6349,
+      "Transportation services": 1.2985,
+      "Rest of Variable": 0.3693,
+      "Food away from home": 0.5865
+    },
+    {
+      "date": "2022-10-01",
+      "Shelter": 3.0373,
+      "Medical care services": -0.4013,
+      "Transportation services": 0.5354,
+      "Rest of Variable": 0.5508,
+      "Food away from home": 0.5863
+    },
+    {
+      "date": "2022-11-01",
+      "Shelter": 2.5664,
+      "Medical care services": -0.494,
+      "Transportation services": 0.2297,
+      "Rest of Variable": 1.0867,
+      "Food away from home": 0.3197
+    },
+    {
+      "date": "2022-12-01",
+      "Shelter": 3.044,
+      "Medical care services": 0.0704,
+      "Transportation services": 0.2828,
+      "Rest of Variable": 0.3734,
+      "Food away from home": 0.2386
+    },
+    {
+      "date": "2023-01-01",
+      "Shelter": 2.7825,
+      "Medical care services": -0.3627,
+      "Transportation services": 0.608,
+      "Rest of Variable": 0.6725,
+      "Food away from home": 0.3559
+    },
+    {
+      "date": "2023-02-01",
+      "Shelter": 3.0831,
+      "Medical care services": -0.3196,
+      "Transportation services": 0.7261,
+      "Rest of Variable": 0.9862,
+      "Food away from home": 0.3655
+    },
+    {
+      "date": "2023-03-01",
+      "Shelter": 2.2906,
+      "Medical care services": -0.4816,
+      "Transportation services": 0.6702,
+      "Rest of Variable": 0.2328,
+      "Food away from home": 0.344
+    },
+    {
+      "date": "2023-04-01",
+      "Shelter": 1.9287,
+      "Medical care services": -0.1063,
+      "Transportation services": 0.4163,
+      "Rest of Variable": 1.0619,
+      "Food away from home": 0.2135
+    },
+    {
+      "date": "2023-05-01",
+      "Shelter": 2.1139,
+      "Medical care services": -0.0348,
+      "Transportation services": 0.2461,
+      "Rest of Variable": -0.0675,
+      "Food away from home": 0.272
+    },
+    {
+      "date": "2023-06-01",
+      "Shelter": 2.055,
+      "Medical care services": -0.0579,
+      "Transportation services": 0.3595,
+      "Rest of Variable": 0.2594,
+      "Food away from home": 0.2218
+    },
+    {
+      "date": "2023-07-01",
+      "Shelter": 1.9242,
+      "Medical care services": -0.1164,
+      "Transportation services": 0.5041,
+      "Rest of Variable": 0.6662,
+      "Food away from home": 0.1007
+    },
+    {
+      "date": "2023-08-01",
+      "Shelter": 1.1568,
+      "Medical care services": -0.0045,
+      "Transportation services": 1.0931,
+      "Rest of Variable": 0.1488,
+      "Food away from home": 0.1991
+    },
+    {
+      "date": "2023-09-01",
+      "Shelter": 2.5757,
+      "Medical care services": 0.1728,
+      "Transportation services": 0.4662,
+      "Rest of Variable": 0.5984,
+      "Food away from home": 0.2281
+    },
+    {
+      "date": "2023-10-01",
+      "Shelter": 1.6255,
+      "Medical care services": 0.1641,
+      "Transportation services": 0.6863,
+      "Rest of Variable": 0.1686,
+      "Food away from home": 0.2164
+    },
+    {
+      "date": "2023-11-01",
+      "Shelter": 1.9196,
+      "Medical care services": 0.367,
+      "Transportation services": 0.8254,
+      "Rest of Variable": 0.2746,
+      "Food away from home": 0.2526
+    },
+    {
+      "date": "2023-12-01",
+      "Shelter": 1.7674,
+      "Medical care services": 0.36,
+      "Transportation services": -0.059,
+      "Rest of Variable": 0.5256,
+      "Food away from home": 0.1917
+    },
+    {
+      "date": "2024-01-01",
+      "Shelter": 2.4573,
+      "Medical care services": 0.5133,
+      "Transportation services": 0.6574,
+      "Rest of Variable": 0.8141,
+      "Food away from home": 0.3017
+    },
+    {
+      "date": "2024-02-01",
+      "Shelter": 1.963,
+      "Medical care services": 0.057,
+      "Transportation services": 1.0582,
+      "Rest of Variable": 0.4888,
+      "Food away from home": 0.0617
+    },
+    {
+      "date": "2024-03-01",
+      "Shelter": 1.9442,
+      "Medical care services": 0.3329,
+      "Transportation services": 1.2651,
+      "Rest of Variable": 0.4375,
+      "Food away from home": 0.1681
+    },
+    {
+      "date": "2024-04-01",
+      "Shelter": 1.5111,
+      "Medical care services": 0.2645,
+      "Transportation services": 0.7352,
+      "Rest of Variable": 0.4317,
+      "Food away from home": 0.2228
+    },
+    {
+      "date": "2024-05-01",
+      "Shelter": 1.6425,
+      "Medical care services": 0.2718,
+      "Transportation services": -0.3221,
+      "Rest of Variable": -0.0381,
+      "Food away from home": 0.2252
+    },
+    {
+      "date": "2024-06-01",
+      "Shelter": 1.1073,
+      "Medical care services": 0.1021,
+      "Transportation services": -0.3198,
+      "Rest of Variable": 0.5936,
+      "Food away from home": 0.2653
+    },
+    {
+      "date": "2024-07-01",
+      "Shelter": 1.5813,
+      "Medical care services": -0.0962,
+      "Transportation services": 0.2302,
+      "Rest of Variable": 0.5666,
+      "Food away from home": 0.134
+    },
+    {
+      "date": "2024-08-01",
+      "Shelter": 1.9285,
+      "Medical care services": -0.0301,
+      "Transportation services": 0.5952,
+      "Rest of Variable": 0.1611,
+      "Food away from home": 0.1684
+    },
+    {
+      "date": "2024-09-01",
+      "Shelter": 1.1601,
+      "Medical care services": 0.472,
+      "Transportation services": 0.9816,
+      "Rest of Variable": 0.0989,
+      "Food away from home": 0.2191
+    },
+    {
+      "date": "2024-10-01",
+      "Shelter": 1.9327,
+      "Medical care services": 0.3242,
+      "Transportation services": 0.4199,
+      "Rest of Variable": 0.2788,
+      "Food away from home": 0.1536
+    },
+    {
+      "date": "2024-11-01",
+      "Shelter": 1.5184,
+      "Medical care services": 0.2743,
+      "Transportation services": 0.082,
+      "Rest of Variable": 0.3126,
+      "Food away from home": 0.1816
+    },
+    {
+      "date": "2024-12-01",
+      "Shelter": 1.1431,
+      "Medical care services": 0.1086,
+      "Transportation services": 0.1599,
+      "Rest of Variable": 0.2637,
+      "Food away from home": 0.1939
+    },
+    {
+      "date": "2025-01-01",
+      "Shelter": 1.4851,
+      "Medical care services": 0.005,
+      "Transportation services": 1.215,
+      "Rest of Variable": 0.743,
+      "Food away from home": 0.1608
+    },
+    {
+      "date": "2025-02-01",
+      "Shelter": 1.267,
+      "Medical care services": 0.3117,
+      "Transportation services": -0.5038,
+      "Rest of Variable": 1.0251,
+      "Food away from home": 0.2626
+    },
+    {
+      "date": "2025-03-01",
+      "Shelter": 0.8781,
+      "Medical care services": 0.3429,
+      "Transportation services": -0.8678,
+      "Rest of Variable": 0.4823,
+      "Food away from home": 0.2458
+    },
+    {
+      "date": "2025-04-01",
+      "Shelter": 1.4565,
+      "Medical care services": 0.3526,
+      "Transportation services": 0.1763,
+      "Rest of Variable": 0.2149,
+      "Food away from home": 0.2996
+    },
+    {
+      "date": "2025-05-01",
+      "Shelter": 1.1061,
+      "Medical care services": 0.1554,
+      "Transportation services": -0.1829,
+      "Rest of Variable": 0.1525,
+      "Food away from home": 0.2118
+    },
+    {
+      "date": "2025-06-01",
+      "Shelter": 0.9,
+      "Medical care services": 0.4025,
+      "Transportation services": 0.2033,
+      "Rest of Variable": 0.5299,
+      "Food away from home": 0.2706
+    },
+    {
+      "date": "2025-07-01",
+      "Shelter": 0.9773,
+      "Medical care services": 0.6625,
+      "Transportation services": 0.4695,
+      "Rest of Variable": 0.4713,
+      "Food away from home": 0.1874
+    },
+    {
+      "date": "2025-08-01",
+      "Shelter": 1.6729,
+      "Medical care services": -0.0624,
+      "Transportation services": 0.6633,
+      "Rest of Variable": 0.0503,
+      "Food away from home": 0.1948
+    },
+    {
+      "date": "2025-09-01",
+      "Shelter": 0.8874,
+      "Medical care services": 0.1916,
+      "Transportation services": 0.209,
+      "Rest of Variable": 0.4219,
+      "Food away from home": 0.0956
+    },
+    {
+      "date": "2025-10-01"
+    },
+    {
+      "date": "2025-11-01"
+    },
+    {
+      "date": "2025-12-01",
+      "Shelter": 1.6461,
+      "Medical care services": 0.2982,
+      "Transportation services": 0.3122,
+      "Rest of Variable": -0.2514,
+      "Food away from home": 0.4744
+    },
+    {
+      "date": "2026-01-01",
+      "Shelter": 0.9443,
+      "Medical care services": 0.2714,
+      "Transportation services": 1.0293,
+      "Rest of Variable": 0.6169,
+      "Food away from home": 0.0963
+    },
+    {
+      "date": "2026-02-01",
+      "Shelter": 0.994,
+      "Medical care services": 0.5133,
+      "Transportation services": 0.1806,
+      "Rest of Variable": 0.2841,
+      "Food away from home": 0.2037
+    },
+    {
+      "date": "2026-03-01",
+      "Shelter": 1.1427,
+      "Medical care services": 0.0078,
+      "Transportation services": 0.4721,
+      "Rest of Variable": 0.0338,
+      "Food away from home": 0.1552
+    },
+    {
+      "date": "2026-04-01",
+      "Shelter": 2.6021,
+      "Medical care services": -0.0037,
+      "Transportation services": 0.2546,
+      "Rest of Variable": 0.8255,
+      "Food away from home": 0.1452
+    },
+    {
+      "date": "2026-05-01",
+      "Shelter": 1.3522,
+      "Medical care services": 0.4341,
+      "Transportation services": -0.4422,
+      "Rest of Variable": 0.8042,
+      "Food away from home": 0.1904
+    },
+    {
+      "date": "2026-06-01",
+      "Shelter": 0.4968,
+      "Medical care services": -0.1018,
+      "Transportation services": -0.2671,
+      "Rest of Variable": 0.1024,
+      "Food away from home": 0.1448
+    },
+    {
+      "date": "2026-07-01",
+      "Shelter": 0.5889,
+      "Medical care services": 0.4579,
+      "Transportation services": 0.2158,
+      "Rest of Variable": 0.398,
+      "Food away from home": 0.1969
+    },
+    {
+      "date": "2026-08-01",
+      "Shelter": 1.1246,
+      "Medical care services": -0.2045,
+      "Transportation services": 0.3441,
+      "Rest of Variable": 1.1297,
+      "Food away from home": 0.162
+    },
+    {
+      "date": "2026-09-01",
+      "Shelter": 1.6688,
+      "Medical care services": 0.2334,
+      "Transportation services": 0.4405,
+      "Rest of Variable": 0.3547,
+      "Food away from home": 0.1465
+    },
+    {
+      "date": "2026-10-01",
+      "Shelter": 1.2961,
+      "Medical care services": 0.2469,
+      "Transportation services": 0.6319,
+      "Rest of Variable": 0.3022,
+      "Food away from home": 0.3292
+    },
+    {
+      "date": "2026-11-01",
+      "Shelter": 1.7391,
+      "Medical care services": -0.0987,
+      "Transportation services": 0.2311,
+      "Rest of Variable": 0.5806,
+      "Food away from home": 0.2087
+    }
+  ]
+}

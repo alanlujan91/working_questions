@@ -1,0 +1,50 @@
+{
+  "id": "pce-real-spending-categories",
+  "calc": "real_spending_categories",
+  "params": {
+    "series": ["durable", "housing", "nondurable", "nhs"],
+    "panel_labels": {
+      "durable": "Durable goods",
+      "housing": "Housing",
+      "nondurable": "Nondurable goods",
+      "nhs": "Services excluding energy and housing"
+    },
+    "display_start": "2022-06-01"
+  },
+  "seasonal": "SA, annual rate",
+  "units": "billions of chained dollars (base year read from the data: the year real PCE equals nominal PCE)",
+  "basket": "Durable goods; Housing; Nondurable goods; Services excluding energy and housing (Table 2.8.6 lines 3, 29, 8, 28)",
+  "denominator": "n/a (level)",
+  "horizon": "level, monthly; per-series log-linear trend fitted December 2021 to December 2024 inclusive",
+  "weight_column": "none",
+  "source": {
+    "script": "2_pce_spending.R:47-97",
+    "outputs": "graphics/pce_broken_down.png",
+    "note": "Same interpretive title replaced. Panels in the source's alphabetical order by BEA label. Chained-dollar components are not additive; shown in separate panels. The source's dotted January 2025 line is not drawn (facet panels carry no vertical markers)."
+  },
+  "series": {
+    "durable": "T20806:3 DDURRX",
+    "housing": "T20806:29 DHSGRX",
+    "nondurable": "T20806:8 DNDGRX",
+    "nhs": "T20806:28 LB001260"
+  },
+  "run_id": "run-20261125T134949Z-219e",
+  "summary": {
+    "latest_observation": "2026-10",
+    "units": "billions of chained (2017) dollars, SAAR",
+    "durable_level": 2209.839,
+    "housing_level": 2401.666,
+    "nondurable_level": 3615.141,
+    "nhs_level": 8569.478,
+    "durable_trend": 2208.522,
+    "housing_trend": 2430.651,
+    "nondurable_trend": 3514.066,
+    "nhs_trend": 8640.418,
+    "bea_labels": [
+      "Durable goods",
+      "Housing",
+      "Nondurable goods",
+      "PCE services excluding energy and housing"
+    ]
+  }
+}

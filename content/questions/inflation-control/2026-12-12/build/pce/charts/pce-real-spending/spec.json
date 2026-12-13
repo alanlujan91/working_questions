@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "id": "pce-real-spending",
+  "type": "line",
+  "title": "Real consumer spending against its earlier trend",
+  "subtitle": "Real personal consumption expenditures. Billions of chained dollars, annual rate.",
+  "caption": "BEA, chained (2017) dollars, seasonally adjusted annual rate. Mike Konczal.",
+  "series": [
+    {
+      "key": "level",
+      "label": "Real personal consumption expenditures",
+      "color": "#2c3254"
+    },
+    {
+      "key": "trend",
+      "label": "Log-linear trend, December 2021 to December 2024",
+      "color": "#ff8361",
+      "dash": "2,5"
+    }
+  ],
+  "y": {
+    "prefix": "$",
+    "decimals": 0,
+    "tip_decimals": 1
+  },
+  "show_latest": true,
+  "vlines": [
+    {
+      "date": "2025-01-01",
+      "label": "Jan 2025",
+      "color": "#2c3254"
+    }
+  ],
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2y",
+      "label": "2 Years",
+      "months": 24
+    },
+    {
+      "id": "max",
+      "label": "Max (2023)",
+      "start": null
+    }
+  ],
+  "default_window": "max",
+  "data": [
+    {
+      "date": "2023-06-01",
+      "level": 15525.153,
+      "trend": 15592.526
+    },
+    {
+      "date": "2023-07-01",
+      "level": 15586.392,
+      "trend": 15625.1388
+    },
+    {
+      "date": "2023-08-01",
+      "level": 15602.387,
+      "trend": 15658.9103
+    },
+    {
+      "date": "2023-09-01",
+      "level": 15638.6,
+      "trend": 15692.7549
+    },
+    {
+      "date": "2023-10-01",
+      "level": 15680.801,
+      "trend": 15725.5773
+    },
+    {
+      "date": "2023-11-01",
+      "level": 15733.4,
+      "trend": 15759.5659
+    },
+    {
+      "date": "2023-12-01",
+      "level": 15780.418,
+      "trend": 15792.5281
+    },
+    {
+      "date": "2024-01-01",
+      "level": 15744.7,
+      "trend": 15826.6614
+    },
+    {
+      "date": "2024-02-01",
+      "level": 15801.772,
+      "trend": 15860.8685
+    },
+    {
+      "date": "2024-03-01",
+      "level": 15853.982,
+      "trend": 15892.9357
+    },
+    {
+      "date": "2024-04-01",
+      "level": 15884.244,
+      "trend": 15927.286
+    },
+    {
+      "date": "2024-05-01",
+      "level": 15960.585,
+      "trend": 15960.599
+    },
+    {
+      "date": "2024-06-01",
+      "level": 16012.98,
+      "trend": 15995.0956
+    },
+    {
+      "date": "2024-07-01",
+      "level": 16058.824,
+      "trend": 16028.5504
+    },
+    {
+      "date": "2024-08-01",
+      "level": 16071.362,
+      "trend": 16063.1938
+    },
+    {
+      "date": "2024-09-01",
+      "level": 16165.156,
+      "trend": 16097.9122
+    },
+    {
+      "date": "2024-10-01",
+      "level": 16185.118,
+      "trend": 16131.582
+    },
+    {
+      "date": "2024-11-01",
+      "level": 16246.066,
+      "trend": 16166.4482
+    },
+    {
+      "date": "2024-12-01",
+      "level": 16370.124,
+      "trend": 16200.2614
+    },
+    {
+      "date": "2025-01-01",
+      "level": 16266.296,
+      "trend": 16235.276
+    },
+    {
+      "date": "2025-02-01",
+      "level": 16251.261,
+      "trend": 16270.3662
+    },
+    {
+      "date": "2025-03-01",
+      "level": 16362.338,
+      "trend": 16302.1259
+    },
+    {
+      "date": "2025-04-01",
+      "level": 16372.002,
+      "trend": 16337.3606
+    },
+    {
+      "date": "2025-05-01",
+      "level": 16349.644,
+      "trend": 16371.5313
+    },
+    {
+      "date": "2025-06-01",
+      "level": 16413.312,
+      "trend": 16406.9161
+    },
+    {
+      "date": "2025-07-01",
+      "level": 16491.211,
+      "trend": 16441.2322
+    },
+    {
+      "date": "2025-08-01",
+      "level": 16529.728,
+      "trend": 16476.7676
+    },
+    {
+      "date": "2025-09-01",
+      "level": 16557.589,
+      "trend": 16512.3799
+    },
+    {
+      "date": "2025-10-01",
+      "level": 16587.684,
+      "trend": 16546.9166
+    },
+    {
+      "date": "2025-11-01",
+      "level": 16615.441,
+      "trend": 16582.6804
+    },
+    {
+      "date": "2025-12-01",
+      "level": 16610.62,
+      "trend": 16617.3642
+    },
+    {
+      "date": "2026-01-01",
+      "level": 16596.821,
+      "trend": 16653.2803
+    },
+    {
+      "date": "2026-02-01",
+      "level": 16631.343,
+      "trend": 16689.274
+    },
+    {
+      "date": "2026-03-01",
+      "level": 16674.306,
+      "trend": 16721.8514
+    },
+    {
+      "date": "2026-04-01",
+      "level": 16727.44,
+      "trend": 16757.9933
+    },
+    {
+      "date": "2026-05-01",
+      "level": 16784.612,
+      "trend": 16793.0437
+    },
+    {
+      "date": "2026-06-01",
+      "level": 16854.004,
+      "trend": 16829.3395
+    },
+    {
+      "date": "2026-07-01",
+      "level": 16883.582,
+      "trend": 16864.5392
+    },
+    {
+      "date": "2026-08-01",
+      "level": 16989.6,
+      "trend": 16900.9896
+    },
+    {
+      "date": "2026-09-01",
+      "level": 17008.779,
+      "trend": 16937.5187
+    },
+    {
+      "date": "2026-10-01",
+      "level": 17002.96,
+      "trend": 16972.9446
+    }
+  ]
+}

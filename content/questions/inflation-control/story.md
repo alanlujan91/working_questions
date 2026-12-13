@@ -34,6 +34,8 @@ An oil price spike can lift headline inflation on its own. In October, about 70%
 
 ## Would a policy rule call for higher rates?
 
+Each colored piece of the formula adds one economic ingredient to the recommended federal funds rate.
+
 {{chart inflation/inflation-policy}}
 
-Try switching from core PCE to core CPI. For the third quarter of 2026, the Taylor rule goes from 4.33%, above the actual funds rate of 3.67%, to 3.05%, below it. Then try the balanced-approach rule, which gives twice as much weight to the unemployment gap. Because CPI historically runs higher than PCE, the calculator treats 2.3% CPI as equivalent to the Fed’s 2% PCE goal.
+Try switching from core PCE to core CPI. For the third quarter of 2026, using the Fed’s balanced-approach rule and the FOMC’s longer-run neutral rate estimate (1.20% real), the prescribed rate drops from 5.31% to 4.01%, closer to the actual funds rate of 3.67%. Try dragging the neutral real rate back to its 2019–2023 level of 0.5%, or lowering the unemployment weight from 2.0 to 1.0 for Taylor’s original 1993 rule. Because CPI historically runs higher than PCE, the calculator treats 2.3% CPI as equivalent to the Fed’s 2% PCE goal.

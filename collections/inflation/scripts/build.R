@@ -127,15 +127,29 @@ quarterly <- m |> group_by(date=floor_date(date,"quarter")) |>
   summarise(across(c(UNRATE,FEDFUNDS,PCEPILFE,PCEPI,CPIAUCSL,CPILFESL,PCE,PCEC96),
                    ~ if(n()==3) mean(.x) else NA_real_),.groups="drop") |>
   left_join(q,by="date")
-policy <- quarterly |> transmute(date,actual=FEDFUNDS,gap=NROU-UNRATE,
-  core_pce=pct(PCEPILFE,4),headline_pce=pct(PCEPI,4),core_cpi=pct(CPILFESL,4),headline_cpi=pct(CPIAUCSL,4)) |>
+sep_file <- newest_input("^fred-extra-[0-9]{8}-FEDTARMDLR\\.csv$")
+sep_q <- read_input(sep_file) |>
+  transmute(date = floor_date(as.Date(observation_date), "quarter"),
+            rstar_sep = as.numeric(FEDTARMDLR) - 2) |>
+  filter(!is.na(rstar_sep)) |>
+  group_by(date) |>
+  summarise(rstar_sep = last(rstar_sep), .groups = "drop")
+policy <- quarterly |> arrange(date) |> transmute(date, actual = FEDFUNDS,
+  actual_lag1 = lag(FEDFUNDS, 1),
+  gap = NROU - UNRATE,
+  gap_chg4 = (NROU - UNRATE) - lag(NROU - UNRATE, 4),
+  core_pce = pct(PCEPILFE, 4), headline_pce = pct(PCEPI, 4),
+  core_cpi = pct(CPILFESL, 4), headline_cpi = pct(CPIAUCSL, 4)) |>
+  left_join(sep_q, by = "date") |>
+  arrange(date) |>
+  fill(rstar_sep, .direction = "down") |>
+  filter(date >= as.Date("2012-01-01")) |>
   drop_na()
 emit("policy","taylor_rule","Quarterly effective and rule-implied federal funds rates, percent.",
-     "Federal Reserve Board, CBO, BEA and BLS via FRED. Assumes 2.3% CPI equals 2% PCE. Mike Konczal.",policy,max(policy$date),
+     "Federal Reserve Board, CBO, BEA, and BLS via FRED. Neutral real rate defaults to the FOMC SEP longer-run federal funds median (FEDTARMDLR) minus 2%, starting in 2012 (2020 Q1 carries forward 2019 Q4). Assumes 2.3% CPI equals 2% PCE. Mike Konczal.",policy,max(policy$date),
      list(data=policy,
           windows=list(list(id="2019",label="Since 2019",start="2019-01-01"),
-                       list(id="2000",label="Since 2000",start="2000-01-01"),
-                       list(id="max",label="Max",start=NULL)),
+                       list(id="2012",label="Since 2012",start="2012-01-01")),
           default_window="2019"))
 line <- function(id,data,labels,sub,cap,suffix="%") {
   data <- filter(data,date>=as.Date("2000-01-01")) |> drop_na()
@@ -494,6 +508,7 @@ vintages <- list(
              latest_quarter_start=format(max(eci_bls$date),"%Y-%m"), retrieved_utc=eci_run$manifest$retrieved_utc,
              rehearsal=isTRUE(eci_run$manifest$rehearsal)),
   fred = list(file=fred_zip, latest_month_fedfunds=last_month(m$FEDFUNDS), latest_month_unrate=last_month(m$UNRATE)),
+  sep_rstar = list(file=sep_file, latest_quarter=format(max(sep_q$date), "%Y-%m")),
   cleveland = list(file=cle_file, latest_month=last_month(cle$MEDCPIM158SFRBCLE, cle$date)),
   contributions = list(pce_build_id=pce_build$id, source=pce_build$source, file="contribution_table.csv", latest_month=contrib_month,
                        sha256=sha256_file(contrib_path)),

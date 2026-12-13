@@ -1,0 +1,29 @@
+{
+  "id": "cpi-food-energy",
+  "calc": "contrib",
+  "params": {
+    "items": ["Energy", "Food"],
+    "display_start": "2019-01-01",
+    "palette": "RdYlGn",
+    "basket_label": "Food and energy contributions."
+  },
+  "seasonal": "SA",
+  "basket": "Food, Energy",
+  "denominator": "All items",
+  "horizon": "1 month, annualized by compounding",
+  "weight_column": "weight",
+  "source": {
+    "script": "0_run_analysis.R ('Graphic 5')",
+    "outputs": "graphics/energy_food.png",
+    "note": "Stale title 'Energy Starts to Fall' replaced."
+  },
+  "series": ["CUSR0000SA0E", "CUSR0000SAF1"],
+  "items_unmatched": [],
+  "run_id": "run-20261210T133621Z-6f0e",
+  "summary": {
+    "latest_observation": "2026-11",
+    "denominator": "all items",
+    "parts_sum_pp": -3.232,
+    "items_not_found": []
+  }
+}

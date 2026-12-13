@@ -1,0 +1,44 @@
+{
+  "id": "pce-three-categories",
+  "calc": "three_categories",
+  "params": {
+    "display_start": "2023-01-01",
+    "bar_floor": -0.02
+  },
+  "seasonal": "SA",
+  "units": "annualized percentage points",
+  "basket": "Core goods; Housing; Core services excluding housing (the three sum to core PCE's contribution to total PCE inflation, not to core PCE inflation)",
+  "denominator": "Total PCE (nominal share, Table 2.4.5U, lagged one month)",
+  "horizon": "1 month, contribution annualized by compounding",
+  "weight_column": "lagged nominal share",
+  "source": {
+    "script": "1_three_dashboard_graphics.R:117-192",
+    "outputs": "graphics/three_categories.png",
+    "note": "Interpretive title 'Core Non-Housing Services Remains Elevated' replaced by a neutral title. Core goods = Goods - Food and beverages off-premises - Gasoline and other energy goods; core services excluding housing = Services - Electricity and gas - Housing; subtraction on 1-month contributions, then (1 + w)^12 - 1. Source drops values at or below -0.02."
+  },
+  "series": [
+    "U20404:2 DGDSRG",
+    "U20405:2 DGDSRC",
+    "U20404:73 DFXARG",
+    "U20405:73 DFXARC",
+    "U20404:113 DGOERG",
+    "U20405:113 DGOERC",
+    "U20404:150 DSERRG",
+    "U20405:150 DSERRC",
+    "U20404:169 DELGRG",
+    "U20405:169 DELGRC",
+    "U20404:153 DHSGRG",
+    "U20405:153 DHSGRC",
+    "U20405:1 DPCERC"
+  ],
+  "run_id": "run-20261125T134949Z-219e",
+  "summary": {
+    "latest_observation": "2026-10",
+    "denominator": "total PCE (nominal share, lagged one month)",
+    "core_goods_pp": 0.91612,
+    "housing_pp": 0.53757,
+    "core_services_ex_housing_pp": 1.67598,
+    "values_dropped_by_filter": [],
+    "bar_floor": -0.02
+  }
+}

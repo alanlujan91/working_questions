@@ -1738,51 +1738,384 @@
   }
 
   function renderTaylorRule(container, spec) {
-    var rules = [["1","Taylor (1993)"],["2","Balanced approach"]];
-    var measures = [["core_pce","Core PCE"],["headline_pce","Headline PCE"],
-      ["core_cpi","Core CPI"],["headline_cpi","Headline CPI"]];
-    var ruleIdx = 0, measureIdx = 0;
-    function segGroup(label, choices, getIdx, setIdx) {
-      var group = el("div", {class: "view-segmented", role: "group", "aria-label": label});
-      var btns = choices.map(function (choice, idx) {
-        var b = el("button", {type: "button", text: choice[1], "aria-pressed": String(idx === getIdx())});
-        b.addEventListener("click", function () {
-          if (getIdx() === idx) return;
-          setIdx(idx);
-          btns.forEach(function (btn, j) { btn.setAttribute("aria-pressed", String(j === idx)); });
-          update();
-        });
-        group.appendChild(b);
-        return b;
+    var measures = [
+      ["core_pce", "Core PCE", false],
+      ["headline_pce", "Headline PCE", false],
+      ["core_cpi", "Core CPI", true],
+      ["headline_cpi", "Headline CPI", true]
+    ];
+    var rows = Array.isArray(spec.data) ? spec.data : [];
+    var hasSep = rows.length > 0 && rows[rows.length - 1].rstar_sep != null;
+    var hasLags = rows.length > 0 && rows[rows.length - 1].actual_lag1 != null && rows[rows.length - 1].gap_chg4 != null;
+    var lastRaw = rows[rows.length - 1] || {};
+    var defaultRstar = hasSep ? Number(lastRaw.rstar_sep) : 0.5;
+    var rules = [
+      {
+        id: "ba", label: "Balanced approach", aU: 2.0, hasRstar: true,
+        blurbHtml: "<strong>Balanced approach:</strong> Puts a full weight of 2.0 on the unemployment gap alongside inflation overshoots. Policymakers favor it because cutting rates aggressively in downturns limits long-term scarring from high unemployment."
+      },
+      {
+        id: "t93", label: "Taylor (1993)", aU: 1.0, hasRstar: true,
+        blurbHtml: "<strong>Taylor (1993):</strong> John Taylor\u2019s original benchmark, placing a weight of 1.0 on the unemployment gap. You\u2019d pick it if you think central banks should focus primarily on keeping inflation anchored rather than fine-tuning employment."
+      },
+      {
+        id: "bas", label: "Balanced (shortfalls)", aU: 2.0, hasRstar: true,
+        blurbHtml: "<strong>Balanced (shortfalls):</strong> Cuts rates sharply when unemployment rises above its natural rate, but sets the slack term to zero when unemployment falls below it. You\u2019d pick it if you think a tight labor market pulls workers off the sidelines without automatically sparking inflation."
+      },
+      {
+        id: "adj", label: "Adjusted Taylor (1993)", aU: 1.0, hasRstar: true,
+        blurbHtml: "<strong>Adjusted Taylor (1993):</strong> Tracks cumulative past quarters when rates were stuck at zero (<i>Z</i><sub>t</sub>) and holds rates lower during recovery to make up for lost stimulus. You\u2019d pick it if you worry that hitting the zero lower bound makes recessions deeper and recoveries slower."
+      }
+    ];
+    if (hasLags || rows.length > 4) {
+      rules.push({
+        id: "fd", label: "First-difference", aU: 1.0, hasRstar: false,
+        blurbHtml: "<strong>First-difference:</strong> Adjusts the rate up or down from last quarter\u2019s funds rate (<i>i</i><sub>t\u22121</sub>) using inflation and the one-year change in slack, without any neutral rate. You\u2019d pick it because neutral rates and natural unemployment are unobservable and easy to mismeasure."
       });
-      return group;
     }
-    var ruleSeg = segGroup("Policy rule", rules, function () { return ruleIdx; }, function (i) { ruleIdx = i; });
-    var measureSeg = segGroup("Inflation measure", measures, function () { return measureIdx; }, function (i) { measureIdx = i; });
-    var summary = el("p", {"aria-live":"polite"});
+
+    var ruleId = "ba";
+    var cfg = {
+      rstarMode: hasSep ? "sep" : "fixed",
+      rstar: defaultRstar,
+      aPi: 0.5,
+      piStar: 2.0,
+      aU: 2.0,
+      measureIdx: 0
+    };
+    var activeWindow = spec.default_window || (spec.windows && spec.windows[0] && spec.windows[0].id) || null;
+    var f2 = function (x) { return Number(x).toFixed(2); };
+    var f1 = function (x) { return Number(x).toFixed(1); };
+    var fsigned = function (x) { return (x >= 0 ? "+" : "\u2212") + Math.abs(x).toFixed(2); };
+    var getRule = function (id) { return rules.find(function (r) { return r.id === id; }) || rules[0]; };
+
+    function resetToRule(id) {
+      var r = getRule(id);
+      cfg.rstarMode = hasSep ? "sep" : "fixed";
+      cfg.rstar = defaultRstar;
+      cfg.aPi = 0.5;
+      cfg.piStar = 2.0;
+      cfg.aU = r.aU;
+    }
+
+    // 1. Top 5-rule switcher + inflation measure selector + standalone rule blurb
+    var ruleSeg = el("div", {class: "view-segmented", role: "group", "aria-label": "Federal Reserve policy rule"});
+    var ruleBtns = rules.map(function (r) {
+      var b = el("button", {type: "button", text: r.label, "aria-pressed": String(r.id === ruleId)});
+      b.addEventListener("click", function () {
+        if (ruleId === r.id) return;
+        ruleId = r.id;
+        resetToRule(r.id);
+        syncRuleSeg();
+        syncSliders();
+        update();
+      });
+      ruleSeg.appendChild(b);
+      return b;
+    });
+    function syncRuleSeg() {
+      ruleBtns.forEach(function (b, i) { b.setAttribute("aria-pressed", String(rules[i].id === ruleId)); });
+    }
+
+    var measureSeg = el("div", {class: "view-segmented", role: "group", "aria-label": "Inflation measure"});
+    var measureBtns = measures.map(function (m, idx) {
+      var b = el("button", {type: "button", text: m[1], "aria-pressed": String(idx === cfg.measureIdx)});
+      b.addEventListener("click", function () {
+        if (cfg.measureIdx === idx) return;
+        cfg.measureIdx = idx;
+        syncMeasureSeg();
+        highlightTerm("pi");
+        setTimeout(function () { highlightTerm(null); }, 550);
+        update();
+      });
+      measureSeg.appendChild(b);
+      return b;
+    });
+    function syncMeasureSeg() {
+      measureBtns.forEach(function (b, j) { b.setAttribute("aria-pressed", String(j === cfg.measureIdx)); });
+    }
+
+    var topControls = el("div", {class: "tr-rule-controls"}, [
+      el("div", {class: "tr-rule-row"}, [ruleSeg]),
+      el("div", {class: "tr-rule-row"}, [measureSeg])
+    ]);
+    var blurbEl = el("p", {class: "tr-blurb"});
+
+    // 2. Dynamic colored equation grid
+    var eqGrid = el("div", {class: "tr-eq-grid"});
+    var eqViz = el("div", {class: "tr-eq-viz", "aria-label": "Policy rule equation breakdown"}, [eqGrid]);
+    var colEls = {};
+
+    function renderEqCols(cols) {
+      eqGrid.replaceChildren();
+      eqGrid.classList.toggle("six-cols", cols.length >= 6);
+      colEls = {};
+      cols.forEach(function (c, i) {
+        if (i > 0) {
+          eqGrid.appendChild(el("div", {class: "tr-eq-op", "aria-hidden": "true", text: c.op || "+"}));
+        }
+        var sym = el("div", {class: "tr-eq-sym"});
+        sym.innerHTML = c.sym;
+        var val = el("div", {class: "tr-eq-val", text: c.val});
+        var nm = el("p", {class: "tr-eq-name", text: c.name});
+        var ds = el("p", {class: "tr-eq-desc"});
+        ds.innerHTML = c.desc;
+        var col = el("div", {class: "tr-eq-col " + c.cls}, [sym, val, nm, ds]);
+        col.addEventListener("mouseenter", function () {
+          eqGrid.classList.add("is-hovering");
+          col.classList.add("is-hovered");
+        });
+        col.addEventListener("mouseleave", function () {
+          eqGrid.classList.remove("is-hovering");
+          col.classList.remove("is-hovered");
+        });
+        colEls[c.key] = col;
+        eqGrid.appendChild(col);
+      });
+    }
+    function highlightTerm(term) {
+      Object.keys(colEls).forEach(function (k) { colEls[k].classList.toggle("is-active", k === term); });
+    }
+
+    // 3. Slider guide tray
+    var trayHint = el("span", {class: "tr-tray-hint"});
+    var resetBtn = el("button", {type: "button", class: "tr-reset", text: "Reset to Balanced approach"});
+    resetBtn.addEventListener("click", function () {
+      ruleId = "ba";
+      cfg.measureIdx = 0;
+      resetToRule("ba");
+      syncRuleSeg();
+      syncMeasureSeg();
+      syncSliders();
+      update();
+    });
+
+    var sliderDefs = [
+      {key: "rstar", term: "rstar", cls: "tr-t-rstar", label: "Neutral real rate (r*)", min: 0, max: 2.5, step: 0.1,
+        fmt: function (v) { return f2(v) + "%"; },
+        hint: hasSep
+          ? "FOMC SEP median minus 2% (" + f2(defaultRstar) + "% in latest quarter). Drag for fixed."
+          : "Unobservable baseline; Taylor used 2%, Fed staff often use 0.5%\u20131%."},
+      {key: "aPi", term: "igap", cls: "tr-t-igap", label: "Inflation weight", min: 0, max: 1.5, step: 0.1,
+        fmt: function (v) { return f1(v); },
+        hint: "Above 0 lifts real rates when inflation runs hot."},
+      {key: "piStar", term: "igap", cls: "tr-t-igap", label: "Inflation target (\u03c0*)", min: 1.5, max: 3.5, step: 0.25,
+        fmt: function (v) { return f2(v) + "%"; },
+        hint: "Higher target lowers the prescribed rate."},
+      {key: "aU", term: "ugap", cls: "tr-t-ugap", label: "Slack weight", min: 0, max: 2.5, step: 0.25,
+        fmt: function (v) { return f2(v); },
+        hint: "2.0 is Balanced approach; 1.0 is Taylor (1993) / First-difference."}
+    ];
+    var slidersWrap = el("div", {class: "tr-sliders"});
+    var sliderMap = {};
+    var rstarModeBtns = [];
+    var uid = "tr-" + Math.random().toString(36).slice(2, 7);
+
+    sliderDefs.forEach(function (def) {
+      var id = uid + "-" + def.key;
+      var lbl = el("label", {"for": id, text: def.label});
+      var valEl = el("span", {class: "tr-s-val"});
+      var top = el("div", {class: "tr-s-top"}, [lbl, valEl]);
+      var inp = el("input", {id: id, type: "range", min: String(def.min), max: String(def.max), step: String(def.step), value: String(cfg[def.key])});
+      var children = [top, inp];
+
+      if (def.key === "rstar" && hasSep) {
+        var modeBar = el("div", {class: "tr-rstar-mode", role: "group", "aria-label": "Neutral real rate source"});
+        [["sep", "FOMC SEP"], ["fixed", "Fixed"]].forEach(function (pair) {
+          var b = el("button", {type: "button", text: pair[1]});
+          b.dataset.mode = pair[0];
+          b.addEventListener("click", function () {
+            cfg.rstarMode = pair[0];
+            if (pair[0] === "sep") cfg.rstar = defaultRstar;
+            syncSliders();
+            highlightTerm("rstar");
+            setTimeout(function () { highlightTerm(null); }, 500);
+            update();
+          });
+          rstarModeBtns.push(b);
+          modeBar.appendChild(b);
+        });
+        children.push(modeBar);
+      }
+
+      children.push(el("span", {class: "tr-s-hint", text: def.hint}));
+      var field = el("div", {class: "tr-s-field " + def.cls}, children);
+      inp.addEventListener("pointerdown", function () { highlightTerm(def.term); });
+      inp.addEventListener("focus", function () { highlightTerm(def.term); });
+      inp.addEventListener("pointerup", function () { highlightTerm(null); });
+      inp.addEventListener("blur", function () { highlightTerm(null); });
+      inp.addEventListener("input", function () {
+        cfg[def.key] = parseFloat(inp.value);
+        if (def.key === "rstar") cfg.rstarMode = "fixed";
+        syncSliders();
+        highlightTerm(def.term);
+        update();
+      });
+      sliderMap[def.key] = {field: field, inp: inp, valEl: valEl, fmt: def.fmt};
+      slidersWrap.appendChild(field);
+    });
+
+    function syncSliders() {
+      var rule = getRule(ruleId);
+      sliderMap.rstar.field.hidden = !rule.hasRstar;
+      slidersWrap.classList.toggle("three-up", !rule.hasRstar);
+      sliderDefs.forEach(function (def) {
+        if (def.key === "rstar") {
+          sliderMap.rstar.inp.value = String(cfg.rstarMode === "sep" ? defaultRstar : cfg.rstar);
+          sliderMap.rstar.valEl.textContent = cfg.rstarMode === "sep"
+            ? "SEP (" + f2(defaultRstar) + "%)"
+            : f2(cfg.rstar) + "% fixed";
+        } else {
+          sliderMap[def.key].inp.value = String(cfg[def.key]);
+          sliderMap[def.key].valEl.textContent = def.fmt(cfg[def.key]);
+        }
+      });
+      rstarModeBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.mode === cfg.rstarMode)); });
+    }
+    syncSliders();
+
+    var verdict = el("p", {class: "tr-verdict", "aria-live": "polite"});
+    var tray = el("div", {class: "tr-tray"}, [
+      el("div", {class: "tr-tray-top"}, [trayHint, resetBtn]),
+      slidersWrap,
+      verdict
+    ]);
     var chart = el("div", {});
-    container.replaceChildren(el("div", {class:"rate-controls-row breadth-controls chart-primary-controls"}, [ruleSeg, measureSeg]), summary, chart);
+    container.replaceChildren(topControls, blurbEl, eqViz, tray, chart);
+
     var handle;
     function update() {
+      var pressedWin = chart.querySelector(".win-btn[aria-pressed='true'], .window-controls button[aria-pressed='true']");
+      if (pressedWin && spec.windows) {
+        var matched = spec.windows.find(function (w) { return w.label === pressedWin.textContent; });
+        if (matched) activeWindow = matched.id;
+      }
       if (handle) handle.destroy();
-      var ruleVal = Number(rules[ruleIdx][0]), measureKey = measures[measureIdx][0];
-      var cpiAdj = measureKey.indexOf("cpi") >= 0 ? 0.3 : 0;
-      var data = spec.data.map(function (row) {
-        var pi = row[measureKey] - cpiAdj;
-        var implied = Math.max(0.125, 0.5 + pi + 0.5 * (pi - 2) + ruleVal * row.gap);
-        return {date:row.date, implied:implied, actual:row.actual, difference:implied-row.actual};
+
+      var rule = getRule(ruleId);
+      var mKey = measures[cfg.measureIdx][0];
+      var mLabel = measures[cfg.measureIdx][1];
+      var cpiAdj = measures[cfg.measureIdx][2] ? 0.3 : 0;
+
+      var rstarChanged = rule.hasRstar && (cfg.rstarMode !== (hasSep ? "sep" : "fixed") ||
+        (cfg.rstarMode === "fixed" && !hasSep && Math.abs(cfg.rstar - defaultRstar) > 1e-9));
+      var slidersCustomized = rstarChanged || Math.abs(cfg.aPi - 0.5) > 1e-9 ||
+        Math.abs(cfg.piStar - 2.0) > 1e-9 || Math.abs(cfg.aU - rule.aU) > 1e-9;
+      var isDefaultState = ruleId === "ba" && cfg.measureIdx === 0 && !slidersCustomized;
+
+      var activeName = slidersCustomized ? "Your approach" : rule.label;
+      blurbEl.innerHTML = rule.blurbHtml;
+      resetBtn.disabled = isDefaultState;
+      trayHint.textContent = slidersCustomized
+        ? "Customized from " + rule.label + " \u2014 now showing Your approach"
+        : "Adjust any slider to test your own approach";
+
+      var z = 0;
+      var data = rows.map(function (row, idx) {
+        var pi = Number(row[mKey]) - cpiAdj;
+        var rs = (cfg.rstarMode === "sep" && row.rstar_sep != null) ? Number(row.rstar_sep) : cfg.rstar;
+        var igap = cfg.aPi * (pi - cfg.piStar);
+        var gapVal = Number(row.gap);
+        var actualLag1 = row.actual_lag1 != null ? Number(row.actual_lag1) : (idx > 0 ? Number(rows[idx - 1].actual) : Number(row.actual));
+        var gapChg4 = row.gap_chg4 != null ? Number(row.gap_chg4) : (idx >= 4 ? gapVal - Number(rows[idx - 4].gap) : 0);
+
+        // Balanced approach (Core PCE, FOMC SEP r*) reference line
+        var baPi = Number(row.core_pce);
+        var baRs = hasSep ? Number(row.rstar_sep) : 0.5;
+        var baseline = Math.max(0.125, baRs + baPi + 0.5 * (baPi - 2.0) + 2.0 * gapVal);
+
+        var ugap = 0, implied = 0, zCur = 0;
+        if (ruleId === "fd") {
+          ugap = cfg.aU * gapChg4;
+          implied = Math.max(0.125, actualLag1 + igap + ugap);
+        } else if (ruleId === "bas") {
+          ugap = cfg.aU * Math.min(gapVal, 0);
+          implied = Math.max(0.125, rs + pi + igap + ugap);
+        } else if (ruleId === "adj") {
+          ugap = cfg.aU * gapVal;
+          var raw = rs + pi + igap + ugap;
+          zCur = z;
+          implied = Math.max(0.125, raw - z);
+          z = raw < 0.125 ? z + (0.125 - raw) : Math.max(0, z - (raw - 0.125));
+        } else {
+          ugap = cfg.aU * gapVal;
+          implied = Math.max(0.125, rs + pi + igap + ugap);
+        }
+        return {
+          date: row.date,
+          implied: implied,
+          baseline: baseline,
+          actual: Number(row.actual),
+          actual_lag1: actualLag1,
+          rstar: rs,
+          pi: pi,
+          igap: igap,
+          ugap: ugap,
+          z: zCur,
+          difference: implied - Number(row.actual)
+        };
       });
-      var last = data[data.length-1], quarter = 1 + Math.floor((Number(last.date.slice(5,7))-1)/3);
-      summary.textContent = last.date.slice(0,4) + " Q" + quarter + " · Rule " + last.implied.toFixed(2) +
-        "% · Actual " + last.actual.toFixed(2) + "% · Gap " + d3.format("+.2f")(last.difference) + " pp";
-      var label = rules[ruleIdx][1] + ", " + measures[measureIdx][1];
-      handle = renderChartCore(chart, Object.assign({}, spec, {_harmonized:false, type:"line", data:data, csv:d3.csvFormat(data),
-        subtitle:label + ". Quarterly rates, percent.", y:{decimals:2,suffix:"%"},
-        series:[{key:"implied",label:label,color:C1},{key:"actual",label:"Effective funds rate",color:C2}]}));
+
+      var now = data[data.length - 1];
+      var quarter = 1 + Math.floor((Number(String(now.date).slice(5, 7)) - 1) / 3);
+      var qLabel = String(now.date).slice(0, 4) + " Q" + quarter;
+      var prevQ = quarter === 1 ? "Q4" : "Q" + (quarter - 1);
+
+      var cols;
+      if (ruleId === "fd") {
+        cols = [
+          {key: "i", cls: "tr-t-i", sym: "i<sub>t</sub>", val: f2(now.implied) + "%", name: "Recommended rate", desc: "Funds rate prescribed for this quarter (floored at 0.125%)."},
+          {key: "rstar", op: "=", cls: "tr-t-rstar", sym: "i<sub>t\u22121</sub>", val: f2(now.actual_lag1) + "% (" + prevQ + ")", name: "Prior funds rate", desc: "Actual effective funds rate last quarter. Replaces r* so no neutral-rate estimate is needed."},
+          {key: "igap", op: "+", cls: "tr-t-igap", sym: f1(cfg.aPi) + "(\u03c0 \u2212 " + f1(cfg.piStar) + "%)", val: fsigned(now.igap) + " pts", name: "Inflation overshoot", desc: "Raises rates when " + mLabel + " (" + f2(now.pi) + "%) runs above target."},
+          {key: "ugap", op: "+", cls: "tr-t-ugap", sym: f1(cfg.aU) + "(\u0394slack<sub>4q</sub>)", val: fsigned(now.ugap) + " pts", name: "4-quarter slack change", desc: "Change in the unemployment gap over the past year. Responds to direction, not level."}
+        ];
+      } else {
+        cols = [
+          {key: "i", cls: "tr-t-i", sym: "i<sub>t</sub>", val: f2(now.implied) + "%", name: "Recommended rate", desc: "The federal funds rate the rule prescribes (floored at 0.125%)."},
+          {key: "rstar", op: "=", cls: "tr-t-rstar", sym: cfg.rstarMode === "sep" ? "r*<sub>t</sub>" : "r*", val: f2(now.rstar) + (cfg.rstarMode === "sep" ? "% (SEP)" : "% (fixed)"), name: "Neutral real rate", desc: cfg.rstarMode === "sep" ? "Baseline before reacting to shocks. FOMC SEP median minus 2% (since 2012)." : "Baseline before reacting to shocks. Held fixed by the slider below."},
+          {key: "pi", op: "+", cls: "tr-t-pi", sym: "\u03c0", val: f2(now.pi) + "% (" + mLabel + ")", name: "Current inflation", desc: "Four-quarter inflation, added one-for-one to turn real into nominal."},
+          {key: "igap", op: "+", cls: "tr-t-igap", sym: f1(cfg.aPi) + "(\u03c0 \u2212 " + f1(cfg.piStar) + "%)", val: fsigned(now.igap) + " pts", name: "Inflation overshoot", desc: "Lifts the real rate when prices run above target (the Taylor principle)."},
+          {key: "ugap", op: "+", cls: "tr-t-ugap", sym: ruleId === "bas" ? f1(cfg.aU) + " min(u*\u2212u, 0)" : f1(cfg.aU) + "(u* \u2212 u)", val: fsigned(now.ugap) + " pts", name: ruleId === "bas" ? "Employment shortfalls" : "Labor-market slack", desc: ruleId === "bas" ? "Cuts rates when u exceeds u*; ignores tight labor markets." : "Raises rates when jobs are tight and cuts them in downturns."}
+        ];
+        if (ruleId === "adj") {
+          cols.push({key: "z", op: "\u2212", cls: "tr-t-z", sym: "Z<sub>t</sub>", val: f2(now.z) + " pts", name: "ELB shortfall", desc: "Cumulative past quarters where Taylor (1993) was stuck below 0.125% (<i>Z</i><sub>t</sub>)."});
+        }
+      }
+      renderEqCols(cols);
+
+      var diffAct = now.implied - now.actual;
+      var diffBa = now.implied - now.baseline;
+      var dir = diffAct >= 0 ? "above" : "below";
+      var cmp = isDefaultState ? "" : " (" + fsigned(diffBa) + " points vs. Balanced approach)";
+      verdict.innerHTML = "<strong>" + qLabel + " (" + activeName + ", " + mLabel + "):</strong> " + f2(now.implied) +
+        "%, which is <strong>" + f2(Math.abs(diffAct)) + " points " + dir + "</strong> the actual " +
+        f2(now.actual) + "% funds rate" + cmp + ".";
+
+      var series = [];
+      if (!isDefaultState) {
+        series.push({key: "baseline", label: "Balanced approach", color: CM, dash: "4,3", width: 1.6});
+      }
+      series.push({key: "implied", label: activeName, color: C1});
+      series.push({key: "actual", label: "Effective funds rate", color: C2});
+
+      var sub = activeName + ", " + mLabel + ". Quarterly rates, percent.";
+      var exportRows = data.map(function (d) {
+        return {date: d.date, implied: d.implied, balanced_baseline: d.baseline, actual: d.actual, difference: d.difference};
+      });
+      handle = renderChartCore(chart, Object.assign({}, spec, {
+        _harmonized: false,
+        type: "line",
+        data: data,
+        csv: d3.csvFormat(exportRows),
+        default_window: activeWindow || spec.default_window,
+        subtitle: sub,
+        y: {decimals: 2, suffix: "%"},
+        series: series
+      }));
       enhanceBriefingFigure(container, spec);
     }
     update();
-    return {redraw:function () { if (handle) handle.redraw(); }, destroy:function () { if (handle) handle.destroy(); }};
+    return {redraw: function () { if (handle) handle.redraw(); }, destroy: function () { if (handle) handle.destroy(); }};
   }
 
   function renderInflationBreadth(container, spec, options) {

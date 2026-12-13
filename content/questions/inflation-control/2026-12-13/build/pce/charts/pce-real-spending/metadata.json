@@ -1,0 +1,32 @@
+{
+  "id": "pce-real-spending",
+  "calc": "real_spending",
+  "params": {
+    "series": "total",
+    "basket_label": "Real personal consumption expenditures",
+    "display_start": "2023-06-01",
+    "vline": "2025-01-01"
+  },
+  "seasonal": "SA, annual rate",
+  "units": "billions of chained dollars (base year read from the data: the year real PCE equals nominal PCE)",
+  "basket": "Total real PCE (DPCERX, Table 2.8.6 line 1)",
+  "denominator": "n/a (level)",
+  "horizon": "level, monthly; log-linear trend fitted December 2021 to December 2024 inclusive",
+  "weight_column": "none",
+  "source": {
+    "script": "2_pce_spending.R:7-44",
+    "outputs": "graphics/pce_overall_spending.png",
+    "note": "Interpretive title 'Consumers Are Spending Less Money in 2026' replaced by a neutral title. Same numbers as the source (millions / 1000); the unit is labelled billions, which is what they are (the source's 'Trillions' was a labelling error)."
+  },
+  "series": [
+    "T20806:1 DPCERX"
+  ],
+  "run_id": "run-20261125T134949Z-219e",
+  "summary": {
+    "latest_observation": "2026-10",
+    "units": "billions of chained (2017) dollars, SAAR",
+    "level": 17002.96,
+    "trend": 16972.945,
+    "trend_window": "2021-12-01 to 2024-12-01 (inclusive)"
+  }
+}

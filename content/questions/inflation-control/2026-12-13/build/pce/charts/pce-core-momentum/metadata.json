@@ -1,0 +1,35 @@
+{
+  "id": "pce-core-momentum",
+  "calc": "momentum",
+  "params": {
+    "index": "core",
+    "basket_label": "PCE excluding food and energy",
+    "display_start": "2019-01-01",
+    "bar_floor": -0.02
+  },
+  "seasonal": "SA",
+  "units": "percent, annualized",
+  "basket": "PCE excluding food and energy (DPCCRG, Table 2.4.4U line 374)",
+  "denominator": "n/a (index growth)",
+  "horizon": "3 and 6 months annualized (lines), 1 month annualized (bars)",
+  "weight_column": "none",
+  "source": {
+    "script": "1_three_dashboard_graphics.R:54-114",
+    "outputs": "graphics/three_six_core_inflation.png",
+    "note": "Interpretive title 'Core PCE Inflation Now at 2 Percent?!' replaced by a neutral title. Lags on the full history, display from 2019. Source drops 1-month bars at or below -0.02 (April 2020)."
+  },
+  "series": [
+    "U20404:374 DPCCRG"
+  ],
+  "run_id": "run-20261125T134949Z-219e",
+  "summary": {
+    "latest_observation": "2026-10",
+    "m1_pct": 3.56733,
+    "m3_pct": 3.62575,
+    "m6_pct": 2.98497,
+    "months_dropped_by_filter": [
+      "2020-04"
+    ],
+    "bar_floor": -0.02
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "rates-scorecard",
+  "type": "table",
+  "title": "Interest-rate theories scorecard",
+  "subtitle": "Five competing explanations for Treasury yields, tested against live market data.",
+  "caption": "Federal Reserve Board, NY Fed ACM, ICE, and S&P via FRED. Mike Konczal.",
+  "row_key": "theory",
+  "row_header": "Theory",
+  "columns": [
+    {
+      "key": "test",
+      "label": "What moved",
+      "format": "text"
+    },
+    {
+      "key": "verdict",
+      "label": "Current read",
+      "format": "text",
+      "tone_key": "tone"
+    }
+  ],
+  "rows": [
+    {
+      "theory": "1. It's the Fed",
+      "test": "Two-year rates jumped faster than ten-year rates as traders priced a higher Fed path.",
+      "verdict": "Major driver — front-end Fed repricing did most of the work over the past year.",
+      "tone": "strong"
+    },
+    {
+      "theory": "2. Inflation is back",
+      "test": "Market-implied inflation expectations fell slightly and remain near the Fed's 2% goal.",
+      "verdict": "Not showing up — inflation expectations dipped across one-month, three-month, and one-year windows.",
+      "tone": "weak"
+    },
+    {
+      "theory": "3. Recession signal",
+      "test": "Long-term rates sit above short-term rates, and corporate borrowing spreads are calm.",
+      "verdict": "Not showing up — the curve is upward-sloping and credit markets aren't pricing downturn stress.",
+      "tone": "weak"
+    },
+    {
+      "theory": "4. Growth / AI / higher r*",
+      "test": "Inflation-adjusted long-term rates climbed past 3% while stock prices rose.",
+      "verdict": "Major driver — real yields climbed across both near-term and long-run horizons alongside rising stocks.",
+      "tone": "strong"
+    },
+    {
+      "theory": "5. Deficits & term premium",
+      "test": "Extra pay for holding long-term bonds sits above pre-2022 levels, but barely moved this year.",
+      "verdict": "Elevated level, flat lately — investors still demand extra duration pay, without a fresh blowout.",
+      "tone": "partial"
+    }
+  ]
+}

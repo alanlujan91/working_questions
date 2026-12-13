@@ -1,0 +1,5 @@
+series_id,name,start_month,end_month,start_pct,end_pct,value,order,group,tip
+IRLTLT01USM156N,United States,2025-10-01,2026-10-01,4.06,5.13,107,1,peers,United States: 4.06% to 5.13%
+IRLTLT01GBM156N,United Kingdom,2025-10-01,2026-10-01,4.5721,5.3393,77,2,peers,United Kingdom: 4.57% to 5.34%
+IRLTLT01DEM156N,Germany,2025-10-01,2026-10-01,2.61782608695652,3.4159090909,80,3,peers,Germany: 2.62% to 3.42%
+IRLTLT01JPM156N,Japan,2025-10-01,2026-10-01,1.655,2.755,110,4,peers,Japan: 1.66% to 2.75%

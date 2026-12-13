@@ -1,0 +1,38 @@
+{
+  "id": "pce-nhs-momentum",
+  "calc": "momentum",
+  "params": {
+    "index": "nhs",
+    "basket_label": "PCE services excluding energy and housing",
+    "caption_note": " Index built from BEA components.",
+    "display_start": "2022-01-01",
+    "bar_floor": -0.03
+  },
+  "seasonal": "SA",
+  "units": "percent, annualized",
+  "basket": "PCE services excluding energy and housing, index built by hand from services excluding energy (line 376) less housing (line 153)",
+  "denominator": "n/a (constructed index)",
+  "horizon": "3 and 6 months annualized (lines), 1 month annualized (bars)",
+  "weight_column": "lagged nominal share in the numerator, same-month share in the denominator",
+  "source": {
+    "script": "3_nhs_supercore.R",
+    "outputs": "graphics/pce_nhs_inflation.png",
+    "note": "Month-specific title 'PCE Non-Housing Core Services Jumped Up This Month' replaced by a neutral title. The hand-built index is kept as coded; BEA's published index (IA001260, Table 2.8.4 line 28) is in the saved file and is NOT used (INVENTORY.md flag 4)."
+  },
+  "series": [
+    "U20404:376 IA000063",
+    "U20405:376 LA000063",
+    "U20404:153 DHSGRG",
+    "U20405:153 DHSGRC",
+    "U20405:1 DPCERC"
+  ],
+  "run_id": "run-20261125T134949Z-219e",
+  "summary": {
+    "latest_observation": "2026-10",
+    "m1_pct": 3.293,
+    "m3_pct": 4.2729,
+    "m6_pct": 3.55078,
+    "months_dropped_by_filter": [],
+    "bar_floor": -0.03
+  }
+}

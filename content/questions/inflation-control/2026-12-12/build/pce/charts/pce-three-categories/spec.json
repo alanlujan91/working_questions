@@ -1,0 +1,363 @@
+{
+  "schema": 1,
+  "id": "pce-three-categories",
+  "type": "column",
+  "facet_type": "column",
+  "title": "Contributions to total PCE inflation from core goods, housing and core services excluding housing",
+  "subtitle": "Contribution to total PCE inflation from each core category, annualized percentage points.",
+  "caption": "BEA, seasonally adjusted. Contributions approximated with nominal spending shares. Mike Konczal.",
+  "series": [
+    {
+      "key": "Core goods",
+      "label": "Core goods",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Housing",
+      "label": "Housing",
+      "color": "#ff8361"
+    },
+    {
+      "key": "Core services excluding housing",
+      "label": "Core services excluding housing",
+      "color": "#70ad8f"
+    }
+  ],
+  "facets": [
+    {
+      "id": "Core goods",
+      "label": "Core goods",
+      "series": [
+        {
+          "key": "Core goods",
+          "label": "Core goods",
+          "color": "#2c3254"
+        }
+      ]
+    },
+    {
+      "id": "Housing",
+      "label": "Housing",
+      "series": [
+        {
+          "key": "Housing",
+          "label": "Housing",
+          "color": "#ff8361"
+        }
+      ]
+    },
+    {
+      "id": "Core services excluding housing",
+      "label": "Core services excluding housing",
+      "series": [
+        {
+          "key": "Core services excluding housing",
+          "label": "Core services excluding housing",
+          "color": "#70ad8f"
+        }
+      ]
+    }
+  ],
+  "y": {
+    "suffix": " pp",
+    "decimals": 1,
+    "signed": true,
+    "domain": [-1.3, 3.97]
+  },
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2y",
+      "label": "2 Years",
+      "months": 24
+    },
+    {
+      "id": "max",
+      "label": "Max (2023)",
+      "start": null
+    }
+  ],
+  "default_window": "max",
+  "data": [
+    {
+      "date": "2023-01-01",
+      "Core goods": 1.2188,
+      "Housing": 1.2075,
+      "Core services excluding housing": 2.0017
+    },
+    {
+      "date": "2023-02-01",
+      "Core goods": 0.4004,
+      "Housing": 1.3164,
+      "Core services excluding housing": 1.9715
+    },
+    {
+      "date": "2023-03-01",
+      "Core goods": 0.6126,
+      "Housing": 0.8979,
+      "Core services excluding housing": 2.7091
+    },
+    {
+      "date": "2023-04-01",
+      "Core goods": 0.3289,
+      "Housing": 1.0585,
+      "Core services excluding housing": 2.026
+    },
+    {
+      "date": "2023-05-01",
+      "Core goods": 0.6628,
+      "Housing": 0.9641,
+      "Core services excluding housing": 1.891
+    },
+    {
+      "date": "2023-06-01",
+      "Core goods": -0.3708,
+      "Housing": 0.9193,
+      "Core services excluding housing": 2.0666
+    },
+    {
+      "date": "2023-07-01",
+      "Core goods": -1.0178,
+      "Housing": 0.9076,
+      "Core services excluding housing": 1.6049
+    },
+    {
+      "date": "2023-08-01",
+      "Core goods": -0.1388,
+      "Housing": 0.7418,
+      "Core services excluding housing": 0.7099
+    },
+    {
+      "date": "2023-09-01",
+      "Core goods": -0.0925,
+      "Housing": 0.9604,
+      "Core services excluding housing": 2.6391
+    },
+    {
+      "date": "2023-10-01",
+      "Core goods": 0.7009,
+      "Housing": 0.8547,
+      "Core services excluding housing": 0.8035
+    },
+    {
+      "date": "2023-11-01",
+      "Core goods": -0.9651,
+      "Housing": 0.9605,
+      "Core services excluding housing": 1.8388
+    },
+    {
+      "date": "2023-12-01",
+      "Core goods": -0.5508,
+      "Housing": 0.8079,
+      "Core services excluding housing": 1.2426
+    },
+    {
+      "date": "2024-01-01",
+      "Core goods": -0.0452,
+      "Housing": 0.8928,
+      "Core services excluding housing": 3.6854
+    },
+    {
+      "date": "2024-02-01",
+      "Core goods": 0.5502,
+      "Housing": 0.8636,
+      "Core services excluding housing": 1.8465
+    },
+    {
+      "date": "2024-03-01",
+      "Core goods": 0.183,
+      "Housing": 0.7793,
+      "Core services excluding housing": 2.9966
+    },
+    {
+      "date": "2024-04-01",
+      "Core goods": 0.2976,
+      "Housing": 0.7446,
+      "Core services excluding housing": 1.0266
+    },
+    {
+      "date": "2024-05-01",
+      "Core goods": -0.5752,
+      "Housing": 0.7874,
+      "Core services excluding housing": 1.1401
+    },
+    {
+      "date": "2024-06-01",
+      "Core goods": 0.0051,
+      "Housing": 0.5591,
+      "Core services excluding housing": 1.7356
+    },
+    {
+      "date": "2024-07-01",
+      "Core goods": -0.2434,
+      "Housing": 0.7293,
+      "Core services excluding housing": 1.2965
+    },
+    {
+      "date": "2024-08-01",
+      "Core goods": -0.3367,
+      "Housing": 0.7936,
+      "Core services excluding housing": 1.839
+    },
+    {
+      "date": "2024-09-01",
+      "Core goods": 0.2023,
+      "Housing": 0.6515,
+      "Core services excluding housing": 2.0082
+    },
+    {
+      "date": "2024-10-01",
+      "Core goods": 0.2448,
+      "Housing": 0.7908,
+      "Core services excluding housing": 2.048
+    },
+    {
+      "date": "2024-11-01",
+      "Core goods": -0.4716,
+      "Housing": 0.5099,
+      "Core services excluding housing": 1.466
+    },
+    {
+      "date": "2024-12-01",
+      "Core goods": -0.5581,
+      "Housing": 0.6168,
+      "Core services excluding housing": 1.7754
+    },
+    {
+      "date": "2025-01-01",
+      "Core goods": 1.2718,
+      "Housing": 0.6059,
+      "Core services excluding housing": 1.6771
+    },
+    {
+      "date": "2025-02-01",
+      "Core goods": 0.8635,
+      "Housing": 0.5766,
+      "Core services excluding housing": 1.9316
+    },
+    {
+      "date": "2025-03-01",
+      "Core goods": -0.6723,
+      "Housing": 0.6904,
+      "Core services excluding housing": 1.2134
+    },
+    {
+      "date": "2025-04-01",
+      "Core goods": 0.5675,
+      "Housing": 0.6405,
+      "Core services excluding housing": 2.0469
+    },
+    {
+      "date": "2025-05-01",
+      "Core goods": 0.6975,
+      "Housing": 0.5154,
+      "Core services excluding housing": 1.2915
+    },
+    {
+      "date": "2025-06-01",
+      "Core goods": 0.9679,
+      "Housing": 0.5613,
+      "Core services excluding housing": 1.1583
+    },
+    {
+      "date": "2025-07-01",
+      "Core goods": 0.2529,
+      "Housing": 0.5158,
+      "Core services excluding housing": 1.199
+    },
+    {
+      "date": "2025-08-01",
+      "Core goods": -0.2205,
+      "Housing": 0.6334,
+      "Core services excluding housing": 1.9979
+    },
+    {
+      "date": "2025-09-01",
+      "Core goods": 0.5278,
+      "Housing": 0.3185,
+      "Core services excluding housing": 1.6568
+    },
+    {
+      "date": "2025-10-01",
+      "Core goods": -0.0225,
+      "Housing": 0.2768,
+      "Core services excluding housing": 1.6582
+    },
+    {
+      "date": "2025-11-01",
+      "Core goods": -0.1345,
+      "Housing": 0.2761,
+      "Core services excluding housing": 1.5338
+    },
+    {
+      "date": "2025-12-01",
+      "Core goods": 0.9373,
+      "Housing": 0.5757,
+      "Core services excluding housing": 1.8824
+    },
+    {
+      "date": "2026-01-01",
+      "Core goods": 0.7563,
+      "Housing": 0.4307,
+      "Core services excluding housing": 3.0966
+    },
+    {
+      "date": "2026-02-01",
+      "Core goods": 1.692,
+      "Housing": 0.3858,
+      "Core services excluding housing": 1.5463
+    },
+    {
+      "date": "2026-03-01",
+      "Core goods": 0.3782,
+      "Housing": 0.5015,
+      "Core services excluding housing": 1.8381
+    },
+    {
+      "date": "2026-04-01",
+      "Core goods": 0.4417,
+      "Housing": 1.0146,
+      "Core services excluding housing": 1.5399
+    },
+    {
+      "date": "2026-05-01",
+      "Core goods": -0.2133,
+      "Housing": 0.5826,
+      "Core services excluding housing": 2.8824
+    },
+    {
+      "date": "2026-06-01",
+      "Core goods": 0.0461,
+      "Housing": 0.4163,
+      "Core services excluding housing": 0.9248
+    },
+    {
+      "date": "2026-07-01",
+      "Core goods": 0.4223,
+      "Housing": 0.4898,
+      "Core services excluding housing": 0.5638
+    },
+    {
+      "date": "2026-08-01",
+      "Core goods": 0.1717,
+      "Housing": 0.351,
+      "Core services excluding housing": 2.4271
+    },
+    {
+      "date": "2026-09-01",
+      "Core goods": 0.4585,
+      "Housing": 0.6012,
+      "Core services excluding housing": 2.4354
+    },
+    {
+      "date": "2026-10-01",
+      "Core goods": 0.9161,
+      "Housing": 0.5376,
+      "Core services excluding housing": 1.676
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "cpi-electricity-since",
+  "calc": "since",
+  "params": {
+    "item_name": "Electricity",
+    "base_month": "2024-12-01",
+    "display_start": "2023-01-01"
+  },
+  "seasonal": "SA",
+  "basket": "Electricity (SEHF01)",
+  "denominator": "n/a (index growth)",
+  "horizon": "since Dec 2024",
+  "weight_column": "none",
+  "source": {
+    "script": "6_energy.R",
+    "outputs": "graphics/electricity.png",
+    "note": "Base month December 2024 is the source's choice; it is a parameter, not a neutral default. Stale title 'Price of Electricity is Increasing Fast' replaced."
+  },
+  "series": "CUSR0000SEHF01",
+  "items_unmatched": [],
+  "run_id": "run-20261210T133621Z-6f0e",
+  "summary": {
+    "latest_observation": "2026-11",
+    "since_pct": 10.5
+  }
+}

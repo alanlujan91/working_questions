@@ -1,0 +1,161 @@
+{
+  "build_id": "build-20261125T191632Z-c5a8",
+  "run_id": "run-20261125T134949Z-219e",
+  "reference_month": "2026-10",
+  "built_at": "2026-11-25T19:16:34Z",
+  "run_status": "complete",
+  "rehearsal": false,
+  "run_note": null,
+  "retrieved_utc": "2026-11-25T13:49:49Z",
+  "r_version": "R version 4.4.2 (2024-10-31)",
+  "packages": {
+    "dplyr": "1.2.1",
+    "tidyr": "1.3.2",
+    "readr": "2.2.0",
+    "jsonlite": "2.0.0",
+    "yaml": "2.3.12"
+  },
+  "code_sha256": {
+    "collections/pce/R/calc.R": "591d95663c51578b4e68ff0fb980c947eff3308ec63c54d80f887f25962e879e",
+    "collections/pce/R/charts.R": "526ff5bc0faaf59eac5d684077ea684142ec711ae7abac5ec3f797a1dd0dc1ee",
+    "collections/pce/R/checks.R": "e86fe5528c668f56f8b13acab79019d95194c92264e566c8d0a86ecffb2f7624",
+    "collections/pce/R/snapshot.R": "a48c24e60a06f3b1edf247b55b97d2f3cc678b6ea29bc2783e8e383e2897a203",
+    "collections/pce/charts/pce-contribution-table-12m.yml": "a8fd90a16e4df0d05ef81ca852ce6beead09600809ba827604ef1d65b2cafc91",
+    "collections/pce/charts/pce-contribution-table-airlines.yml": "a99a45257bde1f05e0670c0061de33be8b9e2495284950913b87a795d3b0f258",
+    "collections/pce/charts/pce-contribution-table.yml": "d2ae90e13d7a39db49e8c58f2fb94686028d2de705605f226fdc516d747b97d1",
+    "collections/pce/charts/pce-core-momentum.yml": "9e3405023ef127ae0154709dcff49dc14497953f959c66062a530c588b0ea174",
+    "collections/pce/charts/pce-core-monthly.yml": "1583a44a1a4abce543a61238e9b7cdd2354e1d0e01209586cef1153ec5ee7073",
+    "collections/pce/charts/pce-cyclical.yml": "1445b3be3754605cc6de1804187e8befc77b259b5e206b90484ea63e4068e03c",
+    "collections/pce/charts/pce-market-services-momentum.yml": "662288d8b8a38ff62e0eda824d75defd9ba3f5c0e57636a74342a53a18d24587",
+    "collections/pce/charts/pce-nhs-momentum.yml": "51cf1633f0da014e1476a711d9d1d7d7d7b9558c50537cf488dd61aaec3d62d7",
+    "collections/pce/charts/pce-real-spending-categories.yml": "b0f2eeb60a1ba717aab061798286ea94ebe9b5e4fa5c8a35ad45993d325bbf37",
+    "collections/pce/charts/pce-real-spending.yml": "5c9ac5a39902e9450c0eed5078ff0900344eea15545fa152f3fdc185c0cfc8b0",
+    "collections/pce/charts/pce-three-categories.yml": "c153ae2ba07dafe7324b7110e52d271654a76da716f097b29f56db7f9e002235",
+    "collections/pce/config.yml": "1ec38cf966c6f0b90e6ecc085b0154b631deab54868d6f22477269976b6edf62",
+    "public/site/renderer.js": "54b767706d8190f6833da1716e6ec172d1441585fe04aa17c1db312e8f3ec0bd"
+  },
+  "contribution_table": "written (latest month 2026-10)",
+  "results": {
+    "pce-contribution-table-12m": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10",
+        "window": "12m",
+        "denominator": "total PCE (nominal share, lagged one month)",
+        "total_1m_pct": 3.8773,
+        "total_3m_pct": 4.7095,
+        "total_6m_pct": 3.1327,
+        "total_12m_pct": 3.8446
+      }
+    },
+    "pce-contribution-table-airlines": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10",
+        "window": "ytd",
+        "denominator": "total PCE (nominal share, lagged one month)",
+        "total_1m_pct": 3.8773,
+        "total_3m_pct": 4.7095,
+        "total_6m_pct": 3.1327,
+        "total_12m_pct": 3.8446
+      }
+    },
+    "pce-contribution-table": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10",
+        "window": "ytd",
+        "denominator": "total PCE (nominal share, lagged one month)",
+        "total_1m_pct": 3.8773,
+        "total_3m_pct": 4.7095,
+        "total_6m_pct": 3.1327,
+        "total_12m_pct": 3.8446
+      }
+    },
+    "pce-core-momentum": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10",
+        "m1_pct": 3.56733,
+        "m3_pct": 3.62575,
+        "m6_pct": 2.98497,
+        "months_dropped_by_filter": [
+          "2020-04"
+        ],
+        "bar_floor": -0.02
+      }
+    },
+    "pce-core-monthly": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10",
+        "m1_pct": 3.56733,
+        "months_dropped_by_filter": [],
+        "bar_floor": -0.04
+      }
+    },
+    "pce-cyclical": {
+      "status": "held",
+      "reason": "Unfinished replication of the Mahedy and Shapiro cyclical series: 3 of the 30 category names in the source match no label in the current file, and the source output is an untitled draft. Must not be presented as the SF Fed series. Awaits Mike's decision (INVENTORY.md question 5)."
+    },
+    "pce-market-services-momentum": {
+      "status": "held",
+      "reason": "Not sourced by the monthly run script (0_run_monthly_graphics.R); its last output is dated September 26, 2025. Awaits Mike's decision on whether it is in the monthly set (INVENTORY.md question 6)."
+    },
+    "pce-nhs-momentum": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10",
+        "m1_pct": 3.293,
+        "m3_pct": 4.2729,
+        "m6_pct": 3.55078,
+        "months_dropped_by_filter": [],
+        "bar_floor": -0.03
+      }
+    },
+    "pce-real-spending-categories": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10",
+        "units": "billions of chained (2017) dollars, SAAR",
+        "durable_level": 2209.839,
+        "housing_level": 2401.666,
+        "nondurable_level": 3615.141,
+        "nhs_level": 8569.478,
+        "durable_trend": 2208.522,
+        "housing_trend": 2430.651,
+        "nondurable_trend": 3514.066,
+        "nhs_trend": 8640.418,
+        "bea_labels": [
+          "Durable goods",
+          "Housing",
+          "Nondurable goods",
+          "PCE services excluding energy and housing"
+        ]
+      }
+    },
+    "pce-real-spending": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10",
+        "units": "billions of chained (2017) dollars, SAAR",
+        "level": 17002.96,
+        "trend": 16972.945,
+        "trend_window": "2021-12-01 to 2024-12-01 (inclusive)"
+      }
+    },
+    "pce-three-categories": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10",
+        "denominator": "total PCE (nominal share, lagged one month)",
+        "core_goods_pp": 0.91612,
+        "housing_pp": 0.53757,
+        "core_services_ex_housing_pp": 1.67598,
+        "values_dropped_by_filter": [],
+        "bar_floor": -0.02
+      }
+    }
+  },
+  "build_seconds": 9.8
+}

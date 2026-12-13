@@ -1,0 +1,76 @@
+{
+  "build_id": "build-20261208T175130Z-2ef0",
+  "run_id": "run-20261208T175130Z-c777",
+  "reference_month": "2026-12",
+  "built_at": "2026-12-08T17:51:30Z",
+  "run_status": "complete",
+  "retrieved_utc": "2026-12-03T04:31:45Z",
+  "results": {
+    "rates-curve": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-12-01"
+      }
+    },
+    "rates-waterfall": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-12-01"
+      }
+    },
+    "rates-international": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10-01"
+      }
+    },
+    "rates-fed-path": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-12-01"
+      }
+    },
+    "rates-breakevens": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-12-01"
+      }
+    },
+    "rates-slope": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-12-01"
+      }
+    },
+    "rates-rstar": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-12-01"
+      }
+    },
+    "rates-term-premium": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11-27"
+      }
+    },
+    "rates-yield-dollar": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11-27"
+      }
+    },
+    "rates-components": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-12-01"
+      }
+    },
+    "rates-scorecard": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-12-01"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "pce-core-monthly",
+  "calc": "core_monthly",
+  "params": {
+    "series": "core",
+    "basket_label": "PCE excluding food and energy",
+    "display_start": "2022-01-01",
+    "bar_floor": -0.04
+  },
+  "seasonal": "SA",
+  "units": "percent, annualized",
+  "basket": "PCE excluding food and energy (DPCCRG, Table 2.4.4U line 374)",
+  "denominator": "n/a (index growth)",
+  "horizon": "1 month, annualized by compounding",
+  "weight_column": "none",
+  "source": {
+    "script": "1_three_dashboard_graphics.R:10-51",
+    "outputs": "graphics/g1_core.png",
+    "note": "Month-specific title 'PCE Inflation Fell Last Month' replaced by a neutral title. Source drops months at or below -0.04 (none in the window today) and prints value labels from 2025 on; the column renderer has no value labels."
+  },
+  "series": [
+    "U20404:374 DPCCRG"
+  ],
+  "run_id": "run-20261125T134949Z-219e",
+  "summary": {
+    "latest_observation": "2026-10",
+    "m1_pct": 3.56733,
+    "months_dropped_by_filter": [],
+    "bar_floor": -0.04
+  }
+}

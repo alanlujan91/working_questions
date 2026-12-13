@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "id": "cpi-real-wages-since",
+  "type": "line",
+  "title": "Cumulative real hourly earnings growth",
+  "subtitle": "Cumulative percent change in CPI-adjusted average hourly earnings.",
+  "caption": "BLS/FRED, seasonally adjusted. October 2025 CPI interpolated. Mike Konczal.",
+  "series": [
+    {
+      "key": "all",
+      "label": "All Employees",
+      "color": "#2c3254"
+    },
+    {
+      "key": "production",
+      "label": "Production and Nonsupervisory Workers",
+      "color": "#ff8361"
+    }
+  ],
+  "y": {
+    "suffix": "%",
+    "decimals": 1,
+    "signed": true
+  },
+  "show_latest": true,
+  "ref_lines": [
+    {
+      "value": 0,
+      "label": "December 2024 = 0%",
+      "color": "#2c3254"
+    }
+  ],
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2y",
+      "label": "2 Years",
+      "months": 24
+    },
+    {
+      "id": "3y",
+      "label": "3 Years",
+      "months": 36
+    },
+    {
+      "id": "max",
+      "label": "Since December 2024",
+      "start": null
+    }
+  ],
+  "default_window": "max",
+  "data": [
+    {
+      "date": "2024-12-01",
+      "all": 0,
+      "production": 0
+    },
+    {
+      "date": "2025-01-01",
+      "all": -0.0069,
+      "production": -0.0032
+    },
+    {
+      "date": "2025-02-01",
+      "all": 0.0468,
+      "production": 0.0962
+    },
+    {
+      "date": "2025-03-01",
+      "all": 0.4868,
+      "production": 0.4841
+    },
+    {
+      "date": "2025-04-01",
+      "all": 0.3523,
+      "production": 0.5483
+    },
+    {
+      "date": "2025-05-01",
+      "all": 0.6969,
+      "production": 0.804
+    },
+    {
+      "date": "2025-06-01",
+      "all": 0.6631,
+      "production": 0.9029
+    },
+    {
+      "date": "2025-07-01",
+      "all": 0.7376,
+      "production": 0.9303
+    },
+    {
+      "date": "2025-08-01",
+      "all": 0.8008,
+      "production": 0.9004
+    },
+    {
+      "date": "2025-09-01",
+      "all": 0.7238,
+      "production": 0.8272
+    },
+    {
+      "date": "2025-10-01",
+      "all": 1.0082,
+      "production": 1.1469
+    },
+    {
+      "date": "2025-11-01",
+      "all": 1.2916,
+      "production": 1.3064
+    },
+    {
+      "date": "2025-12-01",
+      "all": 1.0455,
+      "production": 1.1327
+    },
+    {
+      "date": "2026-01-01",
+      "all": 1.2274,
+      "production": 1.3091
+    },
+    {
+      "date": "2026-02-01",
+      "all": 1.2839,
+      "production": 1.3557
+    },
+    {
+      "date": "2026-03-01",
+      "all": 0.6307,
+      "production": 0.7372
+    },
+    {
+      "date": "2026-04-01",
+      "all": 0.1514,
+      "production": 0.4394
+    },
+    {
+      "date": "2026-05-01",
+      "all": -0.1069,
+      "production": 0.2147
+    },
+    {
+      "date": "2026-06-01",
+      "all": 0.5846,
+      "production": 0.858
+    },
+    {
+      "date": "2026-07-01",
+      "all": 0.6442,
+      "production": 0.9082
+    },
+    {
+      "date": "2026-08-01",
+      "all": 0.5668,
+      "production": 0.9132
+    },
+    {
+      "date": "2026-09-01",
+      "all": 0.2363,
+      "production": 0.5402
+    },
+    {
+      "date": "2026-10-01",
+      "all": 0.2556,
+      "production": 0.619
+    },
+    {
+      "date": "2026-11-01",
+      "all": 0.55,
+      "production": 0.9483
+    }
+  ]
+}

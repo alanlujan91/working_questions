@@ -1,0 +1,525 @@
+{
+  "schema": 1,
+  "id": "cpi-transportation-services-breakdown",
+  "type": "stacked_column",
+  "title": "Transportation services: contribution to inflation by component",
+  "subtitle": "Contribution to all-items inflation, annualized percentage points.",
+  "caption": "BLS, CPI-U, seasonally adjusted. Missing values interpolated. Mike Konczal.",
+  "series": [
+    {
+      "key": "Car and truck rental",
+      "label": "Car and truck rental",
+      "color": "#490062"
+    },
+    {
+      "key": "Motor vehicle insurance",
+      "label": "Motor vehicle insurance",
+      "color": "#AA1C97"
+    },
+    {
+      "key": "Public transportation",
+      "label": "Public transportation",
+      "color": "#ED70A9"
+    },
+    {
+      "key": "Motor vehicle maintenance and repair",
+      "label": "Motor vehicle maintenance and repair",
+      "color": "#FFC0C0"
+    },
+    {
+      "key": "Rest of Variable",
+      "label": "Rest of Variable",
+      "color": "#FCF5F2"
+    }
+  ],
+  "y": {
+    "suffix": " pp",
+    "decimals": 1,
+    "signed": true
+  },
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2y",
+      "label": "2 Years",
+      "months": 24
+    },
+    {
+      "id": "3y",
+      "label": "3 Years",
+      "months": 36
+    },
+    {
+      "id": "max",
+      "label": "Max",
+      "start": null
+    }
+  ],
+  "default_window": "3y",
+  "data": [
+    {
+      "date": "2022-01-01",
+      "Car and truck rental": -0.0515,
+      "Motor vehicle insurance": 0.2391,
+      "Public transportation": 0.0431,
+      "Motor vehicle maintenance and repair": 0.0292,
+      "Rest of Variable": 0.2473
+    },
+    {
+      "date": "2022-02-01",
+      "Car and truck rental": 0.0119,
+      "Motor vehicle insurance": 0.3011,
+      "Public transportation": 0.2059,
+      "Motor vehicle maintenance and repair": 0.2162,
+      "Rest of Variable": -0.0237
+    },
+    {
+      "date": "2022-03-01",
+      "Car and truck rental": 0.0864,
+      "Motor vehicle insurance": 0.2212,
+      "Public transportation": 0.492,
+      "Motor vehicle maintenance and repair": -0.0429,
+      "Rest of Variable": 0.3347
+    },
+    {
+      "date": "2022-04-01",
+      "Car and truck rental": 0.008,
+      "Motor vehicle insurance": 0.2838,
+      "Public transportation": 1.2065,
+      "Motor vehicle maintenance and repair": 0.0649,
+      "Rest of Variable": 0.5704
+    },
+    {
+      "date": "2022-05-01",
+      "Car and truck rental": -0.0183,
+      "Motor vehicle insurance": 0.1751,
+      "Public transportation": 0.8092,
+      "Motor vehicle maintenance and repair": 0.0563,
+      "Rest of Variable": -0.3587
+    },
+    {
+      "date": "2022-06-01",
+      "Car and truck rental": -0.0315,
+      "Motor vehicle insurance": 0.4736,
+      "Public transportation": 0.1642,
+      "Motor vehicle maintenance and repair": 0.2491,
+      "Rest of Variable": 0.7717
+    },
+    {
+      "date": "2022-07-01",
+      "Car and truck rental": -0.1266,
+      "Motor vehicle insurance": 0.3237,
+      "Public transportation": -0.3751,
+      "Motor vehicle maintenance and repair": 0.1308,
+      "Rest of Variable": 0.1227
+    },
+    {
+      "date": "2022-08-01",
+      "Car and truck rental": 0.0236,
+      "Motor vehicle insurance": 0.3247,
+      "Public transportation": -0.4118,
+      "Motor vehicle maintenance and repair": 0.2118,
+      "Rest of Variable": 0.1482
+    },
+    {
+      "date": "2022-09-01",
+      "Car and truck rental": 0.0152,
+      "Motor vehicle insurance": 0.4767,
+      "Public transportation": -0.0218,
+      "Motor vehicle maintenance and repair": 0.2363,
+      "Rest of Variable": 0.5921
+    },
+    {
+      "date": "2022-10-01",
+      "Car and truck rental": 0.0034,
+      "Motor vehicle insurance": 0.4774,
+      "Public transportation": 0.0395,
+      "Motor vehicle maintenance and repair": 0.0909,
+      "Rest of Variable": -0.0757
+    },
+    {
+      "date": "2022-11-01",
+      "Car and truck rental": -0.0095,
+      "Motor vehicle insurance": 0.3998,
+      "Public transportation": -0.1002,
+      "Motor vehicle maintenance and repair": 0.1651,
+      "Rest of Variable": -0.2254
+    },
+    {
+      "date": "2022-12-01",
+      "Car and truck rental": 0.0085,
+      "Motor vehicle insurance": 0.2364,
+      "Public transportation": -0.2624,
+      "Motor vehicle maintenance and repair": 0.1353,
+      "Rest of Variable": 0.165
+    },
+    {
+      "date": "2023-01-01",
+      "Car and truck rental": 0.0463,
+      "Motor vehicle insurance": 0.3595,
+      "Public transportation": -0.1085,
+      "Motor vehicle maintenance and repair": 0.1742,
+      "Rest of Variable": 0.1365
+    },
+    {
+      "date": "2023-02-01",
+      "Car and truck rental": -0.0277,
+      "Motor vehicle insurance": 0.2244,
+      "Public transportation": 0.2916,
+      "Motor vehicle maintenance and repair": 0.0284,
+      "Rest of Variable": 0.2095
+    },
+    {
+      "date": "2023-03-01",
+      "Car and truck rental": -0.0534,
+      "Motor vehicle insurance": 0.3831,
+      "Public transportation": 0.0131,
+      "Motor vehicle maintenance and repair": 0.0461,
+      "Rest of Variable": 0.2813
+    },
+    {
+      "date": "2023-04-01",
+      "Car and truck rental": -0.0286,
+      "Motor vehicle insurance": 0.4509,
+      "Public transportation": -0.0091,
+      "Motor vehicle maintenance and repair": 0.0719,
+      "Rest of Variable": -0.0689
+    },
+    {
+      "date": "2023-05-01",
+      "Car and truck rental": -0.0383,
+      "Motor vehicle insurance": 0.6159,
+      "Public transportation": -0.2737,
+      "Motor vehicle maintenance and repair": 0.081,
+      "Rest of Variable": -0.1389
+    },
+    {
+      "date": "2023-06-01",
+      "Car and truck rental": -0.0267,
+      "Motor vehicle insurance": 0.4629,
+      "Public transportation": -0.3355,
+      "Motor vehicle maintenance and repair": 0.1767,
+      "Rest of Variable": 0.082
+    },
+    {
+      "date": "2023-07-01",
+      "Car and truck rental": -0.0072,
+      "Motor vehicle insurance": 0.5889,
+      "Public transportation": -0.2631,
+      "Motor vehicle maintenance and repair": 0.1392,
+      "Rest of Variable": 0.0463
+    },
+    {
+      "date": "2023-08-01",
+      "Car and truck rental": 0.0349,
+      "Motor vehicle insurance": 0.7486,
+      "Public transportation": 0.0502,
+      "Motor vehicle maintenance and repair": 0.1486,
+      "Rest of Variable": 0.1108
+    },
+    {
+      "date": "2023-09-01",
+      "Car and truck rental": -0.0221,
+      "Motor vehicle insurance": 0.4832,
+      "Public transportation": -0.0107,
+      "Motor vehicle maintenance and repair": 0.0289,
+      "Rest of Variable": -0.0131
+    },
+    {
+      "date": "2023-10-01",
+      "Car and truck rental": -0.0099,
+      "Motor vehicle insurance": 0.6564,
+      "Public transportation": 0.066,
+      "Motor vehicle maintenance and repair": 0.0223,
+      "Rest of Variable": -0.0485
+    },
+    {
+      "date": "2023-11-01",
+      "Car and truck rental": -0.0182,
+      "Motor vehicle insurance": 0.4703,
+      "Public transportation": -0.0163,
+      "Motor vehicle maintenance and repair": 0.037,
+      "Rest of Variable": 0.3527
+    },
+    {
+      "date": "2023-12-01",
+      "Car and truck rental": -0.0148,
+      "Motor vehicle insurance": 0.5695,
+      "Public transportation": -0.1162,
+      "Motor vehicle maintenance and repair": -0.0358,
+      "Rest of Variable": -0.4617
+    },
+    {
+      "date": "2024-01-01",
+      "Car and truck rental": -0.0055,
+      "Motor vehicle insurance": 0.4703,
+      "Public transportation": 0.1447,
+      "Motor vehicle maintenance and repair": 0.1171,
+      "Rest of Variable": -0.0691
+    },
+    {
+      "date": "2024-02-01",
+      "Car and truck rental": 0.0422,
+      "Motor vehicle insurance": 0.2334,
+      "Public transportation": 0.3754,
+      "Motor vehicle maintenance and repair": 0.0576,
+      "Rest of Variable": 0.3495
+    },
+    {
+      "date": "2024-03-01",
+      "Car and truck rental": -0.0367,
+      "Motor vehicle insurance": 0.9109,
+      "Public transportation": -0.04,
+      "Motor vehicle maintenance and repair": 0.2586,
+      "Rest of Variable": 0.1724
+    },
+    {
+      "date": "2024-04-01",
+      "Car and truck rental": -0.0535,
+      "Motor vehicle insurance": 0.6381,
+      "Public transportation": 0.1144,
+      "Motor vehicle maintenance and repair": -0.0035,
+      "Rest of Variable": 0.0397
+    },
+    {
+      "date": "2024-05-01",
+      "Car and truck rental": -0.0239,
+      "Motor vehicle insurance": -0.0126,
+      "Public transportation": -0.3847,
+      "Motor vehicle maintenance and repair": 0.0408,
+      "Rest of Variable": 0.0585
+    },
+    {
+      "date": "2024-06-01",
+      "Car and truck rental": 0.012,
+      "Motor vehicle insurance": 0.314,
+      "Public transportation": -0.3128,
+      "Motor vehicle maintenance and repair": 0.0307,
+      "Rest of Variable": -0.3637
+    },
+    {
+      "date": "2024-07-01",
+      "Car and truck rental": -0.0034,
+      "Motor vehicle insurance": 0.333,
+      "Public transportation": -0.148,
+      "Motor vehicle maintenance and repair": -0.0446,
+      "Rest of Variable": 0.0932
+    },
+    {
+      "date": "2024-08-01",
+      "Car and truck rental": 0.0053,
+      "Motor vehicle insurance": 0.194,
+      "Public transportation": 0.1992,
+      "Motor vehicle maintenance and repair": 0.0832,
+      "Rest of Variable": 0.1135
+    },
+    {
+      "date": "2024-09-01",
+      "Car and truck rental": 0.0022,
+      "Motor vehicle insurance": 0.4792,
+      "Public transportation": 0.1935,
+      "Motor vehicle maintenance and repair": 0.1433,
+      "Rest of Variable": 0.1633
+    },
+    {
+      "date": "2024-10-01",
+      "Car and truck rental": -0.0147,
+      "Motor vehicle insurance": -0.0085,
+      "Public transportation": 0.3374,
+      "Motor vehicle maintenance and repair": 0.1585,
+      "Rest of Variable": -0.0529
+    },
+    {
+      "date": "2024-11-01",
+      "Car and truck rental": -0.0336,
+      "Motor vehicle insurance": 0.107,
+      "Public transportation": 0.0269,
+      "Motor vehicle maintenance and repair": 0.03,
+      "Rest of Variable": -0.0483
+    },
+    {
+      "date": "2024-12-01",
+      "Car and truck rental": 0.009,
+      "Motor vehicle insurance": 0.112,
+      "Public transportation": 0.1562,
+      "Motor vehicle maintenance and repair": 0.0327,
+      "Rest of Variable": -0.1501
+    },
+    {
+      "date": "2025-01-01",
+      "Car and truck rental": 0.0308,
+      "Motor vehicle insurance": 0.6103,
+      "Public transportation": 0.0615,
+      "Motor vehicle maintenance and repair": 0.0617,
+      "Rest of Variable": 0.4507
+    },
+    {
+      "date": "2025-02-01",
+      "Car and truck rental": -0.0167,
+      "Motor vehicle insurance": 0.0192,
+      "Public transportation": -0.4203,
+      "Motor vehicle maintenance and repair": 0.031,
+      "Rest of Variable": -0.117
+    },
+    {
+      "date": "2025-03-01",
+      "Car and truck rental": -0.0559,
+      "Motor vehicle insurance": -0.2174,
+      "Public transportation": -0.5487,
+      "Motor vehicle maintenance and repair": 0.1025,
+      "Rest of Variable": -0.1482
+    },
+    {
+      "date": "2025-04-01",
+      "Car and truck rental": 0.0631,
+      "Motor vehicle insurance": 0.2403,
+      "Public transportation": -0.2584,
+      "Motor vehicle maintenance and repair": 0.0821,
+      "Rest of Variable": 0.0492
+    },
+    {
+      "date": "2025-05-01",
+      "Car and truck rental": 0.0302,
+      "Motor vehicle insurance": 0.1781,
+      "Public transportation": -0.388,
+      "Motor vehicle maintenance and repair": -0.0169,
+      "Rest of Variable": 0.0137
+    },
+    {
+      "date": "2025-06-01",
+      "Car and truck rental": 0.0497,
+      "Motor vehicle insurance": 0.0482,
+      "Public transportation": 0.1338,
+      "Motor vehicle maintenance and repair": 0.0285,
+      "Rest of Variable": -0.0569
+    },
+    {
+      "date": "2025-07-01",
+      "Car and truck rental": -0.0574,
+      "Motor vehicle insurance": 0.0251,
+      "Public transportation": 0.3973,
+      "Motor vehicle maintenance and repair": 0.1248,
+      "Rest of Variable": -0.0203
+    },
+    {
+      "date": "2025-08-01",
+      "Car and truck rental": -0.0937,
+      "Motor vehicle insurance": -0.017,
+      "Public transportation": 0.482,
+      "Motor vehicle maintenance and repair": 0.2977,
+      "Rest of Variable": -0.0058
+    },
+    {
+      "date": "2025-09-01",
+      "Car and truck rental": -0.0005,
+      "Motor vehicle insurance": -0.0294,
+      "Public transportation": 0.1716,
+      "Motor vehicle maintenance and repair": 0.0245,
+      "Rest of Variable": 0.0429
+    },
+    {
+      "date": "2025-10-01"
+    },
+    {
+      "date": "2025-11-01"
+    },
+    {
+      "date": "2025-12-01",
+      "Car and truck rental": -0.015,
+      "Public transportation": 0.528,
+      "Motor vehicle maintenance and repair": -0.1589
+    },
+    {
+      "date": "2026-01-01",
+      "Car and truck rental": 0.0837,
+      "Motor vehicle insurance": -0.1451,
+      "Public transportation": 0.7178,
+      "Motor vehicle maintenance and repair": 0.012,
+      "Rest of Variable": 0.3609
+    },
+    {
+      "date": "2026-02-01",
+      "Car and truck rental": 0.0445,
+      "Motor vehicle insurance": -0.1074,
+      "Public transportation": 0.1661,
+      "Motor vehicle maintenance and repair": 0.1111,
+      "Rest of Variable": -0.0338
+    },
+    {
+      "date": "2026-03-01",
+      "Car and truck rental": 0.0215,
+      "Motor vehicle insurance": -0.0125,
+      "Public transportation": 0.286,
+      "Motor vehicle maintenance and repair": 0.1567,
+      "Rest of Variable": 0.0204
+    },
+    {
+      "date": "2026-04-01",
+      "Car and truck rental": -0.0682,
+      "Motor vehicle insurance": 0.0461,
+      "Public transportation": 0.3083,
+      "Motor vehicle maintenance and repair": -0.0238,
+      "Rest of Variable": -0.0078
+    },
+    {
+      "date": "2026-05-01",
+      "Car and truck rental": -0.0743,
+      "Motor vehicle insurance": -0.5424,
+      "Public transportation": 0.066,
+      "Motor vehicle maintenance and repair": 0.0983,
+      "Rest of Variable": 0.0103
+    },
+    {
+      "date": "2026-06-01",
+      "Car and truck rental": 0.0871,
+      "Motor vehicle insurance": -0.628,
+      "Public transportation": 0.1876,
+      "Motor vehicle maintenance and repair": 0.1353,
+      "Rest of Variable": -0.049
+    },
+    {
+      "date": "2026-07-01",
+      "Car and truck rental": -0.0558,
+      "Motor vehicle insurance": -0.089,
+      "Public transportation": 0.3338,
+      "Motor vehicle maintenance and repair": 0.079,
+      "Rest of Variable": -0.0522
+    },
+    {
+      "date": "2026-08-01",
+      "Car and truck rental": 0.0428,
+      "Motor vehicle insurance": -0.2307,
+      "Public transportation": 0.4466,
+      "Motor vehicle maintenance and repair": 0.1363,
+      "Rest of Variable": -0.0509
+    },
+    {
+      "date": "2026-09-01",
+      "Car and truck rental": 0.1004,
+      "Motor vehicle insurance": 0.0197,
+      "Public transportation": 0.237,
+      "Motor vehicle maintenance and repair": 0.092,
+      "Rest of Variable": -0.0086
+    },
+    {
+      "date": "2026-10-01",
+      "Car and truck rental": -0.1047,
+      "Motor vehicle insurance": 0.2145,
+      "Public transportation": 0.3958,
+      "Motor vehicle maintenance and repair": 0.079,
+      "Rest of Variable": 0.0473
+    },
+    {
+      "date": "2026-11-01",
+      "Car and truck rental": -0.054,
+      "Motor vehicle insurance": 0.2317,
+      "Public transportation": 0.0246,
+      "Motor vehicle maintenance and repair": 0.0828,
+      "Rest of Variable": -0.054
+    }
+  ]
+}

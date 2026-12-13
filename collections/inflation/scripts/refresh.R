@@ -7,7 +7,7 @@
 #                      ECI columns are replaced in build.R by the canonical agency runs; the rest (FEDFUNDS, UNRATE, NROU, OPHNFB, the
 #                      Dallas Fed trimmed mean) come only from here.
 #   cleveland-<date>   Cleveland Fed median and 16% trimmed-mean CPI (FRED), one-month annualized. Posted on CPI day.
-#   fred-extra-<date>  GDPDEF, IA001260M, STICKCPIM159SFRBATL, CORESTICKM159SFRBATL (FRED)
+#   fred-extra-<date>  GDPDEF, IA001260M, STICKCPIM159SFRBATL, CORESTICKM159SFRBATL, FEDTARMDLR (FRED)
 #   sffed-cyclical-core-pce-<date>   SF Fed cyclical and acyclical core PCE, chart 1. Posted a few days after PCE.
 #   nyfed-mct-<date>   NY Fed Multivariate Core Trend chart data; the point estimate is the fourth column. Posted after PCE.
 #
@@ -47,9 +47,9 @@ cle <- reduce(map(c("MEDCPIM158SFRBCLE", "TRMMEANCPIM158SFRBCLE"), fred_one), fu
 invisible(fresh(last_obs(cle, "MEDCPIM158SFRBCLE"), 120, "Cleveland median CPI"))
 
 # ---- Single-file sources ----------------------------------------------------------------------------------------------------------
-check_fred <- function(id, max_age_days) function(path) {
+check_fred <- function(id, max_age_days, min_rows = 100) function(path) {
   d <- read_csv(path, show_col_types = FALSE)
-  stopifnot(identical(names(d), c("observation_date", id)), nrow(d) > 100)
+  stopifnot(identical(names(d), c("observation_date", id)), nrow(d) > min_rows)
   fresh(last_obs(d, id), max_age_days, id)
 }
 check_sf <- function(path) {
@@ -69,6 +69,7 @@ singles <- list(
   list(kind = "fred-extra-%s-IA001260M.csv", check = check_fred("IA001260M", 150), url = fred_url("IA001260M")),
   list(kind = "fred-extra-%s-STICKCPIM159SFRBATL.csv", check = check_fred("STICKCPIM159SFRBATL", 150), url = fred_url("STICKCPIM159SFRBATL")),
   list(kind = "fred-extra-%s-CORESTICKM159SFRBATL.csv", check = check_fred("CORESTICKM159SFRBATL", 150), url = fred_url("CORESTICKM159SFRBATL")),
+  list(kind = "fred-extra-%s-FEDTARMDLR.csv", check = check_fred("FEDTARMDLR", 200, min_rows = 40), url = fred_url("FEDTARMDLR")),
   list(kind = "sffed-cyclical-core-pce-%s.csv", check = check_sf, url = "https://www.frbsf.org/wp-content/uploads/cyclical_acyclical_data_chart_1.csv"),
   list(kind = "nyfed-mct-%s.csv", check = check_ny, url = "https://www.newyorkfed.org/medialibrary/Research/Interactives/Data/mct/mct-chart-data.csv"))
 staged <- map(singles, function(s) { p <- fetch(s$url); list(path = p, last = s$check(p)) })

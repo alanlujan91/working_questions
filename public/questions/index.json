@@ -48,9 +48,11 @@
       "summary": "Price breadth, wage pressure, bond markets, and an interactive Taylor rule.",
       "answer": "Inflation is closer to 3% than 2% on key metrics and is broader than what is consistent with specific supply shocks.",
       "href": null,
-      "latest": "2026-12-10",
-      "last_published_at": "2026-12-11T02:46:23Z",
+      "latest": "2026-12-13",
+      "last_published_at": "2026-12-13T05:02:11Z",
       "snapshots": [
+        "2026-12-13",
+        "2026-12-12",
         "2026-12-10",
         "2026-12-06",
         "2026-12-05",

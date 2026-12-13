@@ -1,0 +1,40 @@
+{
+  "id": "pce-contribution-table",
+  "calc": "contribution_table",
+  "params": {
+    "window": "ytd"
+  },
+  "seasonal": "SA",
+  "units": "contribution to total PCE inflation, annualized percentage points",
+  "basket": "Total PCE = Food and energy + Core goods + Core non-housing services + Housing",
+  "denominator": "Total PCE (nominal share, Table 2.4.5U, one month before the latest month)",
+  "horizon": "1, 3, 6 months and since prior December, each annualized by compounding; Dec 2023 to Dec 2024; Dec 2017 to Dec 2019 annualized",
+  "weight_column": "lagged nominal share",
+  "source": {
+    "script": "4_inflation_chart.R (build_pce_table(pce))",
+    "outputs": "graphics/inflation_chart.png",
+    "note": "Compound-then-weight. Columns beyond one month are not additive (INVENTORY.md flags 1 and 2)."
+  },
+  "series": [
+    "U20404:1 DPCERG",
+    "U20405:1 DPCERC",
+    "U20404:370 DPFERG",
+    "U20405:370 DPFERC",
+    "U20404:375 IA000062",
+    "U20405:375 LA000062",
+    "U20404:376 IA000063",
+    "U20405:376 LA000063",
+    "U20404:153 DHSGRG",
+    "U20405:153 DHSGRC"
+  ],
+  "run_id": "run-20261125T134949Z-219e",
+  "summary": {
+    "latest_observation": "2026-10",
+    "window": "ytd",
+    "denominator": "total PCE (nominal share, lagged one month)",
+    "total_1m_pct": 3.8773,
+    "total_3m_pct": 4.7095,
+    "total_6m_pct": 3.1327,
+    "total_12m_pct": 3.8446
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "schema": 1,
+  "id": "cpi-core-services-auto-insurance",
+  "type": "stacked_column",
+  "title": "Core services breakdown with motor vehicle insurance",
+  "subtitle": "Contribution to all-items inflation, annualized percentage points.",
+  "caption": "BLS, CPI-U, seasonally adjusted. Missing values interpolated. Mike Konczal.",
+  "series": [
+    {
+      "key": "Shelter",
+      "label": "Shelter",
+      "color": "#490062"
+    },
+    {
+      "key": "Medical care services",
+      "label": "Medical care services",
+      "color": "#AA1C97"
+    },
+    {
+      "key": "Motor vehicle insurance",
+      "label": "Motor vehicle insurance",
+      "color": "#ED70A9"
+    },
+    {
+      "key": "Rest of Variable",
+      "label": "Rest of Variable",
+      "color": "#FFC0C0"
+    },
+    {
+      "key": "Food away from home",
+      "label": "Food away from home",
+      "color": "#FCF5F2"
+    }
+  ],
+  "y": {
+    "suffix": " pp",
+    "decimals": 1,
+    "signed": true
+  },
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2y",
+      "label": "2 Years",
+      "months": 24
+    },
+    {
+      "id": "3y",
+      "label": "3 Years",
+      "months": 36
+    },
+    {
+      "id": "max",
+      "label": "Max",
+      "start": null
+    }
+  ],
+  "default_window": "3y",
+  "data": [
+    {
+      "date": "2022-01-01",
+      "Shelter": 1.0771,
+      "Medical care services": 0.54,
+      "Motor vehicle insurance": 0.2391,
+      "Rest of Variable": 0.9069,
+      "Food away from home": 0.4139
+    },
+    {
+      "date": "2022-02-01",
+      "Shelter": 2.1412,
+      "Medical care services": 0.2972,
+      "Motor vehicle insurance": 0.3011,
+      "Rest of Variable": 0.9953,
+      "Food away from home": 0.2753
+    },
+    {
+      "date": "2022-03-01",
+      "Shelter": 1.9417,
+      "Medical care services": 0.4302,
+      "Motor vehicle insurance": 0.2212,
+      "Rest of Variable": 1.0445,
+      "Food away from home": 0.1566
+    },
+    {
+      "date": "2022-04-01",
+      "Shelter": 2.0814,
+      "Medical care services": 0.4244,
+      "Motor vehicle insurance": 0.2838,
+      "Rest of Variable": 2.3491,
+      "Food away from home": 0.3575
+    },
+    {
+      "date": "2022-05-01",
+      "Shelter": 2.2289,
+      "Medical care services": 0.3575,
+      "Motor vehicle insurance": 0.1751,
+      "Rest of Variable": 1.1344,
+      "Food away from home": 0.4551
+    },
+    {
+      "date": "2022-06-01",
+      "Shelter": 2.7012,
+      "Medical care services": 0.5176,
+      "Motor vehicle insurance": 0.4736,
+      "Rest of Variable": 1.6154,
+      "Food away from home": 0.5799
+    },
+    {
+      "date": "2022-07-01",
+      "Shelter": 2.2757,
+      "Medical care services": 0.4585,
+      "Motor vehicle insurance": 0.3237,
+      "Rest of Variable": 0.0957,
+      "Food away from home": 0.4284
+    },
+    {
+      "date": "2022-08-01",
+      "Shelter": 2.6144,
+      "Medical care services": 0.5102,
+      "Motor vehicle insurance": 0.3247,
+      "Rest of Variable": 0.3327,
+      "Food away from home": 0.5327
+    },
+    {
+      "date": "2022-09-01",
+      "Shelter": 2.8219,
+      "Medical care services": 0.6349,
+      "Motor vehicle insurance": 0.4767,
+      "Rest of Variable": 1.1911,
+      "Food away from home": 0.5865
+    },
+    {
+      "date": "2022-10-01",
+      "Shelter": 3.0373,
+      "Medical care services": -0.4013,
+      "Motor vehicle insurance": 0.4774,
+      "Rest of Variable": 0.6088,
+      "Food away from home": 0.5863
+    },
+    {
+      "date": "2022-11-01",
+      "Shelter": 2.5664,
+      "Medical care services": -0.494,
+      "Motor vehicle insurance": 0.3998,
+      "Rest of Variable": 0.9167,
+      "Food away from home": 0.3197
+    },
+    {
+      "date": "2022-12-01",
+      "Shelter": 3.044,
+      "Medical care services": 0.0704,
+      "Motor vehicle insurance": 0.2364,
+      "Rest of Variable": 0.4197,
+      "Food away from home": 0.2386
+    },
+    {
+      "date": "2023-01-01",
+      "Shelter": 2.7825,
+      "Medical care services": -0.3627,
+      "Motor vehicle insurance": 0.3595,
+      "Rest of Variable": 0.921,
+      "Food away from home": 0.3559
+    },
+    {
+      "date": "2023-02-01",
+      "Shelter": 3.0831,
+      "Medical care services": -0.3196,
+      "Motor vehicle insurance": 0.2244,
+      "Rest of Variable": 1.4879,
+      "Food away from home": 0.3655
+    },
+    {
+      "date": "2023-03-01",
+      "Shelter": 2.2906,
+      "Medical care services": -0.4816,
+      "Motor vehicle insurance": 0.3831,
+      "Rest of Variable": 0.5199,
+      "Food away from home": 0.344
+    },
+    {
+      "date": "2023-04-01",
+      "Shelter": 1.9287,
+      "Medical care services": -0.1063,
+      "Motor vehicle insurance": 0.4509,
+      "Rest of Variable": 1.0273,
+      "Food away from home": 0.2135
+    },
+    {
+      "date": "2023-05-01",
+      "Shelter": 2.1139,
+      "Medical care services": -0.0348,
+      "Motor vehicle insurance": 0.6159,
+      "Rest of Variable": -0.4374,
+      "Food away from home": 0.272
+    },
+    {
+      "date": "2023-06-01",
+      "Shelter": 2.055,
+      "Medical care services": -0.0579,
+      "Motor vehicle insurance": 0.4629,
+      "Rest of Variable": 0.156,
+      "Food away from home": 0.2218
+    },
+    {
+      "date": "2023-07-01",
+      "Shelter": 1.9242,
+      "Medical care services": -0.1164,
+      "Motor vehicle insurance": 0.5889,
+      "Rest of Variable": 0.5814,
+      "Food away from home": 0.1007
+    },
+    {
+      "date": "2023-08-01",
+      "Shelter": 1.1568,
+      "Medical care services": -0.0045,
+      "Motor vehicle insurance": 0.7486,
+      "Rest of Variable": 0.4933,
+      "Food away from home": 0.1991
+    },
+    {
+      "date": "2023-09-01",
+      "Shelter": 2.5757,
+      "Medical care services": 0.1728,
+      "Motor vehicle insurance": 0.4832,
+      "Rest of Variable": 0.5814,
+      "Food away from home": 0.2281
+    },
+    {
+      "date": "2023-10-01",
+      "Shelter": 1.6255,
+      "Medical care services": 0.1641,
+      "Motor vehicle insurance": 0.6564,
+      "Rest of Variable": 0.1985,
+      "Food away from home": 0.2164
+    },
+    {
+      "date": "2023-11-01",
+      "Shelter": 1.9196,
+      "Medical care services": 0.367,
+      "Motor vehicle insurance": 0.4703,
+      "Rest of Variable": 0.6297,
+      "Food away from home": 0.2526
+    },
+    {
+      "date": "2023-12-01",
+      "Shelter": 1.7674,
+      "Medical care services": 0.36,
+      "Motor vehicle insurance": 0.5695,
+      "Rest of Variable": -0.1029,
+      "Food away from home": 0.1917
+    },
+    {
+      "date": "2024-01-01",
+      "Shelter": 2.4573,
+      "Medical care services": 0.5133,
+      "Motor vehicle insurance": 0.4703,
+      "Rest of Variable": 1.0012,
+      "Food away from home": 0.3017
+    },
+    {
+      "date": "2024-02-01",
+      "Shelter": 1.963,
+      "Medical care services": 0.057,
+      "Motor vehicle insurance": 0.2334,
+      "Rest of Variable": 1.3136,
+      "Food away from home": 0.0617
+    },
+    {
+      "date": "2024-03-01",
+      "Shelter": 1.9442,
+      "Medical care services": 0.3329,
+      "Motor vehicle insurance": 0.9109,
+      "Rest of Variable": 0.7918,
+      "Food away from home": 0.1681
+    },
+    {
+      "date": "2024-04-01",
+      "Shelter": 1.5111,
+      "Medical care services": 0.2645,
+      "Motor vehicle insurance": 0.6381,
+      "Rest of Variable": 0.5288,
+      "Food away from home": 0.2228
+    },
+    {
+      "date": "2024-05-01",
+      "Shelter": 1.6425,
+      "Medical care services": 0.2718,
+      "Motor vehicle insurance": -0.0126,
+      "Rest of Variable": -0.3475,
+      "Food away from home": 0.2252
+    },
+    {
+      "date": "2024-06-01",
+      "Shelter": 1.1073,
+      "Medical care services": 0.1021,
+      "Motor vehicle insurance": 0.314,
+      "Rest of Variable": -0.0402,
+      "Food away from home": 0.2653
+    },
+    {
+      "date": "2024-07-01",
+      "Shelter": 1.5813,
+      "Medical care services": -0.0962,
+      "Motor vehicle insurance": 0.333,
+      "Rest of Variable": 0.4638,
+      "Food away from home": 0.134
+    },
+    {
+      "date": "2024-08-01",
+      "Shelter": 1.9285,
+      "Medical care services": -0.0301,
+      "Motor vehicle insurance": 0.194,
+      "Rest of Variable": 0.5623,
+      "Food away from home": 0.1684
+    },
+    {
+      "date": "2024-09-01",
+      "Shelter": 1.1601,
+      "Medical care services": 0.472,
+      "Motor vehicle insurance": 0.4792,
+      "Rest of Variable": 0.6013,
+      "Food away from home": 0.2191
+    },
+    {
+      "date": "2024-10-01",
+      "Shelter": 1.9327,
+      "Medical care services": 0.3242,
+      "Motor vehicle insurance": -0.0085,
+      "Rest of Variable": 0.7072,
+      "Food away from home": 0.1536
+    },
+    {
+      "date": "2024-11-01",
+      "Shelter": 1.5184,
+      "Medical care services": 0.2743,
+      "Motor vehicle insurance": 0.107,
+      "Rest of Variable": 0.2876,
+      "Food away from home": 0.1816
+    },
+    {
+      "date": "2024-12-01",
+      "Shelter": 1.1431,
+      "Medical care services": 0.1086,
+      "Motor vehicle insurance": 0.112,
+      "Rest of Variable": 0.3116,
+      "Food away from home": 0.1939
+    },
+    {
+      "date": "2025-01-01",
+      "Shelter": 1.4851,
+      "Medical care services": 0.005,
+      "Motor vehicle insurance": 0.6103,
+      "Rest of Variable": 1.3477,
+      "Food away from home": 0.1608
+    },
+    {
+      "date": "2025-02-01",
+      "Shelter": 1.267,
+      "Medical care services": 0.3117,
+      "Motor vehicle insurance": 0.0192,
+      "Rest of Variable": 0.5021,
+      "Food away from home": 0.2626
+    },
+    {
+      "date": "2025-03-01",
+      "Shelter": 0.8781,
+      "Medical care services": 0.3429,
+      "Motor vehicle insurance": -0.2174,
+      "Rest of Variable": -0.168,
+      "Food away from home": 0.2458
+    },
+    {
+      "date": "2025-04-01",
+      "Shelter": 1.4565,
+      "Medical care services": 0.3526,
+      "Motor vehicle insurance": 0.2403,
+      "Rest of Variable": 0.1509,
+      "Food away from home": 0.2996
+    },
+    {
+      "date": "2025-05-01",
+      "Shelter": 1.1061,
+      "Medical care services": 0.1554,
+      "Motor vehicle insurance": 0.1781,
+      "Rest of Variable": -0.2085,
+      "Food away from home": 0.2118
+    },
+    {
+      "date": "2025-06-01",
+      "Shelter": 0.9,
+      "Medical care services": 0.4025,
+      "Motor vehicle insurance": 0.0482,
+      "Rest of Variable": 0.6851,
+      "Food away from home": 0.2706
+    },
+    {
+      "date": "2025-07-01",
+      "Shelter": 0.9773,
+      "Medical care services": 0.6625,
+      "Motor vehicle insurance": 0.0251,
+      "Rest of Variable": 0.9157,
+      "Food away from home": 0.1874
+    },
+    {
+      "date": "2025-08-01",
+      "Shelter": 1.6729,
+      "Medical care services": -0.0624,
+      "Motor vehicle insurance": -0.017,
+      "Rest of Variable": 0.7306,
+      "Food away from home": 0.1948
+    },
+    {
+      "date": "2025-09-01",
+      "Shelter": 0.8874,
+      "Medical care services": 0.1916,
+      "Motor vehicle insurance": -0.0294,
+      "Rest of Variable": 0.6603,
+      "Food away from home": 0.0956
+    },
+    {
+      "date": "2025-10-01"
+    },
+    {
+      "date": "2025-11-01"
+    },
+    {
+      "date": "2025-12-01",
+      "Shelter": 1.6461,
+      "Medical care services": 0.2982,
+      "Food away from home": 0.4744
+    },
+    {
+      "date": "2026-01-01",
+      "Shelter": 0.9443,
+      "Medical care services": 0.2714,
+      "Motor vehicle insurance": -0.1451,
+      "Rest of Variable": 1.7913,
+      "Food away from home": 0.0963
+    },
+    {
+      "date": "2026-02-01",
+      "Shelter": 0.994,
+      "Medical care services": 0.5133,
+      "Motor vehicle insurance": -0.1074,
+      "Rest of Variable": 0.572,
+      "Food away from home": 0.2037
+    },
+    {
+      "date": "2026-03-01",
+      "Shelter": 1.1427,
+      "Medical care services": 0.0078,
+      "Motor vehicle insurance": -0.0125,
+      "Rest of Variable": 0.5183,
+      "Food away from home": 0.1552
+    },
+    {
+      "date": "2026-04-01",
+      "Shelter": 2.6021,
+      "Medical care services": -0.0037,
+      "Motor vehicle insurance": 0.0461,
+      "Rest of Variable": 1.034,
+      "Food away from home": 0.1452
+    },
+    {
+      "date": "2026-05-01",
+      "Shelter": 1.3522,
+      "Medical care services": 0.4341,
+      "Motor vehicle insurance": -0.5424,
+      "Rest of Variable": 0.9045,
+      "Food away from home": 0.1904
+    },
+    {
+      "date": "2026-06-01",
+      "Shelter": 0.4968,
+      "Medical care services": -0.1018,
+      "Motor vehicle insurance": -0.628,
+      "Rest of Variable": 0.4634,
+      "Food away from home": 0.1448
+    },
+    {
+      "date": "2026-07-01",
+      "Shelter": 0.5889,
+      "Medical care services": 0.4579,
+      "Motor vehicle insurance": -0.089,
+      "Rest of Variable": 0.7028,
+      "Food away from home": 0.1969
+    },
+    {
+      "date": "2026-08-01",
+      "Shelter": 1.1246,
+      "Medical care services": -0.2045,
+      "Motor vehicle insurance": -0.2307,
+      "Rest of Variable": 1.7045,
+      "Food away from home": 0.162
+    },
+    {
+      "date": "2026-09-01",
+      "Shelter": 1.6688,
+      "Medical care services": 0.2334,
+      "Motor vehicle insurance": 0.0197,
+      "Rest of Variable": 0.7755,
+      "Food away from home": 0.1465
+    },
+    {
+      "date": "2026-10-01",
+      "Shelter": 1.2961,
+      "Medical care services": 0.2469,
+      "Motor vehicle insurance": 0.2145,
+      "Rest of Variable": 0.7195,
+      "Food away from home": 0.3292
+    },
+    {
+      "date": "2026-11-01",
+      "Shelter": 1.7391,
+      "Medical care services": -0.0987,
+      "Motor vehicle insurance": 0.2317,
+      "Rest of Variable": 0.5801,
+      "Food away from home": 0.2087
+    }
+  ]
+}
