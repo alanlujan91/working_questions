@@ -4,7 +4,7 @@
 
 RAW_DIR <- "raw"
 SERIES_FILE <- "series_long.csv"
-QUARTERLY_FAMILIES <- c("lpc", "eci")      # every other family (ces) is monthly
+QUARTERLY_FAMILIES <- c("lpc", "nfc", "eci")      # every other family (ces) is monthly
 
 # Every pinned series: id, family (lpc | eci | ces), key.
 all_series <- function(cfg) {

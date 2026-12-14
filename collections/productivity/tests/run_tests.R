@@ -82,6 +82,35 @@ test_that("every builder runs on the synthetic table, passes the chart-text stan
   stale <- make_context(long0[long0$date <= as.Date("2026-06-01"), ], cfg, root, ref); expect_error(build_prod_quarterly(stale, reg[["prod-quarterly"]]), "before reference quarter")
 })
 
+test_that("nonfinancial corporate 1-quarter lag is allowed in preliminary and Q4 releases, and rejected in Q1-Q3 revised", {
+  nfc_ids <- S$id[S$family == "nfc"]
+  lagged <- long0[!(long0$series_id %in% nfc_ids & long0$date == ref), ]
+  # Q3 preliminary: warn (no error), both NFC charts build and disclose the lag in captions.
+  f_pre <- check_all_series(lagged, cfg, ref, estimate = "preliminary")
+  expect_false(any(f_pre$level == "error"))
+  expect_true(all(nfc_ids %in% f_pre$series_id[f_pre$check == "expected_lag"]))
+  ctx_pre <- make_context(lagged, cfg, root, ref, estimate = "preliminary")
+  nd <- build_nfc_decomposition(ctx_pre, reg[["nfc-price-decomposition"]])
+  expect_length(check_chart_text(nd$spec, cfg$display$byline), 0)
+  expect_equal(nd$summary$latest_quarter, "2026 Q2"); expect_match(nd$spec$caption, "2026 Q2")
+  ls <- build_labor_share(ctx_pre, reg[["labor-share"]])
+  expect_length(check_chart_text(ls$spec, cfg$display$byline), 0)
+  expect_equal(ls$summary$latest_quarter, "2026 Q3"); expect_equal(ls$summary$nfc_latest_quarter, "2026 Q2")
+  expect_match(ls$spec$caption, "2026 Q3 \\(preliminary\\); corporate through 2026 Q2")
+  # Q3 revised: 1-quarter lag is an error (stale) and stops the builders.
+  f_rev <- check_all_series(lagged, cfg, ref, estimate = "revised")
+  expect_true(any(f_rev$level == "error" & f_rev$check == "stale"))
+  ctx_rev <- make_context(lagged, cfg, root, ref, estimate = "revised")
+  expect_error(build_nfc_decomposition(ctx_rev, reg[["nfc-price-decomposition"]]), "before reference quarter")
+  expect_error(build_labor_share(ctx_rev, reg[["labor-share"]]), "before reference quarter")
+  # Revised-estimate canary probes in refresh.R must all be pinned in config.yml.
+  rf <- readLines(file.path(root, "collections/productivity/scripts/refresh.R"))
+  m <- regmatches(rf, gregexpr("PRS[0-9]{8}", rf))
+  probe_line <- rf[grepl("^REVISION_PROBES <-", rf)]
+  probes <- regmatches(probe_line, gregexpr("PRS[0-9]{8}", probe_line))[[1]]
+  expect_gte(length(probes), 5L); expect_true(all(probes %in% S$id))
+})
+
 run_dir <- file.path(runs_dir(root), FIXTURE_RUN)
 test_that("saved run: the builders reproduce BLS's printed 2026 Q3 figures (revised release, 2026-12-08)", {
   skip_if_not(dir.exists(run_dir), "fixture run not present")

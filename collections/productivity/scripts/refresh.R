@@ -31,7 +31,8 @@ end_year <- max(as.integer(format(ref, "%Y")), as.integer(format(Sys.Date(), "%Y
 plan <- plan_bls_queries(series$id, as.integer(cfg$bls$start_year), end_year)
 
 # Revised-estimate canary: ready when a headline value for the reference quarter differs from the newest saved run of that quarter.
-REVISION_PROBES <- c("PRS85006092", "PRS85006112", "PRS85006102", "PRS85006042", "PRS85006032")
+# All five IDs must be pinned in config.yml so `prev_long` has them (productivity & ULC quarterly rates plus comp, output & hours indexes).
+REVISION_PROBES <- c("PRS85006092", "PRS85006112", "PRS85006103", "PRS85006043", "PRS85006033")
 revised_canary <- function(prev_long, ref, key) {
   yr <- format(ref, "%Y"); per <- sprintf("Q%02d", as.integer(format(ref, "%m")) / 3)
   url <- "https://api.bls.gov/publicAPI/v2/timeseries/data/"
@@ -76,7 +77,7 @@ write_series(long, file.path(stage, SERIES_FILE)); saved <- read_series(file.pat
 replay_ok <- same_series(long, replay_raw(stage)); reload_ok <- same_series(long, saved)
 if (!replay_ok || !reload_ok) stop("Verification failed (replay from raw: ", replay_ok, "; reload of saved table: ", reload_ok, "); nothing saved.")
 
-findings <- check_all_series(saved, cfg, ref); cov <- series_coverage(saved); cat_tbl <- catalog_bls(parsed); annual <- annual_rows(parsed)
+findings <- check_all_series(saved, cfg, ref, estimate = estimate); cov <- series_coverage(saved); cat_tbl <- catalog_bls(parsed); annual <- annual_rows(parsed)
 # Headline values for the reference quarter, as BLS printed them (the handoff and report quote these).
 headline <- lapply(setNames(nm = c("nfb_productivity_qq", "nfb_ulc_qq")), \(k) { id <- series_id(cfg, k); v <- saved$value_raw[saved$series_id == id & saved$date == ref]; if (length(v)) v else NA_character_ })
 manifest <- list(run_id = run_id, kind = "bls_api", reference_month = format(ref, "%Y-%m"), reference_quarter = quarter_label(ref), estimate = estimate,

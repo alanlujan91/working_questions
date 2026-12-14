@@ -1,6 +1,6 @@
 ---
 name: update-data
-description: Release-day data update for Working Questions. Mike names a scheduled release ("jobs", "CPI", "JOLTS", "PCE", "GDP", "ECI", or the "month-end" sweep of third-party inputs) and the agent runs scripts/release.sh, which pulls the new numbers, builds every graphic and its downstream collections, publishes immediately with no draft step (briefing, All graphics, homepage date, Lab pieces, stale questions), commits and pushes, and writes a handoff for the text pass. The agent then checks the headline figures and reports. Use for "update jobs", "update the CPI numbers", "new numbers are out", "run the jobs numbers", or a bare release name on release day. Briefing prose is a separate later step (monthly-data-writeup).
+description: Release-day data update for Working Questions. Mike names a scheduled release ("jobs", "CPI", "JOLTS", "PCE", "GDP", "ECI", "productivity", or the "month-end" sweep of third-party inputs) and the agent runs scripts/release.sh, which pulls the new numbers, builds every graphic and its downstream collections, publishes immediately with no draft step (briefing, All graphics, homepage date, Lab pieces, stale questions), commits and pushes, and writes a handoff for the text pass. The agent then checks the headline figures and reports. Use for "update jobs", "update the CPI numbers", "new numbers are out", "run the jobs numbers", or a bare release name on release day. Briefing prose is a separate later step (monthly-data-writeup).
 metadata:
   version: "0.3"
 ---

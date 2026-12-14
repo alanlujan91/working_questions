@@ -24,6 +24,9 @@ series:
     nfb_ulc:              {id: PRS85006113, label: "Unit labor costs, nonfarm business, index 2017=100"}
     nfb_deflator:         {id: PRS85006143, label: "Value-added output price deflator, nonfarm business, index 2017=100"}
     nfb_labor_share:      {id: PRS85006173, label: "Labor share, nonfarm business, index 2017=100"}
+  # Nonfinancial corporations lag nonfarm business by one quarter in preliminary releases (Q1-Q4) and in Q4 revised
+  # because BEA does not publish corporate profits until the second (Q1-Q3) or third (Q4) GDP estimate.
+  nfc:
     nfc_ulc:              {id: PRS88003113, label: "Unit labor costs, nonfinancial corporations, index 2017=100"}
     nfc_unlc:             {id: PRS88003123, label: "Unit nonlabor costs, nonfinancial corporations, index 2017=100"}
     nfc_unit_profits:     {id: PRS88003193, label: "Unit profits, nonfinancial corporations, index 2017=100"}
@@ -39,6 +42,7 @@ display:
 # Quarters or months with legitimately no value. None known: a missing period is an error until confirmed on bls.gov.
 known_gaps:
   lpc: []
+  nfc: []
   eci: []
   ces: []
 # Shared reference periods, quarter-end months. The pre-pandemic trend and the "trend productivity" in the wage benchmark use the last full

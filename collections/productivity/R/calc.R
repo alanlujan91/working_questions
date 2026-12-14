@@ -54,6 +54,13 @@ make_context <- function(long, cfg, root, ref, estimate = NA_character_) {
 }
 get_q <- function(ctx, key) { x <- ctx$q[[key]]; if (is.null(x)) stop("Unknown series key: ", key, call. = FALSE); x }
 stop_if_stale <- function(s, ref, what) { last <- max(s$date); if (last < ref) stop(what, " ends ", quarter_label(last), ", before reference quarter ", quarter_label(ref), ".", call. = FALSE) }
+# Nonfinancial corporate series legitimately lag by one quarter in preliminary releases and in Q4 (before BEA corporate profits).
+nfc_target_ref <- function(ctx, s, what) {
+  last <- max(s$date)
+  if (last >= ctx$ref) return(ctx$ref)
+  if (nfc_lag_allowed(ctx$ref, ctx$estimate) && last == seq_months(ctx$ref, -3)) return(last)
+  stop(what, " ends ", quarter_label(last), ", before reference quarter ", quarter_label(ctx$ref), ".", call. = FALSE)
+}
 # Several quarterly series joined on date (inner join), named by key.
 join_q <- function(ctx, keys) {
   out <- NULL

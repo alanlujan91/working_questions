@@ -134,20 +134,29 @@ build_ulc_vs_prices <- function(ctx, ch) {
 # Contributions (percentage points) of unit labor costs, unit nonlabor costs and unit profits to the four-quarter change in the nonfinancial
 # corporate price, using 2017 dollar shares recovered from the identity (calc.R::decomposition_shares). The line is the price change itself.
 build_nfc_decomposition <- function(ctx, ch) {
-  cl <- pal(ctx$cfg); pr <- ctx$periods; d <- join_q(ctx, c("nfc_deflator", "nfc_ulc", "nfc_unlc", "nfc_unit_profits"))
+  cl <- pal(ctx$cfg); pr <- ctx$periods
+  keys <- c("nfc_deflator", "nfc_ulc", "nfc_unlc", "nfc_unit_profits")
+  refs <- vapply(keys, \(k) as.character(nfc_target_ref(ctx, get_q(ctx, k), k)), "")
+  if (length(unique(refs)) != 1L) stop("Nonfinancial corporate series end in different quarters: ", paste(keys, refs, sep = "=", collapse = ", "), ".", call. = FALSE)
+  nfc_ref <- as.Date(unname(refs[1]))
+  d <- NULL
+  for (k in keys) { s <- get_q(ctx, k); s <- s[s$date <= nfc_ref, , drop = FALSE]; names(s)[2] <- k; d <- if (is.null(d)) s else merge(d, s, by = "date") }
+  d <- d[order(d$date), , drop = FALSE]
   ds <- decomposition_shares(d); c4 <- price_contributions(d, ds$shares, 4); c4 <- c4[!is.na(c4$price), ]
   gap <- max(abs(c4$labor + c4$nonlabor + c4$profits - c4$price)); if (gap > 0.05) stop(sprintf("Contributions miss the price change by up to %.3f points.", gap), call. = FALSE)
-  last <- last_row(c4, ctx$ref, "The price decomposition")
-  w19 <- window_contributions(d, ds$shares, pr$pandemic_base, ctx$ref); w22 <- window_contributions(d, ds$shares, as.Date(ch$params$recent_base), ctx$ref)
+  last <- last_row(c4, nfc_ref, "The price decomposition")
+  w19 <- window_contributions(d, ds$shares, pr$pandemic_base, nfc_ref); w22 <- window_contributions(d, ds$shares, as.Date(ch$params$recent_base), nfc_ref)
+  cap <- if (nfc_ref == ctx$ref) credit(ctx, notes = " Nonfinancial corporations.") else
+    paste0("BLS, Productivity and Costs, SA. Nonfinancial corporations through ", qlab(nfc_ref), " (1-quarter lag). ", ctx$cfg$display$byline, ".")
   spec <- list(schema = 1L, id = ch$id, type = "stacked_column", title = ch$title_neutral,
     subtitle = "Contribution to the percent change in price from a year earlier, percentage points.",
-    caption = credit(ctx, notes = " Nonfinancial corporations."),
+    caption = cap,
     series = list(list(key = "labor", label = "Unit labor costs", color = cl$blue), list(key = "nonlabor", label = "Unit nonlabor costs", color = cl$gold),
                   list(key = "profits", label = "Unit profits", color = cl$coral)),
     overlay_lines = list(list(key = "price", label = "Price", color = "#222", suffix = "%")),
     y = list(decimals = 1, suffix = ""), windows = win_list(c4$date[1], c(24, 40)), default_window = "24q", data = rows_of(c4, c("labor", "nonlabor", "profits", "price")))
   share <- function(w) round(100 * w[c("labor", "nonlabor", "profits")] / w[["price"]], 2)
-  list(spec = spec, csv = c4, summary = list(latest_observation = ym(ctx$ref), latest_quarter = qlab(ctx$ref), price_yoy_pct = round(last$price, 3),
+  list(spec = spec, csv = c4, summary = list(latest_observation = ym(nfc_ref), latest_quarter = qlab(nfc_ref), price_yoy_pct = round(last$price, 3),
     labor_pp = round(last$labor, 3), nonlabor_pp = round(last$nonlabor, 3), profits_pp = round(last$profits, 3),
     shares_2017 = as.list(round(ds$shares, 5)), identity_max_resid = signif(ds$max_resid, 3),
     since_2019q4_pct = as.list(round(w19, 3)), since_2019q4_share_of_price_pct = as.list(share(w19)),
@@ -158,16 +167,23 @@ build_nfc_decomposition <- function(ctx, ch) {
 # BLS labor share indexes (2017 = 100) for nonfarm business and nonfinancial corporations, full history. The API serves only the index; the
 # percentage levels are in BLS's workbook (the labor-share Lab piece reads them).
 build_labor_share <- function(ctx, ch) {
-  cl <- pal(ctx$cfg); d <- join_q(ctx, c("nfb_labor_share", "nfc_labor_share")); names(d) <- c("date", "nfb", "nfc"); last <- last_row(d, ctx$ref, "The labor share")
+  cl <- pal(ctx$cfg)
+  nfb <- get_q(ctx, "nfb_labor_share"); stop_if_stale(nfb, ctx$ref, "Nonfarm business labor share"); names(nfb)[2] <- "nfb"
+  nfc <- get_q(ctx, "nfc_labor_share"); nfc_ref <- nfc_target_ref(ctx, nfc, "Nonfinancial corporate labor share"); names(nfc)[2] <- "nfc"
+  d <- merge(nfb, nfc[nfc$date <= nfc_ref, , drop = FALSE], by = "date", all = TRUE); d <- d[order(d$date), , drop = FALSE]
+  last_nfb <- last_row(d, ctx$ref, "The labor share"); last_nfc <- last_row(d, nfc_ref, "Nonfinancial corporate labor share")
   pre <- d[d$date == ctx$periods$pandemic_base, ]
+  cap <- if (nfc_ref == ctx$ref) credit(ctx, notes = " Index, 2017 = 100.") else
+    paste0("BLS, Productivity and Costs, SA. Through ", qlab(ctx$ref), est_note(ctx), "; corporate through ", qlab(nfc_ref), ". 2017 = 100. ", ctx$cfg$display$byline, ".")
   spec <- list(schema = 1L, id = ch$id, type = "line", title = ch$title_neutral,
     subtitle = "Labor compensation as a share of current-dollar output. Index, base year = 100.",
-    caption = credit(ctx, notes = " Index, 2017 = 100."),
+    caption = cap,
     series = list(list(key = "nfb", label = "Nonfarm business", color = cl$blue), list(key = "nfc", label = "Nonfinancial corporations", color = cl$green)),
     y = list(decimals = 1), show_latest = TRUE,
     windows = win_list(d$date[1], c(40, 100)), default_window = "max", data = rows_of(d, c("nfb", "nfc")))
-  list(spec = spec, csv = d, summary = list(latest_observation = ym(ctx$ref), latest_quarter = qlab(ctx$ref), nfb_index = last$nfb, nfc_index = last$nfc,
-    nfb_change_since_2019q4_pct = round(100 * (last$nfb / pre$nfb - 1), 3), nfb_min_index = min(d$nfb), nfb_min_quarter = qlab(d$date[which.min(d$nfb)])))
+  list(spec = spec, csv = d, summary = list(latest_observation = ym(ctx$ref), latest_quarter = qlab(ctx$ref), nfb_index = last_nfb$nfb, nfc_index = last_nfc$nfc,
+    nfc_latest_quarter = qlab(nfc_ref), nfb_change_since_2019q4_pct = round(100 * (last_nfb$nfb / pre$nfb - 1), 3),
+    nfb_min_index = min(d$nfb, na.rm = TRUE), nfb_min_quarter = qlab(d$date[which.min(d$nfb)])))
 }
 
 # ---- 9. productivity and pay -----------------------------------------------------------------------------------------------------------------------------

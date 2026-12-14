@@ -5,12 +5,15 @@ seq_months <- function(d, k) { lt <- as.POSIXlt(d); lt$mon <- lt$mon + k; as.Dat
 is_quarter_end <- function(d) format(d, "%m") %in% c("03", "06", "09", "12")
 quarter_label <- function(d) sprintf("%s Q%d", format(d, "%Y"), (as.integer(format(d, "%m")) - 1L) %/% 3L + 1L)        # 2026-09-01 -> "2026 Q3"
 quarter_end_of <- function(d) seq_months(as.Date(format(d, "%Y-%m-01")), (3L - as.integer(format(d, "%m")) %% 3L) %% 3L)
+# BLS omits the current quarter's nonfinancial corporate data in preliminary releases (all quarters) and in Q4 revised
+# because BEA does not publish corporate profits in Advance GDP (or Q4 Second GDP).
+nfc_lag_allowed <- function(reference_month, estimate) identical(estimate, "preliminary") || format(reference_month, "%m") == "12"
 
 # One series. `gaps` = Dates of periods with legitimately no value (known_gaps for the family).
 # Rules: the series exists; one row per period; values are numeric ("-" only in a known gap); a quarterly series has a value in EVERY quarter from
 # its first to its latest (growth over k quarters is positional), a monthly series in every month; the latest value reaches the reference.
 # A monthly series reaches the reference when it has the quarter's last month.
-check_one_series <- function(df, id, family, reference_month, gaps = as.Date(character()), structure_only = FALSE) {
+check_one_series <- function(df, id, family, reference_month, gaps = as.Date(character()), structure_only = FALSE, estimate = NA_character_) {
   out <- list(); add <- function(level, check, msg) out[[length(out) + 1]] <<- data.frame(level = level, series_id = id, check = check, message = msg, stringsAsFactors = FALSE)
   quarterly <- family %in% QUARTERLY_FAMILIES
   d <- df[df$series_id == id, , drop = FALSE]
@@ -25,13 +28,19 @@ check_one_series <- function(df, id, family, reference_month, gaps = as.Date(cha
   cal <- seq(first, latest, by = if (quarterly) "3 months" else "month"); missing <- cal[!cal %in% valid]; unexpected <- missing[!missing %in% gaps]
   if (length(unexpected)) add("error", "calendar_gap", paste0(if (quarterly) "Quarters" else "Months", " with no value that are not known gaps: ",
     paste(if (quarterly) quarter_label(unexpected) else format(unexpected, "%Y-%m"), collapse = ", "), ". Not interpolated and not dropped; add to known_gaps only after confirming BLS did not publish them."))
-  if (!structure_only && latest < reference_month) add("error", "stale", sprintf("Latest numeric observation is %s; reference is %s.", format(latest, "%Y-%m"), format(reference_month, "%Y-%m")))
+  if (!structure_only && latest < reference_month) {
+    if (identical(family, "nfc") && nfc_lag_allowed(reference_month, estimate) && latest == seq_months(reference_month, -3)) {
+      add("warn", "expected_lag", sprintf("Latest numeric observation is %s (one quarter behind %s); BLS omits nonfinancial corporate data in preliminary and Q4 releases before BEA corporate profits.", format(latest, "%Y-%m"), format(reference_month, "%Y-%m")))
+    } else {
+      add("error", "stale", sprintf("Latest numeric observation is %s; reference is %s.", format(latest, "%Y-%m"), format(reference_month, "%Y-%m")))
+    }
+  }
   if (!structure_only && latest > reference_month) add("warn", "ahead_of_reference", sprintf("Latest observation %s is after the reference %s; the build uses data through the reference.", format(latest, "%Y-%m"), format(reference_month, "%Y-%m")))
   if (length(out)) dplyr::bind_rows(out) else data.frame(level = character(), series_id = character(), check = character(), message = character())
 }
-check_all_series <- function(df, cfg, reference_month, structure_only = FALSE) {
+check_all_series <- function(df, cfg, reference_month, structure_only = FALSE, estimate = NA_character_) {
   s <- all_series(cfg)
-  dplyr::bind_rows(lapply(seq_len(nrow(s)), \(i) check_one_series(df, s$id[i], s$family[i], reference_month, as.Date(unlist(cfg$known_gaps[[s$family[i]]])), structure_only)))
+  dplyr::bind_rows(lapply(seq_len(nrow(s)), \(i) check_one_series(df, s$id[i], s$family[i], reference_month, as.Date(unlist(cfg$known_gaps[[s$family[i]]])), structure_only, estimate = estimate)))
 }
 series_coverage <- function(df) {
   dplyr::bind_rows(lapply(split(df, df$series_id), function(d) { v <- d$date[!is.na(d$value)]
