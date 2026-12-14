@@ -69,6 +69,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 /* Releases list */
 .monthly h2{margin-bottom:4px}
 .section-deck{margin:0 0 20px;font:400 15px/1.45 var(--body);color:var(--muted)}
+.museum-link{display:block;max-width:420px;margin:0 0 22px;border:1px solid var(--rule);background:var(--surface);color:var(--accent);text-decoration:none}
+.museum-link img{display:block;width:100%;height:auto}
+.museum-link>span{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font:500 17px/1.4 var(--body)}
+.museum-link:hover,.museum-link:focus-visible{border-color:var(--accent);background:var(--tint)}
 .releases{display:grid;gap:16px}
 .releases li{display:flex;justify-content:space-between;align-items:baseline;gap:15px;flex-wrap:wrap}
 .releases .live{flex-direction:column;align-items:flex-start;gap:2px}
