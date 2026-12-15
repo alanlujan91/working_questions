@@ -226,74 +226,171 @@ const heads = [
   ['Hourly earnings', sgn(H.aheYoY, 1) + '%', 'Nominal, 12 months; ' + sgn(H.ahe3moAnn, 1) + '% 3-mo annualized'],
 ];
 document.getElementById('heads').innerHTML = heads.map(([a, b, c]) => `<div><dt>${a}</dt><dd>${b}<small>${c}</small></dd></div>`).join('');
-const keyHTML = `<p>Tank volume is proportional to people: every tank is the same height, so the radius grows with the square root of the stock (thousands, SA).</p>
-  <p>Each pipe carries two ribbons, one per direction, colored by where people end up: <span class="sw" style="background:${COL.E}"></span>into employed, <span class="sw" style="background:${COL.U}"></span>into unemployed, <span class="sw" style="background:${COL.N}"></span>into not in labor force. Ribbon width is proportional to people moving in the month; dots travel toward the destination. One dot per second represents 500,000 people moving that way during the month.</p>
+const keyHTML = `<p>Pool surface area is proportional to people: every pool is the same shallow depth, so the radius grows with the square root of the stock (thousands, SA).</p>
+  <p>Each channel carries two lanes, one per direction, colored by where people end up: <span class="sw" style="background:${COL.E}"></span>into employed, <span class="sw" style="background:${COL.U}"></span>into unemployed, <span class="sw" style="background:${COL.N}"></span>into not in labor force. Lane width and particle stream density are proportional to people moving in the month; particles travel toward the destination.</p>
   <p class="gapn">${GAPNOTE}</p>`;
 document.getElementById('key-desk').innerHTML = keyHTML;
-// ---------- isometric plant ----------
+// ---------- isometric shallow pools & particle channels ----------
 const C30 = Math.cos(Math.PI / 6), S30 = 0.5;
 const iso = (x, y, z = 0) => [(x - y) * C30, (x + y) * S30 - z];
-const DIST = 390, TANK_H = 150;
+const DIST = 390, POOL_H = 26;
 const POS = {U: [0, 0], E: [0, DIST], N: [DIST, 0]};
 const rk = 105 / Math.sqrt(S.nodes.E.stock);            // world units per sqrt(thousand people)
-const RAD = {E: rk * Math.sqrt(S.nodes.E.stock), U: rk * Math.sqrt(S.nodes.U.stock), N: rk * Math.sqrt(S.nodes.N.stock)};
-const WK = 0.0092;                                      // ribbon width, world units per thousand people a month
-const RIB_H = 13, GAP = 4;
-const mix = (hex, w, t) => d3.interpolateRgb(hex, w)(t);
+const RAD = {
+  E: rk * Math.sqrt(S.nodes.E.stock),
+  U: Math.max(30, rk * Math.sqrt(S.nodes.U.stock)),
+  N: rk * Math.sqrt(S.nodes.N.stock)
+};
+const SHADES = {
+  E: { base: '#0f5c66', light: '#3f8a94', top: '#24747e', dark: '#083b42' },
+  U: { base: '#d55e00', light: '#ed8c42', top: '#e07019', dark: '#8f3d00' },
+  N: { base: '#2f7eb2', light: '#69a8d4', top: '#4792c4', dark: '#1c5275' }
+};
+const WK = 0.0092;                                      // channel width, world units per thousand people a month
+const RIB_H = 10, GAP = 7;
 const svg = d3.select('#scene');
+const flowCanvas = document.getElementById('flow-canvas');
 let mobile = false, FS = 15, callouts = [], obstacles = [], VIS = null;
+let particleLanes = [], particles = [], hoveredTarget = null;
+let sceneMetrics = { vb: [-570, -245, 1140, 680], scaleF: 1, offX: 0, offY: 0, w: 1, h: 1 };
+let animStarted = false;
 
-function prism(g, pts, z0, z1, top, side, side2){
-  // Visible side faces face the viewer (+x, +y); top face drawn last.
-  const cx = d3.mean(pts, p => p[0]), cy = d3.mean(pts, p => p[1]);
-  for (let i = 0; i < pts.length; i++){
-    const a = pts[i], b = pts[(i + 1) % pts.length];
-    let nx = b[1] - a[1], ny = -(b[0] - a[0]);
-    const mx = (a[0] + b[0]) / 2 - cx, my = (a[1] + b[1]) / 2 - cy;
-    if (nx * mx + ny * my < 0){ nx = -nx; ny = -ny; }
-    if (nx + ny <= 0.001) continue;
-    const face = [iso(a[0], a[1], z0), iso(b[0], b[1], z0), iso(b[0], b[1], z1), iso(a[0], a[1], z1)];
-    g.append('path').attr('d', 'M' + face.join('L') + 'Z').attr('fill', nx > ny ? side : side2).attr('stroke', INK).attr('stroke-width', 1).attr('stroke-linejoin', 'round');
+function rebuildParticles(){
+  particles = [];
+  let seed = 202611;
+  const rand = () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
+  for (const ln of particleLanes){
+    const count = Math.max(9, Math.round(ln.level / 120));
+    for (let i = 0; i < count; i++){
+      particles.push({
+        ln,
+        t: (i / count + rand() * 0.08) % 1,
+        speed: 0.0028 + rand() * 0.0014,
+        lanePos: (rand() - 0.5) * 2,
+        r: 2.2 + rand() * 1.35
+      });
+    }
   }
-  g.append('path').attr('d', 'M' + pts.map(p => iso(p[0], p[1], z1)).join('L') + 'Z').attr('fill', top).attr('stroke', INK).attr('stroke-width', 1).attr('stroke-linejoin', 'round');
+}
+
+function paintParticles(){
+  if (!flowCanvas) return;
+  const { vb, scaleF, offX, offY, w, h } = sceneMetrics;
+  if (w < 2 || h < 2) return;
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const cw = Math.round(w * dpr), ch = Math.round(h * dpr);
+  if (flowCanvas.width !== cw || flowCanvas.height !== ch){ flowCanvas.width = cw; flowCanvas.height = ch; }
+  const ctx = flowCanvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, w, h);
+
+  const isPaused = document.body.classList.contains('flow-paused');
+  const selected = document.body.classList.contains('sel') ? location.hash.slice(1).replace('=', '-') : null;
+  const focusId = hoveredTarget || selected;
+
+  for (const p of particles){
+    const ln = p.ln;
+    const match = !focusId || focusId === ln.edgeId || focusId === ln.fromId || focusId === ln.toId;
+    if (!isPaused) p.t = (p.t + p.speed * (focusId && match ? 1.35 : 1)) % 1;
+    const sx = ln.sx + (ln.ex - ln.sx) * p.t + ln.wx * p.lanePos;
+    const sy = ln.sy + (ln.ey - ln.sy) * p.t + ln.wy * p.lanePos;
+    const px = offX + (sx - vb[0]) * scaleF;
+    const py = offY + (sy - vb[1]) * scaleF;
+    const alpha = Math.sin(p.t * Math.PI) * (match ? 0.92 : 0.14);
+    if (alpha <= 0.01) continue;
+    ctx.beginPath();
+    ctx.arc(px, py, Math.max(1.6, p.r * Math.min(1.15, Math.max(0.75, scaleF * 1.15))), 0, Math.PI * 2);
+    ctx.fillStyle = ln.col;
+    ctx.globalAlpha = alpha;
+    ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+}
+
+function startParticleLoop(){
+  if (animStarted) return;
+  animStarted = true;
+  const step = () => { paintParticles(); requestAnimationFrame(step); };
+  requestAnimationFrame(step);
 }
 
 function drawScene(){
   const stage = document.getElementById('stage');
   mobile = stage.clientWidth < 520;
   svg.selectAll('*').remove();
-  const VB = mobile ? [-520, -330, 1040, 800] : [-570, -270, 1140, 800];
+  particleLanes = [];
+  const VB = mobile ? [-520, -260, 1040, 700] : [-570, -235, 1140, 680];
   svg.attr('viewBox', VB.join(' ')).attr('preserveAspectRatio', 'xMidYMid meet');
-  const scaleF = Math.min(stage.clientWidth / VB[2], stage.clientHeight / VB[3]);
-  FS = Math.min(26, Math.max(15, 13 / scaleF));
+  const w = Math.max(1, stage.clientWidth), h = Math.max(1, stage.clientHeight);
+  const scaleF = Math.min(w / VB[2], h / VB[3]);
+  const offX = (w - VB[2] * scaleF) / 2, offY = (h - VB[3] * scaleF) / 2;
+  sceneMetrics = { vb: VB, scaleF, offX, offY, w, h };
+  FS = Math.min(24, Math.max(14.5, 13 / scaleF));
   const sc = (px) => px / scaleF;
 
-  // Ground plane with a 50-unit isometric grid
-  const P0 = -170, P1 = DIST + 170;
-  const plane = svg.append('g').attr('aria-hidden', 'true');
-  plane.append('path').attr('d', 'M' + [iso(P0, P0), iso(P1, P0), iso(P1, P1), iso(P0, P1)].join('L') + 'Z').attr('fill', '#e8f0f0');
-  for (let v = P0 + 50; v < P1; v += 50){
-    plane.append('path').attr('d', 'M' + iso(v, P0) + 'L' + iso(v, P1)).attr('stroke', '#cddada').attr('stroke-width', 1);
-    plane.append('path').attr('d', 'M' + iso(P0, v) + 'L' + iso(P1, v)).attr('stroke', '#cddada').attr('stroke-width', 1);
+  // Defs for smooth studio shading & ambient contact shadow
+  const defs = svg.append('defs');
+  defs.append('filter').attr('id', 'pool-shadow').attr('x', '-30%').attr('y', '-30%').attr('width', '160%').attr('height', '160%')
+    .append('feGaussianBlur').attr('stdDeviation', 6);
+  for (const k of ['E', 'U', 'N']){
+    const sh = SHADES[k];
+    const gSide = defs.append('linearGradient').attr('id', 'pool-side-' + k).attr('x1', '0%').attr('y1', '0%').attr('x2', '100%').attr('y2', '0%');
+    gSide.append('stop').attr('offset', '0%').attr('stop-color', sh.dark);
+    gSide.append('stop').attr('offset', '24%').attr('stop-color', sh.base);
+    gSide.append('stop').attr('offset', '48%').attr('stop-color', sh.light);
+    gSide.append('stop').attr('offset', '80%').attr('stop-color', sh.base);
+    gSide.append('stop').attr('offset', '100%').attr('stop-color', sh.dark);
+
+    const gTop = defs.append('linearGradient').attr('id', 'pool-top-' + k).attr('x1', '0%').attr('y1', '0%').attr('x2', '100%').attr('y2', '100%');
+    gTop.append('stop').attr('offset', '0%').attr('stop-color', sh.light);
+    gTop.append('stop').attr('offset', '55%').attr('stop-color', sh.top);
+    gTop.append('stop').attr('offset', '100%').attr('stop-color', sh.base);
   }
 
-  // Draw order by depth: U (back), the pipes, then E and N (front).
+  // Crisp architectural drafting floor with fine coordinate crosshairs
+  const P0 = -165, P1 = DIST + 165;
+  const plane = svg.append('g').attr('aria-hidden', 'true');
+  plane.append('path').attr('d', 'M' + [iso(P0, P0), iso(P1, P0), iso(P1, P1), iso(P0, P1)].join('L') + 'Z')
+    .attr('fill', '#ffffff').attr('stroke', '#d2dfe0').attr('stroke-width', 1.2);
+  for (let gx = -100; gx <= DIST + 100; gx += 75){
+    for (let gy = -100; gy <= DIST + 100; gy += 75){
+      const [px, py] = iso(gx, gy, 0);
+      plane.append('path').attr('d', `M${px - 4},${py}H${px + 4}M${px},${py - 2.3}V${py + 2.3}`)
+        .attr('stroke', '#c2d2d4').attr('stroke-width', 1);
+    }
+  }
+
+  // Draw order by depth: U (back), recessed channels, then E and N (front).
   callouts = [];
   drawTank('U', sc);
   for (const e of ['EU', 'UN', 'EN']) drawPipe(e, sc);
   drawTank('E', sc); drawTank('N', sc);
-  // Obstacles for callout placement: whole tanks with their labels, and the duct bodies.
+  rebuildParticles();
+  paintParticles();
+  startParticleLoop();
+
+  // Obstacles for callout placement: whole pools with their labels, and the channel bodies.
   obstacles = [];
   svg.selectAll('.tank').each(function(){ obstacles.push(this.getBBox()); });
   svg.selectAll('.pipe .lanes').each(function(){ obstacles.push(this.getBBox()); });
-  const offX = (stage.clientWidth - VB[2] * scaleF) / 2, offY = (stage.clientHeight - VB[3] * scaleF) / 2;
   VIS = {x0: VB[0] - offX / scaleF + sc(8), x1: VB[0] + VB[2] + offX / scaleF - sc(8), y0: VB[1] - offY / scaleF + sc(8), y1: VB[1] + VB[3] + offY / scaleF - sc(8)};
   callouts.forEach(fn => fn());
-  svg.selectAll('[data-go]').on('click', function(){ const t = this.dataset.go.split('-'); setState(t[0], t[1]); });
+
+  svg.selectAll('[data-go]').on('click', function(){ const t = this.dataset.go.split('-'); setState(t[0], t[1]); })
+    .on('mouseenter', function(){ hoveredTarget = this.dataset.go; })
+    .on('mouseleave', function(){ hoveredTarget = null; });
 
   svg.selectAll('[data-hub-target]').on('click', function(){
     const t = this.getAttribute('data-hub-target').split('-');
     setState(t[0], t[1]);
+  }).on('mouseenter', function(){
+    hoveredTarget = this.getAttribute('data-hub-target');
+  }).on('mouseleave', function(){
+    hoveredTarget = null;
+  }).on('focus', function(){
+    hoveredTarget = this.getAttribute('data-hub-target');
+  }).on('blur', function(){
+    hoveredTarget = null;
   }).on('keydown', function(ev){
     if (ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); this.dispatchEvent(new MouseEvent('click', {bubbles: true})); }
   });
@@ -301,26 +398,29 @@ function drawScene(){
 
 function drawTank(k, sc){
   const n = S.nodes[k], [wx, wy] = POS[k], r = RAD[k];
-  const [bx, by] = iso(wx, wy, 0), ty = by - TANK_H;
+  const [bx, by] = iso(wx, wy, 0), ty = by - POOL_H;
   const rx = r * Math.SQRT2 * C30, ry = r * Math.SQRT2 * S30;
   const g = svg.append('g').attr('class', 'tank').attr('data-hub-target', 'node-' + k).attr('data-k', k)
     .attr('tabindex', 0).attr('role', 'button')
-    .attr('aria-label', `${n.label}: ${F.people(n.stock)} people, ${sk(n.chg1)} on the month. Open tank details.`);
-  g.append('ellipse').attr('class', 'focus').attr('cx', bx).attr('cy', by).attr('rx', rx + 14).attr('ry', ry + 9).attr('fill', 'none').attr('stroke', INK).attr('stroke-width', 3).attr('stroke-dasharray', '6 4');
+    .attr('aria-label', `${n.label}: ${F.people(n.stock)} people, ${sk(n.chg1)} on the month. Open pool details.`);
+  g.append('ellipse').attr('class', 'focus').attr('cx', bx).attr('cy', by).attr('rx', rx + 13).attr('ry', ry + 8.5).attr('fill', 'none').attr('stroke', INK).attr('stroke-width', 2.5).attr('stroke-dasharray', '6 4');
   const shell = g.append('g').attr('class', 'shell');
-  // Shadow on the plane
-  shell.append('ellipse').attr('cx', bx + 6).attr('cy', by + 4).attr('rx', rx + 4).attr('ry', ry + 2).attr('fill', '#d2dfe0');
-  // Side: left half in the base color, right half one step darker (light from the left)
-  shell.append('path').attr('d', `M${bx - rx},${ty}L${bx - rx},${by}A${rx},${ry} 0 0 0 ${bx},${by + ry}L${bx},${ty + ry}A${rx},${ry} 0 0 1 ${bx - rx},${ty}Z`).attr('fill', COL[k]);
-  shell.append('path').attr('d', `M${bx},${ty + ry}L${bx},${by + ry}A${rx},${ry} 0 0 0 ${bx + rx},${by}L${bx + rx},${ty}A${rx},${ry} 0 0 1 ${bx},${ty + ry}Z`).attr('fill', mix(COL[k], INK, 0.22));
-  shell.append('path').attr('d', `M${bx - rx},${ty}L${bx - rx},${by}A${rx},${ry} 0 0 0 ${bx + rx},${by}L${bx + rx},${ty}`).attr('fill', 'none').attr('stroke', INK).attr('stroke-width', 1.5);
-  shell.append('ellipse').attr('cx', bx).attr('cy', ty).attr('rx', rx).attr('ry', ry).attr('fill', mix(COL[k], '#fff', 0.45)).attr('stroke', INK).attr('stroke-width', 1.5);
-  // Label above the lid
+  // Soft ambient shadow on drafting floor
+  shell.append('ellipse').attr('cx', bx + 6).attr('cy', by + 7).attr('rx', rx + 5).attr('ry', ry + 3.5).attr('fill', INK).attr('opacity', 0.11).attr('filter', 'url(#pool-shadow)');
+  // Shallow shaded exterior wall
+  shell.append('path').attr('d', `M${bx - rx},${ty}L${bx - rx},${by}A${rx},${ry} 0 0 0 ${bx + rx},${by}L${bx + rx},${ty}Z`).attr('fill', `url(#pool-side-${k})`);
+  // Crisp white ceramic rim
+  shell.append('ellipse').attr('cx', bx).attr('cy', ty).attr('rx', rx).attr('ry', ry).attr('fill', '#ffffff').attr('stroke', COL[k]).attr('stroke-width', 1.4);
+  // Flush-filled pool surface
+  const irx = Math.max(8, rx - 5), iry = Math.max(5, ry - 3);
+  shell.append('ellipse').attr('cx', bx).attr('cy', ty).attr('rx', irx).attr('ry', iry).attr('fill', `url(#pool-top-${k})`);
+  shell.append('ellipse').attr('cx', bx).attr('cy', ty).attr('rx', irx).attr('ry', iry).attr('fill', 'none').attr('stroke', '#ffffff').attr('stroke-opacity', 0.35).attr('stroke-width', 1);
+  // Editorial label above the pool
   const lx = bx, ly = ty - ry - sc(14);
   const t = g.append('text').attr('x', lx).attr('text-anchor', 'middle').attr('fill', INK).attr('stroke-width', sc(4));
-  const f1 = FS * 1.05, f2 = FS * 1.75, f3 = FS * 0.92;
-  t.append('tspan').attr('x', lx).attr('y', ly - f2 - f3 - sc(6)).attr('font-size', f1).attr('font-weight', 600).text(k === 'N' ? 'Not in labor force' : n.label);
-  t.append('tspan').attr('x', lx).attr('y', ly - f3 - sc(4)).attr('font-size', f2).attr('font-weight', 600).text(F.people(n.stock));
+  const f1 = FS * 1.05, f2 = FS * 1.72, f3 = FS * 0.90;
+  t.append('tspan').attr('x', lx).attr('y', ly - f2 - f3 - sc(5)).attr('font-size', f1).attr('font-weight', 600).text(k === 'N' ? 'Not in labor force' : n.label);
+  t.append('tspan').attr('x', lx).attr('y', ly - f3 - sc(3)).attr('font-size', f2).attr('font-weight', 600).attr('font-family', "'Newsreader',Georgia,serif").attr('fill', COL[k]).text(F.people(n.stock));
   t.append('tspan').attr('x', lx).attr('y', ly).attr('font-size', f3).attr('fill', SUB).text(sk(n.chg1) + ' on month');
   const bb = g.node().getBBox();
   g.insert('rect', ':first-child').attr('x', bb.x).attr('y', bb.y).attr('width', bb.width).attr('height', bb.height).attr('fill', 'transparent');
@@ -330,72 +430,90 @@ function drawPipe(e, sc){
   const E = S.edges[e], A = E.a, B = E.b, pa = POS[A], pb = POS[B];
   const len = Math.hypot(pb[0] - pa[0], pb[1] - pa[1]);
   const u = [(pb[0] - pa[0]) / len, (pb[1] - pa[1]) / len], v = [-u[1], u[0]];
-  const f = E.fwdStats, b = E.backStats, wf = f.level * WK, wb = b.level * WK;
+  const f = E.fwdStats, b = E.backStats, wf = Math.max(10, f.level * WK), wb = Math.max(10, b.level * WK);
   const g = svg.append('g').attr('class', 'pipe').attr('data-hub-target', 'edge-' + e).attr('data-e', e)
     .attr('tabindex', 0).attr('role', 'button')
-    .attr('aria-label', `Pipe between ${E.label}: ${f.label.toLowerCase()} ${F.people(f.level)}, ${b.label.toLowerCase()} ${F.people(b.level)} in ${MONTH}. Open pipe details.`);
+    .attr('aria-label', `Channel between ${E.label}: ${f.label.toLowerCase()} ${F.people(f.level)}, ${b.label.toLowerCase()} ${F.people(b.level)} in ${MONTH}. Open channel details.`);
   const lanes = [
     {fl: f, w: wf, off: (wf + GAP) / 2, dir: 1},
     {fl: b, w: wb, off: -(wb + GAP) / 2, dir: -1},
   ];
-  // Focus outline around the whole pipe footprint
   const half = Math.max(wf, wb) + GAP;
   const t0 = RAD[A] * 0.9, t1 = len - RAD[B] * 0.9;
   const P = (t, o, z = 0) => iso(pa[0] + u[0] * t + v[0] * o, pa[1] + u[1] * t + v[1] * o, z);
   g.append('path').attr('class', 'focus').attr('d', 'M' + [P(t0, half + 10, 0), P(t1, half + 10, 0), P(t1, -half - 10, 0), P(t0, -half - 10, 0)].join('L') + 'Z')
-    .attr('fill', 'none').attr('stroke', INK).attr('stroke-width', 3).attr('stroke-dasharray', '6 4');
+    .attr('fill', 'none').attr('stroke', INK).attr('stroke-width', 2.5).attr('stroke-dasharray', '6 4');
   const lg = g.append('g').attr('class', 'lanes');
-  // Draw the lane further from the viewer first.
   lanes.sort((p, q) => ((v[0] + v[1]) * p.off) - ((v[0] + v[1]) * q.off));
   for (const ln of lanes){
     const o0 = ln.off - ln.w / 2, o1 = ln.off + ln.w / 2;
-    // Each ribbon runs from wall to wall: where a lane meets a round tank depends on its offset.
     const wall = (r, o) => Math.sqrt(Math.max(0, r * r - o * o));
-    const s0 = Math.max(wall(RAD[A], o0), wall(RAD[A], o1)) - 1, s1 = len - Math.max(wall(RAD[B], o0), wall(RAD[B], o1)) + 1;
-    const foot = [[s0, o0], [s1, o0], [s1, o1], [s0, o1]].map(([t, o]) => [pa[0] + u[0] * t + v[0] * o, pa[1] + u[1] * t + v[1] * o]);
+    const s0 = Math.max(wall(RAD[A], o0), wall(RAD[A], o1)) - 2, s1 = len - Math.max(wall(RAD[B], o0), wall(RAD[B], o1)) + 2;
     const c = COL[ln.fl.to];
-    prism(lg, foot, 0, RIB_H, c, mix(c, INK, 0.3), mix(c, INK, 0.15));
-    const origin = ln.dir > 0 ? s0 : s1, destination = ln.dir > 0 ? s1 : s0;
-    const period = 500 / ln.fl.level, spacing = 85 * period;
-    if (ln.fl.level > 0) {
-      lg.append('path').attr('class','flow-dots').attr('d', 'M'+P(origin,ln.off,RIB_H)+'L'+P(destination,ln.off,RIB_H))
-        .attr('fill','none').attr('stroke','white').attr('stroke-width',4).attr('stroke-linecap','round')
-        .attr('stroke-dasharray', '0.1 '+(spacing-0.1)).style('--period',period+'s').style('--offset',-spacing);
+    // Soft floor shadow under channel
+    lg.append('path').attr('d', 'M' + [P(s0, o0, -2), P(s1, o0, -2), P(s1, o1, -2), P(s0, o1, -2)].join('L') + 'Z')
+      .attr('fill', INK).attr('opacity', 0.06);
+    // Side bevel
+    const sideFace = (v[0] + v[1] > 0)
+      ? [P(s0, o1, 0), P(s1, o1, 0), P(s1, o1, RIB_H), P(s0, o1, RIB_H)]
+      : [P(s0, o0, 0), P(s1, o0, 0), P(s1, o0, RIB_H), P(s0, o0, RIB_H)];
+    lg.append('path').attr('d', 'M' + sideFace.join('L') + 'Z').attr('fill', c).attr('fill-opacity', 0.24);
+    // Recessed translucent channel surface for particles
+    const topFace = [P(s0, o0, RIB_H), P(s1, o0, RIB_H), P(s1, o1, RIB_H), P(s0, o1, RIB_H)];
+    lg.append('path').attr('d', 'M' + topFace.join('L') + 'Z')
+      .attr('fill', c).attr('fill-opacity', 0.14).attr('stroke', c).attr('stroke-opacity', 0.45).attr('stroke-width', 1);
+    // Subtle directional chevron near destination
+    const origin = ln.dir > 0 ? s0 + 4 : s1 - 4, destination = ln.dir > 0 ? s1 - 8 : s0 + 8;
+    const tip = destination - ln.dir * 5, tail = tip - ln.dir * 8;
+    const arrow = [P(tail, ln.off - 3.5, RIB_H), P(tip, ln.off, RIB_H), P(tail, ln.off + 3.5, RIB_H)];
+    lg.append('path').attr('d', 'M' + arrow.join('L')).attr('fill', 'none').attr('stroke', c).attr('stroke-opacity', 0.75).attr('stroke-width', 1.8).attr('stroke-linecap', 'round').attr('stroke-linejoin', 'round');
+
+    if (ln.fl.level > 0){
+      const sp = P(origin, ln.off, RIB_H), ep = P(destination, ln.off, RIB_H);
+      const ea = P((s0 + s1) / 2, o0, RIB_H), eb = P((s0 + s1) / 2, o1, RIB_H);
+      particleLanes.push({
+        edgeId: 'edge-' + e,
+        fromId: 'node-' + ln.fl.from,
+        toId: 'node-' + ln.fl.to,
+        col: c,
+        level: ln.fl.level,
+        sx: sp[0], sy: sp[1],
+        ex: ep[0], ey: ep[1],
+        wx: (eb[0] - ea[0]) * 0.34,
+        wy: (eb[1] - ea[1]) * 0.34
+      });
     }
-    const tip = destination - ln.dir * 11, tail = tip - ln.dir * 7;
-    const arrow = [P(tail,ln.off-3,RIB_H), P(tip,ln.off,RIB_H), P(tail,ln.off+3,RIB_H)];
-    lg.append('path').attr('d','M'+arrow.join('L')).attr('fill','none').attr('stroke','white').attr('stroke-width',2);
     ln.mid = (s0 + s1) / 2;
   }
-  const bb = g.node().getBBox();
   g.insert('path', ':first-child').attr('d', 'M' + [P(t0, half + 8, 0), P(t1, half + 8, 0), P(t1, half + 8, RIB_H), P(t1, -half - 8, RIB_H), P(t1, -half - 8, 0), P(t0, -half - 8, 0), P(t0, -half - 8, RIB_H), P(t0, half + 8, RIB_H)].join('L') + 'Z').attr('fill', 'transparent');
   if (!mobile) callouts.push(() => {
-    // One callout per pipe, set outside the plant with a leader to the pipe's midpoint (drawn above the tanks).
-    // Its position is searched, not fixed: label sizes scale with the stage, so the first spot clear of
-    // tank labels, tank bodies, ducts and other callouts (and inside the visible stage) wins.
     const g = svg.append('g').attr('class', 'pipe callout').attr('data-e', e).attr('data-go', 'edge-' + e).attr('aria-hidden', 'true');
     const mid = P((t0 + t1) / 2, 0, RIB_H);
     const anchor = e === 'EU' ? 'end' : e === 'UN' ? 'start' : 'middle';
-    const leader = g.append('path').attr('stroke', INK).attr('stroke-width', 1.2).attr('fill', 'none');
-    g.append('circle').attr('cx', mid[0]).attr('cy', mid[1]).attr('r', 3.5).attr('fill', INK);
+    const leader = g.append('path').attr('stroke', '#8b95a0').attr('stroke-width', 1.1).attr('stroke-dasharray', '2 3').attr('fill', 'none');
+    g.append('circle').attr('cx', mid[0]).attr('cy', mid[1]).attr('r', 3).attr('fill', INK);
     const block = g.append('g');
     [f, b].forEach((fl, i) => {
-      const t = block.append('text').attr('x', 0).attr('y', i * FS * 1.35).attr('text-anchor', anchor).attr('font-size', FS).attr('fill', INK).attr('stroke-width', sc(4));
-      t.append('tspan').attr('fill', COL[fl.to]).attr('font-weight', 700).text('■ ');
-      t.append('tspan').attr('font-weight', 600).text(`${fl.from}→${fl.to} ${F.people(fl.level)}`);
-      t.append('tspan').attr('fill', SUB).text(` ${rt(fl.rate, dec(fl))}`);
+      const t = block.append('text').attr('x', 0).attr('y', i * FS * 1.32).attr('text-anchor', anchor).attr('font-size', FS * 0.96).attr('fill', INK).attr('stroke-width', sc(4));
+      t.append('tspan').attr('fill', COL[fl.to]).attr('font-weight', 600).text(`${fl.from}→${fl.to} ${F.people(fl.level)}`);
+      t.append('tspan').attr('fill', SUB).text(` (${rt(fl.rate, dec(fl))})`);
     });
+    const net = b.level - f.level;
+    const netDest = net >= 0 ? NAME[b.to] : NAME[f.to];
+    block.append('text').attr('x', 0).attr('y', 2 * FS * 1.30).attr('text-anchor', anchor).attr('font-size', FS * 0.82).attr('fill', SUB).attr('stroke-width', sc(4))
+      .text(`Net ${sk(Math.abs(net))} into ${netDest}`);
+
     const bb = block.node().getBBox(), pad = sc(8);
     const hit = (r) => obstacles.some(o => r.x < o.x + o.width + pad && r.x + r.width + pad > o.x && r.y < o.y + o.height + pad && r.y + r.height + pad > o.y);
     const inside = (r) => r.x >= VIS.x0 && r.x + r.width <= VIS.x1 && r.y >= VIS.y0 && r.y + r.height <= VIS.y1;
     const sx = e === 'EU' ? -1 : e === 'UN' ? 1 : 0;
     const cands = [];
     if (sx){
-      for (const dy of [-215, -170, -260, -125, -305, -350, -80, -400]) for (const dx of [30, -20, -80, -150, -230, -320]) cands.push([sx * -dx, dy]);
+      for (const dy of [-170, -210, -135, -250, -100, -290]) for (const dx of [75, 30, 120, -15, 165]) cands.push([sx * dx, dy]);
     } else {
-      for (const dy of [92, 130, 170, 215, 260]) for (const dx of [0, -120, 120, -240, 240]) cands.push([dx, dy]);
+      for (const dy of [86, 118, 152, 188, 224]) for (const dx of [0, -110, 110, -220, 220]) cands.push([dx, dy]);
     }
-    cands.sort((p, q) => Math.hypot(p[0], p[1] * 1.4) - Math.hypot(q[0], q[1] * 1.4));
+    cands.sort((p, q) => Math.hypot(p[0], p[1] * 1.25) - Math.hypot(q[0], q[1] * 1.25));
     let pick = null;
     for (const [dx, dy] of cands){
       const ox = mid[0] + dx, oy = mid[1] + dy;
@@ -405,7 +523,6 @@ function drawPipe(e, sc){
     if (!pick){ const [dx, dy] = cands[0]; const ox = mid[0] + dx, oy = mid[1] + dy; pick = [ox, oy, {x: ox + bb.x, y: oy + bb.y, width: bb.width, height: bb.height}]; }
     block.attr('transform', `translate(${pick[0]},${pick[1]})`);
     const r = pick[2];
-    // Leader ends at the block's nearest edge point.
     const ex = Math.max(r.x - 4, Math.min(mid[0], r.x + r.width + 4)), ey = Math.max(r.y - 2, Math.min(mid[1], r.y + r.height + 2));
     leader.attr('d', `M${mid[0]},${mid[1]}L${ex},${ey}`);
     obstacles.push(r);
@@ -420,6 +537,7 @@ function sceneState(ev){
   const selected = location.hash.slice(1).replace('=','-');
   svg.classed('scene-dim',document.body.classList.contains('sel'));
   svg.selectAll('.tank,.pipe').classed('on',function(){return (this.dataset.hubTarget || this.dataset.go) === selected;});
+  paintParticles();
 }
 window.addEventListener('wall-layout',sceneState);
 })();

@@ -1,103 +1,29 @@
-<svg role="group" aria-label="Spending streams flow into GDP, which connects to GDI and its income streams across the national accounts." viewBox="0 0 1080 420" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="fade-left" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#000" stop-opacity="0"/>
-    <stop offset="24%" stop-color="#fff" stop-opacity="1"/>
-    <stop offset="100%" stop-color="#fff" stop-opacity="1"/>
-  </linearGradient>
-  <linearGradient id="fade-right" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#fff" stop-opacity="1"/>
-    <stop offset="76%" stop-color="#fff" stop-opacity="1"/>
-    <stop offset="100%" stop-color="#000" stop-opacity="0"/>
-  </linearGradient>
-  <mask id="mask-left"><rect x="0" y="0" width="420" height="420" fill="url(#fade-left)"/></mask>
-  <mask id="mask-right"><rect x="660" y="0" width="420" height="420" fill="url(#fade-right)"/></mask>
-  <marker id="arr-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-    <path d="M1 1.5 L8.5 5 L1 8.5 Z" fill="#0f5c66"/>
-  </marker>
-  <marker id="arr-amber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-    <path d="M1 1.5 L8.5 5 L1 8.5 Z" fill="#d55e00"/>
-  </marker>
-</defs>
-<style>
+<svg role="group" aria-label="Spending equals incomes: proportional accounting ledger of GDP and GDI with circular flow." viewBox="0 0 1080 420" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"><defs>
+  <marker id="arr-t" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#0f5c66"/></marker>
+  <marker id="arr-a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#d55e00"/></marker>
+</defs><style>
   text{font-family:Jost,Arial,sans-serif}
-  .lbl{font-size:15.5px;font-weight:600;fill:#16191d}
-  .lbl-r{font-size:15.5px;font-weight:600;text-anchor:end;fill:#16191d}
-  .loop-lbl{font-size:17px;font-weight:600;text-anchor:middle}
-  .hub-title{font-family:Newsreader,Georgia,serif;font-size:40px;font-weight:600;text-anchor:middle}
-  .hub-val{font-size:19px;font-weight:600;text-anchor:middle}
-  .hub-sub{font-size:12.5px;font-weight:400;text-anchor:middle}
-  .dash-in{fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:6 18;animation:flowForward 2.2s linear infinite}
-  .dash-in-dark{fill:none;stroke:#16191d;stroke-width:1.8;opacity:.45;stroke-linecap:round;stroke-dasharray:6 18;animation:flowForward 2.2s linear infinite}
-  .dash-loop{fill:none;stroke-width:2.2;opacity:.45;stroke-linecap:round;stroke-dasharray:7 22;animation:flowForward 2.8s linear infinite}
-  @keyframes flowForward{from{stroke-dashoffset:0}to{stroke-dashoffset:-48}}
-</style>
-
-<!-- Left spending streams flowing left-to-right INTO GDP -->
-<g aria-hidden="true" mask="url(#mask-left)">
-  <path d="M16,66 C155,66 215,158 340,158 L340,214 C215,214 155,122 16,122 Z" fill="#0f5c66" opacity=".92"/>
-  <path class="dash-in" d="M22,94 C155,94 215,186 334,186"/>
-
-  <path d="M16,184 C150,184 215,216 340,216 L340,235 C215,235 150,203 16,203 Z" fill="#2f7eb2" opacity=".92"/>
-  <path class="dash-in" d="M22,193.5 C150,193.5 215,225.5 334,225.5"/>
-
-  <path d="M16,256 C150,256 215,237 340,237 L340,254 C215,254 150,273 16,273 Z" fill="#e0a81e" opacity=".92"/>
-  <path class="dash-in-dark" d="M22,264.5 C150,264.5 215,245.5 334,245.5"/>
-
-  <path d="M16,336 C160,336 225,256 340,256 L340,262 C225,262 160,342 16,342 Z" fill="#7c4d8b" opacity=".92"/>
-</g>
-<text class="lbl" x="24" y="56">Consumption</text>
-<text class="lbl" x="24" y="176">Investment</text>
-<text class="lbl" x="24" y="248">Government</text>
-<text class="lbl" x="24" y="326">Net exports</text>
-
-<!-- Right income streams flowing right-to-left INTO GDI -->
-<g aria-hidden="true" mask="url(#mask-right)">
-  <path d="M1064,68 C925,68 865,158 740,158 L740,210 C865,210 925,120 1064,120 Z" fill="#d55e00" opacity=".90"/>
-  <path class="dash-in" d="M1058,94 C925,94 865,184 746,184"/>
-
-  <path d="M1064,178 C925,178 865,212 740,212 L740,234 C865,234 925,200 1064,200 Z" fill="#e0a81e" opacity=".92"/>
-  <path class="dash-in-dark" d="M1058,189 C925,189 865,223 746,223"/>
-
-  <path d="M1064,252 C925,252 865,236 740,236 L740,252 C865,252 925,268 1064,268 Z" fill="#2f7eb2" opacity=".92"/>
-  <path class="dash-in" d="M1058,260 C925,260 865,244 746,244"/>
-
-  <path d="M1064,324 C925,324 865,254 740,254 L740,264 C865,264 925,334 1064,334 Z" fill="#8b95a0" opacity=".88"/>
-  <path class="dash-in" d="M1058,329 C925,329 865,259 746,259"/>
-</g>
-<text class="lbl-r" x="1056" y="58">Compensation</text>
-<text class="lbl-r" x="1056" y="170">Operating surplus</text>
-<text class="lbl-r" x="1056" y="244">Depreciation</text>
-<text class="lbl-r" x="1056" y="316">Taxes &amp; other</text>
-
-<!-- Clean circular flow arcs (exact 12 o'clock and 6 o'clock ports, zero overlap) -->
+  .serif{font-family:Newsreader,Georgia,serif}
+  .p-dot{fill:none;stroke-linecap:round;animation:travel var(--dur) linear infinite}
+  @keyframes travel{to{stroke-dashoffset:var(--off)}}
+  @media(prefers-reduced-motion:reduce){.p-dot{animation:none}}
+</style><rect width="1080" height="420" fill="#ffffff"/>
 <g aria-hidden="true">
-  <path d="M405,124 C405,44 675,44 675,114" fill="none" stroke="#e3f0f1" stroke-width="18" stroke-linecap="round"/>
-  <path d="M405,124 C405,44 675,44 675,114" fill="none" stroke="#0f5c66" stroke-width="3" marker-end="url(#arr-teal)"/>
-  <path class="dash-loop" d="M405,124 C405,44 675,44 675,110" stroke="#0f5c66"/>
-
-  <path d="M675,296 C675,376 405,376 405,306" fill="none" stroke="#fbe9dc" stroke-width="18" stroke-linecap="round"/>
-  <path d="M675,296 C675,376 405,376 405,306" fill="none" stroke="#d55e00" stroke-width="3" marker-end="url(#arr-amber)"/>
-  <path class="dash-loop" d="M675,296 C675,376 405,376 405,310" stroke="#d55e00"/>
-</g>
-<text class="loop-lbl" x="540" y="34" fill="#0f5c66">Spending creates incomes →</text>
-<text class="loop-lbl" x="540" y="396" fill="#d55e00">← Incomes create spending</text>
-
-<!-- Circular GDP Hub (full-color Deep Teal) -->
-<g aria-hidden="true">
-  <circle cx="405" cy="210" r="78" fill="#0f5c66" stroke="#16191d" stroke-width="1.5"/>
-  <circle cx="405" cy="210" r="72" fill="none" stroke="#4f99a3" stroke-width="2" opacity=".7"/>
-</g>
-<text class="hub-title" x="405" y="206" fill="#ffffff">GDP</text>
-<text class="hub-val" x="405" y="234" fill="#ffffff">$32.6T</text>
-<text class="hub-sub" x="405" y="254" fill="#e3f0f1">Total spending</text>
-
-<!-- Circular GDI Hub (full-color Burnt Amber) -->
-<g aria-hidden="true">
-  <circle cx="675" cy="210" r="78" fill="#d55e00" stroke="#16191d" stroke-width="1.5"/>
-  <circle cx="675" cy="210" r="72" fill="none" stroke="#f0995c" stroke-width="2" opacity=".7"/>
-</g>
-<text class="hub-title" x="675" y="206" fill="#ffffff">GDI</text>
-<text class="hub-val" x="675" y="234" fill="#ffffff">$32.8T</text>
-<text class="hub-sub" x="675" y="254" fill="#fbe9dc">Total income</text>
-</svg>
+  <text class="serif" x="395.0" y="44" text-anchor="middle" font-size="36" font-weight="500" fill="#0f5c66">Spending</text>
+  <text class="serif" x="540" y="46" text-anchor="middle" font-size="38" fill="#16191d">=</text>
+  <text class="serif" x="685.0" y="44" text-anchor="middle" font-size="36" font-weight="500" fill="#d55e00">Incomes</text>
+  <text x="395.0" y="70" text-anchor="middle" font-size="15.5" font-weight="600" fill="#16191d">GDP <tspan fill="#0f5c66">$32.56T</tspan></text>
+  <text x="685.0" y="70" text-anchor="middle" font-size="15.5" font-weight="600" fill="#16191d">GDI <tspan fill="#d55e00">$32.75T</tspan></text>
+  <line x1="24" y1="362" x2="1056" y2="362" stroke="#16191d" stroke-width="1.2"/>
+  <line x1="432" y1="103.5" x2="648" y2="103.5" stroke="#8b95a0" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="432" y1="102.0" x2="648" y2="102.0" stroke="#8b95a0" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="358" y="102.0" width="74" height="3.0" fill="#f2f6f6" stroke="#8b95a0" stroke-width="1" stroke-dasharray="2 2"/>
+  <text x="540" y="93.0" text-anchor="middle" font-size="12.5" fill="#4e5c5e">Discrepancy: <tspan font-weight="600" fill="#16191d">−$189.5B</tspan></text>
+</g><g aria-hidden="true">
+  <path d="M446,170 C486,136 594,136 634,170" fill="none" stroke="#0f5c66" stroke-width="1.8" stroke-opacity="0.72" marker-end="url(#arr-t)"/>
+  <path class="p-dot" d="M446,170 C486,136 594,136 634,170" stroke="#0f5c66" stroke-opacity="0.85" stroke-width="4.5" stroke-dasharray="0.1 34" style="--dur:2.4s;--off:-34.1"/>
+  <text x="540" y="138" text-anchor="middle" font-size="13" font-weight="600" fill="#0f5c66">Spending creates incomes</text>
+  <path d="M634,298 C594,332 486,332 446,298" fill="none" stroke="#d55e00" stroke-width="1.8" stroke-opacity="0.72" marker-end="url(#arr-a)"/>
+  <path class="p-dot" d="M634,298 C594,332 486,332 446,298" stroke="#d55e00" stroke-opacity="0.85" stroke-width="4.5" stroke-dasharray="0.1 34" style="--dur:2.4s;--off:-34.1"/>
+  <text x="540" y="342" text-anchor="middle" font-size="13" font-weight="600" fill="#d55e00">Incomes create spending</text>
+</g><path d="M210,322.0 C278,322.0 290,324.3 358,324.3 L358,369.0 C290,369.0 278,338.0 210,338.0 Z" fill="#e0a81e" fill-opacity="0.14"/><path class="p-dot" d="M210,330.0 C278,330.0 290,346.7 358,346.7" stroke="#e0a81e" stroke-opacity="0.85" stroke-width="4.4" stroke-dasharray="0.1 34" stroke-dashoffset="6" style="--dur:2.5s;--off:-34.1"/><rect x="358" y="324.3" width="74" height="44.7" fill="#e0a81e" stroke="#ffffff" stroke-width="1.2"/><text x="395.0" y="351.7" text-anchor="middle" font-size="13" font-weight="600" fill="#16191d">17.3%</text><text x="198" y="328" text-anchor="end" font-size="16" font-weight="600" fill="#16191d">Government</text><text x="198" y="348" text-anchor="end" font-size="14.5" font-weight="600" fill="#e0a81e">$5.63T <tspan font-weight="400" fill="#4e5c5e">(17.3%)</tspan></text><path d="M210,265.7 C278,265.7 290,278.1 358,278.1 L358,324.3 C290,324.3 278,282.3 210,282.3 Z" fill="#2f7eb2" fill-opacity="0.14"/><path class="p-dot" d="M210,274.0 C278,274.0 290,301.2 358,301.2" stroke="#2f7eb2" stroke-opacity="0.85" stroke-width="4.4" stroke-dasharray="0.1 34" stroke-dashoffset="6" style="--dur:2.5s;--off:-34.1"/><rect x="358" y="278.1" width="74" height="46.2" fill="#2f7eb2" stroke="#ffffff" stroke-width="1.2"/><text x="395.0" y="306.2" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">17.9%</text><text x="198" y="272" text-anchor="end" font-size="16" font-weight="600" fill="#16191d">Investment</text><text x="198" y="292" text-anchor="end" font-size="14.5" font-weight="600" fill="#2f7eb2">$5.82T <tspan font-weight="400" fill="#4e5c5e">(17.9%)</tspan></text><path d="M210,134.6 C278,134.6 290,103.5 358,103.5 L358,278.1 C290,278.1 278,197.4 210,197.4 Z" fill="#0f5c66" fill-opacity="0.14"/><path class="p-dot" d="M210,162.0 C278,162.0 290,180.8 358,180.8" stroke="#0f5c66" stroke-opacity="0.85" stroke-width="4.4" stroke-dasharray="0.1 28" stroke-dashoffset="0" style="--dur:2.2s;--off:-28.1"/><path class="p-dot" d="M210,166.0 C278,166.0 290,190.8 358,190.8" stroke="#0f5c66" stroke-opacity="0.85" stroke-width="4.8" stroke-dasharray="0.1 32" stroke-dashoffset="12" style="--dur:2.6s;--off:-32.1"/><path class="p-dot" d="M210,170.0 C278,170.0 290,200.8 358,200.8" stroke="#0f5c66" stroke-opacity="0.85" stroke-width="4.2" stroke-dasharray="0.1 30" stroke-dashoffset="22" style="--dur:2.4s;--off:-30.1"/><rect x="358" y="103.5" width="74" height="174.6" fill="#0f5c66" stroke="#ffffff" stroke-width="1.2"/><text x="395.0" y="195.8" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">67.5%</text><text x="198" y="164" text-anchor="end" font-size="16" font-weight="600" fill="#16191d">Consumption</text><text x="198" y="184" text-anchor="end" font-size="14.5" font-weight="600" fill="#0f5c66">$21.99T <tspan font-weight="400" fill="#4e5c5e">(67.5%)</tspan></text><rect x="358" y="362" width="74" height="7.0" fill="#7c4d8b" fill-opacity="0.28" stroke="#7c4d8b" stroke-width="1" stroke-dasharray="3 2"/><path d="M358,365.5 C298,365.5 270,390 210,390" fill="none" stroke="#7c4d8b" stroke-width="8" stroke-opacity="0.22"/><path class="p-dot" d="M358,365.5 C298,365.5 270,390 210,390" stroke="#7c4d8b" stroke-opacity="0.88" stroke-width="4.2" stroke-dasharray="0.1 34" style="--dur:2.6s;--off:-34.1"/><text x="198" y="386" text-anchor="end" font-size="15" font-weight="600" fill="#16191d">Net exports</text><text x="198" y="404" text-anchor="end" font-size="14" font-weight="600" fill="#7c4d8b">−$880.3B <tspan font-weight="400" fill="#4e5c5e">(−2.7%)</tspan></text><path d="M722,344.6 C790,344.6 802,340.9 870,340.9 L870,347.1 C802,347.1 790,362.0 722,362.0 Z" fill="#8b95a0" fill-opacity="0.14"/><path class="p-dot" d="M722,353.3 C790,353.3 802,344.0 870,344.0" stroke="#8b95a0" stroke-opacity="0.85" stroke-width="4.3" stroke-dasharray="0.1 34" stroke-dashoffset="9" style="--dur:2.5s;--off:-34.1"/><rect x="648" y="344.6" width="74" height="17.4" fill="#8b95a0" stroke="#ffffff" stroke-width="1.2"/><text x="685.0" y="358.3" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">6.7%</text><text x="882" y="342" text-anchor="start" font-size="16" font-weight="600" fill="#16191d">Taxes less subsidies</text><text x="882" y="362" text-anchor="start" font-size="14.5" font-weight="600" fill="#8b95a0">$2.19T <tspan font-weight="400" fill="#4e5c5e">(6.7%)</tspan></text><path d="M722,302.0 C790,302.0 802,292.3 870,292.3 L870,307.7 C802,307.7 790,344.6 722,344.6 Z" fill="#2f7eb2" fill-opacity="0.14"/><path class="p-dot" d="M722,323.3 C790,323.3 802,300.0 870,300.0" stroke="#2f7eb2" stroke-opacity="0.85" stroke-width="4.3" stroke-dasharray="0.1 34" stroke-dashoffset="9" style="--dur:2.5s;--off:-34.1"/><rect x="648" y="302.0" width="74" height="42.5" fill="#2f7eb2" stroke="#ffffff" stroke-width="1.2"/><text x="685.0" y="328.3" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">16.4%</text><text x="882" y="298" text-anchor="start" font-size="16" font-weight="600" fill="#16191d">Depreciation</text><text x="882" y="318" text-anchor="start" font-size="14.5" font-weight="600" fill="#2f7eb2">$5.36T <tspan font-weight="400" fill="#4e5c5e">(16.4%)</tspan></text><path d="M722,232.0 C790,232.0 802,235.4 870,235.4 L870,260.6 C802,260.6 790,302.0 722,302.0 Z" fill="#e0a81e" fill-opacity="0.14"/><path class="p-dot" d="M722,267.0 C790,267.0 802,248.0 870,248.0" stroke="#e0a81e" stroke-opacity="0.85" stroke-width="4.3" stroke-dasharray="0.1 34" stroke-dashoffset="9" style="--dur:2.5s;--off:-34.1"/><rect x="648" y="232.0" width="74" height="70.1" fill="#e0a81e" stroke="#ffffff" stroke-width="1.2"/><text x="685.0" y="272.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#16191d">27.0%</text><text x="882" y="246" text-anchor="start" font-size="16" font-weight="600" fill="#16191d">Operating surplus</text><text x="882" y="266" text-anchor="start" font-size="14.5" font-weight="600" fill="#e0a81e">$8.83T <tspan font-weight="400" fill="#4e5c5e">(27.0%)</tspan></text><path d="M722,102.0 C790,102.0 802,136.6 870,136.6 L870,183.4 C802,183.4 790,232.0 722,232.0 Z" fill="#d55e00" fill-opacity="0.14"/><path class="p-dot" d="M722,159.0 C790,159.0 802,156.8 870,156.8" stroke="#d55e00" stroke-opacity="0.85" stroke-width="4.4" stroke-dasharray="0.1 28" stroke-dashoffset="4" style="--dur:2.2s;--off:-28.1"/><path class="p-dot" d="M722,171.0 C790,171.0 802,161.6 870,161.6" stroke="#d55e00" stroke-opacity="0.85" stroke-width="4.6" stroke-dasharray="0.1 32" stroke-dashoffset="16" style="--dur:2.5s;--off:-32.1"/><rect x="648" y="102.0" width="74" height="130.0" fill="#d55e00" stroke="#ffffff" stroke-width="1.2"/><text x="685.0" y="172.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">50.0%</text><text x="882" y="158" text-anchor="start" font-size="16" font-weight="600" fill="#16191d">Compensation</text><text x="882" y="178" text-anchor="start" font-size="14.5" font-weight="600" fill="#d55e00">$16.37T <tspan font-weight="400" fill="#4e5c5e">(50.0%)</tspan></text></svg>

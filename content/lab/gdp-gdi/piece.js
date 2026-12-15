@@ -105,28 +105,53 @@ function riverDiagram(key){
   function riverText(x,y,text,style,anchor){
     return txt(plotX(x),y,text,style,income?(anchor==='start'?'end':'start'):anchor);
   }
+  ggTracks=[];
   let art='';
-  function reach(id,x,y,toX,toY,path,shade=0,annotation){
-    const thickness=width(id);
+  function reach(id,x,y,toX,toY,path,shade=0,annotation,isOutlet=false){
+    const thickness=Math.max(4,width(id));
+    const half=thickness/2;
     const startX=plotX(x),endX=plotX(toX);
     const bend=startX+(endX-startX)*.52;
-    const curve=`M${startX} ${y} C${bend} ${y} ${bend} ${toY} ${endX} ${toY}`;
-    const fill=`color-mix(in srgb,${color} ${100-shade}%,white)`;
+    const topCurve=`M${startX} ${y-half} C${bend} ${y-half} ${bend} ${toY-half} ${endX} ${toY-half}`;
+    const botCurve=`M${startX} ${y+half} C${bend} ${y+half} ${bend} ${toY+half} ${endX} ${toY+half}`;
+    const ribbon=`${topCurve} L${endX} ${toY+half} C${bend} ${toY+half} ${bend} ${y+half} ${startX} ${y+half} Z`;
+    const centerCurve=`M${startX} ${y} C${bend} ${y} ${bend} ${toY} ${endX} ${toY}`;
+    const fill=`color-mix(in srgb,${color} ${Math.max(68,100-shade)}%,white)`;
     const action=path.length ? 'Explore '+accounts[id].label : backLabel();
-    const text=annotation ?? riverText(x,y-thickness/2-8,label(id)+'  '+money(val(id)),'river-label','start');
-    art+=`<g class="reach" role="button" tabindex="0" data-river="${path.join('/')}" aria-label="${action}">
-      ${line(curve,fill,thickness,'transform="translate(0 4)" class="river-side"')}
-      ${line(curve,fill,thickness,'class="target"')}
-      ${line(curve,'white',1.5,(contribution(id)<0 || (family==='nx' && ['imports','mgoods','mservices'].includes(id)))?'class="current subtract"':'class="current"')}
-      ${line(curve,'transparent',Math.max(24,thickness))}
+    const valStr=money(val(id));
+    const text=annotation ?? riverText(x,y-half-9,label(id)+'  '+valStr,'river-label','start');
+    const isTrunk=!path.length;
+    const trackId='river-'+(path.length?path.join('/'):'trunk');
+
+    // Particle direction: expenditure flows left->right into trunk; income flows left->right OUTWARD from trunk.
+    const subtractive=contribution(id)<0 || (family==='nx' && ['imports','mgoods','mservices'].includes(id));
+    let p0=[startX,y], p1=[bend,y], p2=[bend,toY], p3=[endX,toY];
+    const flip=isOutlet ? false : (income ? !subtractive : subtractive);
+    if(flip){ p0=[endX,toY]; p1=[bend,toY]; p2=[bend,y]; p3=[startX,y]; }
+    const pCount=Math.max(6,Math.round(thickness*0.36));
+    ggTracks.push({
+      id:trackId, parent:family, col:color,
+      count:pCount, w:Math.max(3,thickness*0.58),
+      p0, p1, p2, p3
+    });
+
+    const anchorBar=isTrunk
+      ? `<rect x="${income?endX:endX-12}" y="${toY-half}" width="12" height="${thickness}" fill="${color}" rx="1"/>`
+      : '';
+    art+=`<g class="reach" role="button" tabindex="0" data-river="${path.join('/')}" data-track="${trackId}" aria-label="${action}">
+      <path d="${ribbon}" class="river-fill target" fill="${fill}" fill-opacity="${isOutlet?0.18:0.24}"/>
+      <path d="${topCurve}" fill="none" stroke="${color}" stroke-opacity="0.52" stroke-width="1"/>
+      <path d="${botCurve}" fill="none" stroke="${color}" stroke-opacity="0.52" stroke-width="1"/>
+      ${anchorBar}
+      ${line(centerCurve,'transparent',Math.max(26,thickness+6))}
       ${text}</g>`;
   }
   const x0=compact?10:24, trunkY=compact?340:212, end=compact?490:906;
   function trunk(start){
-    reach(key,start,trunkY,end,trunkY,[],0,riverText(end,trunkY-width(key)/2-12,label(key)+'  '+money(val(key)),'river-total','end'));
+    reach(key,start,trunkY,end,trunkY,[],0,riverText(end,trunkY-Math.max(4,width(key))/2-14,label(key)+'  '+money(val(key)),'river-total','end'));
   }
   if(!children.length){
-    reach(key,x0,trunkY,end,trunkY,[],0,riverText(x0,trunkY-width(key)/2-14,label(key)+'  '+money(val(key)),'river-total','start'));
+    reach(key,x0,trunkY,end,trunkY,[],0,riverText(x0,trunkY-Math.max(4,width(key))/2-14,label(key)+'  '+money(val(key)),'river-total','start'));
     return art;
   }
   const join=compact?395:680, positive=children.filter(id=>contribution(id)>=0);
@@ -149,27 +174,27 @@ function riverDiagram(key){
         const row=first+j*spacing;
         const sourceLabel=compact ? riverText(x0,row-width(item)/2-32,label(item),'river-label','start')+
           riverText(x0,row-width(item)/2-5,money(val(item)),'river-label','start') : undefined;
-        reach(item,x0,row,middle,targetY,[id,item],i*18+j*4,sourceLabel);
+        reach(item,x0,row,middle,targetY,[id,item],i*14+j*4,sourceLabel);
       });
       const annotation=compact ? riverText(middle,groupY-width(id)/2-35,label(id),'river-label','start')+
         riverText(middle,groupY-width(id)/2-8,money(val(id)),'river-label','start') : undefined;
-      reach(id,middle,groupY,join,dest,[id],i*18,annotation);
+      reach(id,middle,groupY,join,dest,[id],i*14,annotation);
     }else if(key==='i' && id==='nonres'){
       const sub=['structures','equipment','ip'];
       let shelf=285-width(id)/2;
       sub.forEach((asset,j)=>{
         const destY=shelf+width(asset)/2;shelf+=width(asset);
-        reach(asset,x0,166+j*91,390,destY,['nonres',asset],8+j*12);
+        reach(asset,x0,166+j*91,390,destY,['nonres',asset],8+j*10);
       });
       reach(id,390,285,join,dest,[id],8);
     }else{
-      reach(id,x0,y,join,dest,[id],i%3*12);
+      reach(id,x0,y,join,dest,[id],i%3*10);
     }
   }
   trunk(join);
   for(const id of children.filter(id=>contribution(id)<0)){
     const outletY=compact?570:350;
-    reach(id,join,trunkY+width(key)/2+width(id)/2,end,outletY,[id],35,riverText(end,outletY-width(id)/2-8,label(id)+'  '+money(val(id)),'river-label','end'));
+    reach(id,join,trunkY+width(key)/2+width(id)/2,end,outletY,[id],24,riverText(end,outletY-Math.max(4,width(id))/2-10,label(id)+'  '+money(val(id)),'river-label','end'),true);
   }
   return art;
 }
@@ -212,80 +237,331 @@ function backLabel(){return 'Back to '+(accounts[backPath().at(-1)]?.label || 'b
 function select(k){if(trail.at(-1)===k)return go(backPath());go(['gdp','gdi','gap'].includes(k)?[k]:[...(trail.length?trail:['gdp']),k])}
 const line=(d,color,width=2,more='')=>'<path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="'+width+'" '+more+'/>';
 const txt=(x,y,str,cl='',anchor='middle')=>'<text x="'+x+'" y="'+y+'" class="'+cl+'" text-anchor="'+anchor+'">'+str+'</text>';
-function links(id,x,y,r,side){
- const c=side==='a'?'var(--a)':'var(--b)',ring=side==='a'?'#4f99a3':'#f0995c';
- const shape='<circle class="target" cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="#16191d" stroke-width="1.5"/>'
-   +'<circle cx="'+x+'" cy="'+y+'" r="'+(r-6)+'" fill="none" stroke="'+ring+'" stroke-width="2" opacity="0.7" pointer-events="none"/>';
- const label=accounts[id].label;
- const words=label.length>17?label.split(/ (?=[^ ]+$)/):[label];
- const size=words[0].length>5?Math.min(24,Math.floor(r*2.4/Math.max(...words.map(w=>w.length)))):38;
- const name=words.map((w,i)=>'<text x="'+x+'" y="'+(y-6+i*22-(words.length-1)*10)+'" class="name" text-anchor="middle" style="font-size:'+size+'px;fill:#ffffff">'+w+'</text>').join('');
- const sub=id===trail.at(-1)?'← Back':'Explore →';
- const subTxt='<text x="'+x+'" y="'+(y+46)+'" class="click-cue" text-anchor="middle" style="font:500 12.5px var(--body);fill:#ffffff">'+sub+'</text>';
- return '<g class="hub" data-k="'+id+'" role="button" tabindex="0" aria-label="'+(id===trail.at(-1)?backLabel():'Explore '+label)+'">'+shape+name+'<text x="'+x+'" y="'+(y+24+(words.length-1)*10)+'" class="amt" text-anchor="middle" style="fill:#ffffff">'+money(val(id))+'</text>'+subTxt+'</g>'
-}
-// Income branches extend right from their hub in both views, with animated flow running right-to-left into GDI.
-function accountStreams(account,center,expanded){
- const keys=accounts[account].children;
- const mirrored=account==='gdi';
- const viewWidth=expanded?940:1070;
- const scale=96/keys.reduce((sum,key)=>sum+Math.abs(val(key)),0);
- const start=expanded?135:24, end=center-18;
- const sourceY=[95,190,266,345];
 
- let laneTop=162;
- return keys.map((key,i)=>{
-   const value=val(key), width=Math.abs(value)*scale, y=sourceY[i], target=laneTop+width/2;
-   laneTop+=width;
-   const bend=start+(end-start)*.66, join=end-56;
-   const midline=(offset)=>`M${start} ${y+offset} C${bend} ${y+offset} ${bend-46} ${target+offset} ${join} ${target+offset} H${end}`;
-   const ribbon=midline(-width/2)+`v${width} H${join} C${bend-46} ${target+width/2} ${bend} ${y+width/2} ${start} ${y+width/2}Z`;
-   const label=accounts[key].label+'  '+money(value);
-   const negative=value<0;
-   return `<g class="stream" role="button" tabindex="0" data-k="${key}" data-parent="${account}" aria-label="Explore ${accounts[key].label}, ${money(value)}">
-     <g ${mirrored?`transform="translate(${viewWidth} 0) scale(-1 1)"`:''}><path class="target" d="${ribbon}" fill="${streamColors[key]}"/>
-     <path d="${midline(0)}" class="current${negative?' subtract':''}"/>
-     <path d="${midline(0)}" fill="none" stroke="transparent" stroke-width="${Math.max(20,width)}"/>
-     </g>${txt(mirrored?viewWidth-start:start,y-width/2-7,label,'stream-label',mirrored?'end':'start')}
-   </g>`;
- }).join('');
+// Live Canvas particle engine for the Spending = Incomes proportional ledger views
+const ggCanvas=$('#flow-canvas');
+let ggTracks=[], ggParticles=[], ggViewBox=[0,0,1040,500], ggHoverId=null, ggAnimStarted=false;
+function ggSeedParticles(){
+  ggParticles=[];
+  let seed=202602;
+  const rand=()=>{seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};
+  for(const tr of ggTracks){
+    for(let i=0;i<tr.count;i++){
+      ggParticles.push({
+        tr, t:(i/tr.count+rand()*0.07)%1,
+        speed:0.0024+rand()*0.0011,
+        spread:(rand()-0.5)*tr.w,
+        r:2.0+rand()*1.1
+      });
+    }
+  }
 }
+function ggCubic(p0,p1,p2,p3,t){
+  const mt=1-t,mt2=mt*mt,t2=t*t;
+  return [
+    mt2*mt*p0[0]+3*mt2*t*p1[0]+3*mt*t2*p2[0]+t2*t*p3[0],
+    mt2*mt*p0[1]+3*mt2*t*p1[1]+3*mt*t2*p2[1]+t2*t*p3[1],
+    3*mt2*(p1[0]-p0[0])+6*mt*t*(p2[0]-p1[0])+3*t2*(p3[0]-p2[0]),
+    3*mt2*(p1[1]-p0[1])+6*mt*t*(p2[1]-p1[1])+3*t2*(p3[1]-p2[1])
+  ];
+}
+function ggPaintParticles(){
+  if(!ggCanvas)return;
+  const svg=$('#drawing');
+  const rect=svg.getBoundingClientRect();
+  const w=Math.max(1,rect.width), h=Math.max(1,rect.height);
+  const dpr=Math.min(2,window.devicePixelRatio||1);
+  const cw=Math.round(w*dpr), ch=Math.round(h*dpr);
+  if(ggCanvas.width!==cw || ggCanvas.height!==ch){ggCanvas.width=cw;ggCanvas.height=ch;}
+  const ctx=ggCanvas.getContext('2d');
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  ctx.clearRect(0,0,w,h);
+  if(!ggTracks.length)return;
+  const [vx,vy,vw,vh]=ggViewBox;
+  const scale=Math.min(w/vw,h/vh);
+  const ox=(w-vw*scale)/2, oy=(h-vh*scale)/2;
+  const pausedNow=document.body.classList.contains('motion-paused');
+  for(const p of ggParticles){
+    const match=!ggHoverId || ggHoverId===p.tr.id || (ggHoverId==='gdp' && (p.tr.parent==='gdp' || p.tr.id==='loop-top')) || (ggHoverId==='gdi' && (p.tr.parent==='gdi' || p.tr.id==='loop-bot'));
+    if(!pausedNow)p.t=(p.t+p.speed*(ggHoverId && match?1.45:1))%1;
+    const [x,y,tx,ty]=ggCubic(p.tr.p0,p.tr.p1,p.tr.p2,p.tr.p3,p.t);
+    const tl=Math.hypot(tx,ty)||1;
+    const sx=x+(-ty/tl)*p.spread, sy=y+(tx/tl)*p.spread;
+    const px=ox+(sx-vx)*scale, py=oy+(sy-vy)*scale;
+    const alpha=Math.sin(p.t*Math.PI)*(match?0.84:0.10);
+    if(alpha<=0.01)continue;
+    ctx.beginPath();
+    ctx.arc(px,py,Math.max(1.5,p.r*Math.min(1.15,Math.max(0.75,scale))),0,Math.PI*2);
+    ctx.fillStyle=p.tr.col;
+    ctx.globalAlpha=alpha;
+    ctx.fill();
+  }
+  ctx.globalAlpha=1;
+}
+function ggStartLoop(){
+  if(ggAnimStarted)return;
+  ggAnimStarted=true;
+  const step=()=>{ggPaintParticles();requestAnimationFrame(step);};
+  requestAnimationFrame(step);
+}
+
+const pctShare=(v,tot)=>{const p=100*v/tot;return (p<0?'−':'')+Math.abs(p).toFixed(1)+'%';};
+
+function drawLedgerLanding(){
+  const W=1040,H=500,colW=78,topY=126,maxH=302;
+  const vGDP=val('gdp'), vGDI=val('gdi'), vGap=vGDP-vGDI;
+  const maxTot=Math.max(vGDP,vGDI,1);
+  const pxPerU=maxH/maxTot;
+  const gdpH=vGDP*pxPerU, gdiH=vGDI*pxPerU;
+  const vNX=val('nx'), nxNeg=vNX<0, nxH=Math.abs(vNX)*pxPerU;
+  const baseY=topY+maxH;
+  const xL=338, xR=624;
+  const gdpTop=baseY-gdpH, gdiTop=baseY-gdiH;
+  const topHigh=Math.min(gdpTop,gdiTop);
+
+  ggTracks=[];
+  ggViewBox=[0,0,W,H];
+
+  let art=`<defs>
+    <marker id="gg-arr-t" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#0f5c66"/></marker>
+    <marker id="gg-arr-a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#d55e00"/></marker>
+  </defs>`;
+
+  // Dramatic "Spending = Incomes" centerpiece header (GDP and GDI headers clickable to zoom!)
+  art+=`<g class="ledger-hub" data-k="gdp" role="button" tabindex="0" aria-label="Explore GDP, ${money(vGDP)}">
+    <rect x="${xL-56}" y="12" width="${colW+112}" height="82" fill="transparent"/>
+    <text class="hub-title" x="${xL+colW/2}" y="52" text-anchor="middle" style="font:500 38px var(--display);fill:#0f5c66">Spending</text>
+    <text x="${xL+colW/2}" y="82" text-anchor="middle" style="font:600 15.5px var(--body);fill:#16191d">GDP  <tspan style="fill:#0f5c66">${money(vGDP)}</tspan></text>
+  </g>
+  <text x="520" y="54" text-anchor="middle" aria-hidden="true" style="font:400 40px var(--display);fill:#16191d">=</text>
+  <g class="ledger-hub" data-k="gdi" role="button" tabindex="0" aria-label="Explore GDI, ${money(vGDI)}">
+    <rect x="${xR-56}" y="12" width="${colW+112}" height="82" fill="transparent"/>
+    <text class="hub-title" x="${xR+colW/2}" y="52" text-anchor="middle" style="font:500 38px var(--display);fill:#d55e00">Incomes</text>
+    <text x="${xR+colW/2}" y="82" text-anchor="middle" style="font:600 15.5px var(--body);fill:#16191d">GDI  <tspan style="fill:#d55e00">${money(vGDI)}</tspan></text>
+  </g>
+  <line x1="20" y1="${baseY}" x2="${W-20}" y2="${baseY}" stroke="#16191d" stroke-width="1.2" aria-hidden="true"/>`;
+
+  // Discrepancy notch at top (clickable to #gap)
+  const gapRectX=vGDP<=vGDI?xL:xR;
+  const gapRectH=Math.max(3,Math.abs(gdpTop-gdiTop));
+  art+=`<g class="ledger-item" data-k="gap" role="button" tabindex="0" aria-label="Explore statistical discrepancy, ${money(vGap)}">
+    <rect x="430" y="${topHigh-28}" width="180" height="36" fill="transparent"/>
+    <line x1="${xL+colW}" y1="${gdpTop}" x2="${xR}" y2="${gdpTop}" stroke="#8b95a0" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="${xL+colW}" y1="${gdiTop}" x2="${xR}" y2="${gdiTop}" stroke="#8b95a0" stroke-width="1" stroke-dasharray="3 3"/>
+    <rect x="${gapRectX}" y="${topHigh}" width="${colW}" height="${gapRectH}" fill="#f2f6f6" stroke="#8b95a0" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="520" y="${topHigh-10}" text-anchor="middle" style="font:500 12.5px var(--body);fill:#4e5c5e">Discrepancy: <tspan style="font-weight:600;fill:#16191d">${money(vGap)}</tspan></text>
+  </g>`;
+
+  // Quiet circulation arcs between the two columns
+  const cTop=`M${xL+colW+12},198 C468,162 572,162 ${xR-12},198`;
+  const cBot=`M${xR-12},346 C572,382 468,382 ${xL+colW+12},346`;
+  art+=`<g aria-hidden="true">
+    <path d="${cTop}" fill="none" stroke="#0f5c66" stroke-width="1.8" stroke-opacity="0.72" marker-end="url(#gg-arr-t)"/>
+    <text x="520" y="162" text-anchor="middle" style="font:600 12.5px var(--body);fill:#0f5c66">Spending creates incomes</text>
+    <path d="${cBot}" fill="none" stroke="#d55e00" stroke-width="1.8" stroke-opacity="0.72" marker-end="url(#gg-arr-a)"/>
+    <text x="520" y="392" text-anchor="middle" style="font:600 12.5px var(--body);fill:#d55e00">Incomes create spending</text>
+  </g>`;
+  ggTracks.push(
+    {id:'loop-top',parent:'loop',col:'#0f5c66',count:14,w:5,p0:[xL+colW+12,198],p1:[468,162],p2:[572,162],p3:[xR-12,198]},
+    {id:'loop-bot',parent:'loop',col:'#d55e00',count:14,w:5,p0:[xR-12,346],p1:[572,382],p2:[468,382],p3:[xL+colW+12,346]}
+  );
+
+  // Left Expenditure stacked column + alluvial ribbons (bottom up: g, i, c)
+  const expNames={c:'Consumption',i:'Investment',g:'Government',nx:'Net exports'};
+  let curY=nxNeg?baseY+nxH:baseY;
+  const posExp=['g','i','c'];
+  const leftLabelY={c:198,i:326,g:388};
+  const xStart=204;
+  for(const key of posExp){
+    const v=val(key), h=Math.abs(v)*pxPerU, y0=curY-h;
+    curY=y0;
+    const ly=leftLabelY[key], col=streamColors[key], sh=pctShare(v,vGDP);
+    const ribbon=`M${xStart},${ly-h*0.18} C${xStart+65},${ly-h*0.18} ${xL-65},${y0} ${xL},${y0} L${xL},${y0+h} C${xL-65},${y0+h} ${xStart+65},${ly+h*0.18} ${xStart},${ly+h*0.18} Z`;
+    ggTracks.push({
+      id:key,parent:'gdp',col,count:Math.max(8,Math.round(Math.abs(v)/900000)),w:Math.min(34,h*0.36),
+      p0:[xStart,ly],p1:[xStart+65,ly],p2:[xL-65,y0+h/2],p3:[xL,y0+h/2]
+    });
+    art+=`<g class="ledger-item" role="button" tabindex="0" data-k="${key}" data-parent="gdp" aria-label="Explore ${accounts[key].label}, ${money(v)}">
+      <path d="${ribbon}" fill="${col}" fill-opacity="0.13"/>
+      <rect class="bar-seg target" x="${xL}" y="${y0}" width="${colW}" height="${h}" fill="${col}" stroke="#ffffff" stroke-width="1.2"/>
+      ${h>18?`<text x="${xL+colW/2}" y="${y0+h/2+5}" text-anchor="middle" style="font:600 13px var(--body);fill:${col==='#e0a81e'?'#16191d':'#ffffff'}">${sh}</text>`:''}
+      <text x="${xStart-12}" y="${ly-3}" text-anchor="end" style="font:600 15px var(--body);fill:#16191d">${expNames[key]}</text>
+      <text x="${xStart-12}" y="${ly+16}" text-anchor="end" style="font:600 14px var(--body);fill:${col}">${money(v)} <tspan style="font-weight:400;fill:#4e5c5e">(${sh})</tspan></text>
+    </g>`;
+  }
+  // Net exports subtraction notch at bottom-left (particles flow outward when negative)
+  const colNX=streamColors.nx, shNX=pctShare(vNX,vGDP);
+  ggTracks.push({
+    id:'nx',parent:'gdp',col:colNX,count:8,w:5,
+    p0:nxNeg?[xL,baseY+nxH/2]:[xStart,baseY+34],
+    p1:nxNeg?[xL-55,baseY+nxH/2]:[xStart+55,baseY+34],
+    p2:nxNeg?[xStart+55,baseY+34]:[xL-55,baseY+nxH/2],
+    p3:nxNeg?[xStart,baseY+34]:[xL,baseY+nxH/2]
+  });
+  art+=`<g class="ledger-item" role="button" tabindex="0" data-k="nx" data-parent="gdp" aria-label="Explore Net exports, ${money(vNX)}">
+    <rect x="${xStart-190}" y="${baseY+2}" width="${xL+colW-(xStart-190)}" height="54" fill="transparent"/>
+    <rect class="bar-seg target" x="${xL}" y="${baseY}" width="${colW}" height="${Math.max(4,nxH)}" fill="${colNX}" fill-opacity="0.28" stroke="${colNX}" stroke-width="1" stroke-dasharray="3 2"/>
+    <path d="M${xL},${baseY+Math.max(4,nxH)/2} C${xL-55},${baseY+Math.max(4,nxH)/2} ${xStart+55},${baseY+34} ${xStart},${baseY+34}" fill="none" stroke="${colNX}" stroke-width="8" stroke-opacity="0.22"/>
+    <text x="${xStart-12}" y="${baseY+30}" text-anchor="end" style="font:600 14.5px var(--body);fill:#16191d">Net exports</text>
+    <text x="${xStart-12}" y="${baseY+48}" text-anchor="end" style="font:600 13.5px var(--body);fill:${colNX}">${money(vNX)} <tspan style="font-weight:400;fill:#4e5c5e">(${shNX}${nxNeg?', subtracted':''})</tspan></text>
+  </g>`;
+
+  // Right Income stacked column + alluvial ribbons (bottom up: taxes, cfc, surplus, pay)
+  const incNames={pay:'Compensation',surplus:'Operating surplus',cfc:'Depreciation',taxes:'Taxes less subsidies'};
+  curY=baseY;
+  const incOrder=['taxes','cfc','surplus','pay'];
+  const rightLabelY={pay:192,surplus:298,cfc:356,taxes:404};
+  const xEnd=W-204;
+  for(const key of incOrder){
+    const v=val(key), h=Math.abs(v)*pxPerU, y0=curY-h;
+    curY=y0;
+    const ly=rightLabelY[key], col=streamColors[key], sh=pctShare(v,vGDI);
+    const ribbon=`M${xR+colW},${y0} C${xR+colW+65},${y0} ${xEnd-65},${ly-h*0.18} ${xEnd},${ly-h*0.18} L${xEnd},${ly+h*0.18} C${xEnd-65},${ly+h*0.18} ${xR+colW+65},${y0+h} ${xR+colW},${y0+h} Z`;
+    ggTracks.push({
+      id:key,parent:'gdi',col,count:Math.max(7,Math.round(Math.abs(v)/900000)),w:Math.min(30,h*0.36),
+      p0:[xR+colW,y0+h/2],p1:[xR+colW+65,y0+h/2],p2:[xEnd-65,ly],p3:[xEnd,ly]
+    });
+    art+=`<g class="ledger-item" role="button" tabindex="0" data-k="${key}" data-parent="gdi" aria-label="Explore ${accounts[key].label}, ${money(v)}">
+      <path d="${ribbon}" fill="${col}" fill-opacity="0.13"/>
+      <rect class="bar-seg target" x="${xR}" y="${y0}" width="${colW}" height="${h}" fill="${col}" stroke="#ffffff" stroke-width="1.2"/>
+      ${h>18?`<text x="${xR+colW/2}" y="${y0+h/2+5}" text-anchor="middle" style="font:600 12.5px var(--body);fill:${col==='#e0a81e'?'#16191d':'#ffffff'}">${sh}</text>`:''}
+      <text x="${xEnd+12}" y="${ly-3}" text-anchor="start" style="font:600 15px var(--body);fill:#16191d">${incNames[key]}</text>
+      <text x="${xEnd+12}" y="${ly+16}" text-anchor="start" style="font:600 14px var(--body);fill:${col}">${money(v)} <tspan style="font-weight:400;fill:#4e5c5e">(${sh})</tspan></text>
+    </g>`;
+  }
+  return art;
+}
+
+function drawLedgerSingle(account){
+  const W=940,H=440,colW=88,topY=92,maxH=286,baseY=topY+maxH;
+  const isGDI=account==='gdi';
+  const tot=val(account);
+  const pxPerU=maxH/Math.max(tot,1);
+  const xCol=isGDI?250:602;
+  const accent=isGDI?'#d55e00':'#0f5c66';
+  const title=isGDI?'Incomes (GDI)':'Spending (GDP)';
+  ggTracks=[];
+  ggViewBox=[0,0,W,H];
+
+  let art=`<g class="ledger-hub" data-k="${account}" role="button" tabindex="0" aria-label="${backLabel()}">
+    <rect x="${xCol-70}" y="8" width="${colW+140}" height="74" fill="transparent"/>
+    <text class="hub-title" x="${xCol+colW/2}" y="42" text-anchor="middle" style="font:500 32px var(--display);fill:${accent}">${title}</text>
+    <text x="${xCol+colW/2}" y="68" text-anchor="middle" style="font:600 15px var(--body);fill:#16191d">${money(tot)}  <tspan style="font-weight:400;fill:#4e5c5e">← Back</tspan></text>
+  </g>
+  <line x1="60" y1="${baseY}" x2="${W-60}" y2="${baseY}" stroke="#16191d" stroke-width="1.2" aria-hidden="true"/>`;
+
+  if(!isGDI){
+    const vNX=val('nx'), nxNeg=vNX<0, nxH=Math.abs(vNX)*pxPerU;
+    let curY=nxNeg?baseY+nxH:baseY;
+    const xStart=320;
+    const lyMap={c:164,i:284,g:344};
+    for(const key of ['g','i','c']){
+      const v=val(key), h=Math.abs(v)*pxPerU, y0=curY-h; curY=y0;
+      const ly=lyMap[key], col=streamColors[key], sh=pctShare(v,tot);
+      const ribbon=`M${xStart},${ly-h*0.18} C${xStart+110},${ly-h*0.18} ${xCol-110},${y0} ${xCol},${y0} L${xCol},${y0+h} C${xCol-110},${y0+h} ${xStart+110},${ly+h*0.18} ${xStart},${ly+h*0.18} Z`;
+      ggTracks.push({id:key,parent:'gdp',col,count:Math.max(9,Math.round(Math.abs(v)/850000)),w:Math.min(34,h*0.36),p0:[xStart,ly],p1:[xStart+110,ly],p2:[xCol-110,y0+h/2],p3:[xCol,y0+h/2]});
+      art+=`<g class="ledger-item" role="button" tabindex="0" data-k="${key}" data-parent="gdp" aria-label="Explore ${accounts[key].label}, ${money(v)}">
+        <path d="${ribbon}" fill="${col}" fill-opacity="0.14"/>
+        <rect class="bar-seg target" x="${xCol}" y="${y0}" width="${colW}" height="${h}" fill="${col}" stroke="#ffffff" stroke-width="1.2"/>
+        ${h>18?`<text x="${xCol+colW/2}" y="${y0+h/2+5}" text-anchor="middle" style="font:600 13.5px var(--body);fill:${col==='#e0a81e'?'#16191d':'#ffffff'}">${sh}</text>`:''}
+        <text x="${xStart-14}" y="${ly-3}" text-anchor="end" style="font:600 16px var(--body);fill:#16191d">${accounts[key].label}</text>
+        <text x="${xStart-14}" y="${ly+17}" text-anchor="end" style="font:600 14.5px var(--body);fill:${col}">${money(v)} <tspan style="font-weight:400;fill:#4e5c5e">(${sh})</tspan></text>
+      </g>`;
+    }
+    const colNX=streamColors.nx, shNX=pctShare(vNX,tot);
+    ggTracks.push({id:'nx',parent:'gdp',col:colNX,count:9,w:5,p0:nxNeg?[xCol,baseY+nxH/2]:[xStart,baseY+32],p1:nxNeg?[xCol-90,baseY+nxH/2]:[xStart+90,baseY+32],p2:nxNeg?[xStart+90,baseY+32]:[xCol-90,baseY+nxH/2],p3:nxNeg?[xStart,baseY+32]:[xCol,baseY+nxH/2]});
+    art+=`<g class="ledger-item" role="button" tabindex="0" data-k="nx" data-parent="gdp" aria-label="Explore Net exports, ${money(vNX)}">
+      <rect x="${xStart-200}" y="${baseY+2}" width="${xCol+colW-(xStart-200)}" height="54" fill="transparent"/>
+      <rect class="bar-seg target" x="${xCol}" y="${baseY}" width="${colW}" height="${Math.max(4,nxH)}" fill="${colNX}" fill-opacity="0.28" stroke="${colNX}" stroke-width="1" stroke-dasharray="3 2"/>
+      <path d="M${xCol},${baseY+Math.max(4,nxH)/2} C${xCol-90},${baseY+Math.max(4,nxH)/2} ${xStart+90},${baseY+32} ${xStart},${baseY+32}" fill="none" stroke="${colNX}" stroke-width="8" stroke-opacity="0.22"/>
+      <text x="${xStart-14}" y="${baseY+28}" text-anchor="end" style="font:600 15.5px var(--body);fill:#16191d">Net exports</text>
+      <text x="${xStart-14}" y="${baseY+46}" text-anchor="end" style="font:600 14px var(--body);fill:${colNX}">${money(vNX)} <tspan style="font-weight:400;fill:#4e5c5e">(${shNX}${nxNeg?', subtracted':''})</tspan></text>
+    </g>`;
+  } else {
+    let curY=baseY;
+    const xEnd=620;
+    const lyMap={pay:162,surplus:264,cfc:320,taxes:366};
+    for(const key of ['taxes','cfc','surplus','pay']){
+      const v=val(key), h=Math.abs(v)*pxPerU, y0=curY-h; curY=y0;
+      const ly=lyMap[key], col=streamColors[key], sh=pctShare(v,tot);
+      const ribbon=`M${xCol+colW},${y0} C${xCol+colW+110},${y0} ${xEnd-110},${ly-h*0.18} ${xEnd},${ly-h*0.18} L${xEnd},${ly+h*0.18} C${xEnd-110},${ly+h*0.18} ${xCol+colW+110},${y0+h} ${xCol+colW},${y0+h} Z`;
+      ggTracks.push({id:key,parent:'gdi',col,count:Math.max(8,Math.round(Math.abs(v)/850000)),w:Math.min(32,h*0.36),p0:[xCol+colW,y0+h/2],p1:[xCol+colW+110,y0+h/2],p2:[xEnd-110,ly],p3:[xEnd,ly]});
+      art+=`<g class="ledger-item" role="button" tabindex="0" data-k="${key}" data-parent="gdi" aria-label="Explore ${accounts[key].label}, ${money(v)}">
+        <path d="${ribbon}" fill="${col}" fill-opacity="0.14"/>
+        <rect class="bar-seg target" x="${xCol}" y="${y0}" width="${colW}" height="${h}" fill="${col}" stroke="#ffffff" stroke-width="1.2"/>
+        ${h>18?`<text x="${xCol+colW/2}" y="${y0+h/2+5}" text-anchor="middle" style="font:600 13.5px var(--body);fill:${col==='#e0a81e'?'#16191d':'#ffffff'}">${sh}</text>`:''}
+        <text x="${xEnd+14}" y="${ly-3}" text-anchor="start" style="font:600 16px var(--body);fill:#16191d">${accounts[key].label}</text>
+        <text x="${xEnd+14}" y="${ly+17}" text-anchor="start" style="font:600 14.5px var(--body);fill:${col}">${money(v)} <tspan style="font-weight:400;fill:#4e5c5e">(${sh})</tspan></text>
+      </g>`;
+    }
+  }
+  return art;
+}
+
+function drawGapView(){
+  const W=940,H=360,vGDP=val('gdp'),vGDI=val('gdi'),vGap=vGDP-vGDI;
+  ggTracks=[];
+  ggViewBox=[0,0,W,H];
+  return `<g class="ledger-hub" data-k="gap" role="button" tabindex="0" aria-label="${backLabel()}">
+    <text class="hub-title" x="470" y="54" text-anchor="middle" style="font:500 34px var(--display);fill:#16191d">Statistical discrepancy</text>
+    <text x="470" y="88" text-anchor="middle" style="font:600 22px var(--body);fill:#0f5c66">${money(vGap)} <tspan style="font-weight:400;font-size:15px;fill:#4e5c5e">(${pctShare(vGap,vGDP)} of GDP)  ← Back</tspan></text>
+  </g>
+  <g class="ledger-hub" data-k="gdp" role="button" tabindex="0" aria-label="Explore GDP, ${money(vGDP)}">
+    <rect x="200" y="136" width="220" height="140" fill="#e3f0f1" stroke="#0f5c66" stroke-width="2" rx="2"/>
+    <text x="310" y="186" text-anchor="middle" style="font:500 28px var(--display);fill:#0f5c66">GDP</text>
+    <text x="310" y="220" text-anchor="middle" style="font:600 22px var(--body);fill:#16191d">${money(vGDP)}</text>
+    <text x="310" y="248" text-anchor="middle" style="font:400 13.5px var(--body);fill:#4e5c5e">Expenditure approach</text>
+  </g>
+  <text x="470" y="216" text-anchor="middle" style="font:400 36px var(--display);fill:#16191d">−</text>
+  <g class="ledger-hub" data-k="gdi" role="button" tabindex="0" aria-label="Explore GDI, ${money(vGDI)}">
+    <rect x="520" y="136" width="220" height="140" fill="#fbe9dc" stroke="#d55e00" stroke-width="2" rx="2"/>
+    <text x="630" y="186" text-anchor="middle" style="font:500 28px var(--display);fill:#d55e00">GDI</text>
+    <text x="630" y="220" text-anchor="middle" style="font:600 22px var(--body);fill:#16191d">${money(vGDI)}</text>
+    <text x="630" y="248" text-anchor="middle" style="font:400 13.5px var(--body);fill:#4e5c5e">Income approach</text>
+  </g>`;
+}
+
 function draw(){
- const k=trail.at(-1),svg=$('#drawing'), a='var(--a)',b='var(--b)';
+ const k=trail.at(-1),svg=$('#drawing');
  const upstream=accounts.gdp.children.includes(trail[1]) || accounts.gdi.children.includes(trail[1]);
- const x1=335,x2=605,y=210,r=78;
- let art='<defs>'+['a','b'].map(s=>'<marker id="tip-'+s+'" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="var(--'+s+')" stroke-width="1.4"/></marker>').join('')+'</defs>';
+ let art='';
  if(!k){
- const routes=['M335 124C335 44 605 44 605 114','M605 296C605 376 335 376 335 306'];
- art+='<g transform="translate(65 0)">';
- routes.forEach((p,i)=>{
-     const c=i?b:a;
-     const arrow='ribbon-tip-'+i;
-     art+=`<defs><marker id="${arrow}" orient="auto" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="7" refY="5"><path d="M1 1.5L8.5 5L1 8.5Z" fill="${c}"/></marker></defs>`;
-     art+=line(p,i?'var(--second)':'var(--wash)',18,'stroke-linecap="round"');
-     art+=line(p,c,3,`marker-end="url(#${arrow})"`);
-     art+=line(p,c,2,'class="loop-current" opacity="0.45"');
- });
-   art+='<text x="470" y="34" class="loop-caption" text-anchor="middle" style="fill:var(--a)">Spending creates incomes →</text>';
-   art+='<text x="470" y="394" class="loop-caption" text-anchor="middle" style="fill:var(--b)">← Incomes create spending</text>';
- art+='</g>'+accountStreams('gdp',x1+65,false)+accountStreams('gdi',x1+65,false)+links('gdp',x1+65,y,r,'a')+links('gdi',x2+65,y,r,'b');
+   art=drawLedgerLanding();
+   svg.setAttribute('viewBox','0 0 1040 500');
  }else if(upstream){
-   art+=riverDiagram(k);
+   art=riverDiagram(k);
+   const vb=compactRiver.matches && detailedRivers.includes(k)?[0,0,500,670]:[0,0,940,430];
+   ggViewBox=vb;
+   svg.setAttribute('viewBox',vb.join(' '));
+ }else if(k==='gdp'||k==='gdi'){
+   art=drawLedgerSingle(k);
+   svg.setAttribute('viewBox','0 0 940 440');
  }else{
- const side=trail[0]==='gdi'?'b':'a';
- art+=['gdp','gdi'].includes(k)?accountStreams(k,640,true)+links(k,k==='gdi'?300:640,210,104,side):links(k,365,210,104,side);
+   art=drawGapView();
+   svg.setAttribute('viewBox','0 0 940 360');
  }
  svg.classList.toggle('zoomed',Boolean(k));
  svg.classList.toggle('income-detail',trail[0]==='gdi');
- svg.setAttribute('viewBox',compactRiver.matches && upstream && detailedRivers.includes(k)?'0 0 500 670':k?'0 0 940 430':'0 0 1070 430');
  svg.innerHTML=art;
+ ggHoverId=null;
+ ggSeedParticles();
+ ggPaintParticles();
+ ggStartLoop();
  svg.querySelectorAll('[data-river]').forEach(g=>{
    g.onclick=()=>go(g.dataset.river ? [...trail,...g.dataset.river.split('/')] : backPath());
+   g.onmouseenter=()=>{ggHoverId=g.dataset.track||null;};
+   g.onmouseleave=()=>{ggHoverId=null;};
+   g.onfocus=()=>{ggHoverId=g.dataset.track||null;};
+   g.onblur=()=>{ggHoverId=null;};
    g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();g.onclick()}};
  });
  svg.querySelectorAll('[data-k]').forEach(g=>{
- g.onclick=()=>g.dataset.parent?go([g.dataset.parent,g.dataset.k]):select(g.dataset.k);
- g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();g.onclick()}};
+   g.onclick=()=>g.dataset.parent?go([g.dataset.parent,g.dataset.k]):select(g.dataset.k);
+   g.onmouseenter=()=>{ggHoverId=g.dataset.k;};
+   g.onmouseleave=()=>{ggHoverId=null;};
+   g.onfocus=()=>{ggHoverId=g.dataset.k;};
+   g.onblur=()=>{ggHoverId=null;};
+   g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();g.onclick()}};
  });
 }
 function button(text,fn){const b=document.createElement('button');b.textContent=text;b.onclick=fn;return b}
@@ -342,6 +618,7 @@ function formatMetric(v,u){
   return sign + (u==='$B'?'$'+abs+'B':u==='$'?'$'+abs:abs+(u==='pp'?' pp':u));
 }
 function sourceName(id){
+  if(!id)return '1.10';
   return id.replace(/^[TU](\d)(\d{2})(\d{2})([A-Z]?)$/,(_,section,table,sub,suffix)=>
     section+'.'+Number(table)+(Number(sub)?'.'+Number(sub):'')+suffix+(id.startsWith('U')?'U':''));
 }

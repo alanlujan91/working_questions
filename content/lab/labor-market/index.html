@@ -7,12 +7,13 @@
 <link rel="stylesheet" href="{{assets}}/theme.css">
 <link rel="stylesheet" href="piece.css?v=3"></head><body>
 <header class="site"><div class="wrap"><a class="brand" href="../../index.html"><img class="brand-mark" src="../../site/mike-workbench.png" width="76" height="51" alt=""><span class="brand-name">Macro Desk</span></a><nav class="site-nav" aria-label="Site"><a href="../../questions/index.html">Questions</a><a href="../../index.html#t-monthly">Releases</a><a href="../../index.html#t-lab" aria-current="page">Data Viz</a><a href="../../calendar/index.html">Calendar</a><a href="../../about/index.html">About</a></nav></div></header>
-<div class="lab-titlebar"><div class="lab-title-group"><h1 id="page-title">{{title}}</h1><span class="title-cue">(click any tank or flow to explore)</span></div><p class="explore-cue" id="page-cue"></p></div>
+<div class="lab-titlebar"><div class="lab-title-group"><h1 id="page-title">{{title}}</h1><span class="title-cue">(click any pool or flow to explore)</span></div><p class="explore-cue" id="page-cue"></p></div>
 <main class="wall">
 
-  <section class="stage" id="stage" aria-label="Isometric plant of labor market stocks and flows">
+  <section class="stage" id="stage" aria-label="Isometric pools of labor market stocks and flows">
     <div class="camera" id="camera">
-      <svg id="scene" role="group" aria-label="Three tanks hold the employed, unemployed and people not in the labor force; pipes between them carry the month's flows."></svg>
+      <svg id="scene" role="group" aria-label="Three pools hold the employed, unemployed and people not in the labor force; channels between them carry the month's flows."></svg>
+      <canvas id="flow-canvas" aria-hidden="true"></canvas>
     </div>
     <div class="stage-tools"><strong id="selection" aria-live="polite"></strong><button id="motion" type="button">Pause flow</button><button type="button" popovertarget="release-details">Release details</button></div>
   </section>

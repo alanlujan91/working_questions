@@ -31,20 +31,21 @@ code{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
 .stage{position:relative;overflow:hidden;min-width:0}
 .camera{position:absolute;inset:0;transform-origin:0 0;transition:transform .9s cubic-bezier(.22,.8,.18,1)}
 .camera.instant{transition:none}
-#scene{display:block;width:100%;height:100%}
+#scene{display:block;width:100%;height:100%;position:relative;z-index:1}
+#flow-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
 #scene text{font-family:'Jost',sans-serif;paint-order:stroke;stroke:var(--page);stroke-linejoin:round}
 .tank,.pipe{cursor:pointer;outline:none;transition:opacity .25s ease,transform .22s ease,filter .22s ease}
 .tank .focus,.pipe .focus{opacity:0;transition:opacity .2s ease}
 .tank:focus-visible .focus,.pipe:focus-visible .focus,.tank:hover .focus,.pipe:hover .focus{opacity:1}
 .tank .shell,.pipe .lanes{transition:transform .2s cubic-bezier(.22,.8,.18,1),filter .2s ease}
-.tank:hover .shell{transform:translateY(-5px);filter:brightness(1.16) saturate(1.12) drop-shadow(0 8px 14px rgba(15,92,102,.24))}
-.pipe:hover .lanes{filter:brightness(1.18) saturate(1.14) drop-shadow(0 4px 10px rgba(22,25,29,.22))}
-#scene:not(.scene-dim):has(.tank:hover) .tank:not(:hover),#scene:not(.scene-dim):has(.tank:hover) .pipe{opacity:.48}
-#scene:not(.scene-dim):has(.pipe:hover) .pipe:not(:hover),#scene:not(.scene-dim):has(.pipe:hover) .tank{opacity:.62}
-#scene.scene-dim .tank:not(.on),#scene.scene-dim .pipe:not(.on){opacity:.28}
+.tank:hover .shell{transform:translateY(-4px);filter:brightness(1.06) drop-shadow(0 6px 12px rgba(15,92,102,.18))}
+.pipe:hover .lanes{filter:brightness(1.06)}
+#scene:not(.scene-dim):has(.tank:hover) .tank:not(:hover),#scene:not(.scene-dim):has(.tank:hover) .pipe{opacity:.42}
+#scene:not(.scene-dim):has(.pipe:hover) .pipe:not(:hover),#scene:not(.scene-dim):has(.pipe:hover) .tank{opacity:.52}
+#scene.scene-dim .tank:not(.on),#scene.scene-dim .pipe:not(.on){opacity:.26}
 #scene.scene-dim:has(.tank:not(.on):hover) .on,#scene.scene-dim:has(.pipe:not(.on):hover) .on{opacity:.55}
 #scene.scene-dim .tank:hover,#scene.scene-dim .pipe:hover,#scene.scene-dim .tank:focus-visible,#scene.scene-dim .pipe:focus-visible{opacity:1}
-body:not(.sel) .stage-tools strong::after{content:" · Click any tank or flow to inspect";font-weight:400;font-size:13.5px;color:var(--sub)}
+body:not(.sel) .stage-tools strong::after{content:" · Click any pool or flow to inspect";font-weight:400;font-size:13.5px;color:var(--sub)}
 .hint{position:absolute;right:22px;bottom:16px;font-size:13px;color:var(--sub);margin:0}
 
 .tile { background: var(--tile); position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 12px 14px 10px; min-width: 0; }
@@ -97,7 +98,7 @@ table.t .plain { color: var(--muted); font-size: 12px; white-space: normal; }
 #release-details:not(:popover-open) {display:none}
 #release-details:popover-open {display:grid;gap:18px}
 .tile {padding:16px}
-.stage-tools {position:absolute;bottom:8px;left:12px;right:12px;display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-wrap:wrap}
+.stage-tools {position:absolute;bottom:8px;left:12px;right:12px;z-index:5;display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-wrap:wrap}
 .stage-tools strong {margin-right:auto}
 .stage-tools button {background:white;color:var(--ink);padding:7px 12px;border:1px solid var(--ink)}
 .stage-tools button:hover {background:var(--ink);color:white}
