@@ -123,7 +123,6 @@ def render(markdown_text: str, title: str | None = None) -> str:
     return (
         '<!doctype html>\n<html lang="en"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
-        '<meta name="robots" content="noindex">'
         f'<title>{html.escape(heading)}</title>'
         '<link rel="stylesheet" href="../site/theme.css?v=8"><link rel="stylesheet" href="../site/about.css?v=2"></head>\n'
         '<body><header class="site"><div class="wrap"><a class="brand" href="../index.html"><img class="brand-mark" src="../site/mike-workbench.png?v=3" width="72" height="53" alt=""><span class="brand-name">Macro Desk</span></a>'

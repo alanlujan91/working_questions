@@ -283,7 +283,7 @@ def archive_html(index: dict) -> str:
             if counts.get(cid):
                 tab_btns.append(f'<button type="button" role="tab" class="q-tab" data-cat="{esc(cid, quote=True)}" aria-selected="false">{esc(label)}<span class="tab-n">{counts[cid]}</span></button>')
         tabs_html = f'<div class="q-tabs" id="qtabs" role="tablist" aria-label="Question topics">{"".join(tab_btns)}</div>'
-    return ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">'
+    return ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>All questions · Macro Desk</title><link rel="stylesheet" href="../site/theme.css?v=8"><link rel="stylesheet" href="../site/questions.css?v=2"></head>\n'
             '<body><header class="site"><div class="wrap"><a class="brand" href="../index.html"><img class="brand-mark" src="../site/mike-workbench.png?v=3" width="72" height="53" alt=""><span class="brand-name">Macro Desk</span></a>'
             '<nav class="site-nav" aria-label="Site"><a href="index.html" aria-current="page">Questions</a><a href="../index.html#t-monthly">Releases</a><a href="../index.html#t-lab">Data Viz</a><a href="../calendar/index.html">Calendar</a><a href="../about/index.html">About</a></nav></div></header>'

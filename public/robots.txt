@@ -1,7 +1,11 @@
-# Private beta: keep out of search indexes until public launch, but let AI agents read the site.
+# Private beta: open to Google (Search and Gemini) and AI agents; every other crawler stays out until public launch.
 # A crawler follows the most specific group that names it, so the AI groups below override the catch-all.
 # Site map for AI agents: llms.txt
 
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Google-InspectionTool
+User-agent: GoogleOther
 User-agent: ClaudeBot
 User-agent: Claude-User
 User-agent: Claude-SearchBot
