@@ -318,6 +318,22 @@
       // [G4 additive] series with mark:"bar" draw as light columns (one rect per period) UNDER the lines.
       series.forEach(function (s) { if (s.mark === "bar")
         marks.push(Plot.rectY(view, { x: "date", interval: barInterval, y: s.key, fill: s.color, fillOpacity: 0.25 })); });
+      // Optional faint shaded gap between two lines, tinted in whichever series is higher.
+      if (spec.difference_fill) (function (df) {
+        var lineSeries = series.filter(function (s) { return s.mark !== "bar"; });
+        var s0 = (df && df.keys && df.keys[0]) ? lineSeries.filter(function (s) { return s.key === df.keys[0]; })[0] : lineSeries[0];
+        var s1 = (df && df.keys && df.keys[1]) ? lineSeries.filter(function (s) { return s.key === df.keys[1]; })[0] : lineSeries[1];
+        if (!s0 || !s1 || !Plot.differenceY) return;
+        var op = (df && df.opacity != null) ? df.opacity : 0.14;
+        var diffRows = view.filter(function (r) { return r[s0.key] != null && r[s1.key] != null; });
+        if (diffRows.length < 2) return;
+        marks.push(Plot.differenceY(diffRows, {
+          x: "date", y1: s1.key, y2: s0.key,
+          positiveFill: s0.color, negativeFill: s1.color,
+          positiveFillOpacity: op, negativeFillOpacity: op,
+          stroke: "none", curve: "linear"
+        }));
+      })(spec.difference_fill);
       series.forEach(function (s) { if (s.mark !== "bar")
         marks.push(Plot.lineY(bridgeRows(spec, view, s.key), { x: "date", y: s.key, stroke: s.color, strokeWidth: s.width || 2.6, strokeOpacity: s.opacity == null ? 1 : s.opacity, curve: "linear", strokeDasharray: s.dash }));
       });

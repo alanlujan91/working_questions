@@ -1,0 +1,358 @@
+{
+  "schema": 1,
+  "id": "jobs-gender-monthly",
+  "type": "stacked_column",
+  "title": "Monthly change in nonfarm employment: men and women",
+  "subtitle": "Monthly job gains, total nonfarm, thousands. November 2026: men -42k, women +36k (total -6k).",
+  "caption": "CES, seasonally adjusted. Dotted red line marks the start of the term (January 2025). Mike Konczal.",
+  "series": [
+    {
+      "key": "men",
+      "label": "Men",
+      "color": "#2c3254"
+    },
+    {
+      "key": "women",
+      "label": "Women",
+      "color": "#ff8361"
+    }
+  ],
+  "y": {
+    "suffix": "k",
+    "decimals": 0,
+    "tip_decimals": 1,
+    "signed": true
+  },
+  "vlines": [
+    {
+      "date": "2025-01-01",
+      "label": "Start of term",
+      "color": "#B23A48"
+    }
+  ],
+  "bar_labels": true,
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2025",
+      "label": "Since Jan 2025",
+      "start": "2025-01-01"
+    },
+    {
+      "id": "2023",
+      "label": "Since Jan 2023",
+      "start": "2023-01-01"
+    },
+    {
+      "id": "max",
+      "label": "Since Jan 2022",
+      "start": null
+    }
+  ],
+  "default_window": "2025",
+  "data": [
+    {
+      "date": "2022-01-01",
+      "men": 88,
+      "women": 102
+    },
+    {
+      "date": "2022-02-01",
+      "men": 448,
+      "women": 371
+    },
+    {
+      "date": "2022-03-01",
+      "men": 243,
+      "women": 247
+    },
+    {
+      "date": "2022-04-01",
+      "men": 128,
+      "women": 180
+    },
+    {
+      "date": "2022-05-01",
+      "men": 131,
+      "women": 170
+    },
+    {
+      "date": "2022-06-01",
+      "men": 189,
+      "women": 245
+    },
+    {
+      "date": "2022-07-01",
+      "men": 346,
+      "women": 368
+    },
+    {
+      "date": "2022-08-01",
+      "men": 122,
+      "women": 168
+    },
+    {
+      "date": "2022-09-01",
+      "men": 99,
+      "women": 121
+    },
+    {
+      "date": "2022-10-01",
+      "men": 199,
+      "women": 158
+    },
+    {
+      "date": "2022-11-01",
+      "men": 125,
+      "women": 178
+    },
+    {
+      "date": "2022-12-01",
+      "men": 20,
+      "women": 80
+    },
+    {
+      "date": "2023-01-01",
+      "men": 235,
+      "women": 199
+    },
+    {
+      "date": "2023-02-01",
+      "men": 177,
+      "women": 113
+    },
+    {
+      "date": "2023-03-01",
+      "men": -3,
+      "women": 71
+    },
+    {
+      "date": "2023-04-01",
+      "men": 127,
+      "women": 114
+    },
+    {
+      "date": "2023-05-01",
+      "men": 125,
+      "women": 155
+    },
+    {
+      "date": "2023-06-01",
+      "men": 116,
+      "women": 109
+    },
+    {
+      "date": "2023-07-01",
+      "men": 61,
+      "women": 102
+    },
+    {
+      "date": "2023-08-01",
+      "men": 91,
+      "women": 127
+    },
+    {
+      "date": "2023-09-01",
+      "men": 50,
+      "women": 106
+    },
+    {
+      "date": "2023-10-01",
+      "men": 86,
+      "women": 73
+    },
+    {
+      "date": "2023-11-01",
+      "men": 17,
+      "women": 110
+    },
+    {
+      "date": "2023-12-01",
+      "men": 43,
+      "women": 111
+    },
+    {
+      "date": "2024-01-01",
+      "men": 47,
+      "women": 128
+    },
+    {
+      "date": "2024-02-01",
+      "men": 120,
+      "women": 86
+    },
+    {
+      "date": "2024-03-01",
+      "men": 108,
+      "women": 120
+    },
+    {
+      "date": "2024-04-01",
+      "men": 49,
+      "women": 15
+    },
+    {
+      "date": "2024-05-01",
+      "men": 43,
+      "women": 35
+    },
+    {
+      "date": "2024-06-01",
+      "men": 48,
+      "women": 39
+    },
+    {
+      "date": "2024-07-01",
+      "men": 62,
+      "women": -9
+    },
+    {
+      "date": "2024-08-01",
+      "men": -41,
+      "women": 50
+    },
+    {
+      "date": "2024-09-01",
+      "men": 95,
+      "women": 60
+    },
+    {
+      "date": "2024-10-01",
+      "men": 22,
+      "women": 11
+    },
+    {
+      "date": "2024-11-01",
+      "men": 88,
+      "women": 46
+    },
+    {
+      "date": "2024-12-01",
+      "men": 120,
+      "women": 117
+    },
+    {
+      "date": "2025-01-01",
+      "men": -66,
+      "women": 18
+    },
+    {
+      "date": "2025-02-01",
+      "men": 28,
+      "women": 14
+    },
+    {
+      "date": "2025-03-01",
+      "men": 26,
+      "women": 41
+    },
+    {
+      "date": "2025-04-01",
+      "men": 8,
+      "women": 100
+    },
+    {
+      "date": "2025-05-01",
+      "men": -7,
+      "women": 20
+    },
+    {
+      "date": "2025-06-01",
+      "men": -8,
+      "women": -12
+    },
+    {
+      "date": "2025-07-01",
+      "men": 33,
+      "women": 31
+    },
+    {
+      "date": "2025-08-01",
+      "men": -128,
+      "women": 58
+    },
+    {
+      "date": "2025-09-01",
+      "men": 75,
+      "women": 1
+    },
+    {
+      "date": "2025-10-01",
+      "men": -70,
+      "women": -70
+    },
+    {
+      "date": "2025-11-01",
+      "men": 32,
+      "women": 9
+    },
+    {
+      "date": "2025-12-01",
+      "men": -23,
+      "women": 6
+    },
+    {
+      "date": "2026-01-01",
+      "men": 67,
+      "women": 93
+    },
+    {
+      "date": "2026-02-01",
+      "men": -129,
+      "women": -27
+    },
+    {
+      "date": "2026-03-01",
+      "men": 116,
+      "women": 98
+    },
+    {
+      "date": "2026-04-01",
+      "men": 64,
+      "women": 84
+    },
+    {
+      "date": "2026-05-01",
+      "men": 14,
+      "women": 49
+    },
+    {
+      "date": "2026-06-01",
+      "men": -58,
+      "women": 89
+    },
+    {
+      "date": "2026-07-01",
+      "men": 22,
+      "women": -32
+    },
+    {
+      "date": "2026-08-01",
+      "men": 40,
+      "women": 146
+    },
+    {
+      "date": "2026-09-01",
+      "men": 25,
+      "women": -22
+    },
+    {
+      "date": "2026-10-01",
+      "men": 55,
+      "women": 89
+    },
+    {
+      "date": "2026-11-01",
+      "men": -42,
+      "women": 36
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

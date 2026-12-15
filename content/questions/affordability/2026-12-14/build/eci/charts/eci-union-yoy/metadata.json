@@ -1,0 +1,26 @@
+{
+  "id": "eci-union-yoy",
+  "calc": "union",
+  "params": {},
+  "seasonal": "NSA",
+  "units": "percent",
+  "basket": "Wages and salaries, private industry, union workers (CIU2020000000510A) and nonunion workers (CIU2020000000520A)",
+  "denominator": "the same quarter one year earlier (BLS's 12-month change)",
+  "horizon": "12-month change, all history",
+  "source": {
+    "script": "02_ECI_analysis.R::draw_union (282-291)",
+    "outputs": "graphics/ECI_union_YoY.png",
+    "note": "Interpretive title 'Union Wage Growth Rebounds to 4.3%, Nonunion Slips to 3.0%' replaced. The union and nonunion pairing is confirmed from ci.subcell (23 Union, 24 Nonunion) on the first refresh. Small-sample series are volatile and not seasonally adjusted."
+  },
+  "series": {
+    "union_12m_nsa": "CIU2020000000510A",
+    "nonunion_12m_nsa": "CIU2020000000520A"
+  },
+  "run_id": "run-20261111T144509Z-bcd2",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "nonunion_pct": 3,
+    "union_pct": 4.3
+  }
+}

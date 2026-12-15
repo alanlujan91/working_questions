@@ -1,0 +1,23 @@
+{
+  "id": "jobs-flows-four-types",
+  "method_version": 1,
+  "series": [
+    "LNS17100000",
+    "LNS17400000",
+    "LNS17600000",
+    "LNS17900000",
+    "LNS13000000",
+    "LNS11000000"
+  ],
+  "seasonal": "SA",
+  "units": "percent of current civilian labor force; bars in percentage points",
+  "population": "Civilian noninstitutional population, 16 and over (CPS gross flows)",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "du_pp": -0.113,
+    "eu_pct_lf": 0.686,
+    "un_pct_lf": -0.942
+  }
+}

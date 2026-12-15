@@ -1,0 +1,26 @@
+{
+  "id": "ipums-occupation-industry-switching",
+  "source": {
+    "path": "command_line_AI_projects/AI_occupations_industry/blog/data/monthly_series.csv",
+    "script": "command_line_AI_projects/AI_occupations_industry/blog/5_switching_analysis.R",
+    "vintage": "Saved linked CPS employment transitions",
+    "source_sha256": "c11c41e956266351ab740308d31a85820729a04b604f380858e89c28c39fcdd2",
+    "script_sha256": "2b342fb270178776d1d1e883e3d03b33f6ea9115d85d3047885f702d8dbbc8fc",
+    "file": "switching.csv",
+    "sha256": "c11c41e956266351ab740308d31a85820729a04b604f380858e89c28c39fcdd2"
+  },
+  "measure": "percent",
+  "params": {
+    "date": "date",
+    "scale": 100,
+    "labels": {
+      "occ_adj": "Major occupation",
+      "ind_adj": "Industry sector"
+    }
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "rows": 366
+  }
+}

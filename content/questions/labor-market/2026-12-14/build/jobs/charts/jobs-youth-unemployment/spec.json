@@ -1,0 +1,887 @@
+{
+  "schema": 1,
+  "id": "jobs-youth-unemployment",
+  "type": "line",
+  "title": "Unemployment rate, ages 20-24, men and women",
+  "subtitle": "Seasonally adjusted. Dots mark December 2019.",
+  "caption": "BLS, CPS, ages 20-24, seasonally adjusted. Mike Konczal. The line is drawn straight across the missing month for display only.",
+  "series": [
+    {
+      "key": "men",
+      "label": "Men, ages 20-24",
+      "color": "#2c3254",
+      "tip_key": "men_raw"
+    },
+    {
+      "key": "women",
+      "label": "Women, ages 20-24",
+      "color": "#ff8361",
+      "tip_key": "women_raw"
+    }
+  ],
+  "y": {
+    "suffix": "%",
+    "decimals": 1
+  },
+  "show_latest": true,
+  "mark_dates": [
+    "2019-12-01"
+  ],
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2022",
+      "label": "Since Jan 2022",
+      "start": "2022-01-01"
+    },
+    {
+      "id": "max",
+      "label": "Max (2017)",
+      "start": null
+    }
+  ],
+  "default_window": "max",
+  "data": [
+    {
+      "date": "2017-01-01",
+      "men": 9.3,
+      "women": 7,
+      "men_raw": 9.3,
+      "women_raw": 7
+    },
+    {
+      "date": "2017-02-01",
+      "men": 9.6,
+      "women": 6.4,
+      "men_raw": 9.6,
+      "women_raw": 6.4
+    },
+    {
+      "date": "2017-03-01",
+      "men": 8.3,
+      "women": 6.1,
+      "men_raw": 8.3,
+      "women_raw": 6.1
+    },
+    {
+      "date": "2017-04-01",
+      "men": 8.2,
+      "women": 6.4,
+      "men_raw": 8.2,
+      "women_raw": 6.4
+    },
+    {
+      "date": "2017-05-01",
+      "men": 7.7,
+      "women": 5.3,
+      "men_raw": 7.7,
+      "women_raw": 5.3
+    },
+    {
+      "date": "2017-06-01",
+      "men": 8.3,
+      "women": 6.1,
+      "men_raw": 8.3,
+      "women_raw": 6.1
+    },
+    {
+      "date": "2017-07-01",
+      "men": 8,
+      "women": 6.6,
+      "men_raw": 8,
+      "women_raw": 6.6
+    },
+    {
+      "date": "2017-08-01",
+      "men": 7.6,
+      "women": 6.2,
+      "men_raw": 7.6,
+      "women_raw": 6.2
+    },
+    {
+      "date": "2017-09-01",
+      "men": 8.6,
+      "women": 6.4,
+      "men_raw": 8.6,
+      "women_raw": 6.4
+    },
+    {
+      "date": "2017-10-01",
+      "men": 8.3,
+      "women": 6.5,
+      "men_raw": 8.3,
+      "women_raw": 6.5
+    },
+    {
+      "date": "2017-11-01",
+      "men": 8.6,
+      "women": 6.1,
+      "men_raw": 8.6,
+      "women_raw": 6.1
+    },
+    {
+      "date": "2017-12-01",
+      "men": 8,
+      "women": 6.6,
+      "men_raw": 8,
+      "women_raw": 6.6
+    },
+    {
+      "date": "2018-01-01",
+      "men": 8.3,
+      "women": 6.4,
+      "men_raw": 8.3,
+      "women_raw": 6.4
+    },
+    {
+      "date": "2018-02-01",
+      "men": 7.7,
+      "women": 5.9,
+      "men_raw": 7.7,
+      "women_raw": 5.9
+    },
+    {
+      "date": "2018-03-01",
+      "men": 7,
+      "women": 5.8,
+      "men_raw": 7,
+      "women_raw": 5.8
+    },
+    {
+      "date": "2018-04-01",
+      "men": 7.5,
+      "women": 5.9,
+      "men_raw": 7.5,
+      "women_raw": 5.9
+    },
+    {
+      "date": "2018-05-01",
+      "men": 7.7,
+      "women": 6.2,
+      "men_raw": 7.7,
+      "women_raw": 6.2
+    },
+    {
+      "date": "2018-06-01",
+      "men": 8.2,
+      "women": 6.4,
+      "men_raw": 8.2,
+      "women_raw": 6.4
+    },
+    {
+      "date": "2018-07-01",
+      "men": 7.4,
+      "women": 6.3,
+      "men_raw": 7.4,
+      "women_raw": 6.3
+    },
+    {
+      "date": "2018-08-01",
+      "men": 7.3,
+      "women": 5.7,
+      "men_raw": 7.3,
+      "women_raw": 5.7
+    },
+    {
+      "date": "2018-09-01",
+      "men": 7.5,
+      "women": 6.4,
+      "men_raw": 7.5,
+      "women_raw": 6.4
+    },
+    {
+      "date": "2018-10-01",
+      "men": 7.7,
+      "women": 6.3,
+      "men_raw": 7.7,
+      "women_raw": 6.3
+    },
+    {
+      "date": "2018-11-01",
+      "men": 7.4,
+      "women": 6,
+      "men_raw": 7.4,
+      "women_raw": 6
+    },
+    {
+      "date": "2018-12-01",
+      "men": 8,
+      "women": 6.9,
+      "men_raw": 8,
+      "women_raw": 6.9
+    },
+    {
+      "date": "2019-01-01",
+      "men": 8.8,
+      "women": 6.8,
+      "men_raw": 8.8,
+      "women_raw": 6.8
+    },
+    {
+      "date": "2019-02-01",
+      "men": 7.8,
+      "women": 6.7,
+      "men_raw": 7.8,
+      "women_raw": 6.7
+    },
+    {
+      "date": "2019-03-01",
+      "men": 8.5,
+      "women": 5.4,
+      "men_raw": 8.5,
+      "women_raw": 5.4
+    },
+    {
+      "date": "2019-04-01",
+      "men": 7.6,
+      "women": 5.5,
+      "men_raw": 7.6,
+      "women_raw": 5.5
+    },
+    {
+      "date": "2019-05-01",
+      "men": 8.2,
+      "women": 5.6,
+      "men_raw": 8.2,
+      "women_raw": 5.6
+    },
+    {
+      "date": "2019-06-01",
+      "men": 7.4,
+      "women": 4.6,
+      "men_raw": 7.4,
+      "women_raw": 4.6
+    },
+    {
+      "date": "2019-07-01",
+      "men": 7.4,
+      "women": 5.9,
+      "men_raw": 7.4,
+      "women_raw": 5.9
+    },
+    {
+      "date": "2019-08-01",
+      "men": 7.4,
+      "women": 5.9,
+      "men_raw": 7.4,
+      "women_raw": 5.9
+    },
+    {
+      "date": "2019-09-01",
+      "men": 7,
+      "women": 5.4,
+      "men_raw": 7,
+      "women_raw": 5.4
+    },
+    {
+      "date": "2019-10-01",
+      "men": 7.7,
+      "women": 4.9,
+      "men_raw": 7.7,
+      "women_raw": 4.9
+    },
+    {
+      "date": "2019-11-01",
+      "men": 7.3,
+      "women": 5.7,
+      "men_raw": 7.3,
+      "women_raw": 5.7
+    },
+    {
+      "date": "2019-12-01",
+      "men": 7.4,
+      "women": 6,
+      "men_raw": 7.4,
+      "women_raw": 6
+    },
+    {
+      "date": "2020-01-01",
+      "men": 7,
+      "women": 7,
+      "men_raw": 7,
+      "women_raw": 7
+    },
+    {
+      "date": "2020-02-01",
+      "men": 6.7,
+      "women": 6.1,
+      "men_raw": 6.7,
+      "women_raw": 6.1
+    },
+    {
+      "date": "2020-03-01",
+      "men": 8.9,
+      "women": 8,
+      "men_raw": 8.9,
+      "women_raw": 8
+    },
+    {
+      "date": "2020-04-01",
+      "men": 23.1,
+      "women": 27.9,
+      "men_raw": 23.1,
+      "women_raw": 27.9
+    },
+    {
+      "date": "2020-05-01",
+      "men": 22.1,
+      "women": 23.9,
+      "men_raw": 22.1,
+      "women_raw": 23.9
+    },
+    {
+      "date": "2020-06-01",
+      "men": 18.8,
+      "women": 20.4,
+      "men_raw": 18.8,
+      "women_raw": 20.4
+    },
+    {
+      "date": "2020-07-01",
+      "men": 17.2,
+      "women": 18.8,
+      "men_raw": 17.2,
+      "women_raw": 18.8
+    },
+    {
+      "date": "2020-08-01",
+      "men": 14.1,
+      "women": 13.7,
+      "men_raw": 14.1,
+      "women_raw": 13.7
+    },
+    {
+      "date": "2020-09-01",
+      "men": 12.9,
+      "women": 12.2,
+      "men_raw": 12.9,
+      "women_raw": 12.2
+    },
+    {
+      "date": "2020-10-01",
+      "men": 12,
+      "women": 9.9,
+      "men_raw": 12,
+      "women_raw": 9.9
+    },
+    {
+      "date": "2020-11-01",
+      "men": 11.9,
+      "women": 9.4,
+      "men_raw": 11.9,
+      "women_raw": 9.4
+    },
+    {
+      "date": "2020-12-01",
+      "men": 12.2,
+      "women": 10.2,
+      "men_raw": 12.2,
+      "women_raw": 10.2
+    },
+    {
+      "date": "2021-01-01",
+      "men": 10,
+      "women": 9.9,
+      "men_raw": 10,
+      "women_raw": 9.9
+    },
+    {
+      "date": "2021-02-01",
+      "men": 10.1,
+      "women": 9.1,
+      "men_raw": 10.1,
+      "women_raw": 9.1
+    },
+    {
+      "date": "2021-03-01",
+      "men": 11.1,
+      "women": 9.5,
+      "men_raw": 11.1,
+      "women_raw": 9.5
+    },
+    {
+      "date": "2021-04-01",
+      "men": 11.9,
+      "women": 9.4,
+      "men_raw": 11.9,
+      "women_raw": 9.4
+    },
+    {
+      "date": "2021-05-01",
+      "men": 11.1,
+      "women": 9.2,
+      "men_raw": 11.1,
+      "women_raw": 9.2
+    },
+    {
+      "date": "2021-06-01",
+      "men": 10.3,
+      "women": 7.9,
+      "men_raw": 10.3,
+      "women_raw": 7.9
+    },
+    {
+      "date": "2021-07-01",
+      "men": 10.4,
+      "women": 7.7,
+      "men_raw": 10.4,
+      "women_raw": 7.7
+    },
+    {
+      "date": "2021-08-01",
+      "men": 9,
+      "women": 8.8,
+      "men_raw": 9,
+      "women_raw": 8.8
+    },
+    {
+      "date": "2021-09-01",
+      "men": 8.9,
+      "women": 6.4,
+      "men_raw": 8.9,
+      "women_raw": 6.4
+    },
+    {
+      "date": "2021-10-01",
+      "men": 8,
+      "women": 6.2,
+      "men_raw": 8,
+      "women_raw": 6.2
+    },
+    {
+      "date": "2021-11-01",
+      "men": 7.9,
+      "women": 6.7,
+      "men_raw": 7.9,
+      "women_raw": 6.7
+    },
+    {
+      "date": "2021-12-01",
+      "men": 7.8,
+      "women": 6.5,
+      "men_raw": 7.8,
+      "women_raw": 6.5
+    },
+    {
+      "date": "2022-01-01",
+      "men": 8.5,
+      "women": 6,
+      "men_raw": 8.5,
+      "women_raw": 6
+    },
+    {
+      "date": "2022-02-01",
+      "men": 7.6,
+      "women": 7.2,
+      "men_raw": 7.6,
+      "women_raw": 7.2
+    },
+    {
+      "date": "2022-03-01",
+      "men": 8.9,
+      "women": 6.3,
+      "men_raw": 8.9,
+      "women_raw": 6.3
+    },
+    {
+      "date": "2022-04-01",
+      "men": 8.5,
+      "women": 5.8,
+      "men_raw": 8.5,
+      "women_raw": 5.8
+    },
+    {
+      "date": "2022-05-01",
+      "men": 7,
+      "women": 6.4,
+      "men_raw": 7,
+      "women_raw": 6.4
+    },
+    {
+      "date": "2022-06-01",
+      "men": 7.7,
+      "women": 6,
+      "men_raw": 7.7,
+      "women_raw": 6
+    },
+    {
+      "date": "2022-07-01",
+      "men": 7.4,
+      "women": 5.3,
+      "men_raw": 7.4,
+      "women_raw": 5.3
+    },
+    {
+      "date": "2022-08-01",
+      "men": 7.8,
+      "women": 5.7,
+      "men_raw": 7.8,
+      "women_raw": 5.7
+    },
+    {
+      "date": "2022-09-01",
+      "men": 7.8,
+      "women": 5.9,
+      "men_raw": 7.8,
+      "women_raw": 5.9
+    },
+    {
+      "date": "2022-10-01",
+      "men": 6.9,
+      "women": 6.6,
+      "men_raw": 6.9,
+      "women_raw": 6.6
+    },
+    {
+      "date": "2022-11-01",
+      "men": 7.6,
+      "women": 6,
+      "men_raw": 7.6,
+      "women_raw": 6
+    },
+    {
+      "date": "2022-12-01",
+      "men": 7.4,
+      "women": 7.3,
+      "men_raw": 7.4,
+      "women_raw": 7.3
+    },
+    {
+      "date": "2023-01-01",
+      "men": 7.8,
+      "women": 6.4,
+      "men_raw": 7.8,
+      "women_raw": 6.4
+    },
+    {
+      "date": "2023-02-01",
+      "men": 7.7,
+      "women": 5.9,
+      "men_raw": 7.7,
+      "women_raw": 5.9
+    },
+    {
+      "date": "2023-03-01",
+      "men": 7.1,
+      "women": 6.1,
+      "men_raw": 7.1,
+      "women_raw": 6.1
+    },
+    {
+      "date": "2023-04-01",
+      "men": 6.1,
+      "women": 4.8,
+      "men_raw": 6.1,
+      "women_raw": 4.8
+    },
+    {
+      "date": "2023-05-01",
+      "men": 7.1,
+      "women": 5.4,
+      "men_raw": 7.1,
+      "women_raw": 5.4
+    },
+    {
+      "date": "2023-06-01",
+      "men": 6.8,
+      "women": 5.3,
+      "men_raw": 6.8,
+      "women_raw": 5.3
+    },
+    {
+      "date": "2023-07-01",
+      "men": 7.3,
+      "women": 6.2,
+      "men_raw": 7.3,
+      "women_raw": 6.2
+    },
+    {
+      "date": "2023-08-01",
+      "men": 8.3,
+      "women": 5.7,
+      "men_raw": 8.3,
+      "women_raw": 5.7
+    },
+    {
+      "date": "2023-09-01",
+      "men": 8.5,
+      "women": 5.6,
+      "men_raw": 8.5,
+      "women_raw": 5.6
+    },
+    {
+      "date": "2023-10-01",
+      "men": 7.7,
+      "women": 6.2,
+      "men_raw": 7.7,
+      "women_raw": 6.2
+    },
+    {
+      "date": "2023-11-01",
+      "men": 7.1,
+      "women": 6.2,
+      "men_raw": 7.1,
+      "women_raw": 6.2
+    },
+    {
+      "date": "2023-12-01",
+      "men": 6.4,
+      "women": 6.4,
+      "men_raw": 6.4,
+      "women_raw": 6.4
+    },
+    {
+      "date": "2024-01-01",
+      "men": 7,
+      "women": 4.9,
+      "men_raw": 7,
+      "women_raw": 4.9
+    },
+    {
+      "date": "2024-02-01",
+      "men": 7.8,
+      "women": 6.5,
+      "men_raw": 7.8,
+      "women_raw": 6.5
+    },
+    {
+      "date": "2024-03-01",
+      "men": 7.2,
+      "women": 7.2,
+      "men_raw": 7.2,
+      "women_raw": 7.2
+    },
+    {
+      "date": "2024-04-01",
+      "men": 6.6,
+      "women": 6.8,
+      "men_raw": 6.6,
+      "women_raw": 6.8
+    },
+    {
+      "date": "2024-05-01",
+      "men": 8.4,
+      "women": 7.3,
+      "men_raw": 8.4,
+      "women_raw": 7.3
+    },
+    {
+      "date": "2024-06-01",
+      "men": 8,
+      "women": 7,
+      "men_raw": 8,
+      "women_raw": 7
+    },
+    {
+      "date": "2024-07-01",
+      "men": 8.1,
+      "women": 7.4,
+      "men_raw": 8.1,
+      "women_raw": 7.4
+    },
+    {
+      "date": "2024-08-01",
+      "men": 8.3,
+      "women": 7.2,
+      "men_raw": 8.3,
+      "women_raw": 7.2
+    },
+    {
+      "date": "2024-09-01",
+      "men": 7.4,
+      "women": 6.5,
+      "men_raw": 7.4,
+      "women_raw": 6.5
+    },
+    {
+      "date": "2024-10-01",
+      "men": 9.1,
+      "women": 6.3,
+      "men_raw": 9.1,
+      "women_raw": 6.3
+    },
+    {
+      "date": "2024-11-01",
+      "men": 9,
+      "women": 6.6,
+      "men_raw": 9,
+      "women_raw": 6.6
+    },
+    {
+      "date": "2024-12-01",
+      "men": 8.2,
+      "women": 6.7,
+      "men_raw": 8.2,
+      "women_raw": 6.7
+    },
+    {
+      "date": "2025-01-01",
+      "men": 9.2,
+      "women": 6.7,
+      "men_raw": 9.2,
+      "women_raw": 6.7
+    },
+    {
+      "date": "2025-02-01",
+      "men": 9.7,
+      "women": 6.8,
+      "men_raw": 9.7,
+      "women_raw": 6.8
+    },
+    {
+      "date": "2025-03-01",
+      "men": 8.4,
+      "women": 6.6,
+      "men_raw": 8.4,
+      "women_raw": 6.6
+    },
+    {
+      "date": "2025-04-01",
+      "men": 9.6,
+      "women": 6.8,
+      "men_raw": 9.6,
+      "women_raw": 6.8
+    },
+    {
+      "date": "2025-05-01",
+      "men": 8.8,
+      "women": 7.6,
+      "men_raw": 8.8,
+      "women_raw": 7.6
+    },
+    {
+      "date": "2025-06-01",
+      "men": 9,
+      "women": 7.2,
+      "men_raw": 9,
+      "women_raw": 7.2
+    },
+    {
+      "date": "2025-07-01",
+      "men": 8.4,
+      "women": 7.4,
+      "men_raw": 8.4,
+      "women_raw": 7.4
+    },
+    {
+      "date": "2025-08-01",
+      "men": 9.9,
+      "women": 8.5,
+      "men_raw": 9.9,
+      "women_raw": 8.5
+    },
+    {
+      "date": "2025-09-01",
+      "men": 9.4,
+      "women": 9,
+      "men_raw": 9.4,
+      "women_raw": 9
+    },
+    {
+      "date": "2025-10-01",
+      "men": null,
+      "women": null,
+      "men_raw": null,
+      "women_raw": null
+    },
+    {
+      "date": "2025-11-01",
+      "men": 9.1,
+      "women": 7.4,
+      "men_raw": 9.1,
+      "women_raw": 7.4
+    },
+    {
+      "date": "2025-12-01",
+      "men": 9.4,
+      "women": 6.9,
+      "men_raw": 9.4,
+      "women_raw": 6.9
+    },
+    {
+      "date": "2026-01-01",
+      "men": 7.1,
+      "women": 7,
+      "men_raw": 7.1,
+      "women_raw": 7
+    },
+    {
+      "date": "2026-02-01",
+      "men": 8.3,
+      "women": 6.5,
+      "men_raw": 8.3,
+      "women_raw": 6.5
+    },
+    {
+      "date": "2026-03-01",
+      "men": 6.7,
+      "women": 6.2,
+      "men_raw": 6.7,
+      "women_raw": 6.2
+    },
+    {
+      "date": "2026-04-01",
+      "men": 8.2,
+      "women": 6.9,
+      "men_raw": 8.2,
+      "women_raw": 6.9
+    },
+    {
+      "date": "2026-05-01",
+      "men": 8.2,
+      "women": 6.2,
+      "men_raw": 8.2,
+      "women_raw": 6.2
+    },
+    {
+      "date": "2026-06-01",
+      "men": 6.7,
+      "women": 7.6,
+      "men_raw": 6.7,
+      "women_raw": 7.6
+    },
+    {
+      "date": "2026-07-01",
+      "men": 6.6,
+      "women": 7.6,
+      "men_raw": 6.6,
+      "women_raw": 7.6
+    },
+    {
+      "date": "2026-08-01",
+      "men": 7.2,
+      "women": 7,
+      "men_raw": 7.2,
+      "women_raw": 7
+    },
+    {
+      "date": "2026-09-01",
+      "men": 8,
+      "women": 8,
+      "men_raw": 8,
+      "women_raw": 8
+    },
+    {
+      "date": "2026-10-01",
+      "men": 8.1,
+      "women": 6.8,
+      "men_raw": 8.1,
+      "women_raw": 6.8
+    },
+    {
+      "date": "2026-11-01",
+      "men": 7.4,
+      "women": 7.9,
+      "men_raw": 7.4,
+      "women_raw": 7.9
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "jolts-openings-by-industry",
+  "calc": "openings_by_industry",
+  "params": {
+    "measure": "JOR",
+    "display_start": "2021-01-01",
+    "baseline_year": 2019
+  },
+  "seasonal": "SA",
+  "units": "percent",
+  "population": "Total nonfarm and eleven industries (State and local included, Federal excluded, as in the source)",
+  "denominator": "Employment plus job openings, by industry",
+  "horizon": "monthly rate; dashed line is each industry's 2019 mean",
+  "source": {
+    "script": "01_monthly_analysis.R:87-94 / scripts/02_jolts_scripts.R::job_openings_by_industry -> graphics/jolts_openings_industry.png. The source selects industries by text (display level 2, not Federal); the IDs are pinned here."
+  },
+  "series": [
+    "JTS000000000000000JOR",
+    "JTS110099000000000JOR",
+    "JTS230000000000000JOR",
+    "JTS300000000000000JOR",
+    "JTS400000000000000JOR",
+    "JTS510000000000000JOR",
+    "JTS510099000000000JOR",
+    "JTS540099000000000JOR",
+    "JTS600000000000000JOR",
+    "JTS700000000000000JOR",
+    "JTS810000000000000JOR",
+    "JTS920000000000000JOR"
+  ],
+  "run_id": "run-20261201T152033Z-8a59",
+  "summary": {
+    "latest_observation": "2026-10",
+    "panels": 12,
+    "baseline_year": 2019,
+    "latest_pct": {
+      "Construction": 3,
+      "Financial activities": 5.5,
+      "Information": 2.9,
+      "Leisure and hospitality": 4.2,
+      "Manufacturing": 4.1,
+      "Mining and logging": 4.5,
+      "Other services": 4.2,
+      "Private education and health services": 5.7,
+      "Professional/business services": 6,
+      "State and local": 3.5,
+      "Total nonfarm": 4.6,
+      "Trade and transportation": 4.3
+    },
+    "baseline_pct": {
+      "Construction": 4.075,
+      "Financial activities": 4.08333,
+      "Information": 4.68333,
+      "Leisure and hospitality": 5.65833,
+      "Manufacturing": 3.275,
+      "Mining and logging": 3.58333,
+      "Other services": 4,
+      "Private education and health services": 5.125,
+      "Professional/business services": 5.61667,
+      "State and local": 2.96667,
+      "Total nonfarm": 4.525,
+      "Trade and transportation": 4.53333
+    }
+  }
+}

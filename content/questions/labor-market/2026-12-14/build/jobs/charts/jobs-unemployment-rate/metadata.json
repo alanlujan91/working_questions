@@ -1,0 +1,18 @@
+{
+  "id": "jobs-unemployment-rate",
+  "method_version": 1,
+  "series": [
+    "LNS13000000",
+    "LNS11000000"
+  ],
+  "seasonal": "SA",
+  "units": "percent of the civilian labor force",
+  "population": "Civilian noninstitutional population, 16 and over (CPS)",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "unrate_pct": 4.03,
+    "months_in_default_window": 24
+  }
+}

@@ -1,0 +1,546 @@
+{
+  "schema": 1,
+  "id": "jobs-prime-age",
+  "type": "line",
+  "title": "Prime-age labor force participation and employment-population ratio",
+  "subtitle": "Participation 83.5%, down 0.2 pp from October 2026 and 1.0 pp above the 2019 average. Employment-population 80.7%, up 0.0 pp from October 2026 and 0.8 pp above the 2019 average.",
+  "caption": "BLS, CPS, ages 25-54, seasonally adjusted. Dotted lines are each series' 2019 average. No observation for October 2025. The line is drawn straight across the missing month for display only. Mike Konczal.",
+  "series": [
+    {
+      "key": "lfpr",
+      "label": "Labor force participation rate",
+      "color": "#70ad8f"
+    },
+    {
+      "key": "epop",
+      "label": "Employment-population ratio",
+      "color": "#2c3254"
+    }
+  ],
+  "y": {
+    "suffix": "%",
+    "decimals": 1
+  },
+  "ref_lines": [
+    {
+      "value": 82.5,
+      "label": "2019 avg",
+      "color": "#70ad8f"
+    },
+    {
+      "value": 79.95,
+      "label": "2019 avg",
+      "color": "#2c3254"
+    }
+  ],
+  "show_latest": true,
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2025",
+      "label": "Since Jan 2025",
+      "start": "2025-01-01"
+    },
+    {
+      "id": "2023",
+      "label": "Since Jan 2023",
+      "start": "2023-01-01"
+    },
+    {
+      "id": "2022",
+      "label": "Since Jan 2022",
+      "start": "2022-01-01"
+    },
+    {
+      "id": "max",
+      "label": "Max (2019)",
+      "start": null
+    }
+  ],
+  "default_window": "2022",
+  "data": [
+    {
+      "date": "2019-01-01",
+      "lfpr": 82.5,
+      "epop": 79.8
+    },
+    {
+      "date": "2019-02-01",
+      "lfpr": 82.5,
+      "epop": 79.9
+    },
+    {
+      "date": "2019-03-01",
+      "lfpr": 82.4,
+      "epop": 79.8
+    },
+    {
+      "date": "2019-04-01",
+      "lfpr": 82.2,
+      "epop": 79.7
+    },
+    {
+      "date": "2019-05-01",
+      "lfpr": 82.2,
+      "epop": 79.7
+    },
+    {
+      "date": "2019-06-01",
+      "lfpr": 82.2,
+      "epop": 79.7
+    },
+    {
+      "date": "2019-07-01",
+      "lfpr": 82.1,
+      "epop": 79.6
+    },
+    {
+      "date": "2019-08-01",
+      "lfpr": 82.5,
+      "epop": 80
+    },
+    {
+      "date": "2019-09-01",
+      "lfpr": 82.7,
+      "epop": 80.2
+    },
+    {
+      "date": "2019-10-01",
+      "lfpr": 82.8,
+      "epop": 80.3
+    },
+    {
+      "date": "2019-11-01",
+      "lfpr": 82.9,
+      "epop": 80.3
+    },
+    {
+      "date": "2019-12-01",
+      "lfpr": 83,
+      "epop": 80.4
+    },
+    {
+      "date": "2020-01-01",
+      "lfpr": 83.1,
+      "epop": 80.6
+    },
+    {
+      "date": "2020-02-01",
+      "lfpr": 82.9,
+      "epop": 80.4
+    },
+    {
+      "date": "2020-03-01",
+      "lfpr": 82.4,
+      "epop": 79.4
+    },
+    {
+      "date": "2020-04-01",
+      "lfpr": 79.8,
+      "epop": 69.6
+    },
+    {
+      "date": "2020-05-01",
+      "lfpr": 80.6,
+      "epop": 71.4
+    },
+    {
+      "date": "2020-06-01",
+      "lfpr": 81.4,
+      "epop": 73.5
+    },
+    {
+      "date": "2020-07-01",
+      "lfpr": 81.2,
+      "epop": 73.8
+    },
+    {
+      "date": "2020-08-01",
+      "lfpr": 81.3,
+      "epop": 75.2
+    },
+    {
+      "date": "2020-09-01",
+      "lfpr": 80.9,
+      "epop": 75.1
+    },
+    {
+      "date": "2020-10-01",
+      "lfpr": 81.3,
+      "epop": 76.1
+    },
+    {
+      "date": "2020-11-01",
+      "lfpr": 81,
+      "epop": 76.1
+    },
+    {
+      "date": "2020-12-01",
+      "lfpr": 81.1,
+      "epop": 76.4
+    },
+    {
+      "date": "2021-01-01",
+      "lfpr": 81.1,
+      "epop": 76.4
+    },
+    {
+      "date": "2021-02-01",
+      "lfpr": 81.1,
+      "epop": 76.6
+    },
+    {
+      "date": "2021-03-01",
+      "lfpr": 81.3,
+      "epop": 76.8
+    },
+    {
+      "date": "2021-04-01",
+      "lfpr": 81.3,
+      "epop": 76.9
+    },
+    {
+      "date": "2021-05-01",
+      "lfpr": 81.3,
+      "epop": 77.1
+    },
+    {
+      "date": "2021-06-01",
+      "lfpr": 81.7,
+      "epop": 77.1
+    },
+    {
+      "date": "2021-07-01",
+      "lfpr": 81.8,
+      "epop": 77.8
+    },
+    {
+      "date": "2021-08-01",
+      "lfpr": 81.7,
+      "epop": 77.9
+    },
+    {
+      "date": "2021-09-01",
+      "lfpr": 81.6,
+      "epop": 78
+    },
+    {
+      "date": "2021-10-01",
+      "lfpr": 81.8,
+      "epop": 78.4
+    },
+    {
+      "date": "2021-11-01",
+      "lfpr": 82,
+      "epop": 79
+    },
+    {
+      "date": "2021-12-01",
+      "lfpr": 82,
+      "epop": 79.2
+    },
+    {
+      "date": "2022-01-01",
+      "lfpr": 82,
+      "epop": 79.2
+    },
+    {
+      "date": "2022-02-01",
+      "lfpr": 82.2,
+      "epop": 79.5
+    },
+    {
+      "date": "2022-03-01",
+      "lfpr": 82.5,
+      "epop": 80
+    },
+    {
+      "date": "2022-04-01",
+      "lfpr": 82.4,
+      "epop": 79.9
+    },
+    {
+      "date": "2022-05-01",
+      "lfpr": 82.6,
+      "epop": 80
+    },
+    {
+      "date": "2022-06-01",
+      "lfpr": 82.3,
+      "epop": 79.8
+    },
+    {
+      "date": "2022-07-01",
+      "lfpr": 82.4,
+      "epop": 79.9
+    },
+    {
+      "date": "2022-08-01",
+      "lfpr": 82.8,
+      "epop": 80.2
+    },
+    {
+      "date": "2022-09-01",
+      "lfpr": 82.6,
+      "epop": 80.2
+    },
+    {
+      "date": "2022-10-01",
+      "lfpr": 82.6,
+      "epop": 79.9
+    },
+    {
+      "date": "2022-11-01",
+      "lfpr": 82.4,
+      "epop": 79.8
+    },
+    {
+      "date": "2022-12-01",
+      "lfpr": 82.6,
+      "epop": 80.2
+    },
+    {
+      "date": "2023-01-01",
+      "lfpr": 82.7,
+      "epop": 80.3
+    },
+    {
+      "date": "2023-02-01",
+      "lfpr": 83,
+      "epop": 80.5
+    },
+    {
+      "date": "2023-03-01",
+      "lfpr": 83.1,
+      "epop": 80.7
+    },
+    {
+      "date": "2023-04-01",
+      "lfpr": 83.3,
+      "epop": 80.7
+    },
+    {
+      "date": "2023-05-01",
+      "lfpr": 83.4,
+      "epop": 80.7
+    },
+    {
+      "date": "2023-06-01",
+      "lfpr": 83.5,
+      "epop": 80.8
+    },
+    {
+      "date": "2023-07-01",
+      "lfpr": 83.4,
+      "epop": 80.9
+    },
+    {
+      "date": "2023-08-01",
+      "lfpr": 83.4,
+      "epop": 80.8
+    },
+    {
+      "date": "2023-09-01",
+      "lfpr": 83.5,
+      "epop": 80.8
+    },
+    {
+      "date": "2023-10-01",
+      "lfpr": 83.4,
+      "epop": 80.7
+    },
+    {
+      "date": "2023-11-01",
+      "lfpr": 83.4,
+      "epop": 80.8
+    },
+    {
+      "date": "2023-12-01",
+      "lfpr": 83.2,
+      "epop": 80.5
+    },
+    {
+      "date": "2024-01-01",
+      "lfpr": 83.3,
+      "epop": 80.6
+    },
+    {
+      "date": "2024-02-01",
+      "lfpr": 83.5,
+      "epop": 80.7
+    },
+    {
+      "date": "2024-03-01",
+      "lfpr": 83.4,
+      "epop": 80.7
+    },
+    {
+      "date": "2024-04-01",
+      "lfpr": 83.5,
+      "epop": 80.8
+    },
+    {
+      "date": "2024-05-01",
+      "lfpr": 83.6,
+      "epop": 80.8
+    },
+    {
+      "date": "2024-06-01",
+      "lfpr": 83.7,
+      "epop": 80.7
+    },
+    {
+      "date": "2024-07-01",
+      "lfpr": 84,
+      "epop": 80.9
+    },
+    {
+      "date": "2024-08-01",
+      "lfpr": 83.9,
+      "epop": 80.9
+    },
+    {
+      "date": "2024-09-01",
+      "lfpr": 83.8,
+      "epop": 80.9
+    },
+    {
+      "date": "2024-10-01",
+      "lfpr": 83.5,
+      "epop": 80.6
+    },
+    {
+      "date": "2024-11-01",
+      "lfpr": 83.5,
+      "epop": 80.5
+    },
+    {
+      "date": "2024-12-01",
+      "lfpr": 83.4,
+      "epop": 80.5
+    },
+    {
+      "date": "2025-01-01",
+      "lfpr": 83.5,
+      "epop": 80.7
+    },
+    {
+      "date": "2025-02-01",
+      "lfpr": 83.5,
+      "epop": 80.5
+    },
+    {
+      "date": "2025-03-01",
+      "lfpr": 83.3,
+      "epop": 80.4
+    },
+    {
+      "date": "2025-04-01",
+      "lfpr": 83.6,
+      "epop": 80.7
+    },
+    {
+      "date": "2025-05-01",
+      "lfpr": 83.4,
+      "epop": 80.5
+    },
+    {
+      "date": "2025-06-01",
+      "lfpr": 83.5,
+      "epop": 80.7
+    },
+    {
+      "date": "2025-07-01",
+      "lfpr": 83.4,
+      "epop": 80.4
+    },
+    {
+      "date": "2025-08-01",
+      "lfpr": 83.7,
+      "epop": 80.7
+    },
+    {
+      "date": "2025-09-01",
+      "lfpr": 83.7,
+      "epop": 80.7
+    },
+    {
+      "date": "2025-10-01",
+      "lfpr": null,
+      "epop": null
+    },
+    {
+      "date": "2025-11-01",
+      "lfpr": 83.8,
+      "epop": 80.6
+    },
+    {
+      "date": "2025-12-01",
+      "lfpr": 83.8,
+      "epop": 80.7
+    },
+    {
+      "date": "2026-01-01",
+      "lfpr": 84,
+      "epop": 80.8
+    },
+    {
+      "date": "2026-02-01",
+      "lfpr": 83.9,
+      "epop": 80.7
+    },
+    {
+      "date": "2026-03-01",
+      "lfpr": 83.8,
+      "epop": 80.7
+    },
+    {
+      "date": "2026-04-01",
+      "lfpr": 83.8,
+      "epop": 80.7
+    },
+    {
+      "date": "2026-05-01",
+      "lfpr": 83.9,
+      "epop": 80.8
+    },
+    {
+      "date": "2026-06-01",
+      "lfpr": 83.3,
+      "epop": 80.2
+    },
+    {
+      "date": "2026-07-01",
+      "lfpr": 83.4,
+      "epop": 80.4
+    },
+    {
+      "date": "2026-08-01",
+      "lfpr": 83.4,
+      "epop": 80.4
+    },
+    {
+      "date": "2026-09-01",
+      "lfpr": 83.7,
+      "epop": 80.7
+    },
+    {
+      "date": "2026-10-01",
+      "lfpr": 83.7,
+      "epop": 80.7
+    },
+    {
+      "date": "2026-11-01",
+      "lfpr": 83.5,
+      "epop": 80.7
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

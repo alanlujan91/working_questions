@@ -1,0 +1,53 @@
+{
+  "id": "jolts-quits-beveridge",
+  "calc": "beveridge",
+  "params": {
+    "rate": "quits_rate",
+    "eras": [
+      {
+        "id": "e2000",
+        "label": "Dec 2000 to 2019",
+        "start": "2000-12-01",
+        "end": "2019-12-01",
+        "color": "grey"
+      },
+      {
+        "id": "e2020",
+        "label": "2020 to 2024",
+        "start": "2020-01-01",
+        "end": "2024-12-01",
+        "color": "coral"
+      },
+      {
+        "id": "e2025",
+        "label": "2025 to now",
+        "start": "2025-01-01",
+        "end": "2099-12-01",
+        "color": "navy"
+      }
+    ],
+    "label_dates": ["2019-12-01", "2020-04-01", "2022-03-01"]
+  },
+  "seasonal": "SA",
+  "units": "percent",
+  "population": "Total nonfarm quits rate; civilian unemployment rate",
+  "denominator": "Employment (hires, quits); employment plus job openings (openings)",
+  "horizon": "monthly, December 2000 to the reference month",
+  "source": {
+    "script": "01_monthly_analysis.R:82-84 -> graphics/jolts_quits_bc.png, now on the total nonfarm basis like the other two curves."
+  },
+  "series": [
+    "JTS000000000000000QUR",
+    "LNS14000000"
+  ],
+  "run_id": "run-20261201T152033Z-8a59",
+  "summary": {
+    "latest_observation": "2026-10",
+    "unemployment_rate_pct": 4.1,
+    "rate_pct": 2.1,
+    "series": "JTS000000000000000QUR",
+    "months_without_unemployment_rate": [
+      "2025-10"
+    ]
+  }
+}

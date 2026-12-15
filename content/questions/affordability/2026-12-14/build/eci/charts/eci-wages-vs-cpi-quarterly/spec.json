@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "id": "eci-wages-vs-cpi-quarterly",
+  "type": "line",
+  "title": "ECI private wages and headline CPI, quarterly change",
+  "subtitle": "Quarterly percent change, annualized.",
+  "caption": "BLS, ECI and CPI-U, seasonally adjusted. Quarterly through 2026 Q3. Headline CPI-U. Mike Konczal.",
+  "series": [
+    {
+      "key": "wages",
+      "label": "ECI, private wages",
+      "color": "#70ad8f"
+    },
+    {
+      "key": "cpi",
+      "label": "CPI-U, headline",
+      "color": "#ff8361"
+    }
+  ],
+  "y": {
+    "suffix": "%",
+    "decimals": 1
+  },
+  "show_latest": true,
+  "windows": [
+    {
+      "id": "8q",
+      "label": "8 Quarters",
+      "months": 24
+    },
+    {
+      "id": "16q",
+      "label": "16 Quarters",
+      "months": 48
+    },
+    {
+      "id": "max",
+      "label": "Max (2018 Q1)",
+      "start": null
+    }
+  ],
+  "default_window": "max",
+  "data": [
+    {
+      "date": "2018-03-01",
+      "wages": 3.6489,
+      "cpi": 2.8911
+    },
+    {
+      "date": "2018-06-01",
+      "wages": 2.4217,
+      "cpi": 2.3296
+    },
+    {
+      "date": "2018-09-01",
+      "wages": 3.2386,
+      "cpi": 1.8678
+    },
+    {
+      "date": "2018-12-01",
+      "wages": 2.8295,
+      "cpi": 0.9311
+    },
+    {
+      "date": "2019-03-01",
+      "wages": 2.8295,
+      "cpi": 2.4111
+    },
+    {
+      "date": "2019-06-01",
+      "wages": 2.8295,
+      "cpi": 1.4806
+    },
+    {
+      "date": "2019-09-01",
+      "wages": 3.2386,
+      "cpi": 1.9211
+    },
+    {
+      "date": "2019-12-01",
+      "wages": 2.8295,
+      "cpi": 3.4762
+    },
+    {
+      "date": "2020-03-01",
+      "wages": 4.0604,
+      "cpi": -0.8541
+    },
+    {
+      "date": "2020-06-01",
+      "wages": 1.6096,
+      "cpi": -1.593
+    },
+    {
+      "date": "2020-09-01",
+      "wages": 2.4217,
+      "cpi": 4.6784
+    },
+    {
+      "date": "2020-12-01",
+      "wages": 3.2386,
+      "cpi": 3.1882
+    },
+    {
+      "date": "2021-03-01",
+      "wages": 4.8871,
+      "cpi": 4.526
+    },
+    {
+      "date": "2021-06-01",
+      "wages": 3.6489,
+      "cpi": 8.8755
+    },
+    {
+      "date": "2021-09-01",
+      "wages": 6.1364,
+      "cpi": 4.8996
+    },
+    {
+      "date": "2021-12-01",
+      "wages": 5.3023,
+      "cpi": 10.5186
+    },
+    {
+      "date": "2022-03-01",
+      "wages": 4.8871,
+      "cpi": 10.0869
+    },
+    {
+      "date": "2022-06-01",
+      "wages": 6.1364,
+      "cpi": 10.5178
+    },
+    {
+      "date": "2022-09-01",
+      "wages": 4.8871,
+      "cpi": 1.9011
+    },
+    {
+      "date": "2022-12-01",
+      "wages": 4.8871,
+      "cpi": 3.3938
+    },
+    {
+      "date": "2023-03-01",
+      "wages": 4.4731,
+      "cpi": 4.0613
+    },
+    {
+      "date": "2023-06-01",
+      "wages": 4.4731,
+      "cpi": 2.9382
+    },
+    {
+      "date": "2023-09-01",
+      "wages": 4.4731,
+      "cpi": 4.3615
+    },
+    {
+      "date": "2023-12-01",
+      "wages": 4.0604,
+      "cpi": 1.9208
+    },
+    {
+      "date": "2024-03-01",
+      "wages": 4.4731,
+      "cpi": 4.7517
+    },
+    {
+      "date": "2024-06-01",
+      "wages": 3.2386,
+      "cpi": 0.8982
+    },
+    {
+      "date": "2024-09-01",
+      "wages": 3.2386,
+      "cpi": 2.1744
+    },
+    {
+      "date": "2024-12-01",
+      "wages": 3.6489,
+      "cpi": 3.7004
+    },
+    {
+      "date": "2025-03-01",
+      "wages": 3.2386,
+      "cpi": 2.7752
+    },
+    {
+      "date": "2025-06-01",
+      "wages": 4.0604,
+      "cpi": 2.0799
+    },
+    {
+      "date": "2025-09-01",
+      "wages": 3.2386,
+      "cpi": 3.5429
+    },
+    {
+      "date": "2025-12-01",
+      "wages": 2.8295,
+      "cpi": 2.2215
+    },
+    {
+      "date": "2026-03-01",
+      "wages": 2.8295,
+      "cpi": 5.3324
+    },
+    {
+      "date": "2026-06-01",
+      "wages": 3.6489,
+      "cpi": 2.7837
+    },
+    {
+      "date": "2026-09-01",
+      "wages": 3.2386,
+      "cpi": 4.5623
+    }
+  ]
+}

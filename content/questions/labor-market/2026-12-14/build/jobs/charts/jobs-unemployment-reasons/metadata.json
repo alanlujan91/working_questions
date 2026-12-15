@@ -1,0 +1,26 @@
+{
+  "id": "jobs-unemployment-reasons",
+  "method_version": 1,
+  "series": [
+    "LNS13023705",
+    "LNS13023557",
+    "LNS13023569",
+    "LNS13023653",
+    "LNS13025699",
+    "LNS11000000",
+    "LNS13000000"
+  ],
+  "seasonal": "SA",
+  "units": "percent of the civilian labor force (percentage-point contribution to the unemployment rate)",
+  "population": "Civilian labor force, ages 16+ (SA unemployment levels in each category divided by the SA civilian labor force level)",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "job_leavers_pct": 0.49,
+    "entrants_pct": 1.71,
+    "temp_layoff_pct": 0.43,
+    "not_temp_layoff_pct": 1.38,
+    "max_abs_component_sum_gap_pp": 0.076
+  }
+}

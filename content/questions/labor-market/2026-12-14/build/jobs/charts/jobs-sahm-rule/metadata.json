@@ -1,0 +1,18 @@
+{
+  "id": "jobs-sahm-rule",
+  "method_version": 2,
+  "series": [
+    "LNS13000000",
+    "LNS11000000"
+  ],
+  "seasonal": "SA",
+  "units": "percentage points",
+  "population": "Civilian labor force, 16 and over",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "sahm_pp": -0.02,
+    "at_or_above_threshold": false
+  }
+}

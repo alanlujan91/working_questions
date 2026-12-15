@@ -1,0 +1,45 @@
+# Macro Desk
+
+> Mike Konczal's desk for U.S. macroeconomic data: briefings on each major data release (jobs, CPI, PCE, JOLTS, GDP, ECI and more), ongoing questions on current economic debates, and interactive data tools.
+
+Charts are drawn with JavaScript. Each chart's title, subtitle, source line and latest values are also in the page HTML as plain text, and the full chart data sit in the page's `<script id="specs" type="application/json">` block. Each URL below is the latest edition; dated editions live in subfolders (for example `releases/cpi/2026-11/`).
+
+## Questions
+
+- [How Is the Labor Market Doing?](https://macro.mikekonczal.com/questions/labor-market/index.html): Employment is holding up, but hiring is slow, job searches take longer, and real wages are negative.
+- [Can We See the Effects of AI?](https://macro.mikekonczal.com/questions/ai-effects/index.html): Aggregate employment has barely moved around major AI launches, while young college graduates face a tougher market whose timing predates generative AI.
+- [How Bad Is the Inflation Situation?](https://macro.mikekonczal.com/questions/inflation-control/index.html): Inflation is closer to 3% than 2% on key metrics and is broader than what is consistent with specific supply shocks.
+- [Why Is Everyone Discontented about the Economy and Affordability?](https://macro.mikekonczal.com/questions/affordability/index.html): Real wages have fallen over the past year, but even before that, some key elements of modern life have gotten quite unaffordable.
+- [What Is Going on with Interest Rates?](https://macro.mikekonczal.com/questions/interest-rates/index.html): The 10-year Treasury yield rose nearly a point in a year. Investors are pricing in higher real rates for years to come. How much of that can we pin on the Fed?
+
+## Data release briefings
+
+- [CPI Briefing, November 2026](https://macro.mikekonczal.com/releases/cpi/index.html)
+- [ECI Briefing, 2026 Q3](https://macro.mikekonczal.com/releases/eci/index.html)
+- [GDP Briefing, 2026 Q3](https://macro.mikekonczal.com/releases/gdp/index.html)
+- [IPUMS, September 2026](https://macro.mikekonczal.com/releases/ipums/index.html)
+- [Job Reports Briefing, November 2026](https://macro.mikekonczal.com/releases/jobs/index.html)
+- [JOLTS Briefing, October 2026](https://macro.mikekonczal.com/releases/jolts/index.html)
+- [PCE Briefing, October 2026](https://macro.mikekonczal.com/releases/pce/index.html)
+- [Productivity Briefing, 2026 Q3](https://macro.mikekonczal.com/releases/productivity/index.html)
+
+## Data tools
+
+- [The labor market](https://macro.mikekonczal.com/lab/labor-market/index.html): Follow workers between employment, unemployment, and the sidelines. Select a group or a flow to explore the jobs report.
+- [GDP and GDI](https://macro.mikekonczal.com/lab/gdp-gdi/index.html): Trace spending and income through the national accounts, from household consumption to the assets behind business investment.
+- [Labor’s Share of Income](https://macro.mikekonczal.com/lab/labor-share/index.html): Compare the quarterly BLS nonfarm business and BEA nonfinancial corporate (net) measures, or explore how different accounting choices reshape workers’ share of income.
+
+## About
+
+- [About Macro Desk](https://macro.mikekonczal.com/about/index.html)
+- [Release calendar](https://macro.mikekonczal.com/calendar/index.html)
+
+## Optional
+
+- [Are Industries with the Most Non-Citizen Workers Driving the Job Slowdown and Rebound? (archived)](https://macro.mikekonczal.com/questions/immigration-jobs/index.html): The 2025 jobs slowdown was concentrated in industries with the largest shares of non-citizen workers, and the rebound since then has been more uneven.
+- [Are Young People Spending All Their Money on DoorDash? (archived)](https://macro.mikekonczal.com/questions/doordash/index.html): No. Households headed by someone under 25 spent 6.6% of their budgets on food away from home in 2025, down from 7.2% in 2015–2019.
+- [Are Wages Leading or Lagging Prices? (archived)](https://macro.mikekonczal.com/questions/wage-price-timing/index.html): During the inflation wave after the pandemic, prices tended to move earlier than wages.
+- [How Widespread Is Inflation? (archived)](https://macro.mikekonczal.com/questions/inflation-distribution/index.html): Inflation is still broad. In the year through October 2026, 57% of PCE spending was in categories rising faster than 3%, below the 81% of August 2022 but far above the 30% average of 2015 to 2019.
+- [Are Women Having Fewer Children, or Having Them Later? (archived)](https://macro.mikekonczal.com/questions/completed-fertility/index.html): Women are having children later, not yet fewer. At 44, women averaged 2.0 children in 2024, against 1.9 in 2000, while the average at 30 fell from 1.4 to 1.0.
+- [What Is Going on with the Gender Split of Jobs? (archived)](https://macro.mikekonczal.com/questions/gender-jobs/index.html): Women have accounted for 91.7% of net payroll gains since December 2024, driven overwhelmingly by faster growth in female-heavy industries such as health care rather than shifts within industries.
+- [Are Deportations Helping Native-Born Workers? (archived)](https://macro.mikekonczal.com/questions/deportations-native-workers/index.html): Across unemployment, prime-age employment, non-college workers, state comparisons, bottom-half wages, and job-finding rates, the data show no broad employment or wage payoff for native-born workers.

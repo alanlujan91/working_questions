@@ -1,0 +1,21 @@
+{
+  "id": "ipums-real-hourly-wage-growth",
+  "source": {
+    "path": "GitHub/blogs_2026_09_deportations_any_native_benefit/output/h6_native_real_wage_percentiles_monthly.csv",
+    "script": "GitHub/blogs_2026_09_deportations_any_native_benefit/R/67b_real_wage_percentiles_monthly.R",
+    "vintage": "IPUMS CPS earnings through August 2026 and CPI-U NSA (CUUR0000SA0)",
+    "source_sha256": "dda0153515a9a67d8b233ffe1e15281fc1dd56bc32f6f5ef3adbf72a637f36b8",
+    "script_sha256": "ec22dc188452d799e2a1db10c854e348f6e88a453a38e64cfd09be40020526b1",
+    "file": "wage_real.csv",
+    "sha256": "dda0153515a9a67d8b233ffe1e15281fc1dd56bc32f6f5ef3adbf72a637f36b8"
+  },
+  "measure": "percent",
+  "params": {
+    "window": 6
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-08",
+    "rows": 348
+  }
+}

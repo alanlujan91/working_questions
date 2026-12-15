@@ -255,4 +255,6 @@ def write_index(public_root: Path) -> list:
     for p in pieces:
         if p["layout"] != "single": _atomic(public_root / "lab" / p["slug"] / "index.html", _redirect(p["versions"][0]))
     _atomic(public_root / "lab" / "index.html", picker_html([p for p in pieces if p.get("listed", True)]))
+    from . import llms
+    llms.write(public_root)
     return pieces

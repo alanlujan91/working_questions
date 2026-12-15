@@ -1,0 +1,17 @@
+{
+  "id": "jobs-u-to-nlf",
+  "method_version": 1,
+  "series": [
+    "LNS17900000",
+    "LNS11000000"
+  ],
+  "seasonal": "SA",
+  "units": "percent of current civilian labor force",
+  "population": "Civilian noninstitutional population, 16 and over (CPS gross flows)",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "value_pct_lf": 0.942
+  }
+}

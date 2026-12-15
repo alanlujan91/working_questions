@@ -1,0 +1,26 @@
+{
+  "id": "ipums-linked-wage-growth",
+  "source": {
+    "path": "GitHub/blogs_2026_09_deportations_any_native_benefit/output/h5_native_linked_wage_growth.csv",
+    "script": "GitHub/blogs_2026_09_deportations_any_native_benefit/R/72_linked_wage_tracker.R",
+    "vintage": "Linked IPUMS CPS earnings through August 2026",
+    "source_sha256": "98857d9b35c9a03cb3860167e4b7536edcb4f437c8b35f966b8ac62e0199016f",
+    "script_sha256": "7fe59336e250c58f4a21c30fa7cd8f977a57917b9461fe49102917d9b9a7b6a2",
+    "file": "wage_linked.csv",
+    "sha256": "98857d9b35c9a03cb3860167e4b7536edcb4f437c8b35f966b8ac62e0199016f"
+  },
+  "measure": "log points",
+  "params": {
+    "date": "date",
+    "scale": 100,
+    "labels": {
+      "ma6_all": "All linked workers",
+      "ma6_q1": "Bottom starting-wage quartile"
+    }
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-08",
+    "rows": 110
+  }
+}

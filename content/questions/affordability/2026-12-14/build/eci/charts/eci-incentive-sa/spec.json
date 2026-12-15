@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "id": "eci-incentive-sa",
+  "type": "column",
+  "title": "ECI private wages excluding incentive paid occupations, seasonally adjusted",
+  "subtitle": "Private industry wages and salaries excluding incentive paid occupations, annualized three-month change.",
+  "caption": "BLS, ECI; seasonally adjusted by the author (X-13). Quarterly through 2026 Q3. Mike Konczal.",
+  "series": [
+    {
+      "key": "sa",
+      "label": "Seasonally adjusted, annualized",
+      "color": "#2D779C"
+    }
+  ],
+  "y": {
+    "suffix": "%",
+    "decimals": 1
+  },
+  "ref_lines": [
+    {
+      "value": 3.0056,
+      "label": "2018-19 avg",
+      "color": "#ff8361"
+    }
+  ],
+  "windows": [
+    {
+      "id": "4q",
+      "label": "4 Quarters",
+      "months": 12
+    },
+    {
+      "id": "8q",
+      "label": "8 Quarters",
+      "months": 24
+    },
+    {
+      "id": "max",
+      "label": "Max (2018 Q1)",
+      "start": null
+    }
+  ],
+  "default_window": "max",
+  "data": [
+    {
+      "date": "2018-03-01",
+      "sa": 3.266
+    },
+    {
+      "date": "2018-06-01",
+      "sa": 2.7976
+    },
+    {
+      "date": "2018-09-01",
+      "sa": 3.1174
+    },
+    {
+      "date": "2018-12-01",
+      "sa": 2.6973
+    },
+    {
+      "date": "2019-03-01",
+      "sa": 2.7019
+    },
+    {
+      "date": "2019-06-01",
+      "sa": 3.1939
+    },
+    {
+      "date": "2019-09-01",
+      "sa": 3.1363
+    },
+    {
+      "date": "2019-12-01",
+      "sa": 3.1364
+    },
+    {
+      "date": "2020-03-01",
+      "sa": 3.4695
+    },
+    {
+      "date": "2020-06-01",
+      "sa": 1.5619
+    },
+    {
+      "date": "2020-09-01",
+      "sa": 2.747
+    },
+    {
+      "date": "2020-12-01",
+      "sa": 3.1598
+    },
+    {
+      "date": "2021-03-01",
+      "sa": 3.4511
+    },
+    {
+      "date": "2021-06-01",
+      "sa": 4.0184
+    },
+    {
+      "date": "2021-09-01",
+      "sa": 5.2083
+    },
+    {
+      "date": "2021-12-01",
+      "sa": 6.0885
+    },
+    {
+      "date": "2022-03-01",
+      "sa": 5.4691
+    },
+    {
+      "date": "2022-06-01",
+      "sa": 5.2178
+    },
+    {
+      "date": "2022-09-01",
+      "sa": 5.2342
+    },
+    {
+      "date": "2022-12-01",
+      "sa": 4.5358
+    },
+    {
+      "date": "2023-03-01",
+      "sa": 5.0104
+    },
+    {
+      "date": "2023-06-01",
+      "sa": 4.2899
+    },
+    {
+      "date": "2023-09-01",
+      "sa": 4.0121
+    },
+    {
+      "date": "2023-12-01",
+      "sa": 4.118
+    },
+    {
+      "date": "2024-03-01",
+      "sa": 3.8792
+    },
+    {
+      "date": "2024-06-01",
+      "sa": 3.7642
+    },
+    {
+      "date": "2024-09-01",
+      "sa": 3.608
+    },
+    {
+      "date": "2024-12-01",
+      "sa": 3.0742
+    },
+    {
+      "date": "2025-03-01",
+      "sa": 3.3895
+    },
+    {
+      "date": "2025-06-01",
+      "sa": 3.6747
+    },
+    {
+      "date": "2025-09-01",
+      "sa": 3.1955
+    },
+    {
+      "date": "2025-12-01",
+      "sa": 3.1064
+    },
+    {
+      "date": "2026-03-01",
+      "sa": 3.0059
+    },
+    {
+      "date": "2026-06-01",
+      "sa": 3.2337
+    },
+    {
+      "date": "2026-09-01",
+      "sa": 3.1961
+    }
+  ]
+}

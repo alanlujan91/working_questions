@@ -1,0 +1,18 @@
+{
+  "id": "jobs-youth-unemployment",
+  "method_version": 1,
+  "series": [
+    "LNS14000037",
+    "LNS14000038"
+  ],
+  "seasonal": "SA",
+  "units": "percent of labor force",
+  "population": "Civilian labor force, ages 20-24, by sex",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "men_pct": 7.4,
+    "women_pct": 7.9
+  }
+}

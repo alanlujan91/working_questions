@@ -1,0 +1,619 @@
+{
+  "schema": 1,
+  "id": "jobs-wage-momentum",
+  "type": "line",
+  "title": "Average hourly earnings growth, annualized (nominal)",
+  "subtitle": "Annualized change in monthly average hourly earnings of all employees, total private, nominal. Bars are the 1-month annualized change.",
+  "caption": "BLS, CES, seasonally adjusted. Nominal earnings, not adjusted for inflation. Compounded annualized changes; author's calculations. Mike Konczal.",
+  "series": [
+    {
+      "key": "three_month",
+      "label": "3-Month Change",
+      "color": "#2D779C"
+    },
+    {
+      "key": "six_month",
+      "label": "6-Month Change",
+      "color": "#A4CCCC"
+    },
+    {
+      "key": "one_month",
+      "label": "1-Month Change (bars)",
+      "color": "#595959",
+      "mark": "bar"
+    }
+  ],
+  "y": {
+    "suffix": "%",
+    "decimals": 1,
+    "zero": true
+  },
+  "ref_lines": [],
+  "show_latest": true,
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2025",
+      "label": "Since Jan 2025",
+      "start": "2025-01-01"
+    },
+    {
+      "id": "2024",
+      "label": "Since Jan 2024",
+      "start": "2024-01-01"
+    },
+    {
+      "id": "max",
+      "label": "Max (2019)",
+      "start": null
+    }
+  ],
+  "default_window": "2024",
+  "data": [
+    {
+      "date": "2019-02-01",
+      "one_month": 4.4372
+    },
+    {
+      "date": "2019-03-01",
+      "one_month": 3.5226
+    },
+    {
+      "date": "2019-04-01",
+      "three_month": 2.9313,
+      "one_month": 0.8677
+    },
+    {
+      "date": "2019-05-01",
+      "three_month": 2.7731,
+      "one_month": 3.9563
+    },
+    {
+      "date": "2019-06-01",
+      "three_month": 2.9121,
+      "one_month": 3.9433
+    },
+    {
+      "date": "2019-07-01",
+      "three_month": 3.4995,
+      "six_month": 3.215,
+      "one_month": 2.6048
+    },
+    {
+      "date": "2019-08-01",
+      "three_month": 3.7828,
+      "six_month": 3.2767,
+      "one_month": 4.8122
+    },
+    {
+      "date": "2019-09-01",
+      "three_month": 2.745,
+      "six_month": 2.8285,
+      "one_month": 0.8562
+    },
+    {
+      "date": "2019-10-01",
+      "three_month": 3.0306,
+      "six_month": 3.2648,
+      "one_month": 3.4629
+    },
+    {
+      "date": "2019-11-01",
+      "three_month": 2.8734,
+      "six_month": 3.3271,
+      "one_month": 4.333
+    },
+    {
+      "date": "2019-12-01",
+      "three_month": 3.1618,
+      "six_month": 2.9532,
+      "one_month": 1.7069
+    },
+    {
+      "date": "2020-01-01",
+      "three_month": 2.7185,
+      "six_month": 2.8744,
+      "one_month": 2.1348
+    },
+    {
+      "date": "2020-02-01",
+      "three_month": 2.8529,
+      "six_month": 2.8631,
+      "one_month": 4.7431
+    },
+    {
+      "date": "2020-03-01",
+      "three_month": 5.0251,
+      "six_month": 4.0893,
+      "one_month": 8.2879
+    },
+    {
+      "date": "2020-04-01",
+      "three_month": 24.65,
+      "six_month": 13.1541,
+      "one_month": 70.7543
+    },
+    {
+      "date": "2020-05-01",
+      "three_month": 17.5924,
+      "six_month": 9.976,
+      "one_month": -12.06
+    },
+    {
+      "date": "2020-06-01",
+      "three_month": 9.3616,
+      "six_month": 7.1714,
+      "one_month": -12.8965
+    },
+    {
+      "date": "2020-07-01",
+      "three_month": -8.3782,
+      "six_month": 6.8675,
+      "one_month": 0.4092
+    },
+    {
+      "date": "2020-08-01",
+      "three_month": -3.0598,
+      "six_month": 6.7681,
+      "one_month": 4.1603
+    },
+    {
+      "date": "2020-09-01",
+      "three_month": 1.7817,
+      "six_month": 5.5036,
+      "one_month": 0.8169
+    },
+    {
+      "date": "2020-10-01",
+      "three_month": 2.0572,
+      "six_month": -3.3012,
+      "one_month": 1.2268
+    },
+    {
+      "date": "2020-11-01",
+      "three_month": 2.0502,
+      "six_month": -0.5376,
+      "one_month": 4.1388
+    },
+    {
+      "date": "2020-12-01",
+      "three_month": 5.5331,
+      "six_month": 3.6404,
+      "one_month": 11.4958
+    },
+    {
+      "date": "2021-01-01",
+      "three_month": 5.3865,
+      "six_month": 3.7085,
+      "one_month": 0.8054
+    },
+    {
+      "date": "2021-02-01",
+      "three_month": 5.6489,
+      "six_month": 3.834,
+      "one_month": 4.9188
+    },
+    {
+      "date": "2021-03-01",
+      "three_month": 1.6145,
+      "six_month": 3.5553,
+      "one_month": -0.7958
+    },
+    {
+      "date": "2021-04-01",
+      "three_month": 3.9324,
+      "six_month": 4.6569,
+      "one_month": 7.8623
+    },
+    {
+      "date": "2021-05-01",
+      "three_month": 4.8788,
+      "six_month": 5.2632,
+      "one_month": 7.8111
+    },
+    {
+      "date": "2021-06-01",
+      "three_month": 6.9682,
+      "six_month": 4.257,
+      "one_month": 5.2522
+    },
+    {
+      "date": "2021-07-01",
+      "three_month": 5.9524,
+      "six_month": 4.9375,
+      "one_month": 4.8184
+    },
+    {
+      "date": "2021-08-01",
+      "three_month": 4.9564,
+      "six_month": 4.9176,
+      "one_month": 4.7991
+    },
+    {
+      "date": "2021-09-01",
+      "three_month": 5.8887,
+      "six_month": 6.4271,
+      "one_month": 8.0821
+    },
+    {
+      "date": "2021-10-01",
+      "three_month": 6.4108,
+      "six_month": 6.1814,
+      "one_month": 6.3767
+    },
+    {
+      "date": "2021-11-01",
+      "three_month": 5.9775,
+      "six_month": 5.4657,
+      "one_month": 3.5239
+    },
+    {
+      "date": "2021-12-01",
+      "three_month": 5.3998,
+      "six_month": 5.6439,
+      "one_month": 6.3242
+    },
+    {
+      "date": "2022-01-01",
+      "three_month": 6.041,
+      "six_month": 6.2258,
+      "one_month": 8.3301
+    },
+    {
+      "date": "2022-02-01",
+      "three_month": 5.3557,
+      "six_month": 5.6661,
+      "one_month": 1.5296
+    },
+    {
+      "date": "2022-03-01",
+      "three_month": 5.3278,
+      "six_month": 5.3638,
+      "one_month": 6.2399
+    },
+    {
+      "date": "2022-04-01",
+      "three_month": 4.6354,
+      "six_month": 5.3359,
+      "one_month": 6.2077
+    },
+    {
+      "date": "2022-05-01",
+      "three_month": 5.9435,
+      "six_month": 5.6492,
+      "one_month": 5.3851
+    },
+    {
+      "date": "2022-06-01",
+      "three_month": 4.9966,
+      "six_month": 5.1621,
+      "one_month": 3.4169
+    },
+    {
+      "date": "2022-07-01",
+      "three_month": 4.8414,
+      "six_month": 4.7384,
+      "one_month": 5.7374
+    },
+    {
+      "date": "2022-08-01",
+      "three_month": 4.3045,
+      "six_month": 5.1208,
+      "one_month": 3.7743
+    },
+    {
+      "date": "2022-09-01",
+      "three_month": 4.8062,
+      "six_month": 4.9014,
+      "one_month": 4.9163
+    },
+    {
+      "date": "2022-10-01",
+      "three_month": 4.5276,
+      "six_month": 4.6844,
+      "one_month": 4.8962
+    },
+    {
+      "date": "2022-11-01",
+      "three_month": 4.7685,
+      "six_month": 4.5363,
+      "one_month": 4.4936
+    },
+    {
+      "date": "2022-12-01",
+      "three_month": 4.6221,
+      "six_month": 4.7141,
+      "one_month": 4.4769
+    },
+    {
+      "date": "2023-01-01",
+      "three_month": 3.9722,
+      "six_month": 4.2495,
+      "one_month": 2.9536
+    },
+    {
+      "date": "2023-02-01",
+      "three_month": 4.083,
+      "six_month": 4.4252,
+      "one_month": 4.8281
+    },
+    {
+      "date": "2023-03-01",
+      "three_month": 4.0679,
+      "six_month": 4.3446,
+      "one_month": 4.4314
+    },
+    {
+      "date": "2023-04-01",
+      "three_month": 5.06,
+      "six_month": 4.5147,
+      "one_month": 5.9261
+    },
+    {
+      "date": "2023-05-01",
+      "three_month": 4.2906,
+      "six_month": 4.1867,
+      "one_month": 2.5419
+    },
+    {
+      "date": "2023-06-01",
+      "three_month": 5.146,
+      "six_month": 4.6056,
+      "one_month": 7.0223
+    },
+    {
+      "date": "2023-07-01",
+      "three_month": 5.1209,
+      "six_month": 5.0904,
+      "one_month": 5.8503
+    },
+    {
+      "date": "2023-08-01",
+      "three_month": 4.7387,
+      "six_month": 4.5144,
+      "one_month": 1.4273
+    },
+    {
+      "date": "2023-09-01",
+      "three_month": 3.8538,
+      "six_month": 4.4979,
+      "one_month": 4.3328
+    },
+    {
+      "date": "2023-10-01",
+      "three_month": 2.7457,
+      "six_month": 3.9265,
+      "one_month": 2.498
+    },
+    {
+      "date": "2023-11-01",
+      "three_month": 3.346,
+      "six_month": 4.04,
+      "one_month": 3.2155
+    },
+    {
+      "date": "2023-12-01",
+      "three_month": 3.334,
+      "six_month": 3.5936,
+      "one_month": 4.2966
+    },
+    {
+      "date": "2024-01-01",
+      "three_month": 4.6566,
+      "six_month": 3.6968,
+      "one_month": 6.4843
+    },
+    {
+      "date": "2024-02-01",
+      "three_month": 4.1605,
+      "six_month": 3.7525,
+      "one_month": 1.7546
+    },
+    {
+      "date": "2024-03-01",
+      "three_month": 4.2661,
+      "six_month": 3.799,
+      "one_month": 4.6139
+    },
+    {
+      "date": "2024-04-01",
+      "three_month": 3.408,
+      "six_month": 4.0304,
+      "one_month": 3.8767
+    },
+    {
+      "date": "2024-05-01",
+      "three_month": 4.3568,
+      "six_month": 4.2586,
+      "one_month": 4.5814
+    },
+    {
+      "date": "2024-06-01",
+      "three_month": 4.2211,
+      "six_month": 4.2436,
+      "one_month": 4.2062
+    },
+    {
+      "date": "2024-07-01",
+      "three_month": 3.7336,
+      "six_month": 3.5706,
+      "one_month": 2.4259
+    },
+    {
+      "date": "2024-08-01",
+      "three_month": 3.8373,
+      "six_month": 4.0967,
+      "one_month": 4.8956
+    },
+    {
+      "date": "2024-09-01",
+      "three_month": 3.824,
+      "six_month": 4.0223,
+      "one_month": 4.1661
+    },
+    {
+      "date": "2024-10-01",
+      "three_month": 4.4039,
+      "six_month": 4.0682,
+      "one_month": 4.1517
+    },
+    {
+      "date": "2024-11-01",
+      "three_month": 4.3861,
+      "six_month": 4.1113,
+      "one_month": 4.842
+    },
+    {
+      "date": "2024-12-01",
+      "three_month": 4.0208,
+      "six_month": 3.9223,
+      "one_month": 3.0762
+    },
+    {
+      "date": "2025-01-01",
+      "three_month": 4.3559,
+      "six_month": 4.3799,
+      "one_month": 5.1617
+    },
+    {
+      "date": "2025-02-01",
+      "three_month": 3.8753,
+      "six_month": 4.1304,
+      "one_month": 3.4001
+    },
+    {
+      "date": "2025-03-01",
+      "three_month": 4.7909,
+      "six_month": 4.4051,
+      "one_month": 5.8261
+    },
+    {
+      "date": "2025-04-01",
+      "three_month": 3.1618,
+      "six_month": 3.7571,
+      "one_month": 0.3328
+    },
+    {
+      "date": "2025-05-01",
+      "three_month": 3.8381,
+      "six_month": 3.8567,
+      "one_month": 5.4471
+    },
+    {
+      "date": "2025-06-01",
+      "three_month": 2.7982,
+      "six_month": 3.7898,
+      "one_month": 2.6784
+    },
+    {
+      "date": "2025-07-01",
+      "three_month": 3.9327,
+      "six_month": 3.5465,
+      "one_month": 3.6914
+    },
+    {
+      "date": "2025-08-01",
+      "three_month": 3.8016,
+      "six_month": 3.8199,
+      "one_month": 5.0488
+    },
+    {
+      "date": "2025-09-01",
+      "three_month": 3.7932,
+      "six_month": 3.2945,
+      "one_month": 2.6532
+    },
+    {
+      "date": "2025-10-01",
+      "three_month": 4.2334,
+      "six_month": 4.0829,
+      "one_month": 5.0164
+    },
+    {
+      "date": "2025-11-01",
+      "three_month": 4.2158,
+      "six_month": 4.0085,
+      "one_month": 4.9955
+    },
+    {
+      "date": "2025-12-01",
+      "three_month": 3.5336,
+      "six_month": 3.6633,
+      "one_month": 0.6506
+    },
+    {
+      "date": "2026-01-01",
+      "three_month": 3.2964,
+      "six_month": 3.7639,
+      "one_month": 4.2963
+    },
+    {
+      "date": "2026-02-01",
+      "three_month": 2.951,
+      "six_month": 3.5815,
+      "one_month": 3.9458
+    },
+    {
+      "date": "2026-03-01",
+      "three_month": 3.6136,
+      "six_month": 3.5736,
+      "one_month": 2.6064
+    },
+    {
+      "date": "2026-04-01",
+      "three_month": 2.829,
+      "six_month": 3.0624,
+      "one_month": 1.9448
+    },
+    {
+      "date": "2026-05-01",
+      "three_month": 2.3821,
+      "six_month": 2.6662,
+      "one_month": 2.5966
+    },
+    {
+      "date": "2026-06-01",
+      "three_month": 2.5952,
+      "six_month": 3.1031,
+      "one_month": 3.2482
+    },
+    {
+      "date": "2026-07-01",
+      "three_month": 2.482,
+      "six_month": 2.6554,
+      "one_month": 1.6079
+    },
+    {
+      "date": "2026-08-01",
+      "three_month": 2.912,
+      "six_month": 2.6467,
+      "one_month": 3.8935
+    },
+    {
+      "date": "2026-09-01",
+      "three_month": 3.1218,
+      "six_month": 2.8582,
+      "one_month": 3.8809
+    },
+    {
+      "date": "2026-10-01",
+      "three_month": 4.0998,
+      "six_month": 3.2877,
+      "one_month": 4.5263
+    },
+    {
+      "date": "2026-11-01",
+      "three_month": 3.6506,
+      "six_month": 3.2807,
+      "one_month": 2.5544
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

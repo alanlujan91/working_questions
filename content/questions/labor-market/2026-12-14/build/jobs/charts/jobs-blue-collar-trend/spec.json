@@ -1,0 +1,758 @@
+{
+  "schema": 1,
+  "id": "jobs-blue-collar-trend",
+  "type": "line",
+  "title": "Blue-collar industry employment versus log-linear trend",
+  "subtitle": "Employment levels, thousands, with a log-linear trend fitted to Dec 2022-Dec 2024 and projected forward. At November 2026 the five components together are 327,000 jobs below the projected trend (sum of per-series gaps, rounded to the nearest thousand).",
+  "caption": "BLS, Current Employment Statistics, seasonally adjusted. Trend is descriptive, not a counterfactual. Mike Konczal.",
+  "facets": [
+    {
+      "id": "mining_logging",
+      "label": "Mining and Logging",
+      "series": [
+        {
+          "key": "mining_logging_value",
+          "label": "Employment",
+          "color": "#2c3254"
+        },
+        {
+          "key": "mining_logging_project",
+          "label": "Log-linear trend (Dec 2022-Dec 2024)",
+          "color": "#B23A48",
+          "dash": "6,4"
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "label": "Construction",
+      "series": [
+        {
+          "key": "construction_value",
+          "label": "Employment",
+          "color": "#2c3254"
+        },
+        {
+          "key": "construction_project",
+          "label": "Log-linear trend (Dec 2022-Dec 2024)",
+          "color": "#B23A48",
+          "dash": "6,4"
+        }
+      ]
+    },
+    {
+      "id": "manufacturing",
+      "label": "Manufacturing",
+      "series": [
+        {
+          "key": "manufacturing_value",
+          "label": "Employment",
+          "color": "#2c3254"
+        },
+        {
+          "key": "manufacturing_project",
+          "label": "Log-linear trend (Dec 2022-Dec 2024)",
+          "color": "#B23A48",
+          "dash": "6,4"
+        }
+      ]
+    },
+    {
+      "id": "transportation_warehousing",
+      "label": "Transportation and Warehousing",
+      "series": [
+        {
+          "key": "transportation_warehousing_value",
+          "label": "Employment",
+          "color": "#2c3254"
+        },
+        {
+          "key": "transportation_warehousing_project",
+          "label": "Log-linear trend (Dec 2022-Dec 2024)",
+          "color": "#B23A48",
+          "dash": "6,4"
+        }
+      ]
+    },
+    {
+      "id": "utilities",
+      "label": "Utilities",
+      "series": [
+        {
+          "key": "utilities_value",
+          "label": "Employment",
+          "color": "#2c3254"
+        },
+        {
+          "key": "utilities_project",
+          "label": "Log-linear trend (Dec 2022-Dec 2024)",
+          "color": "#B23A48",
+          "dash": "6,4"
+        }
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "label": "Employment",
+      "color": "#2c3254"
+    },
+    {
+      "label": "Log-linear trend (Dec 2022-Dec 2024)",
+      "color": "#B23A48",
+      "dash": "6,4"
+    }
+  ],
+  "y": {
+    "decimals": 0
+  },
+  "show_latest": true,
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2025",
+      "label": "Since Jan 2025",
+      "start": "2025-01-01"
+    },
+    {
+      "id": "all",
+      "label": "Since Dec 2022",
+      "start": null
+    }
+  ],
+  "default_window": "all",
+  "data": [
+    {
+      "date": "2022-12-01",
+      "mining_logging_value": 627,
+      "mining_logging_project": 640.4629,
+      "construction_value": 7885,
+      "construction_project": 7902.364,
+      "manufacturing_value": 12895,
+      "manufacturing_project": 12924.3756,
+      "transportation_warehousing_value": 6606.5,
+      "transportation_warehousing_project": 6573.0669,
+      "utilities_value": 568.3,
+      "utilities_project": 567.785
+    },
+    {
+      "date": "2023-01-01",
+      "mining_logging_value": 634,
+      "mining_logging_project": 639.7018,
+      "construction_value": 7932,
+      "construction_project": 7918.729,
+      "manufacturing_value": 12903,
+      "manufacturing_project": 12916.6568,
+      "transportation_warehousing_value": 6614.3,
+      "transportation_warehousing_project": 6576.3831,
+      "utilities_value": 567.9,
+      "utilities_project": 569.0997
+    },
+    {
+      "date": "2023-02-01",
+      "mining_logging_value": 633,
+      "mining_logging_project": 638.9417,
+      "construction_value": 7943,
+      "construction_project": 7935.128,
+      "manufacturing_value": 12898,
+      "manufacturing_project": 12908.9426,
+      "transportation_warehousing_value": 6584.9,
+      "transportation_warehousing_project": 6579.7011,
+      "utilities_value": 568.1,
+      "utilities_project": 570.4174
+    },
+    {
+      "date": "2023-03-01",
+      "mining_logging_value": 634,
+      "mining_logging_project": 638.2559,
+      "construction_value": 7926,
+      "construction_project": 7949.9692,
+      "manufacturing_value": 12888,
+      "manufacturing_project": 12901.9789,
+      "transportation_warehousing_value": 6574.3,
+      "transportation_warehousing_project": 6582.6993,
+      "utilities_value": 571.2,
+      "utilities_project": 571.6103
+    },
+    {
+      "date": "2023-04-01",
+      "mining_logging_value": 637,
+      "mining_logging_project": 637.4975,
+      "construction_value": 7955,
+      "construction_project": 7966.4328,
+      "manufacturing_value": 12884,
+      "manufacturing_project": 12894.2735,
+      "transportation_warehousing_value": 6577.2,
+      "transportation_warehousing_project": 6586.0204,
+      "utilities_value": 574.2,
+      "utilities_project": 572.9338
+    },
+    {
+      "date": "2023-05-01",
+      "mining_logging_value": 642,
+      "mining_logging_project": 636.7644,
+      "construction_value": 7965,
+      "construction_project": 7982.3979,
+      "manufacturing_value": 12869,
+      "manufacturing_project": 12886.821,
+      "transportation_warehousing_value": 6600.6,
+      "transportation_warehousing_project": 6589.236,
+      "utilities_value": 574.8,
+      "utilities_project": 574.2176
+    },
+    {
+      "date": "2023-06-01",
+      "mining_logging_value": 640,
+      "mining_logging_project": 636.0078,
+      "construction_value": 8006,
+      "construction_project": 7998.9287,
+      "manufacturing_value": 12875,
+      "manufacturing_project": 12879.1246,
+      "transportation_warehousing_value": 6589.4,
+      "transportation_warehousing_project": 6592.5604,
+      "utilities_value": 575.6,
+      "utilities_project": 575.5472
+    },
+    {
+      "date": "2023-07-01",
+      "mining_logging_value": 642,
+      "mining_logging_project": 635.2764,
+      "construction_value": 8016,
+      "construction_project": 8014.9589,
+      "manufacturing_value": 12862,
+      "manufacturing_project": 12871.6808,
+      "transportation_warehousing_value": 6589.4,
+      "transportation_warehousing_project": 6595.7792,
+      "utilities_value": 574.1,
+      "utilities_project": 576.8368
+    },
+    {
+      "date": "2023-08-01",
+      "mining_logging_value": 641,
+      "mining_logging_project": 634.5215,
+      "construction_value": 8042,
+      "construction_project": 8031.5571,
+      "manufacturing_value": 12861,
+      "manufacturing_project": 12863.9935,
+      "transportation_warehousing_value": 6574.5,
+      "transportation_warehousing_project": 6599.1069,
+      "utilities_value": 577,
+      "utilities_project": 578.1724
+    },
+    {
+      "date": "2023-09-01",
+      "mining_logging_value": 641,
+      "mining_logging_project": 633.7675,
+      "construction_value": 8053,
+      "construction_project": 8048.1897,
+      "manufacturing_value": 12872,
+      "manufacturing_project": 12856.3107,
+      "transportation_warehousing_value": 6595.3,
+      "transportation_warehousing_project": 6602.4362,
+      "utilities_value": 579.5,
+      "utilities_project": 579.5112
+    },
+    {
+      "date": "2023-10-01",
+      "mining_logging_value": 639,
+      "mining_logging_project": 633.0387,
+      "construction_value": 8080,
+      "construction_project": 8064.3186,
+      "manufacturing_value": 12837,
+      "manufacturing_project": 12848.8802,
+      "transportation_warehousing_value": 6612.2,
+      "transportation_warehousing_project": 6605.6598,
+      "utilities_value": 581.4,
+      "utilities_project": 580.8097
+    },
+    {
+      "date": "2023-11-01",
+      "mining_logging_value": 636,
+      "mining_logging_project": 632.2865,
+      "construction_value": 8088,
+      "construction_project": 8081.0191,
+      "manufacturing_value": 12859,
+      "manufacturing_project": 12841.2064,
+      "transportation_warehousing_value": 6611,
+      "transportation_warehousing_project": 6608.9925,
+      "utilities_value": 582.3,
+      "utilities_project": 582.1545
+    },
+    {
+      "date": "2023-12-01",
+      "mining_logging_value": 638,
+      "mining_logging_project": 631.5594,
+      "construction_value": 8100,
+      "construction_project": 8097.2138,
+      "manufacturing_value": 12872,
+      "manufacturing_project": 12833.7846,
+      "transportation_warehousing_value": 6560.6,
+      "transportation_warehousing_project": 6612.2193,
+      "utilities_value": 584.8,
+      "utilities_project": 583.4589
+    },
+    {
+      "date": "2024-01-01",
+      "mining_logging_value": 633,
+      "mining_logging_project": 630.809,
+      "construction_value": 8123,
+      "construction_project": 8113.9824,
+      "manufacturing_value": 12875,
+      "manufacturing_project": 12826.1199,
+      "transportation_warehousing_value": 6562.5,
+      "transportation_warehousing_project": 6615.5553,
+      "utilities_value": 586.4,
+      "utilities_project": 584.8099
+    },
+    {
+      "date": "2024-02-01",
+      "mining_logging_value": 633,
+      "mining_logging_project": 630.0594,
+      "construction_value": 8132,
+      "construction_project": 8130.7857,
+      "manufacturing_value": 12852,
+      "manufacturing_project": 12818.4598,
+      "transportation_warehousing_value": 6600.3,
+      "transportation_warehousing_project": 6618.893,
+      "utilities_value": 589.9,
+      "utilities_project": 586.164
+    },
+    {
+      "date": "2024-03-01",
+      "mining_logging_value": 636,
+      "mining_logging_project": 629.359,
+      "construction_value": 8164,
+      "construction_project": 8146.5364,
+      "manufacturing_value": 12836,
+      "manufacturing_project": 12811.298,
+      "transportation_warehousing_value": 6610.1,
+      "transportation_warehousing_project": 6622.0168,
+      "utilities_value": 588.8,
+      "utilities_project": 587.4336
+    },
+    {
+      "date": "2024-04-01",
+      "mining_logging_value": 628,
+      "mining_logging_project": 628.6112,
+      "construction_value": 8170,
+      "construction_project": 8163.4072,
+      "manufacturing_value": 12833,
+      "manufacturing_project": 12803.6467,
+      "transportation_warehousing_value": 6631.4,
+      "transportation_warehousing_project": 6625.3578,
+      "utilities_value": 589.4,
+      "utilities_project": 588.7938
+    },
+    {
+      "date": "2024-05-01",
+      "mining_logging_value": 624,
+      "mining_logging_project": 627.8883,
+      "construction_value": 8176,
+      "construction_project": 8179.767,
+      "manufacturing_value": 12825,
+      "manufacturing_project": 12796.2466,
+      "transportation_warehousing_value": 6644.6,
+      "transportation_warehousing_project": 6628.5925,
+      "utilities_value": 590.6,
+      "utilities_project": 590.1131
+    },
+    {
+      "date": "2024-06-01",
+      "mining_logging_value": 620,
+      "mining_logging_project": 627.1422,
+      "construction_value": 8196,
+      "construction_project": 8196.7065,
+      "manufacturing_value": 12814,
+      "manufacturing_project": 12788.6043,
+      "transportation_warehousing_value": 6647.2,
+      "transportation_warehousing_project": 6631.9368,
+      "utilities_value": 592.4,
+      "utilities_project": 591.4795
+    },
+    {
+      "date": "2024-07-01",
+      "mining_logging_value": 622,
+      "mining_logging_project": 626.421,
+      "construction_value": 8208,
+      "construction_project": 8213.133,
+      "manufacturing_value": 12806,
+      "manufacturing_project": 12781.2129,
+      "transportation_warehousing_value": 6646,
+      "transportation_warehousing_project": 6635.1748,
+      "utilities_value": 592.5,
+      "utilities_project": 592.8048
+    },
+    {
+      "date": "2024-08-01",
+      "mining_logging_value": 620,
+      "mining_logging_project": 625.6767,
+      "construction_value": 8236,
+      "construction_project": 8230.1417,
+      "manufacturing_value": 12772,
+      "manufacturing_project": 12773.5795,
+      "transportation_warehousing_value": 6643.2,
+      "transportation_warehousing_project": 6638.5224,
+      "utilities_value": 593.8,
+      "utilities_project": 594.1774
+    },
+    {
+      "date": "2024-09-01",
+      "mining_logging_value": 622,
+      "mining_logging_project": 624.9332,
+      "construction_value": 8254,
+      "construction_project": 8247.1856,
+      "manufacturing_value": 12758,
+      "manufacturing_project": 12765.9508,
+      "transportation_warehousing_value": 6659.4,
+      "transportation_warehousing_project": 6641.8716,
+      "utilities_value": 597,
+      "utilities_project": 595.5532
+    },
+    {
+      "date": "2024-10-01",
+      "mining_logging_value": 622,
+      "mining_logging_project": 624.2146,
+      "construction_value": 8262,
+      "construction_project": 8263.7133,
+      "manufacturing_value": 12697,
+      "manufacturing_project": 12758.5724,
+      "transportation_warehousing_value": 6650.2,
+      "transportation_warehousing_project": 6645.1145,
+      "utilities_value": 596.3,
+      "utilities_project": 596.8877
+    },
+    {
+      "date": "2024-11-01",
+      "mining_logging_value": 624,
+      "mining_logging_project": 623.4728,
+      "construction_value": 8267,
+      "construction_project": 8280.8267,
+      "manufacturing_value": 12711,
+      "manufacturing_project": 12750.9527,
+      "transportation_warehousing_value": 6659.6,
+      "transportation_warehousing_project": 6648.467,
+      "utilities_value": 596.5,
+      "utilities_project": 598.2698
+    },
+    {
+      "date": "2024-12-01",
+      "mining_logging_value": 622,
+      "mining_logging_project": 622.7559,
+      "construction_value": 8276,
+      "construction_project": 8297.4218,
+      "manufacturing_value": 12693,
+      "manufacturing_project": 12743.583,
+      "transportation_warehousing_value": 6663.2,
+      "transportation_warehousing_project": 6651.7131,
+      "utilities_value": 595.9,
+      "utilities_project": 599.6103
+    },
+    {
+      "date": "2025-01-01",
+      "mining_logging_value": 622,
+      "mining_logging_project": 622.0159,
+      "construction_value": 8264,
+      "construction_project": 8314.605,
+      "manufacturing_value": 12673,
+      "manufacturing_project": 12735.9721,
+      "transportation_warehousing_value": 6664.9,
+      "transportation_warehousing_project": 6655.069,
+      "utilities_value": 597,
+      "utilities_project": 600.9987
+    },
+    {
+      "date": "2025-02-01",
+      "mining_logging_value": 622,
+      "mining_logging_project": 621.2767,
+      "construction_value": 8267,
+      "construction_project": 8331.8238,
+      "manufacturing_value": 12671,
+      "manufacturing_project": 12728.3658,
+      "transportation_warehousing_value": 6689.1,
+      "transportation_warehousing_project": 6658.4266,
+      "utilities_value": 598.8,
+      "utilities_project": 602.3903
+    },
+    {
+      "date": "2025-03-01",
+      "mining_logging_value": 620,
+      "mining_logging_project": 620.6099,
+      "construction_value": 8273,
+      "construction_project": 8347.4069,
+      "manufacturing_value": 12666,
+      "manufacturing_project": 12721.4995,
+      "transportation_warehousing_value": 6671.7,
+      "transportation_warehousing_project": 6661.4608,
+      "utilities_value": 600.4,
+      "utilities_project": 603.65
+    },
+    {
+      "date": "2025-04-01",
+      "mining_logging_value": 622,
+      "mining_logging_project": 619.8725,
+      "construction_value": 8271,
+      "construction_project": 8364.6936,
+      "manufacturing_value": 12662,
+      "manufacturing_project": 12713.9019,
+      "transportation_warehousing_value": 6655.4,
+      "transportation_warehousing_project": 6664.8216,
+      "utilities_value": 599.1,
+      "utilities_project": 605.0477
+    },
+    {
+      "date": "2025-05-01",
+      "mining_logging_value": 618,
+      "mining_logging_project": 619.1596,
+      "construction_value": 8269,
+      "construction_project": 8381.4568,
+      "manufacturing_value": 12651,
+      "manufacturing_project": 12706.5536,
+      "transportation_warehousing_value": 6655.5,
+      "transportation_warehousing_project": 6668.0757,
+      "utilities_value": 601.7,
+      "utilities_project": 606.4034
+    },
+    {
+      "date": "2025-06-01",
+      "mining_logging_value": 616,
+      "mining_logging_project": 618.4239,
+      "construction_value": 8267,
+      "construction_project": 8398.814,
+      "manufacturing_value": 12636,
+      "manufacturing_project": 12698.9649,
+      "transportation_warehousing_value": 6655.5,
+      "transportation_warehousing_project": 6671.4398,
+      "utilities_value": 602.2,
+      "utilities_project": 607.8075
+    },
+    {
+      "date": "2025-07-01",
+      "mining_logging_value": 610,
+      "mining_logging_project": 617.7128,
+      "construction_value": 8261,
+      "construction_project": 8415.6455,
+      "manufacturing_value": 12625,
+      "manufacturing_project": 12691.6253,
+      "transportation_warehousing_value": 6659.4,
+      "transportation_warehousing_project": 6674.6971,
+      "utilities_value": 602.6,
+      "utilities_project": 609.1694
+    },
+    {
+      "date": "2025-08-01",
+      "mining_logging_value": 607,
+      "mining_logging_project": 616.9788,
+      "construction_value": 8239,
+      "construction_project": 8433.0736,
+      "manufacturing_value": 12615,
+      "manufacturing_project": 12684.0455,
+      "transportation_warehousing_value": 6657.8,
+      "transportation_warehousing_project": 6678.0646,
+      "utilities_value": 601.4,
+      "utilities_project": 610.58
+    },
+    {
+      "date": "2025-09-01",
+      "mining_logging_value": 605,
+      "mining_logging_project": 616.2456,
+      "construction_value": 8255,
+      "construction_project": 8450.5377,
+      "manufacturing_value": 12612,
+      "manufacturing_project": 12676.4702,
+      "transportation_warehousing_value": 6618.5,
+      "transportation_warehousing_project": 6681.4338,
+      "utilities_value": 601.4,
+      "utilities_project": 611.9937
+    },
+    {
+      "date": "2025-10-01",
+      "mining_logging_value": 606,
+      "mining_logging_project": 615.537,
+      "construction_value": 8243,
+      "construction_project": 8467.4729,
+      "manufacturing_value": 12603,
+      "manufacturing_project": 12669.1436,
+      "transportation_warehousing_value": 6619.1,
+      "transportation_warehousing_project": 6684.696,
+      "utilities_value": 601.9,
+      "utilities_project": 613.365
+    },
+    {
+      "date": "2025-11-01",
+      "mining_logging_value": 605,
+      "mining_logging_project": 614.8056,
+      "construction_value": 8279,
+      "construction_project": 8485.0083,
+      "manufacturing_value": 12593,
+      "manufacturing_project": 12661.5772,
+      "transportation_warehousing_value": 6560.2,
+      "transportation_warehousing_project": 6688.0685,
+      "utilities_value": 603.8,
+      "utilities_project": 614.7852
+    },
+    {
+      "date": "2025-12-01",
+      "mining_logging_value": 604,
+      "mining_logging_project": 614.0986,
+      "construction_value": 8272,
+      "construction_project": 8502.0126,
+      "manufacturing_value": 12580,
+      "manufacturing_project": 12654.2592,
+      "transportation_warehousing_value": 6555.4,
+      "transportation_warehousing_project": 6691.3339,
+      "utilities_value": 604.5,
+      "utilities_project": 616.1628
+    },
+    {
+      "date": "2026-01-01",
+      "mining_logging_value": 602,
+      "mining_logging_project": 613.3689,
+      "construction_value": 8317,
+      "construction_project": 8519.6195,
+      "manufacturing_value": 12582,
+      "manufacturing_project": 12646.7017,
+      "transportation_warehousing_value": 6578,
+      "transportation_warehousing_project": 6694.7098,
+      "utilities_value": 604.7,
+      "utilities_project": 617.5895
+    },
+    {
+      "date": "2026-02-01",
+      "mining_logging_value": 601,
+      "mining_logging_project": 612.64,
+      "construction_value": 8296,
+      "construction_project": 8537.2628,
+      "manufacturing_value": 12583,
+      "manufacturing_project": 12639.1487,
+      "transportation_warehousing_value": 6532.5,
+      "transportation_warehousing_project": 6698.0875,
+      "utilities_value": 606.3,
+      "utilities_project": 619.0195
+    },
+    {
+      "date": "2026-03-01",
+      "mining_logging_value": 604,
+      "mining_logging_project": 611.9824,
+      "construction_value": 8311,
+      "construction_project": 8553.2302,
+      "manufacturing_value": 12598,
+      "manufacturing_project": 12632.3305,
+      "transportation_warehousing_value": 6557.6,
+      "transportation_warehousing_project": 6701.1397,
+      "utilities_value": 605.8,
+      "utilities_project": 620.314
+    },
+    {
+      "date": "2026-04-01",
+      "mining_logging_value": 608,
+      "mining_logging_project": 611.2553,
+      "construction_value": 8314,
+      "construction_project": 8570.9431,
+      "manufacturing_value": 12597,
+      "manufacturing_project": 12624.7861,
+      "transportation_warehousing_value": 6597,
+      "transportation_warehousing_project": 6704.5205,
+      "utilities_value": 606.8,
+      "utilities_project": 621.7503
+    },
+    {
+      "date": "2026-05-01",
+      "mining_logging_value": 611,
+      "mining_logging_project": 610.5523,
+      "construction_value": 8316,
+      "construction_project": 8588.1196,
+      "manufacturing_value": 12595,
+      "manufacturing_project": 12617.4894,
+      "transportation_warehousing_value": 6597.8,
+      "transportation_warehousing_project": 6707.7939,
+      "utilities_value": 607.6,
+      "utilities_project": 623.1434
+    },
+    {
+      "date": "2026-06-01",
+      "mining_logging_value": 609,
+      "mining_logging_project": 609.8268,
+      "construction_value": 8319,
+      "construction_project": 8605.9049,
+      "manufacturing_value": 12608,
+      "manufacturing_project": 12609.9539,
+      "transportation_warehousing_value": 6587.5,
+      "transportation_warehousing_project": 6711.1782,
+      "utilities_value": 607.8,
+      "utilities_project": 624.5863
+    },
+    {
+      "date": "2026-07-01",
+      "mining_logging_value": 606,
+      "mining_logging_project": 609.1256,
+      "construction_value": 8337,
+      "construction_project": 8623.1514,
+      "manufacturing_value": 12628,
+      "manufacturing_project": 12602.6657,
+      "transportation_warehousing_value": 6597.8,
+      "transportation_warehousing_project": 6714.4548,
+      "utilities_value": 608.9,
+      "utilities_project": 625.9858
+    },
+    {
+      "date": "2026-08-01",
+      "mining_logging_value": 608,
+      "mining_logging_project": 608.4018,
+      "construction_value": 8354,
+      "construction_project": 8641.0092,
+      "manufacturing_value": 12649,
+      "manufacturing_project": 12595.139,
+      "transportation_warehousing_value": 6603.9,
+      "transportation_warehousing_project": 6717.8424,
+      "utilities_value": 611,
+      "utilities_project": 627.4353
+    },
+    {
+      "date": "2026-09-01",
+      "mining_logging_value": 606,
+      "mining_logging_project": 607.6788,
+      "construction_value": 8368,
+      "construction_project": 8658.9039,
+      "manufacturing_value": 12664,
+      "manufacturing_project": 12587.6168,
+      "transportation_warehousing_value": 6607.3,
+      "transportation_warehousing_project": 6721.2317,
+      "utilities_value": 610.6,
+      "utilities_project": 628.8881
+    },
+    {
+      "date": "2026-10-01",
+      "mining_logging_value": 607,
+      "mining_logging_project": 606.98,
+      "construction_value": 8364,
+      "construction_project": 8676.2567,
+      "manufacturing_value": 12684,
+      "manufacturing_project": 12580.3416,
+      "transportation_warehousing_value": 6632.2,
+      "transportation_warehousing_project": 6724.5133,
+      "utilities_value": 610.4,
+      "utilities_project": 630.2972
+    },
+    {
+      "date": "2026-11-01",
+      "mining_logging_value": 607,
+      "mining_logging_project": 606.2588,
+      "construction_value": 8372,
+      "construction_project": 8694.2245,
+      "manufacturing_value": 12697,
+      "manufacturing_project": 12572.8282,
+      "transportation_warehousing_value": 6619.6,
+      "transportation_warehousing_project": 6727.9059,
+      "utilities_value": 610,
+      "utilities_project": 631.7566
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

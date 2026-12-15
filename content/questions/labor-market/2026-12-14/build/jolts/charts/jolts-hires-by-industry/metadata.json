@@ -1,0 +1,65 @@
+{
+  "id": "jolts-hires-by-industry",
+  "calc": "openings_by_industry",
+  "params": {
+    "measure": "HIR",
+    "display_start": "2021-01-01",
+    "baseline_year": 2019
+  },
+  "seasonal": "SA",
+  "units": "percent",
+  "population": "Total nonfarm and eleven industries (State and local included, Federal excluded, as in the source)",
+  "denominator": "Employment, by industry",
+  "horizon": "monthly rate; dashed line is each industry's 2019 mean",
+  "source": {
+    "script": "Same construction as jolts-openings-by-industry (job_openings_by_industry), with the hires (HIR) or quits (QUR) rate of each industry; added 2026-12-01 at Mike's request."
+  },
+  "series": [
+    "JTS000000000000000HIR",
+    "JTS110099000000000HIR",
+    "JTS230000000000000HIR",
+    "JTS300000000000000HIR",
+    "JTS400000000000000HIR",
+    "JTS510000000000000HIR",
+    "JTS510099000000000HIR",
+    "JTS540099000000000HIR",
+    "JTS600000000000000HIR",
+    "JTS700000000000000HIR",
+    "JTS810000000000000HIR",
+    "JTS920000000000000HIR"
+  ],
+  "run_id": "run-20261201T152033Z-8a59",
+  "summary": {
+    "latest_observation": "2026-10",
+    "panels": 12,
+    "baseline_year": 2019,
+    "latest_pct": {
+      "Construction": 4.5,
+      "Financial activities": 2,
+      "Information": 3.9,
+      "Leisure and hospitality": 5.9,
+      "Manufacturing": 2.5,
+      "Mining and logging": 3.8,
+      "Other services": 3.2,
+      "Private education and health services": 2.7,
+      "Professional/business services": 4.4,
+      "State and local": 1.5,
+      "Total nonfarm": 3.4,
+      "Trade and transportation": 3.7
+    },
+    "baseline_pct": {
+      "Construction": 5.55833,
+      "Financial activities": 2.525,
+      "Information": 3.30833,
+      "Leisure and hospitality": 6.79167,
+      "Manufacturing": 2.625,
+      "Mining and logging": 3.475,
+      "Other services": 3.68333,
+      "Private education and health services": 2.99167,
+      "Professional/business services": 5.39167,
+      "State and local": 1.63333,
+      "Total nonfarm": 3.86667,
+      "Trade and transportation": 4.18333
+    }
+  }
+}

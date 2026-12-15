@@ -1,0 +1,31 @@
+{
+  "id": "jolts-matching-efficiency",
+  "calc": "matching_efficiency",
+  "params": {
+    "alpha": 0.4,
+    "base_month": "2019-12-01"
+  },
+  "seasonal": "SA",
+  "units": "index, December 2019 = 1",
+  "population": "Total nonfarm hires and job openings rates against the total civilian unemployment rate",
+  "denominator": "hires rate / (unemployment rate^0.4 x job openings rate^0.6), as coded in the source",
+  "horizon": "monthly, full history from December 2000",
+  "source": {
+    "script": "01_monthly_analysis.R:107-113 / scripts/02_jolts_scripts.R::draw_efficiency_curve -> graphics/jolts_matching.png and graphics/efficiency_graph.png (same chart twice). Interpretive title 'Matching Efficiency Remains Well Below Its December 2019 Level' replaced. The source subtitle printed the inverse of the plotted expression; the chart text here describes what is plotted. Mixed populations kept as coded (INVENTORY.md flags 1 and 2)."
+  },
+  "series": [
+    "JTS000000000000000HIR",
+    "JTS000000000000000JOR",
+    "LNS14000000"
+  ],
+  "run_id": "run-20261201T152033Z-8a59",
+  "summary": {
+    "latest_observation": "2026-10",
+    "index": 0.78364,
+    "alpha": 0.4,
+    "base_month": "2019-12-01",
+    "months_without_unemployment_rate": [
+      "2025-10"
+    ]
+  }
+}

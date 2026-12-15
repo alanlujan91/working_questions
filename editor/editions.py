@@ -197,6 +197,8 @@ def refresh_indexes(public_root: Path, titles: dict | None = None, frequencies: 
         _atomic_write(rel / "index.json", text)
         # Same data as a script, so the homepage status block also works when opened from file:// (where fetch fails).
         _atomic_write(rel / "index.js", "window.RELEASES_INDEX = " + text.rstrip("\n") + ";\n")
+    from . import llms
+    llms.write(public_root)
     return out
 
 

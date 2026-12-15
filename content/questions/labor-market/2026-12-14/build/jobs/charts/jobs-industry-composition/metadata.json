@@ -1,0 +1,23 @@
+{
+  "id": "jobs-industry-composition",
+  "method_version": 1,
+  "series": [
+    "CES6562000001",
+    "CES0600000001",
+    "CES4300000001",
+    "CES4422000001",
+    "CES0000000001",
+    "CES0000000010"
+  ],
+  "seasonal": "SA",
+  "units": "thousands of jobs",
+  "population": "Nonfarm payroll employment (CES establishment survey), all employees, thousands",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "health_care_k": 24.5,
+    "blue_collar_k": 8,
+    "other_jobs_k": -38.5
+  }
+}

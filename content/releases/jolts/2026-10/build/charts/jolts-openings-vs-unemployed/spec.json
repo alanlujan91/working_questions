@@ -3,7 +3,7 @@
   "id": "jolts-openings-vs-unemployed",
   "type": "line",
   "title": "Job openings versus unemployed workers",
-  "subtitle": "Total nonfarm job openings and unemployed workers. Millions.",
+  "subtitle": "Total nonfarm job openings and unemployed workers. Millions. Shading shows which is higher.",
   "caption": "BLS, JOLTS and CPS, seasonally adjusted. Openings through October 2026 (preliminary); unemployed through October 2026. No October 2025 household survey. Mike Konczal.",
   "series": [
     {
@@ -17,6 +17,9 @@
       "color": "#2c3254"
     }
   ],
+  "difference_fill": {
+    "opacity": 0.14
+  },
   "bridge_dates": [
     "2025-10-01"
   ],

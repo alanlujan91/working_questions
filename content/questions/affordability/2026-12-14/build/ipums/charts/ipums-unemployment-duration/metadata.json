@@ -1,0 +1,29 @@
+{
+  "id": "ipums-unemployment-duration",
+  "source": {
+    "path": "GitHub/blogs_2026_09_deportations_any_native_benefit/output/h7_duration.csv",
+    "script": "GitHub/blogs_2026_09_deportations_any_native_benefit/R/06_flows.R",
+    "vintage": "IPUMS CPS 55 through August 2026",
+    "source_sha256": "f1c507b3f3fdbeda12e2be04821ad6f48514bffb03d2659bab16e2f5b849325e",
+    "script_sha256": "7c22bedb57b4406deaa29ade2881d72d7687f780389fca4e99c898811fcd7ce5",
+    "file": "duration.csv",
+    "sha256": "f1c507b3f3fdbeda12e2be04821ad6f48514bffb03d2659bab16e2f5b849325e"
+  },
+  "measure": "percent",
+  "params": {
+    "date": "yr",
+    "end_month": 8,
+    "scale": 100,
+    "group": "grp",
+    "measure": "share_27plus",
+    "labels": {
+      "Native": "Native-born",
+      "Foreign-born": "Foreign-born"
+    }
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-08",
+    "rows": 24
+  }
+}

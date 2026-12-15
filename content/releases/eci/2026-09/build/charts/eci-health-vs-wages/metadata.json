@@ -24,7 +24,7 @@
   "source": {
     "script": "scripts/03_healthcare.R:60-72 and 144-190 (draw_health_vs_wages), 395-402; not copied (hard-coded address), hash in support/legacy_snapshot/PROVENANCE.md",
     "outputs": ["graphics/health_1_vs_wages.png", "graphics/health_1b_vs_wages_recent.png"],
-    "note": "Titles 'Health Insurance Costs Are Growing at Twice the Pace of Wages' and 'Health Insurance Costs Have Pulled Away From Wages Since 2025' replaced; the ratio is 2.06 in 2026 Q3 and 1.66 to 1.94 in the five quarters before it, so 'about twice' at most. One chart with two windows. Both markers appear in the long window; the 2025 one also in the short. The shaded gap is not drawn."
+    "note": "Titles 'Health Insurance Costs Are Growing at Twice the Pace of Wages' and 'Health Insurance Costs Have Pulled Away From Wages Since 2025' replaced; the ratio is 2.06 in 2026 Q3 and 1.66 to 1.94 in the five quarters before it, so 'about twice' at most. One chart with two windows. Both markers appear in the long window; the 2025 one also in the short. Faint difference shading (14% opacity) tints the gap in the hue of whichever series is rising faster."
   },
   "series": {
     "health_12m_nsa": "CIU2150000000000A",

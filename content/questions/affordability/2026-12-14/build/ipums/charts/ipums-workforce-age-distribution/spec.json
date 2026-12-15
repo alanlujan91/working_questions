@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "ipums-workforce-age-distribution",
+  "title": "Age distribution of the U.S. workforce",
+  "subtitle": "Share of employed people (%).",
+  "caption": "Current Population Survey via IPUMS, pooled January–September. Mike Konczal.",
+  "y": {
+    "decimals": 1,
+    "suffix": "%"
+  },
+  "type": "category_bar",
+  "panel_columns": 2,
+  "color": "#2c3254",
+  "groups": [
+    {
+      "id": "2019",
+      "label": "2019"
+    },
+    {
+      "id": "2026",
+      "label": "2026"
+    }
+  ],
+  "data": [
+    {
+      "group": "2019",
+      "name": "16–21",
+      "value": 6.55133715220987,
+      "order": 1,
+      "tip": "January–September 2019\nAges 16–21: 6.6%"
+    },
+    {
+      "group": "2019",
+      "name": "22–27",
+      "value": 12.4570037039479,
+      "order": 2,
+      "tip": "January–September 2019\nAges 22–27: 12.5%"
+    },
+    {
+      "group": "2019",
+      "name": "28–34",
+      "value": 15.9522450394108,
+      "order": 3,
+      "tip": "January–September 2019\nAges 28–34: 16.0%"
+    },
+    {
+      "group": "2019",
+      "name": "35–44",
+      "value": 20.9522662904282,
+      "order": 4,
+      "tip": "January–September 2019\nAges 35–44: 21.0%"
+    },
+    {
+      "group": "2019",
+      "name": "45–54",
+      "value": 20.338847208928,
+      "order": 5,
+      "tip": "January–September 2019\nAges 45–54: 20.3%"
+    },
+    {
+      "group": "2019",
+      "name": "55–64",
+      "value": 17.1185412509748,
+      "order": 6,
+      "tip": "January–September 2019\nAges 55–64: 17.1%"
+    },
+    {
+      "group": "2019",
+      "name": "65+",
+      "value": 6.62975935410041,
+      "order": 7,
+      "tip": "January–September 2019\nAges 65+: 6.6%"
+    },
+    {
+      "group": "2026",
+      "name": "16–21",
+      "value": 6.63246151169501,
+      "order": 1,
+      "tip": "January–September 2026\nAges 16–21: 6.6%"
+    },
+    {
+      "group": "2026",
+      "name": "22–27",
+      "value": 12.1909715734574,
+      "order": 2,
+      "tip": "January–September 2026\nAges 22–27: 12.2%"
+    },
+    {
+      "group": "2026",
+      "name": "28–34",
+      "value": 15.781404737619,
+      "order": 3,
+      "tip": "January–September 2026\nAges 28–34: 15.8%"
+    },
+    {
+      "group": "2026",
+      "name": "35–44",
+      "value": 22.4965537154784,
+      "order": 4,
+      "tip": "January–September 2026\nAges 35–44: 22.5%"
+    },
+    {
+      "group": "2026",
+      "name": "45–54",
+      "value": 19.4980449419903,
+      "order": 5,
+      "tip": "January–September 2026\nAges 45–54: 19.5%"
+    },
+    {
+      "group": "2026",
+      "name": "55–64",
+      "value": 16.0878273620559,
+      "order": 6,
+      "tip": "January–September 2026\nAges 55–64: 16.1%"
+    },
+    {
+      "group": "2026",
+      "name": "65+",
+      "value": 7.31273615770392,
+      "order": 7,
+      "tip": "January–September 2026\nAges 65+: 7.3%"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "id": "jobs-health-care-cumulative",
+  "type": "line",
+  "title": "Cumulative change in nonfarm employment since December 2024: health care vs all other jobs",
+  "subtitle": "Health care and social assistance: 62% of the net change in total nonfarm employment over the 12 months to November 2026, and 125% since January 2025 (baseline month December 2024). Cumulative change since the baseline month, in thousands of jobs; a share of a net change exceeds 100% when the other group loses jobs.",
+  "caption": "CES, seasonally adjusted, total nonfarm employment. Health care and social assistance versus all other jobs. Mike Konczal.",
+  "series": [
+    {
+      "key": "all_other",
+      "label": "All Other Jobs",
+      "color": "#2c3254"
+    },
+    {
+      "key": "health_care",
+      "label": "Health Care",
+      "color": "#1B7F5A"
+    }
+  ],
+  "y": {
+    "suffix": "k",
+    "decimals": 0,
+    "tip_decimals": 1,
+    "signed": true
+  },
+  "show_latest": true,
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "all",
+      "label": "Since Dec 2024",
+      "start": null
+    }
+  ],
+  "default_window": "all",
+  "data": [
+    {
+      "date": "2024-12-01",
+      "all_other": 0,
+      "health_care": 0
+    },
+    {
+      "date": "2025-01-01",
+      "all_other": -107,
+      "health_care": 59
+    },
+    {
+      "date": "2025-02-01",
+      "all_other": -112.9,
+      "health_care": 106.9
+    },
+    {
+      "date": "2025-03-01",
+      "all_other": -113.6,
+      "health_care": 174.6
+    },
+    {
+      "date": "2025-04-01",
+      "all_other": -81.6,
+      "health_care": 250.6
+    },
+    {
+      "date": "2025-05-01",
+      "all_other": -133.6,
+      "health_care": 315.6
+    },
+    {
+      "date": "2025-06-01",
+      "all_other": -214.1,
+      "health_care": 376.1
+    },
+    {
+      "date": "2025-07-01",
+      "all_other": -232.7,
+      "health_care": 458.7
+    },
+    {
+      "date": "2025-08-01",
+      "all_other": -325.5,
+      "health_care": 481.5
+    },
+    {
+      "date": "2025-09-01",
+      "all_other": -304.8,
+      "health_care": 536.8
+    },
+    {
+      "date": "2025-10-01",
+      "all_other": -492.4,
+      "health_care": 584.4
+    },
+    {
+      "date": "2025-11-01",
+      "all_other": -511.3,
+      "health_care": 644.3
+    },
+    {
+      "date": "2025-12-01",
+      "all_other": -570.1,
+      "health_care": 686.1
+    },
+    {
+      "date": "2026-01-01",
+      "all_other": -517,
+      "health_care": 793
+    },
+    {
+      "date": "2026-02-01",
+      "all_other": -642.6,
+      "health_care": 762.6
+    },
+    {
+      "date": "2026-03-01",
+      "all_other": -521.3,
+      "health_care": 855.3
+    },
+    {
+      "date": "2026-04-01",
+      "all_other": -430.4,
+      "health_care": 912.4
+    },
+    {
+      "date": "2026-05-01",
+      "all_other": -402.2,
+      "health_care": 947.2
+    },
+    {
+      "date": "2026-06-01",
+      "all_other": -409.8,
+      "health_care": 985.8
+    },
+    {
+      "date": "2026-07-01",
+      "all_other": -433.1,
+      "health_care": 999.1
+    },
+    {
+      "date": "2026-08-01",
+      "all_other": -276.3,
+      "health_care": 1028.3
+    },
+    {
+      "date": "2026-09-01",
+      "all_other": -283.2,
+      "health_care": 1038.2
+    },
+    {
+      "date": "2026-10-01",
+      "all_other": -191.3,
+      "health_care": 1090.3
+    },
+    {
+      "date": "2026-11-01",
+      "all_other": -221.8,
+      "health_care": 1114.8
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

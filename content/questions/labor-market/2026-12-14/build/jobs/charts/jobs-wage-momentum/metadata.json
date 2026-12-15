@@ -1,0 +1,19 @@
+{
+  "id": "jobs-wage-momentum",
+  "method_version": 1,
+  "series": [
+    "CES0500000003"
+  ],
+  "seasonal": "SA",
+  "units": "annualized percent change in NOMINAL average hourly earnings (not inflation-adjusted)",
+  "population": "All employees, total private nonfarm payrolls (CES)",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "level_usd": 38.1,
+    "one_month_ann_pct": 2.6,
+    "three_month_ann_pct": 3.7,
+    "six_month_ann_pct": 3.3
+  }
+}

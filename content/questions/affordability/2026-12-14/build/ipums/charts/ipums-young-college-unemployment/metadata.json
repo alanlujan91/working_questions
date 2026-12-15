@@ -1,0 +1,22 @@
+{
+  "id": "ipums-young-college-unemployment",
+  "source": {
+    "path": "command_line_AI_projects/ongoing_young_unrate_college/update_2026_09/output/refresh_2026-10-23/graduates_enrollment_windows.csv",
+    "script": "command_line_AI_projects/ongoing_young_unrate_college/update_2026_09/21_september_tables.R",
+    "vintage": "IPUMS CPS 61",
+    "source_sha256": "42e0f6ff33b93c1c10f7fdaefd48020df7496d1f6df1478a5dfdc13ca7ea72d3",
+    "script_sha256": "f665d896e438e5e3c68cbd3dab32c141ad7cecaee0ea4d89f736000f39bd50c7",
+    "file": "graduates_matched.csv",
+    "sha256": "42e0f6ff33b93c1c10f7fdaefd48020df7496d1f6df1478a5dfdc13ca7ea72d3"
+  },
+  "measure": "percent",
+  "params": {
+    "measure": "pooled_unemployment",
+    "samples": ["22-25 BA only, not enrolled", "22-27 BA+, not enrolled"]
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "rows": 20
+  }
+}

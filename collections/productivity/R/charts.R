@@ -121,8 +121,9 @@ build_ulc_vs_prices <- function(ctx, ch) {
   cl <- pal(ctx$cfg); b <- ctx$periods$pandemic_base; d <- join_q(ctx, c("nfb_ulc", "nfb_deflator")); d <- d[d$date >= b, ]
   d$ulc <- rebase(d$nfb_ulc, d$date, b); d$price <- rebase(d$nfb_deflator, d$date, b); d <- d[, c("date", "ulc", "price")]; last <- last_row(d, ctx$ref, "Unit labor costs and prices")
   spec <- list(schema = 1L, id = ch$id, type = "line", title = ch$title_neutral,
-    subtitle = "Nonfarm business. Index, last quarter before the pandemic = 100.", caption = credit(ctx),
+    subtitle = "Nonfarm business. Index, last quarter before the pandemic = 100. Shading shows which series is higher.", caption = credit(ctx),
     series = list(list(key = "ulc", label = "Unit labor costs", color = cl$blue), list(key = "price", label = "Output prices", color = cl$coral)),
+    difference_fill = list(opacity = 0.14),
     y = list(decimals = 1), show_latest = TRUE, ref_lines = list(list(value = 100, color = cl$grey)),
     windows = list(list(id = "max", label = paste0("Since ", qlab(b)), start = NULL)), default_window = "max", data = rows_of(d, c("ulc", "price")))
   list(spec = spec, csv = d, summary = list(latest_observation = ym(ctx$ref), latest_quarter = qlab(ctx$ref), ulc_index = round(last$ulc, 3), price_index = round(last$price, 3),

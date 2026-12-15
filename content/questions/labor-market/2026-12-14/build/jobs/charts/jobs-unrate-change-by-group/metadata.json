@@ -1,0 +1,36 @@
+{
+  "id": "jobs-unrate-change-by-group",
+  "method_version": 1,
+  "series": [
+    "LNS14000000",
+    "LNS14000001",
+    "LNS14000002",
+    "LNS14000003",
+    "LNS14000006",
+    "LNS14000009",
+    "LNS14032183",
+    "LNS14000012",
+    "LNS14000036",
+    "LNS14000089",
+    "LNS14000091",
+    "LNS14000093",
+    "LNS14024230",
+    "LNS14027659",
+    "LNS14027660",
+    "LNS14027689",
+    "LNS14027662"
+  ],
+  "seasonal": "SA",
+  "units": "percentage points (latest rate minus December 2024 rate)",
+  "population": "Civilian noninstitutional population; each group's own unemployment rate (age and education groups per BLS series definitions)",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "baseline": "2024-12",
+    "total_rate_pct": 4,
+    "total_change_pp": -0.1,
+    "n_groups": 17,
+    "max_change_pp": 1.2
+  }
+}

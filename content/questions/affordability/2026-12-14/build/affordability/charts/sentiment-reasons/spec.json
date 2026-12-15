@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "id": "sentiment-reasons",
+  "title": "Why households say their finances got worse",
+  "type": "line",
+  "subtitle": "Respondents citing each reason for worse household finances, percent.",
+  "caption": "University of Michigan, Table 7. Respondents can give multiple reasons. Mike Konczal.",
+  "data": [
+    {
+      "date": "2025-10-01",
+      "higher_prices_pct": 45,
+      "lower_income_pct": 20
+    },
+    {
+      "date": "2025-11-01",
+      "higher_prices_pct": 47,
+      "lower_income_pct": 26
+    },
+    {
+      "date": "2025-12-01",
+      "higher_prices_pct": 47,
+      "lower_income_pct": 22
+    },
+    {
+      "date": "2026-01-01",
+      "higher_prices_pct": 45,
+      "lower_income_pct": 21
+    },
+    {
+      "date": "2026-02-01",
+      "higher_prices_pct": 46,
+      "lower_income_pct": 23
+    },
+    {
+      "date": "2026-03-01",
+      "higher_prices_pct": 47,
+      "lower_income_pct": 20
+    },
+    {
+      "date": "2026-04-01",
+      "higher_prices_pct": 50,
+      "lower_income_pct": 22
+    },
+    {
+      "date": "2026-05-01",
+      "higher_prices_pct": 57,
+      "lower_income_pct": 23
+    },
+    {
+      "date": "2026-06-01",
+      "higher_prices_pct": 56,
+      "lower_income_pct": 21
+    },
+    {
+      "date": "2026-07-01",
+      "higher_prices_pct": 50,
+      "lower_income_pct": 21
+    },
+    {
+      "date": "2026-08-01",
+      "higher_prices_pct": 53,
+      "lower_income_pct": 22
+    },
+    {
+      "date": "2026-09-01",
+      "higher_prices_pct": 55,
+      "lower_income_pct": 23
+    },
+    {
+      "date": "2026-10-01",
+      "higher_prices_pct": 56,
+      "lower_income_pct": 20
+    }
+  ],
+  "y": {
+    "suffix": "%",
+    "decimals": 0
+  },
+  "series": [
+    {
+      "key": "higher_prices_pct",
+      "label": "Higher prices",
+      "color": "#0f5c66"
+    },
+    {
+      "key": "lower_income_pct",
+      "label": "Lower income",
+      "color": "#d55e00"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "schema": 1,
+  "id": "jobs-jobs-table",
+  "type": "table",
+  "title": "Summary of the November 2026 jobs number",
+  "subtitle": "Employment columns: average monthly job change in thousands, most recent period at left. Wage growth: nominal average hourly earnings, year over year.",
+  "caption": "BLS, CES, seasonally adjusted. Government levels have no average hourly earnings series (blank). Mike Konczal.",
+  "banded": true,
+  "heat": {
+    "columns": ["change", "change_3mo_avg", "change_6mo_avg", "change_12mo_avg"],
+    "max": 67,
+    "key_label": "Monthly job change (thousands): pale amber = decline, darker teal = larger gain"
+  },
+  "groups": ["Total", "Goods", "Services", "Government"],
+  "columns": [
+    {
+      "key": "change",
+      "label": "1-month",
+      "signed": true
+    },
+    {
+      "key": "change_3mo_avg",
+      "label": "3m avg",
+      "signed": true
+    },
+    {
+      "key": "change_6mo_avg",
+      "label": "6m avg",
+      "signed": true
+    },
+    {
+      "key": "change_12mo_avg",
+      "label": "12m avg",
+      "signed": true
+    },
+    {
+      "key": "wage_growth_yoy",
+      "label": "Wages, YoY",
+      "format": "percent1"
+    }
+  ],
+  "rows": [
+    {
+      "industry": "All jobs",
+      "group": "Total",
+      "emphasis": true,
+      "change": -6,
+      "change_3mo_avg": 47,
+      "change_6mo_avg": 58,
+      "change_12mo_avg": 63,
+      "wage_growth_yoy": null
+    },
+    {
+      "industry": "Construction",
+      "group": "Goods",
+      "emphasis": false,
+      "change": 8,
+      "change_3mo_avg": 6,
+      "change_6mo_avg": 9,
+      "change_12mo_avg": 8,
+      "wage_growth_yoy": 0.0456915818226966
+    },
+    {
+      "industry": "Federal",
+      "group": "Government",
+      "emphasis": false,
+      "change": -7,
+      "change_3mo_avg": -4,
+      "change_6mo_avg": -2,
+      "change_12mo_avg": -5,
+      "wage_growth_yoy": null
+    },
+    {
+      "industry": "Financial activities",
+      "group": "Services",
+      "emphasis": false,
+      "change": -5,
+      "change_3mo_avg": -3,
+      "change_6mo_avg": -4,
+      "change_12mo_avg": -9,
+      "wage_growth_yoy": 0.0314049586776861
+    },
+    {
+      "industry": "Goods-producing",
+      "group": "Total",
+      "emphasis": false,
+      "change": 21,
+      "change_3mo_avg": 22,
+      "change_6mo_avg": 26,
+      "change_12mo_avg": 17,
+      "wage_growth_yoy": 0.0407838983050848
+    },
+    {
+      "industry": "Information",
+      "group": "Services",
+      "emphasis": false,
+      "change": 1,
+      "change_3mo_avg": -2,
+      "change_6mo_avg": -7,
+      "change_12mo_avg": -9,
+      "wage_growth_yoy": 0.0396558174335953
+    },
+    {
+      "industry": "Leisure and hospitality",
+      "group": "Services",
+      "emphasis": false,
+      "change": -31,
+      "change_3mo_avg": -14,
+      "change_6mo_avg": -15,
+      "change_12mo_avg": -1,
+      "wage_growth_yoy": 0.0340958135520069
+    },
+    {
+      "industry": "Local government",
+      "group": "Government",
+      "emphasis": false,
+      "change": -3,
+      "change_3mo_avg": -8,
+      "change_6mo_avg": -3,
+      "change_12mo_avg": 2,
+      "wage_growth_yoy": null
+    },
+    {
+      "industry": "Manufacturing",
+      "group": "Goods",
+      "emphasis": false,
+      "change": 13,
+      "change_3mo_avg": 16,
+      "change_6mo_avg": 17,
+      "change_12mo_avg": 9,
+      "wage_growth_yoy": 0.0372325646012781
+    },
+    {
+      "industry": "Mining and logging",
+      "group": "Goods",
+      "emphasis": false,
+      "change": 0,
+      "change_3mo_avg": -0,
+      "change_6mo_avg": -1,
+      "change_12mo_avg": 0,
+      "wage_growth_yoy": 0.0447174447174448
+    },
+    {
+      "industry": "Other services",
+      "group": "Services",
+      "emphasis": false,
+      "change": 0,
+      "change_3mo_avg": 4,
+      "change_6mo_avg": 2,
+      "change_12mo_avg": 2,
+      "wage_growth_yoy": 0.0297885016383677
+    },
+    {
+      "industry": "Private education and health services",
+      "group": "Services",
+      "emphasis": false,
+      "change": 24,
+      "change_3mo_avg": 29,
+      "change_6mo_avg": 31,
+      "change_12mo_avg": 40,
+      "wage_growth_yoy": 0.0227021040974529
+    },
+    {
+      "industry": "Private service-providing",
+      "group": "Total",
+      "emphasis": false,
+      "change": -15,
+      "change_3mo_avg": 34,
+      "change_6mo_avg": 35,
+      "change_12mo_avg": 50,
+      "wage_growth_yoy": 0.0271517784414879
+    },
+    {
+      "industry": "Professional and business services",
+      "group": "Services",
+      "emphasis": false,
+      "change": 17,
+      "change_3mo_avg": 21,
+      "change_6mo_avg": 20,
+      "change_12mo_avg": 16,
+      "wage_growth_yoy": 0.0291629563668743
+    },
+    {
+      "industry": "State government",
+      "group": "Government",
+      "emphasis": false,
+      "change": -2,
+      "change_3mo_avg": 3,
+      "change_6mo_avg": 3,
+      "change_12mo_avg": 0,
+      "wage_growth_yoy": null
+    },
+    {
+      "industry": "Total private",
+      "group": "Total",
+      "emphasis": false,
+      "change": 6,
+      "change_3mo_avg": 56,
+      "change_6mo_avg": 61,
+      "change_12mo_avg": 67,
+      "wage_growth_yoy": 0.0297297297297299
+    },
+    {
+      "industry": "Trade, transportation, and utilities",
+      "group": "Services",
+      "emphasis": false,
+      "change": -21,
+      "change_3mo_avg": 1,
+      "change_6mo_avg": 8,
+      "change_12mo_avg": 10,
+      "wage_growth_yoy": 0.0244599745870393
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

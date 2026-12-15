@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "id": "jobs-native-unemployment-by-month",
+  "type": "month_lines",
+  "title": "Native-born unemployment rate by calendar month, not seasonally adjusted",
+  "subtitle": "Seasonally unadjusted; calculated from CPS levels (unemployed / labor force) for extra digits.",
+  "caption": "BLS, CPS, native-born civilian labor force, NOT seasonally adjusted. Inspired by Ben Zipperer, EPI. Mike Konczal. No observation for October 2025 (no household survey). The line is drawn straight across the missing month for display only.",
+  "series": [
+    {
+      "key": "y2023",
+      "label": "2023",
+      "color": "#70AD8F"
+    },
+    {
+      "key": "y2024",
+      "label": "2024",
+      "color": "#CF9170"
+    },
+    {
+      "key": "y2025",
+      "label": "2025",
+      "color": "#B8685C"
+    },
+    {
+      "key": "y2026",
+      "label": "2026",
+      "color": "#2C3254"
+    }
+  ],
+  "y": {
+    "suffix": "%",
+    "decimals": 1,
+    "tip_decimals": 2
+  },
+  "no_windows": true,
+  "label_keys": [
+    "y2026"
+  ],
+  "data": [
+    {
+      "month": 1,
+      "y2023": 3.7928,
+      "y2024": 3.9768,
+      "y2025": 4.347,
+      "y2026": 4.7205
+    },
+    {
+      "month": 2,
+      "y2023": 3.8101,
+      "y2024": 4.0448,
+      "y2025": 4.396,
+      "y2026": 4.7347
+    },
+    {
+      "month": 3,
+      "y2023": 3.7113,
+      "y2024": 3.9995,
+      "y2025": 4.1976,
+      "y2026": 4.3233
+    },
+    {
+      "month": 4,
+      "y2023": 3.1011,
+      "y2024": 3.4252,
+      "y2025": 3.9093,
+      "y2026": 4.071
+    },
+    {
+      "month": 5,
+      "y2023": 3.4772,
+      "y2024": 3.7917,
+      "y2025": 4.1364,
+      "y2026": 4.2008
+    },
+    {
+      "month": 6,
+      "y2023": 3.8861,
+      "y2024": 4.2966,
+      "y2025": 4.4094,
+      "y2026": 4.5754
+    },
+    {
+      "month": 7,
+      "y2023": 3.8041,
+      "y2024": 4.4955,
+      "y2025": 4.6891,
+      "y2026": 4.6165
+    },
+    {
+      "month": 8,
+      "y2023": 3.9947,
+      "y2024": 4.4225,
+      "y2025": 4.5549,
+      "y2026": 4.5597
+    },
+    {
+      "month": 9,
+      "y2023": 3.6119,
+      "y2024": 3.7971,
+      "y2025": 4.3085,
+      "y2026": 4.227
+    },
+    {
+      "month": 10,
+      "y2023": 3.6005,
+      "y2024": 3.8836,
+      "y2026": 4.1108
+    },
+    {
+      "month": 11,
+      "y2023": 3.4755,
+      "y2024": 3.87,
+      "y2025": 4.307,
+      "y2026": 3.903
+    },
+    {
+      "month": 12,
+      "y2023": 3.4812,
+      "y2024": 3.7458,
+      "y2025": 4.1129
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

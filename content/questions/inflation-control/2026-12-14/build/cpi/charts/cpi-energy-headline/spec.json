@@ -1,0 +1,341 @@
+{
+  "schema": 1,
+  "id": "cpi-energy-headline",
+  "type": "stacked_column",
+  "title": "Energy versus everything else: contribution to headline",
+  "subtitle": "Contribution to all-items inflation, annualized percentage points.",
+  "caption": "BLS, CPI-U, seasonally adjusted. Missing values interpolated. Mike Konczal.",
+  "series": [
+    {
+      "key": "Energy",
+      "label": "Energy",
+      "color": "#00366C"
+    },
+    {
+      "key": "All items less energy",
+      "label": "All items less energy",
+      "color": "#F9F9F9"
+    }
+  ],
+  "y": {
+    "suffix": " pp",
+    "decimals": 1,
+    "signed": true
+  },
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2y",
+      "label": "2 Years",
+      "months": 24
+    },
+    {
+      "id": "3y",
+      "label": "3 Years",
+      "months": 36
+    },
+    {
+      "id": "max",
+      "label": "Max",
+      "start": null
+    }
+  ],
+  "default_window": "3y",
+  "data": [
+    {
+      "date": "2022-01-01",
+      "Energy": 0.7563,
+      "All items less energy": 6.7451
+    },
+    {
+      "date": "2022-02-01",
+      "Energy": 1.7031,
+      "All items less energy": 6.9326
+    },
+    {
+      "date": "2022-03-01",
+      "Energy": 9.5294,
+      "All items less energy": 4.7111
+    },
+    {
+      "date": "2022-04-01",
+      "Energy": -2.4817,
+      "All items less energy": 6.2451
+    },
+    {
+      "date": "2022-05-01",
+      "Energy": 4.6553,
+      "All items less energy": 7.3397
+    },
+    {
+      "date": "2022-06-01",
+      "Energy": 7.4438,
+      "All items less energy": 8.7156
+    },
+    {
+      "date": "2022-07-01",
+      "Energy": -5.2516,
+      "All items less energy": 5.0727
+    },
+    {
+      "date": "2022-08-01",
+      "Energy": -5.2385,
+      "All items less energy": 5.9898
+    },
+    {
+      "date": "2022-09-01",
+      "Energy": -1.3931,
+      "All items less energy": 6.6048
+    },
+    {
+      "date": "2022-10-01",
+      "Energy": 1.9261,
+      "All items less energy": 4.9981
+    },
+    {
+      "date": "2022-11-01",
+      "Energy": -0.591,
+      "All items less energy": 3.7733
+    },
+    {
+      "date": "2022-12-01",
+      "Energy": -3.6669,
+      "All items less energy": 3.8518
+    },
+    {
+      "date": "2023-01-01",
+      "Energy": 1.8383,
+      "All items less energy": 4.7282
+    },
+    {
+      "date": "2023-02-01",
+      "Energy": -1.1296,
+      "All items less energy": 5.3223
+    },
+    {
+      "date": "2023-03-01",
+      "Energy": -1.6831,
+      "All items less energy": 3.17
+    },
+    {
+      "date": "2023-04-01",
+      "Energy": -0.5869,
+      "All items less energy": 4.735
+    },
+    {
+      "date": "2023-05-01",
+      "Energy": -1.9463,
+      "All items less energy": 3.9012
+    },
+    {
+      "date": "2023-06-01",
+      "Energy": 0.4336,
+      "All items less energy": 2.2899
+    },
+    {
+      "date": "2023-07-01",
+      "Energy": -0.0496,
+      "All items less energy": 2.4236
+    },
+    {
+      "date": "2023-08-01",
+      "Energy": 3.6245,
+      "All items less energy": 2.3352
+    },
+    {
+      "date": "2023-09-01",
+      "Energy": 1.6009,
+      "All items less energy": 3.1819
+    },
+    {
+      "date": "2023-10-01",
+      "Energy": -1.7124,
+      "All items less energy": 3.365
+    },
+    {
+      "date": "2023-11-01",
+      "Energy": -1.3376,
+      "All items less energy": 3.1147
+    },
+    {
+      "date": "2023-12-01",
+      "Energy": -0.3958,
+      "All items less energy": 2.7297
+    },
+    {
+      "date": "2024-01-01",
+      "Energy": -0.2302,
+      "All items less energy": 4.0138
+    },
+    {
+      "date": "2024-02-01",
+      "Energy": 0.9663,
+      "All items less energy": 4.0631
+    },
+    {
+      "date": "2024-03-01",
+      "Energy": 1.5418,
+      "All items less energy": 3.9073
+    },
+    {
+      "date": "2024-04-01",
+      "Energy": -0.3091,
+      "All items less energy": 2.9453
+    },
+    {
+      "date": "2024-05-01",
+      "Energy": -1.0057,
+      "All items less energy": 1.5899
+    },
+    {
+      "date": "2024-06-01",
+      "Energy": -1.7249,
+      "All items less energy": 1.2241
+    },
+    {
+      "date": "2024-07-01",
+      "Energy": 0.0009,
+      "All items less energy": 2.0303
+    },
+    {
+      "date": "2024-08-01",
+      "Energy": -0.7691,
+      "All items less energy": 2.6722
+    },
+    {
+      "date": "2024-09-01",
+      "Energy": -0.892,
+      "All items less energy": 3.4823
+    },
+    {
+      "date": "2024-10-01",
+      "Energy": 0.0939,
+      "All items less energy": 3.3881
+    },
+    {
+      "date": "2024-11-01",
+      "Energy": 0.0801,
+      "All items less energy": 3.3841
+    },
+    {
+      "date": "2024-12-01",
+      "Energy": 1.8681,
+      "All items less energy": 2.2883
+    },
+    {
+      "date": "2025-01-01",
+      "Energy": 0.6532,
+      "All items less energy": 4.5962
+    },
+    {
+      "date": "2025-02-01",
+      "Energy": -0.0471,
+      "All items less energy": 2.782
+    },
+    {
+      "date": "2025-03-01",
+      "Energy": -0.8555,
+      "All items less energy": 1.2541
+    },
+    {
+      "date": "2025-04-01",
+      "Energy": -0.4236,
+      "All items less energy": 2.381
+    },
+    {
+      "date": "2025-05-01",
+      "Energy": -0.542,
+      "All items less energy": 1.7399
+    },
+    {
+      "date": "2025-06-01",
+      "Energy": 0.3288,
+      "All items less energy": 2.7646
+    },
+    {
+      "date": "2025-07-01",
+      "Energy": -0.4772,
+      "All items less energy": 3.2521
+    },
+    {
+      "date": "2025-08-01",
+      "Energy": 0.5295,
+      "All items less energy": 3.7306
+    },
+    {
+      "date": "2025-09-01",
+      "Energy": 1.1062,
+      "All items less energy": 2.4929
+    },
+    {
+      "date": "2025-10-01"
+    },
+    {
+      "date": "2025-11-01"
+    },
+    {
+      "date": "2025-12-01",
+      "Energy": 0.2601,
+      "All items less energy": 3.3724
+    },
+    {
+      "date": "2026-01-01",
+      "Energy": -1.1173,
+      "All items less energy": 3.1868
+    },
+    {
+      "date": "2026-02-01",
+      "Energy": 0.483,
+      "All items less energy": 2.7685
+    },
+    {
+      "date": "2026-03-01",
+      "Energy": 8.6779,
+      "All items less energy": 2.2123
+    },
+    {
+      "date": "2026-04-01",
+      "Energy": 3.2887,
+      "All items less energy": 4.668
+    },
+    {
+      "date": "2026-05-01",
+      "Energy": 3.5396,
+      "All items less energy": 2.2853
+    },
+    {
+      "date": "2026-06-01",
+      "Energy": -5.213,
+      "All items less energy": 0.2594
+    },
+    {
+      "date": "2026-07-01",
+      "Energy": -1.3151,
+      "All items less energy": 2.2028
+    },
+    {
+      "date": "2026-08-01",
+      "Energy": 1.8642,
+      "All items less energy": 2.9929
+    },
+    {
+      "date": "2026-09-01",
+      "Energy": 4.7243,
+      "All items less energy": 3.3419
+    },
+    {
+      "date": "2026-10-01",
+      "Energy": 0.6439,
+      "All items less energy": 3.6414
+    },
+    {
+      "date": "2026-11-01",
+      "Energy": -4.0799,
+      "All items less energy": 3.0888
+    }
+  ]
+}

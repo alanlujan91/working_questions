@@ -314,6 +314,8 @@ def write_index(public_root: Path, content_root: Path | None = None, titles: dic
             _atomic(qdir / q["slug"] / "index.html", latest_root_html(page.read_text()) if page.is_file() else _redirect(q["latest"]))
     _write_index_files(qdir, index)
     _atomic(qdir / "index.html", archive_html(index))
+    from . import llms
+    llms.write(public_root)
     return index
 
 

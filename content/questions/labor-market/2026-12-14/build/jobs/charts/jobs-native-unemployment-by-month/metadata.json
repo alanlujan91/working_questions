@@ -1,0 +1,19 @@
+{
+  "id": "jobs-native-unemployment-by-month",
+  "method_version": 1,
+  "series": [
+    "LNU01073413",
+    "LNU03073413",
+    "LNU01073395",
+    "LNU03073395"
+  ],
+  "seasonal": "NSA",
+  "units": "percent of labor force (computed from levels, thousands)",
+  "population": "Civilian labor force, native born",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "native_unrate_pct": 3.9
+  }
+}

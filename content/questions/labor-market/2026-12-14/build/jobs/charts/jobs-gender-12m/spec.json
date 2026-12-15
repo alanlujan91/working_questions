@@ -1,0 +1,281 @@
+{
+  "schema": 1,
+  "id": "jobs-gender-12m",
+  "type": "line",
+  "title": "12-month change in nonfarm employment: men and women",
+  "subtitle": "Women: 80% of the net change in total nonfarm employment over the 12 months to November 2026, and 92% since January 2025 (baseline month December 2024). Change over the prior 12 months, in thousands of jobs; a share of a net change exceeds 100% when the other group loses jobs.",
+  "caption": "CES, seasonally adjusted, total nonfarm employment. Mike Konczal.",
+  "series": [
+    {
+      "key": "men",
+      "label": "Men",
+      "color": "#2c3254"
+    },
+    {
+      "key": "women",
+      "label": "Women",
+      "color": "#ff8361"
+    }
+  ],
+  "y": {
+    "suffix": "k",
+    "decimals": 0,
+    "tip_decimals": 1,
+    "signed": false
+  },
+  "show_latest": true,
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "all",
+      "label": "Since Jan 2023",
+      "start": null
+    }
+  ],
+  "default_window": "all",
+  "data": [
+    {
+      "date": "2023-01-01",
+      "men": 2285,
+      "women": 2485
+    },
+    {
+      "date": "2023-02-01",
+      "men": 2014,
+      "women": 2227
+    },
+    {
+      "date": "2023-03-01",
+      "men": 1768,
+      "women": 2051
+    },
+    {
+      "date": "2023-04-01",
+      "men": 1767,
+      "women": 1985
+    },
+    {
+      "date": "2023-05-01",
+      "men": 1761,
+      "women": 1970
+    },
+    {
+      "date": "2023-06-01",
+      "men": 1688,
+      "women": 1834
+    },
+    {
+      "date": "2023-07-01",
+      "men": 1403,
+      "women": 1568
+    },
+    {
+      "date": "2023-08-01",
+      "men": 1372,
+      "women": 1527
+    },
+    {
+      "date": "2023-09-01",
+      "men": 1323,
+      "women": 1512
+    },
+    {
+      "date": "2023-10-01",
+      "men": 1210,
+      "women": 1427
+    },
+    {
+      "date": "2023-11-01",
+      "men": 1102,
+      "women": 1359
+    },
+    {
+      "date": "2023-12-01",
+      "men": 1125,
+      "women": 1390
+    },
+    {
+      "date": "2024-01-01",
+      "men": 937,
+      "women": 1319
+    },
+    {
+      "date": "2024-02-01",
+      "men": 880,
+      "women": 1292
+    },
+    {
+      "date": "2024-03-01",
+      "men": 991,
+      "women": 1341
+    },
+    {
+      "date": "2024-04-01",
+      "men": 913,
+      "women": 1242
+    },
+    {
+      "date": "2024-05-01",
+      "men": 831,
+      "women": 1122
+    },
+    {
+      "date": "2024-06-01",
+      "men": 763,
+      "women": 1052
+    },
+    {
+      "date": "2024-07-01",
+      "men": 764,
+      "women": 941
+    },
+    {
+      "date": "2024-08-01",
+      "men": 632,
+      "women": 864
+    },
+    {
+      "date": "2024-09-01",
+      "men": 677,
+      "women": 818
+    },
+    {
+      "date": "2024-10-01",
+      "men": 613,
+      "women": 756
+    },
+    {
+      "date": "2024-11-01",
+      "men": 684,
+      "women": 692
+    },
+    {
+      "date": "2024-12-01",
+      "men": 761,
+      "women": 698
+    },
+    {
+      "date": "2025-01-01",
+      "men": 648,
+      "women": 588
+    },
+    {
+      "date": "2025-02-01",
+      "men": 556,
+      "women": 516
+    },
+    {
+      "date": "2025-03-01",
+      "men": 474,
+      "women": 437
+    },
+    {
+      "date": "2025-04-01",
+      "men": 433,
+      "women": 522
+    },
+    {
+      "date": "2025-05-01",
+      "men": 383,
+      "women": 507
+    },
+    {
+      "date": "2025-06-01",
+      "men": 327,
+      "women": 456
+    },
+    {
+      "date": "2025-07-01",
+      "men": 298,
+      "women": 496
+    },
+    {
+      "date": "2025-08-01",
+      "men": 211,
+      "women": 504
+    },
+    {
+      "date": "2025-09-01",
+      "men": 191,
+      "women": 445
+    },
+    {
+      "date": "2025-10-01",
+      "men": 99,
+      "women": 364
+    },
+    {
+      "date": "2025-11-01",
+      "men": 43,
+      "women": 327
+    },
+    {
+      "date": "2025-12-01",
+      "men": -100,
+      "women": 216
+    },
+    {
+      "date": "2026-01-01",
+      "men": 33,
+      "women": 291
+    },
+    {
+      "date": "2026-02-01",
+      "men": -124,
+      "women": 250
+    },
+    {
+      "date": "2026-03-01",
+      "men": -34,
+      "women": 307
+    },
+    {
+      "date": "2026-04-01",
+      "men": 22,
+      "women": 291
+    },
+    {
+      "date": "2026-05-01",
+      "men": 43,
+      "women": 320
+    },
+    {
+      "date": "2026-06-01",
+      "men": -7,
+      "women": 421
+    },
+    {
+      "date": "2026-07-01",
+      "men": -18,
+      "women": 358
+    },
+    {
+      "date": "2026-08-01",
+      "men": 150,
+      "women": 446
+    },
+    {
+      "date": "2026-09-01",
+      "men": 100,
+      "women": 423
+    },
+    {
+      "date": "2026-10-01",
+      "men": 225,
+      "women": 582
+    },
+    {
+      "date": "2026-11-01",
+      "men": 151,
+      "women": 609
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

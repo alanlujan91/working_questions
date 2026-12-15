@@ -1,0 +1,19 @@
+{
+  "id": "jobs-prime-age",
+  "method_version": 1,
+  "series": [
+    "LNS11300060",
+    "LNS12300060"
+  ],
+  "seasonal": "SA",
+  "units": "percent of population",
+  "population": "Civilian noninstitutional population, ages 25-54",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "benchmark_year": 2019,
+    "lfpr_pct": 83.5,
+    "epop_pct": 80.7
+  }
+}

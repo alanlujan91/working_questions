@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "id": "jobs-gender-cumulative",
+  "type": "line",
+  "title": "Cumulative change in nonfarm employment since December 2024: men and women",
+  "subtitle": "Women: 80% of the net change in total nonfarm employment over the 12 months to November 2026, and 92% since January 2025 (baseline month December 2024). Cumulative change since the baseline month, in thousands of jobs; a share of a net change exceeds 100% when the other group loses jobs.",
+  "caption": "CES, seasonally adjusted, total nonfarm employment. Mike Konczal.",
+  "series": [
+    {
+      "key": "men",
+      "label": "Men",
+      "color": "#2c3254"
+    },
+    {
+      "key": "women",
+      "label": "Women",
+      "color": "#ff8361"
+    }
+  ],
+  "y": {
+    "suffix": "k",
+    "decimals": 0,
+    "tip_decimals": 1,
+    "signed": true
+  },
+  "show_latest": true,
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "all",
+      "label": "Since Dec 2024",
+      "start": null
+    }
+  ],
+  "default_window": "all",
+  "data": [
+    {
+      "date": "2024-12-01",
+      "men": 0,
+      "women": 0
+    },
+    {
+      "date": "2025-01-01",
+      "men": -66,
+      "women": 18
+    },
+    {
+      "date": "2025-02-01",
+      "men": -38,
+      "women": 32
+    },
+    {
+      "date": "2025-03-01",
+      "men": -12,
+      "women": 73
+    },
+    {
+      "date": "2025-04-01",
+      "men": -4,
+      "women": 173
+    },
+    {
+      "date": "2025-05-01",
+      "men": -11,
+      "women": 193
+    },
+    {
+      "date": "2025-06-01",
+      "men": -19,
+      "women": 181
+    },
+    {
+      "date": "2025-07-01",
+      "men": 14,
+      "women": 212
+    },
+    {
+      "date": "2025-08-01",
+      "men": -114,
+      "women": 270
+    },
+    {
+      "date": "2025-09-01",
+      "men": -39,
+      "women": 271
+    },
+    {
+      "date": "2025-10-01",
+      "men": -109,
+      "women": 201
+    },
+    {
+      "date": "2025-11-01",
+      "men": -77,
+      "women": 210
+    },
+    {
+      "date": "2025-12-01",
+      "men": -100,
+      "women": 216
+    },
+    {
+      "date": "2026-01-01",
+      "men": -33,
+      "women": 309
+    },
+    {
+      "date": "2026-02-01",
+      "men": -162,
+      "women": 282
+    },
+    {
+      "date": "2026-03-01",
+      "men": -46,
+      "women": 380
+    },
+    {
+      "date": "2026-04-01",
+      "men": 18,
+      "women": 464
+    },
+    {
+      "date": "2026-05-01",
+      "men": 32,
+      "women": 513
+    },
+    {
+      "date": "2026-06-01",
+      "men": -26,
+      "women": 602
+    },
+    {
+      "date": "2026-07-01",
+      "men": -4,
+      "women": 570
+    },
+    {
+      "date": "2026-08-01",
+      "men": 36,
+      "women": 716
+    },
+    {
+      "date": "2026-09-01",
+      "men": 61,
+      "women": 694
+    },
+    {
+      "date": "2026-10-01",
+      "men": 116,
+      "women": 783
+    },
+    {
+      "date": "2026-11-01",
+      "men": 74,
+      "women": 819
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

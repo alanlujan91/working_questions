@@ -1,0 +1,1100 @@
+{
+  "schema": 1,
+  "id": "cpi-onion-headline",
+  "type": "column",
+  "facet_type": "column",
+  "title": "What is driving headline inflation (five-part onion)",
+  "subtitle": "Contribution to all-items inflation, annualized percentage points.",
+  "caption": "BLS, CPI-U, seasonally adjusted. Published effects unavailable for shutdown months. Mike Konczal.",
+  "series": [
+    {
+      "key": "Food",
+      "label": "Food",
+      "color": "#ebc382"
+    },
+    {
+      "key": "Energy",
+      "label": "Energy",
+      "color": "#ffbfa7"
+    },
+    {
+      "key": "Core goods",
+      "label": "Core goods",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Shelter",
+      "label": "Shelter",
+      "color": "#ff8361"
+    },
+    {
+      "key": "Rest of core services",
+      "label": "Rest of core services",
+      "color": "#70ad8f"
+    }
+  ],
+  "facets": [
+    {
+      "id": "Food",
+      "label": "Food",
+      "series": [
+        {
+          "key": "Food",
+          "label": "Food",
+          "color": "#ebc382"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 0.2197,
+          "label": "2017-19 mean",
+          "color": "#ebc382"
+        }
+      ]
+    },
+    {
+      "id": "Energy",
+      "label": "Energy",
+      "series": [
+        {
+          "key": "Energy",
+          "label": "Energy",
+          "color": "#ffbfa7"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 0.2523,
+          "label": "2017-19 mean",
+          "color": "#ebc382"
+        }
+      ]
+    },
+    {
+      "id": "Core goods",
+      "label": "Core goods",
+      "series": [
+        {
+          "key": "Core goods",
+          "label": "Core goods",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": -0.031,
+          "label": "2017-19 mean",
+          "color": "#ebc382"
+        }
+      ]
+    },
+    {
+      "id": "Shelter",
+      "label": "Shelter",
+      "series": [
+        {
+          "key": "Shelter",
+          "label": "Shelter",
+          "color": "#ff8361"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 1.0567,
+          "label": "2017-19 mean",
+          "color": "#ebc382"
+        }
+      ]
+    },
+    {
+      "id": "Rest of core services",
+      "label": "Rest of core services",
+      "series": [
+        {
+          "key": "Rest of core services",
+          "label": "Rest of core services",
+          "color": "#70ad8f"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 0.5973,
+          "label": "2017-19 mean",
+          "color": "#ebc382"
+        }
+      ]
+    }
+  ],
+  "y": {
+    "suffix": " pp",
+    "decimals": 1,
+    "signed": true
+  },
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2y",
+      "label": "2 Years",
+      "months": 24
+    },
+    {
+      "id": "3y",
+      "label": "3 Years",
+      "months": 36
+    },
+    {
+      "id": "max",
+      "label": "Max (2017)",
+      "start": null
+    }
+  ],
+  "default_window": "3y",
+  "data": [
+    {
+      "date": "2017-01-01",
+      "Food": 0.216,
+      "Energy": 3.468,
+      "Core goods": 1.02,
+      "Shelter": 0.924,
+      "Rest of core services": 1.044
+    },
+    {
+      "date": "2017-02-01",
+      "Food": 0.396,
+      "Energy": -0.876,
+      "Core goods": -0.024,
+      "Shelter": 1.08,
+      "Rest of core services": 0.948
+    },
+    {
+      "date": "2017-03-01",
+      "Food": 0.564,
+      "Energy": -2.856,
+      "Core goods": -0.756,
+      "Shelter": 0.48,
+      "Rest of core services": -0.888
+    },
+    {
+      "date": "2017-04-01",
+      "Food": 0.324,
+      "Energy": 0.984,
+      "Core goods": -0.384,
+      "Shelter": 1.212,
+      "Rest of core services": -0.18
+    },
+    {
+      "date": "2017-05-01",
+      "Food": 0.264,
+      "Energy": -2.376,
+      "Core goods": -0.612,
+      "Shelter": 0.912,
+      "Rest of core services": 0.276
+    },
+    {
+      "date": "2017-06-01",
+      "Food": -0.084,
+      "Energy": -1.32,
+      "Core goods": -0.204,
+      "Shelter": 0.948,
+      "Rest of core services": 0.444
+    },
+    {
+      "date": "2017-07-01",
+      "Food": 0.276,
+      "Energy": -0.096,
+      "Core goods": -0.204,
+      "Shelter": 0.564,
+      "Rest of core services": 0.72
+    },
+    {
+      "date": "2017-08-01",
+      "Food": 0.084,
+      "Energy": 2.388,
+      "Core goods": -0.288,
+      "Shelter": 1.86,
+      "Rest of core services": 0.78
+    },
+    {
+      "date": "2017-09-01",
+      "Food": 0.168,
+      "Energy": 5.196,
+      "Core goods": -0.516,
+      "Shelter": 1.08,
+      "Rest of core services": 0.648
+    },
+    {
+      "date": "2017-10-01",
+      "Food": 0.072,
+      "Energy": -0.888,
+      "Core goods": 0.12,
+      "Shelter": 1.368,
+      "Rest of core services": 0.672
+    },
+    {
+      "date": "2017-11-01",
+      "Food": 0.036,
+      "Energy": 3.492,
+      "Core goods": -0.24,
+      "Shelter": 0.888,
+      "Rest of core services": 0.372
+    },
+    {
+      "date": "2017-12-01",
+      "Food": 0.252,
+      "Energy": -1.068,
+      "Core goods": 0.456,
+      "Shelter": 1.44,
+      "Rest of core services": 0.696
+    },
+    {
+      "date": "2018-01-01",
+      "Food": 0.312,
+      "Energy": 2.772,
+      "Core goods": 0.96,
+      "Shelter": 0.984,
+      "Rest of core services": 1.296
+    },
+    {
+      "date": "2018-02-01",
+      "Food": 0,
+      "Energy": 0.084,
+      "Core goods": 0.144,
+      "Shelter": 0.744,
+      "Rest of core services": 0.864
+    },
+    {
+      "date": "2018-03-01",
+      "Food": 0.204,
+      "Energy": -2.616,
+      "Core goods": -0.3,
+      "Shelter": 1.392,
+      "Rest of core services": 0.492
+    },
+    {
+      "date": "2018-04-01",
+      "Food": 0.42,
+      "Energy": 1.308,
+      "Core goods": -0.348,
+      "Shelter": 1.368,
+      "Rest of core services": -0.108
+    },
+    {
+      "date": "2018-05-01",
+      "Food": 0.036,
+      "Energy": 0.84,
+      "Core goods": -0.216,
+      "Shelter": 1.332,
+      "Rest of core services": 0.48
+    },
+    {
+      "date": "2018-06-01",
+      "Food": 0.276,
+      "Energy": -0.276,
+      "Core goods": -0.06,
+      "Shelter": 0.552,
+      "Rest of core services": 1.068
+    },
+    {
+      "date": "2018-07-01",
+      "Food": 0.228,
+      "Energy": -0.468,
+      "Core goods": 0.276,
+      "Shelter": 1.2,
+      "Rest of core services": 0.852
+    },
+    {
+      "date": "2018-08-01",
+      "Food": 0.144,
+      "Energy": 1.752,
+      "Core goods": -0.672,
+      "Shelter": 1.176,
+      "Rest of core services": 0.276
+    },
+    {
+      "date": "2018-09-01",
+      "Food": 0.048,
+      "Energy": -0.444,
+      "Core goods": -0.624,
+      "Shelter": 0.612,
+      "Rest of core services": 1.068
+    },
+    {
+      "date": "2018-10-01",
+      "Food": -0.12,
+      "Energy": 2.268,
+      "Core goods": 0.672,
+      "Shelter": 0.78,
+      "Rest of core services": 0.444
+    },
+    {
+      "date": "2018-11-01",
+      "Food": 0.348,
+      "Energy": -2.1,
+      "Core goods": 0.372,
+      "Shelter": 1.224,
+      "Rest of core services": 0.276
+    },
+    {
+      "date": "2018-12-01",
+      "Food": 0.588,
+      "Energy": -3.264,
+      "Core goods": 0.216,
+      "Shelter": 1.152,
+      "Rest of core services": 0.708
+    },
+    {
+      "date": "2019-01-01",
+      "Food": 0.348,
+      "Energy": -2.856,
+      "Core goods": 0.912,
+      "Shelter": 1.14,
+      "Rest of core services": 0.336
+    },
+    {
+      "date": "2019-02-01",
+      "Food": 0.648,
+      "Energy": 0.384,
+      "Core goods": -0.36,
+      "Shelter": 1.38,
+      "Rest of core services": 0.048
+    },
+    {
+      "date": "2019-03-01",
+      "Food": 0.444,
+      "Energy": 3.06,
+      "Core goods": -0.504,
+      "Shelter": 1.416,
+      "Rest of core services": 0.408
+    },
+    {
+      "date": "2019-04-01",
+      "Food": -0.168,
+      "Energy": 2.676,
+      "Core goods": -0.792,
+      "Shelter": 1.572,
+      "Rest of core services": 0.48
+    },
+    {
+      "date": "2019-05-01",
+      "Food": 0.42,
+      "Energy": -0.564,
+      "Core goods": -0.252,
+      "Shelter": 0.972,
+      "Rest of core services": 0.336
+    },
+    {
+      "date": "2019-06-01",
+      "Food": 0.06,
+      "Energy": -2.148,
+      "Core goods": 0.888,
+      "Shelter": 1.236,
+      "Rest of core services": 0.696
+    },
+    {
+      "date": "2019-07-01",
+      "Food": 0.048,
+      "Energy": 1.212,
+      "Core goods": 0.576,
+      "Shelter": 1.092,
+      "Rest of core services": 1.08
+    },
+    {
+      "date": "2019-08-01",
+      "Food": 0,
+      "Energy": -1.776,
+      "Core goods": 0.564,
+      "Shelter": 0.612,
+      "Rest of core services": 1.26
+    },
+    {
+      "date": "2019-09-01",
+      "Food": 0.228,
+      "Energy": -1.212,
+      "Core goods": -0.732,
+      "Shelter": 1.356,
+      "Rest of core services": 0.576
+    },
+    {
+      "date": "2019-10-01",
+      "Food": 0.384,
+      "Energy": 2.388,
+      "Core goods": -0.192,
+      "Shelter": 0.216,
+      "Rest of core services": 1.524
+    },
+    {
+      "date": "2019-11-01",
+      "Food": 0.192,
+      "Energy": 0.72,
+      "Core goods": 0.084,
+      "Shelter": 1.056,
+      "Rest of core services": 0.924
+    },
+    {
+      "date": "2019-12-01",
+      "Food": 0.252,
+      "Energy": 1.296,
+      "Core goods": -0.096,
+      "Shelter": 0.72,
+      "Rest of core services": 0.588
+    },
+    {
+      "date": "2020-01-01",
+      "Food": 0.336,
+      "Energy": -0.588,
+      "Core goods": -0.084,
+      "Shelter": 1.416,
+      "Rest of core services": 1.032
+    },
+    {
+      "date": "2020-02-01",
+      "Food": 0.6,
+      "Energy": -1.656,
+      "Core goods": 0.372,
+      "Shelter": 1.26,
+      "Rest of core services": 0.492
+    },
+    {
+      "date": "2020-03-01",
+      "Food": 0.564,
+      "Energy": -4.656,
+      "Core goods": -0.804,
+      "Shelter": 0.156,
+      "Rest of core services": -0.384
+    },
+    {
+      "date": "2020-04-01",
+      "Food": 2.472,
+      "Energy": -7.74,
+      "Core goods": -1.704,
+      "Shelter": -0.12,
+      "Rest of core services": -2.448
+    },
+    {
+      "date": "2020-05-01",
+      "Food": 1.224,
+      "Energy": -1.272,
+      "Core goods": -0.48,
+      "Shelter": 0.816,
+      "Rest of core services": -0.996
+    },
+    {
+      "date": "2020-06-01",
+      "Food": 1.044,
+      "Energy": 3.48,
+      "Core goods": 0.516,
+      "Shelter": 0.504,
+      "Rest of core services": 1.32
+    },
+    {
+      "date": "2020-07-01",
+      "Food": -0.708,
+      "Energy": 1.8,
+      "Core goods": 1.668,
+      "Shelter": 0.948,
+      "Rest of core services": 3.252
+    },
+    {
+      "date": "2020-08-01",
+      "Food": 0.12,
+      "Energy": 0.624,
+      "Core goods": 2.532,
+      "Shelter": 0.54,
+      "Rest of core services": 0.54
+    },
+    {
+      "date": "2020-09-01",
+      "Food": 0.012,
+      "Energy": 0.588,
+      "Core goods": 1.896,
+      "Shelter": 0.24,
+      "Rest of core services": -0.24
+    },
+    {
+      "date": "2020-10-01",
+      "Food": 0.312,
+      "Energy": 0.108,
+      "Core goods": -0.564,
+      "Shelter": 0.444,
+      "Rest of core services": 0.216
+    },
+    {
+      "date": "2020-11-01",
+      "Food": -0.144,
+      "Energy": 0.312,
+      "Core goods": 0.216,
+      "Shelter": 0.54,
+      "Rest of core services": 1.188
+    },
+    {
+      "date": "2020-12-01",
+      "Food": 0.624,
+      "Energy": 2.964,
+      "Core goods": 0.372,
+      "Shelter": 0.504,
+      "Rest of core services": 0.096
+    },
+    {
+      "date": "2021-01-01",
+      "Food": 0.144,
+      "Energy": 2.64,
+      "Core goods": 0.336,
+      "Shelter": 0.336,
+      "Rest of core services": -0.132
+    },
+    {
+      "date": "2021-02-01",
+      "Food": 0.276,
+      "Energy": 3.012,
+      "Core goods": -0.504,
+      "Shelter": 0.66,
+      "Rest of core services": 0.9
+    },
+    {
+      "date": "2021-03-01",
+      "Food": 0.192,
+      "Energy": 4.032,
+      "Core goods": 0.192,
+      "Shelter": 1.2,
+      "Rest of core services": 1.776
+    },
+    {
+      "date": "2021-04-01",
+      "Food": 0.636,
+      "Energy": -0.084,
+      "Core goods": 4.788,
+      "Shelter": 1.584,
+      "Rest of core services": 2.244
+    },
+    {
+      "date": "2021-05-01",
+      "Food": 0.744,
+      "Energy": -0.012,
+      "Core goods": 4.428,
+      "Shelter": 1.164,
+      "Rest of core services": 1.452
+    },
+    {
+      "date": "2021-06-01",
+      "Food": 1.296,
+      "Energy": 1.212,
+      "Core goods": 5.304,
+      "Shelter": 1.932,
+      "Rest of core services": 1.188
+    },
+    {
+      "date": "2021-07-01",
+      "Food": 1.2,
+      "Energy": 1.356,
+      "Core goods": 1.2,
+      "Shelter": 1.68,
+      "Rest of core services": 0.216
+    },
+    {
+      "date": "2021-08-01",
+      "Food": 0.66,
+      "Energy": 1.668,
+      "Core goods": 0.804,
+      "Shelter": 0.624,
+      "Rest of core services": -0.672
+    },
+    {
+      "date": "2021-09-01",
+      "Food": 1.548,
+      "Energy": 1.104,
+      "Core goods": 0.612,
+      "Shelter": 1.572,
+      "Rest of core services": 0.12
+    },
+    {
+      "date": "2021-10-01",
+      "Food": 1.524,
+      "Energy": 4.128,
+      "Core goods": 2.592,
+      "Shelter": 1.788,
+      "Rest of core services": 1.344
+    },
+    {
+      "date": "2021-11-01",
+      "Food": 1.188,
+      "Energy": 3.12,
+      "Core goods": 2.328,
+      "Shelter": 1.956,
+      "Rest of core services": 0.588
+    },
+    {
+      "date": "2021-12-01",
+      "Food": 0.84,
+      "Energy": -0.36,
+      "Core goods": 3.096,
+      "Shelter": 1.632,
+      "Rest of core services": 0.444
+    },
+    {
+      "date": "2022-01-01",
+      "Food": 1.404,
+      "Energy": 0.816,
+      "Core goods": 2.592,
+      "Shelter": 1.164,
+      "Rest of core services": 1.872
+    },
+    {
+      "date": "2022-02-01",
+      "Food": 1.632,
+      "Energy": 3.144,
+      "Core goods": 1.152,
+      "Shelter": 2.04,
+      "Rest of core services": 1.632
+    },
+    {
+      "date": "2022-03-01",
+      "Food": 1.584,
+      "Energy": 10.236,
+      "Core goods": -1.104,
+      "Shelter": 2.004,
+      "Rest of core services": 2.076
+    },
+    {
+      "date": "2022-04-01",
+      "Food": 1.392,
+      "Energy": -2.748,
+      "Core goods": 0.468,
+      "Shelter": 1.992,
+      "Rest of core services": 2.928
+    },
+    {
+      "date": "2022-05-01",
+      "Food": 1.896,
+      "Energy": 3.852,
+      "Core goods": 1.752,
+      "Shelter": 2.376,
+      "Rest of core services": 1.836
+    },
+    {
+      "date": "2022-06-01",
+      "Food": 1.596,
+      "Energy": 7.656,
+      "Core goods": 2.004,
+      "Shelter": 2.364,
+      "Rest of core services": 2.388
+    },
+    {
+      "date": "2022-07-01",
+      "Food": 1.764,
+      "Energy": -4.92,
+      "Core goods": 0.588,
+      "Shelter": 2.076,
+      "Rest of core services": 0.3
+    },
+    {
+      "date": "2022-08-01",
+      "Food": 1.296,
+      "Energy": -5.172,
+      "Core goods": 1.164,
+      "Shelter": 2.676,
+      "Rest of core services": 1.26
+    },
+    {
+      "date": "2022-09-01",
+      "Food": 1.284,
+      "Energy": -2.064,
+      "Core goods": 0.048,
+      "Shelter": 2.916,
+      "Rest of core services": 2.448
+    },
+    {
+      "date": "2022-10-01",
+      "Food": 0.984,
+      "Energy": 1.716,
+      "Core goods": -0.96,
+      "Shelter": 2.94,
+      "Rest of core services": 0.564
+    },
+    {
+      "date": "2022-11-01",
+      "Food": 0.816,
+      "Energy": -1.524,
+      "Core goods": -1.32,
+      "Shelter": 2.544,
+      "Rest of core services": 0.444
+    },
+    {
+      "date": "2022-12-01",
+      "Food": 0.444,
+      "Energy": -4.248,
+      "Core goods": -0.84,
+      "Shelter": 3.144,
+      "Rest of core services": 0.624
+    },
+    {
+      "date": "2023-01-01",
+      "Food": 0.816,
+      "Energy": 1.704,
+      "Core goods": 0.18,
+      "Shelter": 3.036,
+      "Rest of core services": 0.756
+    },
+    {
+      "date": "2023-02-01",
+      "Food": 0.624,
+      "Energy": -0.492,
+      "Core goods": -0.036,
+      "Shelter": 3.108,
+      "Rest of core services": 1.212
+    },
+    {
+      "date": "2023-03-01",
+      "Food": 0.024,
+      "Energy": -3.048,
+      "Core goods": 0.468,
+      "Shelter": 2.304,
+      "Rest of core services": 0.828
+    },
+    {
+      "date": "2023-04-01",
+      "Food": 0.036,
+      "Energy": 0.468,
+      "Core goods": 1.452,
+      "Shelter": 1.752,
+      "Rest of core services": 0.756
+    },
+    {
+      "date": "2023-05-01",
+      "Food": 0.324,
+      "Energy": -3,
+      "Core goods": 1.404,
+      "Shelter": 2.304,
+      "Rest of core services": 0.456
+    },
+    {
+      "date": "2023-06-01",
+      "Food": 0.168,
+      "Energy": 0.48,
+      "Core goods": -0.144,
+      "Shelter": 1.524,
+      "Rest of core services": 0.264
+    },
+    {
+      "date": "2023-07-01",
+      "Food": 0.384,
+      "Energy": 0.096,
+      "Core goods": -0.852,
+      "Shelter": 1.836,
+      "Rest of core services": 0.636
+    },
+    {
+      "date": "2023-08-01",
+      "Food": 0.396,
+      "Energy": 4.512,
+      "Core goods": -0.24,
+      "Shelter": 1.212,
+      "Rest of core services": 1.512
+    },
+    {
+      "date": "2023-09-01",
+      "Food": 0.372,
+      "Energy": 1.296,
+      "Core goods": -0.984,
+      "Shelter": 2.7,
+      "Rest of core services": 1.308
+    },
+    {
+      "date": "2023-10-01",
+      "Food": 0.48,
+      "Energy": -2.1,
+      "Core goods": -0.228,
+      "Shelter": 1.392,
+      "Rest of core services": 0.972
+    },
+    {
+      "date": "2023-11-01",
+      "Food": 0.36,
+      "Energy": -1.92,
+      "Core goods": -0.756,
+      "Shelter": 1.884,
+      "Rest of core services": 1.428
+    },
+    {
+      "date": "2023-12-01",
+      "Food": 0.336,
+      "Energy": 0.336,
+      "Core goods": -0.012,
+      "Shelter": 1.92,
+      "Rest of core services": 1.164
+    },
+    {
+      "date": "2024-01-01",
+      "Food": 0.624,
+      "Energy": -0.756,
+      "Core goods": -0.732,
+      "Shelter": 2.736,
+      "Rest of core services": 2.076
+    },
+    {
+      "date": "2024-02-01",
+      "Food": 0.036,
+      "Energy": 1.848,
+      "Core goods": 0.252,
+      "Shelter": 1.848,
+      "Rest of core services": 1.488
+    },
+    {
+      "date": "2024-03-01",
+      "Food": 0.168,
+      "Energy": 0.948,
+      "Core goods": -0.348,
+      "Shelter": 1.812,
+      "Rest of core services": 2.016
+    },
+    {
+      "date": "2024-04-01",
+      "Food": 0.024,
+      "Energy": 0.936,
+      "Core goods": -0.24,
+      "Shelter": 1.644,
+      "Rest of core services": 1.38
+    },
+    {
+      "date": "2024-05-01",
+      "Food": 0.228,
+      "Energy": -1.704,
+      "Core goods": -0.096,
+      "Shelter": 1.752,
+      "Rest of core services": -0.144
+    },
+    {
+      "date": "2024-06-01",
+      "Food": 0.396,
+      "Energy": -1.68,
+      "Core goods": -0.276,
+      "Shelter": 0.744,
+      "Rest of core services": 0.216
+    },
+    {
+      "date": "2024-07-01",
+      "Food": 0.252,
+      "Energy": 0.024,
+      "Core goods": -0.708,
+      "Shelter": 1.656,
+      "Rest of core services": 0.624
+    },
+    {
+      "date": "2024-08-01",
+      "Food": 0.192,
+      "Energy": -0.636,
+      "Core goods": -0.372,
+      "Shelter": 2.28,
+      "Rest of core services": 0.708
+    },
+    {
+      "date": "2024-09-01",
+      "Food": 0.648,
+      "Energy": -1.488,
+      "Core goods": 0.384,
+      "Shelter": 0.984,
+      "Rest of core services": 1.644
+    },
+    {
+      "date": "2024-10-01",
+      "Food": 0.252,
+      "Energy": -0.012,
+      "Core goods": 0.108,
+      "Shelter": 1.68,
+      "Rest of core services": 0.9
+    },
+    {
+      "date": "2024-11-01",
+      "Food": 0.636,
+      "Energy": 0.156,
+      "Core goods": 0.684,
+      "Shelter": 1.476,
+      "Rest of core services": 0.564
+    },
+    {
+      "date": "2024-12-01",
+      "Food": 0.504,
+      "Energy": 2.052,
+      "Core goods": 0.12,
+      "Shelter": 1.14,
+      "Rest of core services": 0.816
+    },
+    {
+      "date": "2025-01-01",
+      "Food": 0.6,
+      "Energy": 0.84,
+      "Core goods": 0.66,
+      "Shelter": 1.584,
+      "Rest of core services": 2.148
+    },
+    {
+      "date": "2025-02-01",
+      "Food": 0.264,
+      "Energy": 0.156,
+      "Core goods": 0.504,
+      "Shelter": 1.2,
+      "Rest of core services": 0.624
+    },
+    {
+      "date": "2025-03-01",
+      "Food": 0.708,
+      "Energy": -1.86,
+      "Core goods": -0.216,
+      "Shelter": 0.936,
+      "Rest of core services": -0.156
+    },
+    {
+      "date": "2025-04-01",
+      "Food": -0.132,
+      "Energy": 0.504,
+      "Core goods": 0.144,
+      "Shelter": 1.428,
+      "Rest of core services": 0.672
+    },
+    {
+      "date": "2025-05-01",
+      "Food": 0.468,
+      "Energy": -0.744,
+      "Core goods": -0.096,
+      "Shelter": 1.08,
+      "Rest of core services": 0.168
+    },
+    {
+      "date": "2025-06-01",
+      "Food": 0.54,
+      "Energy": 0.708,
+      "Core goods": 0.456,
+      "Shelter": 0.744,
+      "Rest of core services": 1.104
+    },
+    {
+      "date": "2025-07-01",
+      "Food": 0.072,
+      "Energy": -0.816,
+      "Core goods": 0.48,
+      "Shelter": 0.996,
+      "Rest of core services": 1.656
+    },
+    {
+      "date": "2025-08-01",
+      "Food": 0.756,
+      "Energy": 0.516,
+      "Core goods": 0.636,
+      "Shelter": 1.86,
+      "Rest of core services": 0.684
+    },
+    {
+      "date": "2025-09-01",
+      "Food": 0.408,
+      "Energy": 1.14,
+      "Core goods": 0.504,
+      "Shelter": 0.876,
+      "Rest of core services": 0.864
+    },
+    {
+      "date": "2025-10-01"
+    },
+    {
+      "date": "2025-11-01"
+    },
+    {
+      "date": "2025-12-01",
+      "Food": 1.164,
+      "Energy": 0.228,
+      "Core goods": 0,
+      "Shelter": 1.728,
+      "Rest of core services": 0.408
+    },
+    {
+      "date": "2026-01-01",
+      "Food": 0.3,
+      "Energy": -1.164,
+      "Core goods": 0.096,
+      "Shelter": 0.936,
+      "Rest of core services": 1.884
+    },
+    {
+      "date": "2026-02-01",
+      "Food": 0.636,
+      "Energy": 0.492,
+      "Core goods": 0.192,
+      "Shelter": 0.984,
+      "Rest of core services": 0.96
+    },
+    {
+      "date": "2026-03-01",
+      "Food": -0.012,
+      "Energy": 8.52,
+      "Core goods": 0.252,
+      "Shelter": 1.14,
+      "Rest of core services": 0.504
+    },
+    {
+      "date": "2026-04-01",
+      "Food": 0.816,
+      "Energy": 3.276,
+      "Core goods": 0.072,
+      "Shelter": 2.568,
+      "Rest of core services": 1.044
+    },
+    {
+      "date": "2026-05-01",
+      "Food": 0.252,
+      "Energy": 3.444,
+      "Core goods": -0.264,
+      "Shelter": 1.344,
+      "Rest of core services": 0.78
+    },
+    {
+      "date": "2026-06-01",
+      "Food": 0.336,
+      "Energy": -5.244,
+      "Core goods": -0.192,
+      "Shelter": 0.492,
+      "Rest of core services": -0.264
+    },
+    {
+      "date": "2026-07-01",
+      "Food": 0.132,
+      "Energy": -1.284,
+      "Core goods": 0.444,
+      "Shelter": 0.588,
+      "Rest of core services": 1.068
+    },
+    {
+      "date": "2026-08-01",
+      "Food": 0.204,
+      "Energy": 1.8,
+      "Core goods": 0.24,
+      "Shelter": 1.116,
+      "Rest of core services": 1.26
+    },
+    {
+      "date": "2026-09-01",
+      "Food": 0.072,
+      "Energy": 4.524,
+      "Core goods": 0.564,
+      "Shelter": 1.656,
+      "Rest of core services": 1.02
+    },
+    {
+      "date": "2026-10-01",
+      "Food": 0.768,
+      "Energy": 0.636,
+      "Core goods": 0.36,
+      "Shelter": 1.296,
+      "Rest of core services": 1.164
+    },
+    {
+      "date": "2026-11-01",
+      "Food": 0.84,
+      "Energy": -4.164,
+      "Core goods": -0.252,
+      "Shelter": 1.728,
+      "Rest of core services": 0.696
+    }
+  ]
+}

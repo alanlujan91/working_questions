@@ -1,0 +1,2368 @@
+{
+  "schema": 1,
+  "id": "essentials-prices",
+  "title": "Prices for core household essentials have outpaced overall inflation",
+  "type": "line",
+  "subtitle": "Törnqvist-chained PCE price index for essentials vs. overall PCE, December 2019 = 100.",
+  "caption": "BEA NIPA Tables U20404 and U20405, seasonally adjusted. Mike Konczal.",
+  "data": [
+    {
+      "date": "2010-01-01",
+      "core_essentials": 81.2,
+      "all_essentials": 84.2,
+      "overall_pce": 86.4,
+      "housing": 78,
+      "groceries": 89.2,
+      "transport": 84.9,
+      "vehicles": 95.2,
+      "healthcare": 86.3
+    },
+    {
+      "date": "2010-02-01",
+      "core_essentials": 81.2,
+      "all_essentials": 84.3,
+      "overall_pce": 86.4,
+      "housing": 78,
+      "groceries": 89.3,
+      "transport": 85.1,
+      "vehicles": 95.3,
+      "healthcare": 86.5
+    },
+    {
+      "date": "2010-03-01",
+      "core_essentials": 81.3,
+      "all_essentials": 84.4,
+      "overall_pce": 86.5,
+      "housing": 78.1,
+      "groceries": 89.5,
+      "transport": 85.2,
+      "vehicles": 95.2,
+      "healthcare": 86.7
+    },
+    {
+      "date": "2010-04-01",
+      "core_essentials": 81.4,
+      "all_essentials": 84.5,
+      "overall_pce": 86.6,
+      "housing": 78.1,
+      "groceries": 89.6,
+      "transport": 85.3,
+      "vehicles": 95,
+      "healthcare": 86.8
+    },
+    {
+      "date": "2010-05-01",
+      "core_essentials": 81.4,
+      "all_essentials": 84.5,
+      "overall_pce": 86.6,
+      "housing": 78.1,
+      "groceries": 89.6,
+      "transport": 85.6,
+      "vehicles": 94.9,
+      "healthcare": 86.9
+    },
+    {
+      "date": "2010-06-01",
+      "core_essentials": 81.4,
+      "all_essentials": 84.6,
+      "overall_pce": 86.6,
+      "housing": 78.1,
+      "groceries": 89.6,
+      "transport": 85.7,
+      "vehicles": 95.3,
+      "healthcare": 87.1
+    },
+    {
+      "date": "2010-07-01",
+      "core_essentials": 81.5,
+      "all_essentials": 84.7,
+      "overall_pce": 86.6,
+      "housing": 78.2,
+      "groceries": 89.6,
+      "transport": 85.8,
+      "vehicles": 95.1,
+      "healthcare": 87.2
+    },
+    {
+      "date": "2010-08-01",
+      "core_essentials": 81.5,
+      "all_essentials": 84.7,
+      "overall_pce": 86.8,
+      "housing": 78.2,
+      "groceries": 89.6,
+      "transport": 85.5,
+      "vehicles": 95.3,
+      "healthcare": 87.3
+    },
+    {
+      "date": "2010-09-01",
+      "core_essentials": 81.6,
+      "all_essentials": 84.8,
+      "overall_pce": 86.9,
+      "housing": 78.3,
+      "groceries": 89.9,
+      "transport": 85.2,
+      "vehicles": 95.5,
+      "healthcare": 87.5
+    },
+    {
+      "date": "2010-10-01",
+      "core_essentials": 81.6,
+      "all_essentials": 84.9,
+      "overall_pce": 87.1,
+      "housing": 78.3,
+      "groceries": 89.9,
+      "transport": 85.5,
+      "vehicles": 95.6,
+      "healthcare": 87.6
+    },
+    {
+      "date": "2010-11-01",
+      "core_essentials": 81.7,
+      "all_essentials": 85,
+      "overall_pce": 87.3,
+      "housing": 78.3,
+      "groceries": 90.1,
+      "transport": 86,
+      "vehicles": 95.9,
+      "healthcare": 87.7
+    },
+    {
+      "date": "2010-12-01",
+      "core_essentials": 81.8,
+      "all_essentials": 85.1,
+      "overall_pce": 87.5,
+      "housing": 78.5,
+      "groceries": 90.2,
+      "transport": 86.3,
+      "vehicles": 96.2,
+      "healthcare": 87.7
+    },
+    {
+      "date": "2011-01-01",
+      "core_essentials": 82,
+      "all_essentials": 85.3,
+      "overall_pce": 87.8,
+      "housing": 78.5,
+      "groceries": 90.8,
+      "transport": 86.8,
+      "vehicles": 96.6,
+      "healthcare": 87.8
+    },
+    {
+      "date": "2011-02-01",
+      "core_essentials": 82.3,
+      "all_essentials": 85.6,
+      "overall_pce": 88,
+      "housing": 78.7,
+      "groceries": 91.4,
+      "transport": 87.3,
+      "vehicles": 96.9,
+      "healthcare": 88
+    },
+    {
+      "date": "2011-03-01",
+      "core_essentials": 82.6,
+      "all_essentials": 85.9,
+      "overall_pce": 88.4,
+      "housing": 78.8,
+      "groceries": 92.2,
+      "transport": 88,
+      "vehicles": 97,
+      "healthcare": 88.2
+    },
+    {
+      "date": "2011-04-01",
+      "core_essentials": 82.8,
+      "all_essentials": 86,
+      "overall_pce": 88.7,
+      "housing": 79,
+      "groceries": 92.5,
+      "transport": 87.8,
+      "vehicles": 97.5,
+      "healthcare": 88.4
+    },
+    {
+      "date": "2011-05-01",
+      "core_essentials": 83,
+      "all_essentials": 86.3,
+      "overall_pce": 89,
+      "housing": 79.1,
+      "groceries": 92.9,
+      "transport": 88.3,
+      "vehicles": 98.2,
+      "healthcare": 88.6
+    },
+    {
+      "date": "2011-06-01",
+      "core_essentials": 83.1,
+      "all_essentials": 86.4,
+      "overall_pce": 89,
+      "housing": 79.2,
+      "groceries": 93.1,
+      "transport": 87.9,
+      "vehicles": 98.9,
+      "healthcare": 88.7
+    },
+    {
+      "date": "2011-07-01",
+      "core_essentials": 83.4,
+      "all_essentials": 86.6,
+      "overall_pce": 89.1,
+      "housing": 79.4,
+      "groceries": 93.5,
+      "transport": 87.9,
+      "vehicles": 98.9,
+      "healthcare": 88.8
+    },
+    {
+      "date": "2011-08-01",
+      "core_essentials": 83.6,
+      "all_essentials": 86.8,
+      "overall_pce": 89.3,
+      "housing": 79.5,
+      "groceries": 94,
+      "transport": 88.3,
+      "vehicles": 99.1,
+      "healthcare": 88.9
+    },
+    {
+      "date": "2011-09-01",
+      "core_essentials": 83.9,
+      "all_essentials": 87,
+      "overall_pce": 89.5,
+      "housing": 79.7,
+      "groceries": 94.6,
+      "transport": 88.8,
+      "vehicles": 99,
+      "healthcare": 89.1
+    },
+    {
+      "date": "2011-10-01",
+      "core_essentials": 84,
+      "all_essentials": 87.1,
+      "overall_pce": 89.5,
+      "housing": 79.8,
+      "groceries": 94.7,
+      "transport": 89,
+      "vehicles": 99.1,
+      "healthcare": 89.1
+    },
+    {
+      "date": "2011-11-01",
+      "core_essentials": 84,
+      "all_essentials": 87.2,
+      "overall_pce": 89.7,
+      "housing": 79.9,
+      "groceries": 94.6,
+      "transport": 89.1,
+      "vehicles": 99.3,
+      "healthcare": 89.2
+    },
+    {
+      "date": "2011-12-01",
+      "core_essentials": 84.1,
+      "all_essentials": 87.3,
+      "overall_pce": 89.7,
+      "housing": 80,
+      "groceries": 94.8,
+      "transport": 89.2,
+      "vehicles": 99.4,
+      "healthcare": 89.5
+    },
+    {
+      "date": "2012-01-01",
+      "core_essentials": 84.3,
+      "all_essentials": 87.5,
+      "overall_pce": 90,
+      "housing": 80.1,
+      "groceries": 95.2,
+      "transport": 89.5,
+      "vehicles": 99.4,
+      "healthcare": 89.5
+    },
+    {
+      "date": "2012-02-01",
+      "core_essentials": 84.3,
+      "all_essentials": 87.6,
+      "overall_pce": 90.2,
+      "housing": 80.1,
+      "groceries": 95.1,
+      "transport": 89.8,
+      "vehicles": 99.2,
+      "healthcare": 89.7
+    },
+    {
+      "date": "2012-03-01",
+      "core_essentials": 84.5,
+      "all_essentials": 87.7,
+      "overall_pce": 90.4,
+      "housing": 80.2,
+      "groceries": 95.3,
+      "transport": 89.8,
+      "vehicles": 99.5,
+      "healthcare": 89.8
+    },
+    {
+      "date": "2012-04-01",
+      "core_essentials": 84.6,
+      "all_essentials": 87.8,
+      "overall_pce": 90.5,
+      "housing": 80.4,
+      "groceries": 95.4,
+      "transport": 90,
+      "vehicles": 99.5,
+      "healthcare": 90
+    },
+    {
+      "date": "2012-05-01",
+      "core_essentials": 84.6,
+      "all_essentials": 87.9,
+      "overall_pce": 90.4,
+      "housing": 80.5,
+      "groceries": 95.3,
+      "transport": 90.1,
+      "vehicles": 99.7,
+      "healthcare": 90.1
+    },
+    {
+      "date": "2012-06-01",
+      "core_essentials": 84.8,
+      "all_essentials": 88,
+      "overall_pce": 90.4,
+      "housing": 80.6,
+      "groceries": 95.4,
+      "transport": 90.1,
+      "vehicles": 99.6,
+      "healthcare": 90.2
+    },
+    {
+      "date": "2012-07-01",
+      "core_essentials": 84.8,
+      "all_essentials": 88.1,
+      "overall_pce": 90.4,
+      "housing": 80.7,
+      "groceries": 95.5,
+      "transport": 89.7,
+      "vehicles": 99.7,
+      "healthcare": 90.5
+    },
+    {
+      "date": "2012-08-01",
+      "core_essentials": 85,
+      "all_essentials": 88.2,
+      "overall_pce": 90.7,
+      "housing": 80.9,
+      "groceries": 95.5,
+      "transport": 89.8,
+      "vehicles": 99.7,
+      "healthcare": 90.6
+    },
+    {
+      "date": "2012-09-01",
+      "core_essentials": 85.1,
+      "all_essentials": 88.3,
+      "overall_pce": 91,
+      "housing": 81.1,
+      "groceries": 95.5,
+      "transport": 89.8,
+      "vehicles": 99.6,
+      "healthcare": 90.7
+    },
+    {
+      "date": "2012-10-01",
+      "core_essentials": 85.3,
+      "all_essentials": 88.5,
+      "overall_pce": 91.2,
+      "housing": 81.3,
+      "groceries": 95.7,
+      "transport": 90.1,
+      "vehicles": 99.8,
+      "healthcare": 90.7
+    },
+    {
+      "date": "2012-11-01",
+      "core_essentials": 85.5,
+      "all_essentials": 88.6,
+      "overall_pce": 91.2,
+      "housing": 81.5,
+      "groceries": 95.9,
+      "transport": 90.1,
+      "vehicles": 99.9,
+      "healthcare": 90.7
+    },
+    {
+      "date": "2012-12-01",
+      "core_essentials": 85.7,
+      "all_essentials": 88.8,
+      "overall_pce": 91.2,
+      "housing": 81.6,
+      "groceries": 96.1,
+      "transport": 90.2,
+      "vehicles": 100.3,
+      "healthcare": 91
+    },
+    {
+      "date": "2013-01-01",
+      "core_essentials": 85.8,
+      "all_essentials": 89,
+      "overall_pce": 91.3,
+      "housing": 81.7,
+      "groceries": 96.2,
+      "transport": 90.5,
+      "vehicles": 100.5,
+      "healthcare": 91.2
+    },
+    {
+      "date": "2013-02-01",
+      "core_essentials": 86,
+      "all_essentials": 89.1,
+      "overall_pce": 91.7,
+      "housing": 81.9,
+      "groceries": 96.3,
+      "transport": 90.5,
+      "vehicles": 100.3,
+      "healthcare": 91.3
+    },
+    {
+      "date": "2013-03-01",
+      "core_essentials": 86.1,
+      "all_essentials": 89.2,
+      "overall_pce": 91.5,
+      "housing": 82,
+      "groceries": 96.3,
+      "transport": 90.5,
+      "vehicles": 100.2,
+      "healthcare": 91.5
+    },
+    {
+      "date": "2013-04-01",
+      "core_essentials": 86.3,
+      "all_essentials": 89.2,
+      "overall_pce": 91.5,
+      "housing": 82.3,
+      "groceries": 96.4,
+      "transport": 90,
+      "vehicles": 100.2,
+      "healthcare": 91.1
+    },
+    {
+      "date": "2013-05-01",
+      "core_essentials": 86.4,
+      "all_essentials": 89.3,
+      "overall_pce": 91.5,
+      "housing": 82.5,
+      "groceries": 96.2,
+      "transport": 90.1,
+      "vehicles": 100.2,
+      "healthcare": 91.2
+    },
+    {
+      "date": "2013-06-01",
+      "core_essentials": 86.6,
+      "all_essentials": 89.5,
+      "overall_pce": 91.7,
+      "housing": 82.7,
+      "groceries": 96.4,
+      "transport": 90.4,
+      "vehicles": 100.4,
+      "healthcare": 91.4
+    },
+    {
+      "date": "2013-07-01",
+      "core_essentials": 86.7,
+      "all_essentials": 89.6,
+      "overall_pce": 91.8,
+      "housing": 82.8,
+      "groceries": 96.5,
+      "transport": 90.9,
+      "vehicles": 100.6,
+      "healthcare": 91.5
+    },
+    {
+      "date": "2013-08-01",
+      "core_essentials": 86.8,
+      "all_essentials": 89.6,
+      "overall_pce": 92,
+      "housing": 82.9,
+      "groceries": 96.6,
+      "transport": 91,
+      "vehicles": 100.6,
+      "healthcare": 91.5
+    },
+    {
+      "date": "2013-09-01",
+      "core_essentials": 86.9,
+      "all_essentials": 89.8,
+      "overall_pce": 92,
+      "housing": 83.1,
+      "groceries": 96.5,
+      "transport": 91.3,
+      "vehicles": 101,
+      "healthcare": 91.7
+    },
+    {
+      "date": "2013-10-01",
+      "core_essentials": 87.1,
+      "all_essentials": 90,
+      "overall_pce": 92.1,
+      "housing": 83.3,
+      "groceries": 96.6,
+      "transport": 91.5,
+      "vehicles": 101,
+      "healthcare": 91.9
+    },
+    {
+      "date": "2013-11-01",
+      "core_essentials": 87.1,
+      "all_essentials": 90,
+      "overall_pce": 92.3,
+      "housing": 83.5,
+      "groceries": 96.4,
+      "transport": 90.9,
+      "vehicles": 101.1,
+      "healthcare": 92
+    },
+    {
+      "date": "2013-12-01",
+      "core_essentials": 87.3,
+      "all_essentials": 90.3,
+      "overall_pce": 92.4,
+      "housing": 83.7,
+      "groceries": 96.6,
+      "transport": 92.3,
+      "vehicles": 101.2,
+      "healthcare": 92.1
+    },
+    {
+      "date": "2014-01-01",
+      "core_essentials": 87.6,
+      "all_essentials": 90.3,
+      "overall_pce": 92.6,
+      "housing": 84,
+      "groceries": 96.7,
+      "transport": 91.3,
+      "vehicles": 100.9,
+      "healthcare": 92.1
+    },
+    {
+      "date": "2014-02-01",
+      "core_essentials": 87.9,
+      "all_essentials": 90.5,
+      "overall_pce": 92.7,
+      "housing": 84.2,
+      "groceries": 97,
+      "transport": 91,
+      "vehicles": 100.8,
+      "healthcare": 92.2
+    },
+    {
+      "date": "2014-03-01",
+      "core_essentials": 88.3,
+      "all_essentials": 90.8,
+      "overall_pce": 92.8,
+      "housing": 84.7,
+      "groceries": 97.4,
+      "transport": 91.6,
+      "vehicles": 100.5,
+      "healthcare": 92.3
+    },
+    {
+      "date": "2014-04-01",
+      "core_essentials": 88.4,
+      "all_essentials": 90.9,
+      "overall_pce": 93,
+      "housing": 84.7,
+      "groceries": 97.7,
+      "transport": 91.9,
+      "vehicles": 100.7,
+      "healthcare": 92.4
+    },
+    {
+      "date": "2014-05-01",
+      "core_essentials": 88.7,
+      "all_essentials": 91.1,
+      "overall_pce": 93.1,
+      "housing": 85,
+      "groceries": 98.3,
+      "transport": 92,
+      "vehicles": 100.6,
+      "healthcare": 92.5
+    },
+    {
+      "date": "2014-06-01",
+      "core_essentials": 88.9,
+      "all_essentials": 91.2,
+      "overall_pce": 93.2,
+      "housing": 85.1,
+      "groceries": 98.3,
+      "transport": 91.9,
+      "vehicles": 100.5,
+      "healthcare": 92.6
+    },
+    {
+      "date": "2014-07-01",
+      "core_essentials": 89.1,
+      "all_essentials": 91.4,
+      "overall_pce": 93.4,
+      "housing": 85.3,
+      "groceries": 98.5,
+      "transport": 92.1,
+      "vehicles": 100.8,
+      "healthcare": 92.7
+    },
+    {
+      "date": "2014-08-01",
+      "core_essentials": 89.2,
+      "all_essentials": 91.5,
+      "overall_pce": 93.4,
+      "housing": 85.4,
+      "groceries": 98.8,
+      "transport": 92.2,
+      "vehicles": 101,
+      "healthcare": 92.8
+    },
+    {
+      "date": "2014-09-01",
+      "core_essentials": 89.4,
+      "all_essentials": 91.6,
+      "overall_pce": 93.4,
+      "housing": 85.6,
+      "groceries": 98.9,
+      "transport": 92.2,
+      "vehicles": 101.1,
+      "healthcare": 92.9
+    },
+    {
+      "date": "2014-10-01",
+      "core_essentials": 89.5,
+      "all_essentials": 91.6,
+      "overall_pce": 93.4,
+      "housing": 85.7,
+      "groceries": 99,
+      "transport": 92.2,
+      "vehicles": 101,
+      "healthcare": 92.6
+    },
+    {
+      "date": "2014-11-01",
+      "core_essentials": 89.7,
+      "all_essentials": 91.8,
+      "overall_pce": 93.3,
+      "housing": 85.9,
+      "groceries": 99.2,
+      "transport": 92.6,
+      "vehicles": 100.8,
+      "healthcare": 92.8
+    },
+    {
+      "date": "2014-12-01",
+      "core_essentials": 89.9,
+      "all_essentials": 91.9,
+      "overall_pce": 93.1,
+      "housing": 86.2,
+      "groceries": 99.4,
+      "transport": 92.9,
+      "vehicles": 100.5,
+      "healthcare": 92.9
+    },
+    {
+      "date": "2015-01-01",
+      "core_essentials": 90.1,
+      "all_essentials": 91.8,
+      "overall_pce": 92.7,
+      "housing": 86.4,
+      "groceries": 99.4,
+      "transport": 92.5,
+      "vehicles": 100,
+      "healthcare": 92.6
+    },
+    {
+      "date": "2015-02-01",
+      "core_essentials": 90.2,
+      "all_essentials": 92,
+      "overall_pce": 92.8,
+      "housing": 86.6,
+      "groceries": 99.5,
+      "transport": 92.1,
+      "vehicles": 100.7,
+      "healthcare": 92.7
+    },
+    {
+      "date": "2015-03-01",
+      "core_essentials": 90.2,
+      "all_essentials": 92,
+      "overall_pce": 93,
+      "housing": 86.7,
+      "groceries": 99.2,
+      "transport": 92.1,
+      "vehicles": 100.8,
+      "healthcare": 92.8
+    },
+    {
+      "date": "2015-04-01",
+      "core_essentials": 90.3,
+      "all_essentials": 92.1,
+      "overall_pce": 93.1,
+      "housing": 86.8,
+      "groceries": 99,
+      "transport": 92.2,
+      "vehicles": 101.1,
+      "healthcare": 92.9
+    },
+    {
+      "date": "2015-05-01",
+      "core_essentials": 90.4,
+      "all_essentials": 92.2,
+      "overall_pce": 93.3,
+      "housing": 87,
+      "groceries": 99,
+      "transport": 92.3,
+      "vehicles": 101.4,
+      "healthcare": 93
+    },
+    {
+      "date": "2015-06-01",
+      "core_essentials": 90.7,
+      "all_essentials": 92.4,
+      "overall_pce": 93.5,
+      "housing": 87.3,
+      "groceries": 99.2,
+      "transport": 92.1,
+      "vehicles": 101.5,
+      "healthcare": 93
+    },
+    {
+      "date": "2015-07-01",
+      "core_essentials": 90.9,
+      "all_essentials": 92.5,
+      "overall_pce": 93.6,
+      "housing": 87.4,
+      "groceries": 99.4,
+      "transport": 92.4,
+      "vehicles": 101.4,
+      "healthcare": 93.2
+    },
+    {
+      "date": "2015-08-01",
+      "core_essentials": 91,
+      "all_essentials": 92.6,
+      "overall_pce": 93.6,
+      "housing": 87.6,
+      "groceries": 99.6,
+      "transport": 92.1,
+      "vehicles": 101.2,
+      "healthcare": 93.3
+    },
+    {
+      "date": "2015-09-01",
+      "core_essentials": 91.2,
+      "all_essentials": 92.8,
+      "overall_pce": 93.5,
+      "housing": 87.8,
+      "groceries": 99.6,
+      "transport": 92.2,
+      "vehicles": 101.2,
+      "healthcare": 93.4
+    },
+    {
+      "date": "2015-10-01",
+      "core_essentials": 91.4,
+      "all_essentials": 92.8,
+      "overall_pce": 93.5,
+      "housing": 88,
+      "groceries": 99.8,
+      "transport": 92.2,
+      "vehicles": 100.8,
+      "healthcare": 93.3
+    },
+    {
+      "date": "2015-11-01",
+      "core_essentials": 91.4,
+      "all_essentials": 92.8,
+      "overall_pce": 93.5,
+      "housing": 88.1,
+      "groceries": 99.5,
+      "transport": 92.2,
+      "vehicles": 100.6,
+      "healthcare": 93.4
+    },
+    {
+      "date": "2015-12-01",
+      "core_essentials": 91.4,
+      "all_essentials": 92.8,
+      "overall_pce": 93.4,
+      "housing": 88.2,
+      "groceries": 99.2,
+      "transport": 91.8,
+      "vehicles": 100.4,
+      "healthcare": 93.5
+    },
+    {
+      "date": "2016-01-01",
+      "core_essentials": 91.5,
+      "all_essentials": 92.9,
+      "overall_pce": 93.5,
+      "housing": 88.4,
+      "groceries": 99.2,
+      "transport": 92.5,
+      "vehicles": 100.4,
+      "healthcare": 93.5
+    },
+    {
+      "date": "2016-02-01",
+      "core_essentials": 91.7,
+      "all_essentials": 93.1,
+      "overall_pce": 93.4,
+      "housing": 88.6,
+      "groceries": 99.3,
+      "transport": 92.7,
+      "vehicles": 100.5,
+      "healthcare": 93.7
+    },
+    {
+      "date": "2016-03-01",
+      "core_essentials": 91.7,
+      "all_essentials": 93.1,
+      "overall_pce": 93.6,
+      "housing": 88.8,
+      "groceries": 98.9,
+      "transport": 93,
+      "vehicles": 100.4,
+      "healthcare": 93.7
+    },
+    {
+      "date": "2016-04-01",
+      "core_essentials": 91.9,
+      "all_essentials": 93.3,
+      "overall_pce": 93.9,
+      "housing": 89.1,
+      "groceries": 98.9,
+      "transport": 93,
+      "vehicles": 100.7,
+      "healthcare": 93.8
+    },
+    {
+      "date": "2016-05-01",
+      "core_essentials": 92,
+      "all_essentials": 93.4,
+      "overall_pce": 94.1,
+      "housing": 89.4,
+      "groceries": 98.5,
+      "transport": 92.8,
+      "vehicles": 100.8,
+      "healthcare": 94
+    },
+    {
+      "date": "2016-06-01",
+      "core_essentials": 92.1,
+      "all_essentials": 93.5,
+      "overall_pce": 94.3,
+      "housing": 89.6,
+      "groceries": 98.2,
+      "transport": 93.3,
+      "vehicles": 100.5,
+      "healthcare": 94
+    },
+    {
+      "date": "2016-07-01",
+      "core_essentials": 92.3,
+      "all_essentials": 93.7,
+      "overall_pce": 94.3,
+      "housing": 89.9,
+      "groceries": 98.1,
+      "transport": 93.8,
+      "vehicles": 100.2,
+      "healthcare": 94.3
+    },
+    {
+      "date": "2016-08-01",
+      "core_essentials": 92.5,
+      "all_essentials": 93.8,
+      "overall_pce": 94.4,
+      "housing": 90.2,
+      "groceries": 98,
+      "transport": 93.3,
+      "vehicles": 100.1,
+      "healthcare": 94.4
+    },
+    {
+      "date": "2016-09-01",
+      "core_essentials": 92.7,
+      "all_essentials": 93.9,
+      "overall_pce": 94.6,
+      "housing": 90.6,
+      "groceries": 97.9,
+      "transport": 92.3,
+      "vehicles": 100.5,
+      "healthcare": 94.5
+    },
+    {
+      "date": "2016-10-01",
+      "core_essentials": 92.9,
+      "all_essentials": 94,
+      "overall_pce": 94.8,
+      "housing": 90.8,
+      "groceries": 97.9,
+      "transport": 92.2,
+      "vehicles": 100.1,
+      "healthcare": 94.6
+    },
+    {
+      "date": "2016-11-01",
+      "core_essentials": 93,
+      "all_essentials": 94.1,
+      "overall_pce": 94.8,
+      "housing": 91.1,
+      "groceries": 97.8,
+      "transport": 92.9,
+      "vehicles": 99.5,
+      "healthcare": 94.8
+    },
+    {
+      "date": "2016-12-01",
+      "core_essentials": 93.1,
+      "all_essentials": 94.3,
+      "overall_pce": 95,
+      "housing": 91.3,
+      "groceries": 97.6,
+      "transport": 93.9,
+      "vehicles": 99.4,
+      "healthcare": 94.9
+    },
+    {
+      "date": "2017-01-01",
+      "core_essentials": 93.4,
+      "all_essentials": 94.4,
+      "overall_pce": 95.3,
+      "housing": 91.6,
+      "groceries": 97.8,
+      "transport": 94,
+      "vehicles": 99.6,
+      "healthcare": 94.9
+    },
+    {
+      "date": "2017-02-01",
+      "core_essentials": 93.6,
+      "all_essentials": 94.6,
+      "overall_pce": 95.5,
+      "housing": 91.8,
+      "groceries": 98,
+      "transport": 94.3,
+      "vehicles": 99.5,
+      "healthcare": 95
+    },
+    {
+      "date": "2017-03-01",
+      "core_essentials": 93.8,
+      "all_essentials": 94.7,
+      "overall_pce": 95.4,
+      "housing": 92,
+      "groceries": 98.2,
+      "transport": 92.9,
+      "vehicles": 99.6,
+      "healthcare": 95.1
+    },
+    {
+      "date": "2017-04-01",
+      "core_essentials": 94,
+      "all_essentials": 94.9,
+      "overall_pce": 95.6,
+      "housing": 92.3,
+      "groceries": 98.3,
+      "transport": 93.9,
+      "vehicles": 99.5,
+      "healthcare": 95.2
+    },
+    {
+      "date": "2017-05-01",
+      "core_essentials": 94.2,
+      "all_essentials": 95,
+      "overall_pce": 95.6,
+      "housing": 92.5,
+      "groceries": 98.3,
+      "transport": 93.9,
+      "vehicles": 99.4,
+      "healthcare": 95.3
+    },
+    {
+      "date": "2017-06-01",
+      "core_essentials": 94.4,
+      "all_essentials": 95.1,
+      "overall_pce": 95.6,
+      "housing": 92.8,
+      "groceries": 98.1,
+      "transport": 94.4,
+      "vehicles": 99,
+      "healthcare": 95.5
+    },
+    {
+      "date": "2017-07-01",
+      "core_essentials": 94.6,
+      "all_essentials": 95.1,
+      "overall_pce": 95.7,
+      "housing": 93,
+      "groceries": 98.3,
+      "transport": 93.8,
+      "vehicles": 98.5,
+      "healthcare": 95.5
+    },
+    {
+      "date": "2017-08-01",
+      "core_essentials": 94.8,
+      "all_essentials": 95.3,
+      "overall_pce": 95.9,
+      "housing": 93.3,
+      "groceries": 98.3,
+      "transport": 93.8,
+      "vehicles": 98.5,
+      "healthcare": 95.6
+    },
+    {
+      "date": "2017-09-01",
+      "core_essentials": 94.9,
+      "all_essentials": 95.4,
+      "overall_pce": 96.3,
+      "housing": 93.5,
+      "groceries": 98.4,
+      "transport": 94.3,
+      "vehicles": 98,
+      "healthcare": 95.8
+    },
+    {
+      "date": "2017-10-01",
+      "core_essentials": 95.1,
+      "all_essentials": 95.7,
+      "overall_pce": 96.4,
+      "housing": 93.8,
+      "groceries": 98.5,
+      "transport": 94.6,
+      "vehicles": 98.5,
+      "healthcare": 96.2
+    },
+    {
+      "date": "2017-11-01",
+      "core_essentials": 95.3,
+      "all_essentials": 95.8,
+      "overall_pce": 96.5,
+      "housing": 94,
+      "groceries": 98.4,
+      "transport": 94.9,
+      "vehicles": 98.6,
+      "healthcare": 96.2
+    },
+    {
+      "date": "2017-12-01",
+      "core_essentials": 95.5,
+      "all_essentials": 96,
+      "overall_pce": 96.7,
+      "housing": 94.3,
+      "groceries": 98.4,
+      "transport": 94.3,
+      "vehicles": 98.9,
+      "healthcare": 96.3
+    },
+    {
+      "date": "2018-01-01",
+      "core_essentials": 95.7,
+      "all_essentials": 96.1,
+      "overall_pce": 97,
+      "housing": 94.5,
+      "groceries": 98.7,
+      "transport": 94.2,
+      "vehicles": 99,
+      "healthcare": 96.4
+    },
+    {
+      "date": "2018-02-01",
+      "core_essentials": 95.9,
+      "all_essentials": 96.3,
+      "overall_pce": 97.2,
+      "housing": 94.8,
+      "groceries": 98.6,
+      "transport": 95.2,
+      "vehicles": 98.9,
+      "healthcare": 96.6
+    },
+    {
+      "date": "2018-03-01",
+      "core_essentials": 96.1,
+      "all_essentials": 96.5,
+      "overall_pce": 97.3,
+      "housing": 95,
+      "groceries": 98.6,
+      "transport": 95.6,
+      "vehicles": 99,
+      "healthcare": 96.9
+    },
+    {
+      "date": "2018-04-01",
+      "core_essentials": 96.3,
+      "all_essentials": 96.7,
+      "overall_pce": 97.6,
+      "housing": 95.3,
+      "groceries": 98.7,
+      "transport": 95.4,
+      "vehicles": 98.6,
+      "healthcare": 97.1
+    },
+    {
+      "date": "2018-05-01",
+      "core_essentials": 96.4,
+      "all_essentials": 96.8,
+      "overall_pce": 97.7,
+      "housing": 95.5,
+      "groceries": 98.4,
+      "transport": 95.5,
+      "vehicles": 99,
+      "healthcare": 97.2
+    },
+    {
+      "date": "2018-06-01",
+      "core_essentials": 96.5,
+      "all_essentials": 96.9,
+      "overall_pce": 97.8,
+      "housing": 95.6,
+      "groceries": 98.5,
+      "transport": 95.7,
+      "vehicles": 99,
+      "healthcare": 97.3
+    },
+    {
+      "date": "2018-07-01",
+      "core_essentials": 96.7,
+      "all_essentials": 97.1,
+      "overall_pce": 97.9,
+      "housing": 95.9,
+      "groceries": 98.6,
+      "transport": 95.9,
+      "vehicles": 98.9,
+      "healthcare": 97.4
+    },
+    {
+      "date": "2018-08-01",
+      "core_essentials": 96.9,
+      "all_essentials": 97.2,
+      "overall_pce": 98,
+      "housing": 96.2,
+      "groceries": 98.7,
+      "transport": 96.1,
+      "vehicles": 99.1,
+      "healthcare": 97.4
+    },
+    {
+      "date": "2018-09-01",
+      "core_essentials": 97,
+      "all_essentials": 97.3,
+      "overall_pce": 98.2,
+      "housing": 96.3,
+      "groceries": 98.9,
+      "transport": 96.9,
+      "vehicles": 98.7,
+      "healthcare": 97.6
+    },
+    {
+      "date": "2018-10-01",
+      "core_essentials": 97.2,
+      "all_essentials": 97.5,
+      "overall_pce": 98.4,
+      "housing": 96.5,
+      "groceries": 98.8,
+      "transport": 96.8,
+      "vehicles": 98.9,
+      "healthcare": 97.8
+    },
+    {
+      "date": "2018-11-01",
+      "core_essentials": 97.5,
+      "all_essentials": 97.8,
+      "overall_pce": 98.4,
+      "housing": 96.9,
+      "groceries": 99.1,
+      "transport": 97.7,
+      "vehicles": 99.4,
+      "healthcare": 98
+    },
+    {
+      "date": "2018-12-01",
+      "core_essentials": 97.9,
+      "all_essentials": 98.1,
+      "overall_pce": 98.5,
+      "housing": 97.3,
+      "groceries": 99.3,
+      "transport": 97.8,
+      "vehicles": 99.5,
+      "healthcare": 98.2
+    },
+    {
+      "date": "2019-01-01",
+      "core_essentials": 98,
+      "all_essentials": 98.2,
+      "overall_pce": 98.4,
+      "housing": 97.4,
+      "groceries": 99.5,
+      "transport": 98,
+      "vehicles": 100.1,
+      "healthcare": 98.2
+    },
+    {
+      "date": "2019-02-01",
+      "core_essentials": 98.3,
+      "all_essentials": 98.4,
+      "overall_pce": 98.6,
+      "housing": 97.6,
+      "groceries": 99.9,
+      "transport": 97.3,
+      "vehicles": 100.2,
+      "healthcare": 98.4
+    },
+    {
+      "date": "2019-03-01",
+      "core_essentials": 98.5,
+      "all_essentials": 98.5,
+      "overall_pce": 98.8,
+      "housing": 97.9,
+      "groceries": 100,
+      "transport": 97.2,
+      "vehicles": 100.3,
+      "healthcare": 98.5
+    },
+    {
+      "date": "2019-04-01",
+      "core_essentials": 98.6,
+      "all_essentials": 98.7,
+      "overall_pce": 99.1,
+      "housing": 98.2,
+      "groceries": 99.5,
+      "transport": 97.7,
+      "vehicles": 100,
+      "healthcare": 98.7
+    },
+    {
+      "date": "2019-05-01",
+      "core_essentials": 98.8,
+      "all_essentials": 98.8,
+      "overall_pce": 99.2,
+      "housing": 98.4,
+      "groceries": 99.7,
+      "transport": 98,
+      "vehicles": 99.8,
+      "healthcare": 98.8
+    },
+    {
+      "date": "2019-06-01",
+      "core_essentials": 98.9,
+      "all_essentials": 98.9,
+      "overall_pce": 99.2,
+      "housing": 98.6,
+      "groceries": 99.6,
+      "transport": 97.5,
+      "vehicles": 99.6,
+      "healthcare": 98.9
+    },
+    {
+      "date": "2019-07-01",
+      "core_essentials": 99.1,
+      "all_essentials": 99,
+      "overall_pce": 99.3,
+      "housing": 98.9,
+      "groceries": 99.6,
+      "transport": 97.8,
+      "vehicles": 99.3,
+      "healthcare": 99.1
+    },
+    {
+      "date": "2019-08-01",
+      "core_essentials": 99.2,
+      "all_essentials": 99.2,
+      "overall_pce": 99.4,
+      "housing": 99.1,
+      "groceries": 99.6,
+      "transport": 97.9,
+      "vehicles": 99.5,
+      "healthcare": 99.3
+    },
+    {
+      "date": "2019-09-01",
+      "core_essentials": 99.5,
+      "all_essentials": 99.3,
+      "overall_pce": 99.4,
+      "housing": 99.3,
+      "groceries": 99.8,
+      "transport": 98.1,
+      "vehicles": 99.5,
+      "healthcare": 99.4
+    },
+    {
+      "date": "2019-10-01",
+      "core_essentials": 99.7,
+      "all_essentials": 99.6,
+      "overall_pce": 99.6,
+      "housing": 99.6,
+      "groceries": 99.9,
+      "transport": 98.4,
+      "vehicles": 99.6,
+      "healthcare": 99.8
+    },
+    {
+      "date": "2019-11-01",
+      "core_essentials": 99.8,
+      "all_essentials": 99.7,
+      "overall_pce": 99.7,
+      "housing": 99.8,
+      "groceries": 100,
+      "transport": 98.1,
+      "vehicles": 99.7,
+      "healthcare": 99.9
+    },
+    {
+      "date": "2019-12-01",
+      "core_essentials": 100,
+      "all_essentials": 100,
+      "overall_pce": 100,
+      "housing": 100,
+      "groceries": 100,
+      "transport": 100,
+      "vehicles": 100,
+      "healthcare": 100
+    },
+    {
+      "date": "2020-01-01",
+      "core_essentials": 100.4,
+      "all_essentials": 100.2,
+      "overall_pce": 100.2,
+      "housing": 100.3,
+      "groceries": 100.5,
+      "transport": 99.3,
+      "vehicles": 100.1,
+      "healthcare": 100.2
+    },
+    {
+      "date": "2020-02-01",
+      "core_essentials": 100.6,
+      "all_essentials": 100.4,
+      "overall_pce": 100.3,
+      "housing": 100.5,
+      "groceries": 100.8,
+      "transport": 99.1,
+      "vehicles": 100.6,
+      "healthcare": 100.4
+    },
+    {
+      "date": "2020-03-01",
+      "core_essentials": 100.9,
+      "all_essentials": 100.5,
+      "overall_pce": 100,
+      "housing": 100.8,
+      "groceries": 101.2,
+      "transport": 97.6,
+      "vehicles": 100.6,
+      "healthcare": 100.5
+    },
+    {
+      "date": "2020-04-01",
+      "core_essentials": 101.7,
+      "all_essentials": 101,
+      "overall_pce": 99.6,
+      "housing": 101,
+      "groceries": 103.4,
+      "transport": 95.8,
+      "vehicles": 100,
+      "healthcare": 100.9
+    },
+    {
+      "date": "2020-05-01",
+      "core_essentials": 102.1,
+      "all_essentials": 101.4,
+      "overall_pce": 99.7,
+      "housing": 101.1,
+      "groceries": 104.1,
+      "transport": 96.1,
+      "vehicles": 100.1,
+      "healthcare": 101.5
+    },
+    {
+      "date": "2020-06-01",
+      "core_essentials": 102.3,
+      "all_essentials": 101.5,
+      "overall_pce": 100,
+      "housing": 101.3,
+      "groceries": 104.6,
+      "transport": 96.9,
+      "vehicles": 99,
+      "healthcare": 101.7
+    },
+    {
+      "date": "2020-07-01",
+      "core_essentials": 102.2,
+      "all_essentials": 101.6,
+      "overall_pce": 100.3,
+      "housing": 101.5,
+      "groceries": 103.7,
+      "transport": 96,
+      "vehicles": 99.8,
+      "healthcare": 101.9
+    },
+    {
+      "date": "2020-08-01",
+      "core_essentials": 102.2,
+      "all_essentials": 101.8,
+      "overall_pce": 100.5,
+      "housing": 101.6,
+      "groceries": 103.6,
+      "transport": 95.6,
+      "vehicles": 101.4,
+      "healthcare": 102.2
+    },
+    {
+      "date": "2020-09-01",
+      "core_essentials": 102.3,
+      "all_essentials": 102.1,
+      "overall_pce": 100.7,
+      "housing": 101.8,
+      "groceries": 103.4,
+      "transport": 96.9,
+      "vehicles": 103.5,
+      "healthcare": 102.3
+    },
+    {
+      "date": "2020-10-01",
+      "core_essentials": 102.5,
+      "all_essentials": 102.3,
+      "overall_pce": 100.8,
+      "housing": 102,
+      "groceries": 103.7,
+      "transport": 97.1,
+      "vehicles": 104.1,
+      "healthcare": 102.4
+    },
+    {
+      "date": "2020-11-01",
+      "core_essentials": 102.6,
+      "all_essentials": 102.5,
+      "overall_pce": 100.9,
+      "housing": 102.1,
+      "groceries": 103.7,
+      "transport": 98,
+      "vehicles": 103.9,
+      "healthcare": 102.5
+    },
+    {
+      "date": "2020-12-01",
+      "core_essentials": 102.8,
+      "all_essentials": 102.6,
+      "overall_pce": 101.3,
+      "housing": 102.3,
+      "groceries": 104,
+      "transport": 97.2,
+      "vehicles": 104.1,
+      "healthcare": 102.6
+    },
+    {
+      "date": "2021-01-01",
+      "core_essentials": 102.9,
+      "all_essentials": 102.9,
+      "overall_pce": 101.7,
+      "housing": 102.4,
+      "groceries": 104,
+      "transport": 97.1,
+      "vehicles": 103.9,
+      "healthcare": 103.4
+    },
+    {
+      "date": "2021-02-01",
+      "core_essentials": 103.1,
+      "all_essentials": 103.2,
+      "overall_pce": 102,
+      "housing": 102.7,
+      "groceries": 104.1,
+      "transport": 97.4,
+      "vehicles": 103.8,
+      "healthcare": 104.1
+    },
+    {
+      "date": "2021-03-01",
+      "core_essentials": 103.4,
+      "all_essentials": 103.5,
+      "overall_pce": 102.6,
+      "housing": 103,
+      "groceries": 104.2,
+      "transport": 99,
+      "vehicles": 104.1,
+      "healthcare": 104.3
+    },
+    {
+      "date": "2021-04-01",
+      "core_essentials": 103.7,
+      "all_essentials": 104.1,
+      "overall_pce": 103.1,
+      "housing": 103.3,
+      "groceries": 104.5,
+      "transport": 100.9,
+      "vehicles": 107.1,
+      "healthcare": 104.4
+    },
+    {
+      "date": "2021-05-01",
+      "core_essentials": 104,
+      "all_essentials": 104.6,
+      "overall_pce": 103.6,
+      "housing": 103.6,
+      "groceries": 104.9,
+      "transport": 101.4,
+      "vehicles": 110.2,
+      "healthcare": 104.5
+    },
+    {
+      "date": "2021-06-01",
+      "core_essentials": 104.5,
+      "all_essentials": 105.3,
+      "overall_pce": 104.2,
+      "housing": 104,
+      "groceries": 105.6,
+      "transport": 103.1,
+      "vehicles": 114.5,
+      "healthcare": 104.4
+    },
+    {
+      "date": "2021-07-01",
+      "core_essentials": 104.9,
+      "all_essentials": 105.7,
+      "overall_pce": 104.7,
+      "housing": 104.3,
+      "groceries": 106.1,
+      "transport": 104.7,
+      "vehicles": 115.5,
+      "healthcare": 104.5
+    },
+    {
+      "date": "2021-08-01",
+      "core_essentials": 105.3,
+      "all_essentials": 106,
+      "overall_pce": 105.1,
+      "housing": 104.7,
+      "groceries": 106.5,
+      "transport": 104,
+      "vehicles": 115.7,
+      "healthcare": 104.7
+    },
+    {
+      "date": "2021-09-01",
+      "core_essentials": 105.9,
+      "all_essentials": 106.3,
+      "overall_pce": 105.4,
+      "housing": 105.2,
+      "groceries": 107.5,
+      "transport": 101.5,
+      "vehicles": 116.7,
+      "healthcare": 104.9
+    },
+    {
+      "date": "2021-10-01",
+      "core_essentials": 106.7,
+      "all_essentials": 106.9,
+      "overall_pce": 106.1,
+      "housing": 105.9,
+      "groceries": 108.4,
+      "transport": 101.8,
+      "vehicles": 119.2,
+      "healthcare": 104.9
+    },
+    {
+      "date": "2021-11-01",
+      "core_essentials": 107.2,
+      "all_essentials": 107.6,
+      "overall_pce": 106.8,
+      "housing": 106.3,
+      "groceries": 109.4,
+      "transport": 104.2,
+      "vehicles": 121.4,
+      "healthcare": 105.1
+    },
+    {
+      "date": "2021-12-01",
+      "core_essentials": 107.7,
+      "all_essentials": 108.2,
+      "overall_pce": 107.5,
+      "housing": 106.7,
+      "groceries": 109.8,
+      "transport": 105.3,
+      "vehicles": 124.1,
+      "healthcare": 105.4
+    },
+    {
+      "date": "2022-01-01",
+      "core_essentials": 108.4,
+      "all_essentials": 108.8,
+      "overall_pce": 108,
+      "housing": 107.4,
+      "groceries": 110.6,
+      "transport": 104,
+      "vehicles": 125.5,
+      "healthcare": 106
+    },
+    {
+      "date": "2022-02-01",
+      "core_essentials": 109.1,
+      "all_essentials": 109.4,
+      "overall_pce": 108.7,
+      "housing": 107.8,
+      "groceries": 112,
+      "transport": 105.1,
+      "vehicles": 126.3,
+      "healthcare": 106.2
+    },
+    {
+      "date": "2022-03-01",
+      "core_essentials": 110,
+      "all_essentials": 110.1,
+      "overall_pce": 109.7,
+      "housing": 108.4,
+      "groceries": 113.4,
+      "transport": 109.9,
+      "vehicles": 124.9,
+      "healthcare": 106.3
+    },
+    {
+      "date": "2022-04-01",
+      "core_essentials": 110.8,
+      "all_essentials": 110.6,
+      "overall_pce": 110,
+      "housing": 109.1,
+      "groceries": 114.6,
+      "transport": 111.9,
+      "vehicles": 124.7,
+      "healthcare": 106.2
+    },
+    {
+      "date": "2022-05-01",
+      "core_essentials": 111.9,
+      "all_essentials": 111.3,
+      "overall_pce": 110.6,
+      "housing": 110,
+      "groceries": 116,
+      "transport": 112.3,
+      "vehicles": 125.9,
+      "healthcare": 106.4
+    },
+    {
+      "date": "2022-06-01",
+      "core_essentials": 112.9,
+      "all_essentials": 112.3,
+      "overall_pce": 111.7,
+      "housing": 111,
+      "groceries": 117.2,
+      "transport": 114.7,
+      "vehicles": 126.5,
+      "healthcare": 107
+    },
+    {
+      "date": "2022-07-01",
+      "core_essentials": 113.9,
+      "all_essentials": 112.8,
+      "overall_pce": 111.8,
+      "housing": 111.8,
+      "groceries": 118.7,
+      "transport": 113.9,
+      "vehicles": 126.6,
+      "healthcare": 107.3
+    },
+    {
+      "date": "2022-08-01",
+      "core_essentials": 114.8,
+      "all_essentials": 113.5,
+      "overall_pce": 112.1,
+      "housing": 112.7,
+      "groceries": 119.5,
+      "transport": 115.3,
+      "vehicles": 126.9,
+      "healthcare": 107.5
+    },
+    {
+      "date": "2022-09-01",
+      "core_essentials": 115.6,
+      "all_essentials": 114.1,
+      "overall_pce": 112.5,
+      "housing": 113.6,
+      "groceries": 120.1,
+      "transport": 116.7,
+      "vehicles": 127.3,
+      "healthcare": 107.7
+    },
+    {
+      "date": "2022-10-01",
+      "core_essentials": 116.2,
+      "all_essentials": 114.5,
+      "overall_pce": 113,
+      "housing": 114.1,
+      "groceries": 120.9,
+      "transport": 117.2,
+      "vehicles": 127.2,
+      "healthcare": 107.9
+    },
+    {
+      "date": "2022-11-01",
+      "core_essentials": 116.8,
+      "all_essentials": 114.8,
+      "overall_pce": 113.3,
+      "housing": 114.7,
+      "groceries": 121.5,
+      "transport": 116.7,
+      "vehicles": 126.8,
+      "healthcare": 108
+    },
+    {
+      "date": "2022-12-01",
+      "core_essentials": 117.6,
+      "all_essentials": 115.3,
+      "overall_pce": 113.5,
+      "housing": 115.6,
+      "groceries": 122,
+      "transport": 118,
+      "vehicles": 126.2,
+      "healthcare": 108.2
+    },
+    {
+      "date": "2023-01-01",
+      "core_essentials": 118.3,
+      "all_essentials": 115.7,
+      "overall_pce": 114,
+      "housing": 116.5,
+      "groceries": 122.4,
+      "transport": 119.2,
+      "vehicles": 126,
+      "healthcare": 108.1
+    },
+    {
+      "date": "2023-02-01",
+      "core_essentials": 118.8,
+      "all_essentials": 116,
+      "overall_pce": 114.3,
+      "housing": 117.1,
+      "groceries": 122.7,
+      "transport": 119.9,
+      "vehicles": 125.4,
+      "healthcare": 108.3
+    },
+    {
+      "date": "2023-03-01",
+      "core_essentials": 119,
+      "all_essentials": 116.3,
+      "overall_pce": 114.6,
+      "housing": 117.3,
+      "groceries": 122.5,
+      "transport": 120.8,
+      "vehicles": 125.5,
+      "healthcare": 108.7
+    },
+    {
+      "date": "2023-04-01",
+      "core_essentials": 119.4,
+      "all_essentials": 116.7,
+      "overall_pce": 114.9,
+      "housing": 117.8,
+      "groceries": 122.7,
+      "transport": 120,
+      "vehicles": 126.9,
+      "healthcare": 109.1
+    },
+    {
+      "date": "2023-05-01",
+      "core_essentials": 119.7,
+      "all_essentials": 117.1,
+      "overall_pce": 115.2,
+      "housing": 118.3,
+      "groceries": 122.9,
+      "transport": 120.2,
+      "vehicles": 128.1,
+      "healthcare": 109.4
+    },
+    {
+      "date": "2023-06-01",
+      "core_essentials": 120.1,
+      "all_essentials": 117.3,
+      "overall_pce": 115.4,
+      "housing": 118.8,
+      "groceries": 122.9,
+      "transport": 120.3,
+      "vehicles": 127.9,
+      "healthcare": 109.4
+    },
+    {
+      "date": "2023-07-01",
+      "core_essentials": 120.6,
+      "all_essentials": 117.7,
+      "overall_pce": 115.6,
+      "housing": 119.3,
+      "groceries": 123.2,
+      "transport": 121.6,
+      "vehicles": 127.1,
+      "healthcare": 109.9
+    },
+    {
+      "date": "2023-08-01",
+      "core_essentials": 121,
+      "all_essentials": 117.9,
+      "overall_pce": 116,
+      "housing": 119.8,
+      "groceries": 123.4,
+      "transport": 121.6,
+      "vehicles": 126.5,
+      "healthcare": 109.9
+    },
+    {
+      "date": "2023-09-01",
+      "core_essentials": 121.4,
+      "all_essentials": 118.1,
+      "overall_pce": 116.4,
+      "housing": 120.4,
+      "groceries": 123.5,
+      "transport": 122.3,
+      "vehicles": 125.7,
+      "healthcare": 109.9
+    },
+    {
+      "date": "2023-10-01",
+      "core_essentials": 121.9,
+      "all_essentials": 118.5,
+      "overall_pce": 116.5,
+      "housing": 120.9,
+      "groceries": 123.9,
+      "transport": 122.1,
+      "vehicles": 125.4,
+      "healthcare": 110.4
+    },
+    {
+      "date": "2023-11-01",
+      "core_essentials": 122.3,
+      "all_essentials": 118.9,
+      "overall_pce": 116.6,
+      "housing": 121.6,
+      "groceries": 123.8,
+      "transport": 123.4,
+      "vehicles": 126.1,
+      "healthcare": 110.7
+    },
+    {
+      "date": "2023-12-01",
+      "core_essentials": 122.7,
+      "all_essentials": 119.1,
+      "overall_pce": 116.7,
+      "housing": 122.1,
+      "groceries": 123.8,
+      "transport": 122.4,
+      "vehicles": 126.2,
+      "healthcare": 110.9
+    },
+    {
+      "date": "2024-01-01",
+      "core_essentials": 123.3,
+      "all_essentials": 119.5,
+      "overall_pce": 117.2,
+      "housing": 122.8,
+      "groceries": 124.2,
+      "transport": 122.4,
+      "vehicles": 125,
+      "healthcare": 111.4
+    },
+    {
+      "date": "2024-02-01",
+      "core_essentials": 123.8,
+      "all_essentials": 119.9,
+      "overall_pce": 117.6,
+      "housing": 123.3,
+      "groceries": 124.4,
+      "transport": 122.7,
+      "vehicles": 125.3,
+      "healthcare": 111.6
+    },
+    {
+      "date": "2024-03-01",
+      "core_essentials": 124.1,
+      "all_essentials": 120.2,
+      "overall_pce": 118,
+      "housing": 123.9,
+      "groceries": 124.3,
+      "transport": 124.8,
+      "vehicles": 124.9,
+      "healthcare": 111.7
+    },
+    {
+      "date": "2024-04-01",
+      "core_essentials": 124.4,
+      "all_essentials": 120.3,
+      "overall_pce": 118.2,
+      "housing": 124.2,
+      "groceries": 124.3,
+      "transport": 124,
+      "vehicles": 124.3,
+      "healthcare": 111.8
+    },
+    {
+      "date": "2024-05-01",
+      "core_essentials": 124.7,
+      "all_essentials": 120.5,
+      "overall_pce": 118.3,
+      "housing": 124.7,
+      "groceries": 124.4,
+      "transport": 123.6,
+      "vehicles": 123.9,
+      "healthcare": 112.2
+    },
+    {
+      "date": "2024-06-01",
+      "core_essentials": 124.9,
+      "all_essentials": 120.6,
+      "overall_pce": 118.4,
+      "housing": 125,
+      "groceries": 124.5,
+      "transport": 123.1,
+      "vehicles": 123.2,
+      "healthcare": 112.4
+    },
+    {
+      "date": "2024-07-01",
+      "core_essentials": 125.3,
+      "all_essentials": 120.8,
+      "overall_pce": 118.6,
+      "housing": 125.4,
+      "groceries": 124.7,
+      "transport": 123.1,
+      "vehicles": 122.7,
+      "healthcare": 112.5
+    },
+    {
+      "date": "2024-08-01",
+      "core_essentials": 125.6,
+      "all_essentials": 121.1,
+      "overall_pce": 118.8,
+      "housing": 125.8,
+      "groceries": 124.7,
+      "transport": 123.5,
+      "vehicles": 122.6,
+      "healthcare": 112.7
+    },
+    {
+      "date": "2024-09-01",
+      "core_essentials": 126,
+      "all_essentials": 121.6,
+      "overall_pce": 119,
+      "housing": 126.3,
+      "groceries": 124.9,
+      "transport": 124.7,
+      "vehicles": 123,
+      "healthcare": 113.2
+    },
+    {
+      "date": "2024-10-01",
+      "core_essentials": 126.5,
+      "all_essentials": 122,
+      "overall_pce": 119.3,
+      "housing": 126.9,
+      "groceries": 125.2,
+      "transport": 125.6,
+      "vehicles": 123.5,
+      "healthcare": 113.5
+    },
+    {
+      "date": "2024-11-01",
+      "core_essentials": 126.8,
+      "all_essentials": 122.3,
+      "overall_pce": 119.5,
+      "housing": 127.2,
+      "groceries": 125.5,
+      "transport": 125.6,
+      "vehicles": 124,
+      "healthcare": 113.7
+    },
+    {
+      "date": "2024-12-01",
+      "core_essentials": 127.2,
+      "all_essentials": 122.7,
+      "overall_pce": 119.8,
+      "housing": 127.6,
+      "groceries": 125.8,
+      "transport": 127.3,
+      "vehicles": 124.5,
+      "healthcare": 114
+    },
+    {
+      "date": "2025-01-01",
+      "core_essentials": 127.6,
+      "all_essentials": 123,
+      "overall_pce": 120.2,
+      "housing": 128.1,
+      "groceries": 126.1,
+      "transport": 127.3,
+      "vehicles": 125.4,
+      "healthcare": 114
+    },
+    {
+      "date": "2025-02-01",
+      "core_essentials": 128,
+      "all_essentials": 123.3,
+      "overall_pce": 120.6,
+      "housing": 128.6,
+      "groceries": 126.1,
+      "transport": 127.2,
+      "vehicles": 125.6,
+      "healthcare": 114.3
+    },
+    {
+      "date": "2025-03-01",
+      "core_essentials": 128.6,
+      "all_essentials": 123.6,
+      "overall_pce": 120.7,
+      "housing": 129.2,
+      "groceries": 126.6,
+      "transport": 126.5,
+      "vehicles": 125.2,
+      "healthcare": 114.6
+    },
+    {
+      "date": "2025-04-01",
+      "core_essentials": 128.9,
+      "all_essentials": 123.9,
+      "overall_pce": 121,
+      "housing": 129.7,
+      "groceries": 126.4,
+      "transport": 126.8,
+      "vehicles": 125.3,
+      "healthcare": 114.9
+    },
+    {
+      "date": "2025-05-01",
+      "core_essentials": 129.2,
+      "all_essentials": 124.1,
+      "overall_pce": 121.2,
+      "housing": 130.1,
+      "groceries": 126.6,
+      "transport": 126.5,
+      "vehicles": 125.1,
+      "healthcare": 115.1
+    },
+    {
+      "date": "2025-06-01",
+      "core_essentials": 129.6,
+      "all_essentials": 124.5,
+      "overall_pce": 121.5,
+      "housing": 130.5,
+      "groceries": 127,
+      "transport": 126.6,
+      "vehicles": 124.7,
+      "healthcare": 115.5
+    },
+    {
+      "date": "2025-07-01",
+      "core_essentials": 129.8,
+      "all_essentials": 124.7,
+      "overall_pce": 121.7,
+      "housing": 130.8,
+      "groceries": 126.9,
+      "transport": 127.1,
+      "vehicles": 125.1,
+      "healthcare": 115.8
+    },
+    {
+      "date": "2025-08-01",
+      "core_essentials": 130.2,
+      "all_essentials": 125.1,
+      "overall_pce": 122,
+      "housing": 131.2,
+      "groceries": 127.4,
+      "transport": 128.8,
+      "vehicles": 125.8,
+      "healthcare": 115.9
+    },
+    {
+      "date": "2025-09-01",
+      "core_essentials": 130.5,
+      "all_essentials": 125.4,
+      "overall_pce": 122.3,
+      "housing": 131.3,
+      "groceries": 127.9,
+      "transport": 129.6,
+      "vehicles": 126,
+      "healthcare": 116.1
+    },
+    {
+      "date": "2025-10-01",
+      "core_essentials": 130.7,
+      "all_essentials": 125.7,
+      "overall_pce": 122.5,
+      "housing": 131.6,
+      "groceries": 127.9,
+      "transport": 130.2,
+      "vehicles": 126.2,
+      "healthcare": 116.6
+    },
+    {
+      "date": "2025-11-01",
+      "core_essentials": 130.8,
+      "all_essentials": 125.9,
+      "overall_pce": 122.8,
+      "housing": 131.9,
+      "groceries": 127.9,
+      "transport": 130.5,
+      "vehicles": 126.3,
+      "healthcare": 116.9
+    },
+    {
+      "date": "2025-12-01",
+      "core_essentials": 131.3,
+      "all_essentials": 126.2,
+      "overall_pce": 123.2,
+      "housing": 132.4,
+      "groceries": 128.4,
+      "transport": 130.5,
+      "vehicles": 126,
+      "healthcare": 116.9
+    },
+    {
+      "date": "2026-01-01",
+      "core_essentials": 131.6,
+      "all_essentials": 126.6,
+      "overall_pce": 123.5,
+      "housing": 132.7,
+      "groceries": 128.7,
+      "transport": 131.5,
+      "vehicles": 125.2,
+      "healthcare": 117.6
+    },
+    {
+      "date": "2026-02-01",
+      "core_essentials": 131.9,
+      "all_essentials": 126.9,
+      "overall_pce": 124,
+      "housing": 133,
+      "groceries": 129.1,
+      "transport": 132.7,
+      "vehicles": 125.4,
+      "healthcare": 117.8
+    },
+    {
+      "date": "2026-03-01",
+      "core_essentials": 132.2,
+      "all_essentials": 127.3,
+      "overall_pce": 124.7,
+      "housing": 133.3,
+      "groceries": 128.9,
+      "transport": 134.4,
+      "vehicles": 125.3,
+      "healthcare": 118.2
+    },
+    {
+      "date": "2026-04-01",
+      "core_essentials": 132.9,
+      "all_essentials": 127.7,
+      "overall_pce": 125.3,
+      "housing": 134.2,
+      "groceries": 129.5,
+      "transport": 134.9,
+      "vehicles": 125.2,
+      "healthcare": 118.3
+    },
+    {
+      "date": "2026-05-01",
+      "core_essentials": 133.3,
+      "all_essentials": 128.1,
+      "overall_pce": 125.8,
+      "housing": 134.6,
+      "groceries": 129.6,
+      "transport": 136.1,
+      "vehicles": 125,
+      "healthcare": 118.7
+    },
+    {
+      "date": "2026-06-01",
+      "core_essentials": 133.5,
+      "all_essentials": 128.4,
+      "overall_pce": 125.7,
+      "housing": 134.8,
+      "groceries": 129.9,
+      "transport": 136.9,
+      "vehicles": 125,
+      "healthcare": 119.1
+    },
+    {
+      "date": "2026-07-01",
+      "core_essentials": 133.7,
+      "all_essentials": 128.6,
+      "overall_pce": 125.8,
+      "housing": 135.1,
+      "groceries": 129.8,
+      "transport": 137.1,
+      "vehicles": 125.6,
+      "healthcare": 119.3
+    },
+    {
+      "date": "2026-08-01",
+      "core_essentials": 133.9,
+      "all_essentials": 128.8,
+      "overall_pce": 126.2,
+      "housing": 135.3,
+      "groceries": 129.8,
+      "transport": 138.6,
+      "vehicles": 125.5,
+      "healthcare": 119.4
+    },
+    {
+      "date": "2026-09-01",
+      "core_essentials": 134.1,
+      "all_essentials": 129.2,
+      "overall_pce": 126.8,
+      "housing": 135.7,
+      "groceries": 129.8,
+      "transport": 141.2,
+      "vehicles": 125.9,
+      "healthcare": 119.6
+    },
+    {
+      "date": "2026-10-01",
+      "core_essentials": 134.6,
+      "all_essentials": 129.4,
+      "overall_pce": 127.2,
+      "housing": 136.2,
+      "groceries": 130.4,
+      "transport": 140.7,
+      "vehicles": 125.5,
+      "healthcare": 119.7
+    }
+  ],
+  "y": {
+    "suffix": "",
+    "decimals": 1
+  },
+  "show_latest": true,
+  "series": [
+    {
+      "key": "core_essentials",
+      "label": "Core essentials (housing & groceries)",
+      "color": "#0f5c66"
+    },
+    {
+      "key": "all_essentials",
+      "label": "All essentials",
+      "color": "#d55e00"
+    },
+    {
+      "key": "overall_pce",
+      "label": "Overall PCE",
+      "color": "#8b95a0"
+    }
+  ],
+  "windows": [
+    {
+      "id": "2019",
+      "label": "Since 2019",
+      "start": "2019-01-01"
+    },
+    {
+      "id": "2010",
+      "label": "Since 2010",
+      "start": "2010-01-01"
+    }
+  ],
+  "default_window": "2019",
+  "ref_lines": [
+    {
+      "value": 100,
+      "label": "Dec 2019 = 100",
+      "color": "#8b95a0"
+    }
+  ],
+  "views": [
+    {
+      "label": "Essentials vs. overall",
+      "subtitle": "Törnqvist-chained PCE price index for essentials vs. overall PCE, December 2019 = 100.",
+      "windows": [
+        {
+          "id": "2019",
+          "label": "Since 2019",
+          "start": "2019-01-01"
+        },
+        {
+          "id": "2010",
+          "label": "Since 2010",
+          "start": "2010-01-01"
+        }
+      ],
+      "default_window": "2019",
+      "series": [
+        {
+          "key": "core_essentials",
+          "label": "Core essentials (housing & groceries)",
+          "color": "#0f5c66"
+        },
+        {
+          "key": "all_essentials",
+          "label": "All essentials",
+          "color": "#d55e00"
+        },
+        {
+          "key": "overall_pce",
+          "label": "Overall PCE",
+          "color": "#8b95a0"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 100,
+          "label": "Dec 2019 = 100",
+          "color": "#8b95a0"
+        }
+      ]
+    },
+    {
+      "label": "By category",
+      "subtitle": "PCE price indexes for five major household essential categories, December 2019 = 100.",
+      "windows": [
+        {
+          "id": "2019",
+          "label": "Since 2019",
+          "start": "2019-01-01"
+        },
+        {
+          "id": "2010",
+          "label": "Since 2010",
+          "start": "2010-01-01"
+        }
+      ],
+      "default_window": "2019",
+      "series": [
+        {
+          "key": "transport",
+          "label": "Transportation services",
+          "color": "#0f5c66"
+        },
+        {
+          "key": "housing",
+          "label": "Housing and utilities",
+          "color": "#d55e00"
+        },
+        {
+          "key": "groceries",
+          "label": "Groceries",
+          "color": "#e0a81e"
+        },
+        {
+          "key": "vehicles",
+          "label": "Motor vehicles",
+          "color": "#2f7eb2"
+        },
+        {
+          "key": "healthcare",
+          "label": "Health care",
+          "color": "#7c4d8b"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 100,
+          "label": "Dec 2019 = 100",
+          "color": "#8b95a0"
+        }
+      ]
+    }
+  ]
+}

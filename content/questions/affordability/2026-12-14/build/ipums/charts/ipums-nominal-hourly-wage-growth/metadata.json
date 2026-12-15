@@ -1,0 +1,21 @@
+{
+  "id": "ipums-nominal-hourly-wage-growth",
+  "source": {
+    "path": "GitHub/blogs_2026_09_deportations_any_native_benefit/output/h5_native_nominal_wage_percentiles_monthly.csv",
+    "script": "GitHub/blogs_2026_09_deportations_any_native_benefit/R/67_nominal_wage_percentiles_monthly.R",
+    "vintage": "IPUMS CPS earnings through August 2026",
+    "source_sha256": "ce88be796eb39d5b825ae49f47712cc9a4bab642664e8731bfe41fd347de0e55",
+    "script_sha256": "20022c66f17f9da1fea31e8984bcf62629b6caa9783f47e60808b08ef48a923d",
+    "file": "wage_nominal.csv",
+    "sha256": "ce88be796eb39d5b825ae49f47712cc9a4bab642664e8731bfe41fd347de0e55"
+  },
+  "measure": "percent",
+  "params": {
+    "window": 6
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-08",
+    "rows": 176
+  }
+}

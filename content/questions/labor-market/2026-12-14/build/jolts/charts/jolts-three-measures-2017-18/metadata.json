@@ -1,0 +1,39 @@
+{
+  "id": "jolts-three-measures-2017-18",
+  "calc": "three_measures",
+  "params": {
+    "display_start": "2021-01-01",
+    "baseline_start": "2017-07-01",
+    "baseline_end": "2018-06-01",
+    "baseline_label": "2017-18 avg",
+    "baseline_legend": "July 2017 to June 2018",
+    "unrate_target": 0.041,
+    "caption_note": " Unemployment averaged 4.1% over the baseline."
+  },
+  "seasonal": "SA",
+  "units": "percent",
+  "population": "Total nonfarm",
+  "denominator": "Employment (hires, quits); employment plus job openings (openings)",
+  "horizon": "monthly rate; each dashed line is the mean over the baseline window, in its own line's color",
+  "source": {
+    "script": "01_monthly_analysis.R:61-74 -> graphics/three_measures_2017_18_unrate_4_1.png. Interpretive title 'In 2017-18, With 4.1% Unemployment, Hiring and Quits Ran Higher Than Today' replaced by a neutral title. The window is editorial (chosen by the unemployment rate); the source's check that unemployment averaged 4.1% over it is kept."
+  },
+  "series": [
+    "JTS000000000000000HIR",
+    "JTS000000000000000QUR",
+    "JTS000000000000000JOR",
+    "LNS14000000"
+  ],
+  "run_id": "run-20261201T152033Z-8a59",
+  "summary": {
+    "latest_observation": "2026-10",
+    "baseline_window": "2017-07-01 to 2018-06-01 (inclusive)",
+    "hires_rate_pct": 3.4,
+    "quits_rate_pct": 2.1,
+    "openings_rate_pct": 4.6,
+    "hires_baseline_pct": 3.775,
+    "quits_baseline_pct": 2.19167,
+    "openings_baseline_pct": 4.25833,
+    "unemployment_rate_mean_over_baseline": 0.04117
+  }
+}

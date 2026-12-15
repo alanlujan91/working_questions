@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "ipums-workforce-college-age-distribution",
+  "title": "Age distribution of workers with a college degree",
+  "subtitle": "Share of employed people with a bachelor’s degree or more (%).",
+  "caption": "Current Population Survey via IPUMS, pooled January–September. Mike Konczal.",
+  "y": {
+    "decimals": 1,
+    "suffix": "%"
+  },
+  "type": "category_bar",
+  "panel_columns": 2,
+  "color": "#2c3254",
+  "groups": [
+    {
+      "id": "2019",
+      "label": "2019"
+    },
+    {
+      "id": "2026",
+      "label": "2026"
+    }
+  ],
+  "data": [
+    {
+      "group": "2019",
+      "name": "16–21",
+      "value": 0.356135406086204,
+      "order": 1,
+      "tip": "January–September 2019\nAges 16–21: 0.4%"
+    },
+    {
+      "group": "2019",
+      "name": "22–27",
+      "value": 11.5125166238888,
+      "order": 2,
+      "tip": "January–September 2019\nAges 22–27: 11.5%"
+    },
+    {
+      "group": "2019",
+      "name": "28–34",
+      "value": 18.380537314393,
+      "order": 3,
+      "tip": "January–September 2019\nAges 28–34: 18.4%"
+    },
+    {
+      "group": "2019",
+      "name": "35–44",
+      "value": 23.9192570613525,
+      "order": 4,
+      "tip": "January–September 2019\nAges 35–44: 23.9%"
+    },
+    {
+      "group": "2019",
+      "name": "45–54",
+      "value": 21.8267010713604,
+      "order": 5,
+      "tip": "January–September 2019\nAges 45–54: 21.8%"
+    },
+    {
+      "group": "2019",
+      "name": "55–64",
+      "value": 16.5925245760555,
+      "order": 6,
+      "tip": "January–September 2019\nAges 55–64: 16.6%"
+    },
+    {
+      "group": "2019",
+      "name": "65+",
+      "value": 7.41232794686364,
+      "order": 7,
+      "tip": "January–September 2019\nAges 65+: 7.4%"
+    },
+    {
+      "group": "2026",
+      "name": "16–21",
+      "value": 0.380308951820088,
+      "order": 1,
+      "tip": "January–September 2026\nAges 16–21: 0.4%"
+    },
+    {
+      "group": "2026",
+      "name": "22–27",
+      "value": 10.929100445341,
+      "order": 2,
+      "tip": "January–September 2026\nAges 22–27: 10.9%"
+    },
+    {
+      "group": "2026",
+      "name": "28–34",
+      "value": 17.811066252812,
+      "order": 3,
+      "tip": "January–September 2026\nAges 28–34: 17.8%"
+    },
+    {
+      "group": "2026",
+      "name": "35–44",
+      "value": 26.148714944675,
+      "order": 4,
+      "tip": "January–September 2026\nAges 35–44: 26.1%"
+    },
+    {
+      "group": "2026",
+      "name": "45–54",
+      "value": 21.5978616196783,
+      "order": 5,
+      "tip": "January–September 2026\nAges 45–54: 21.6%"
+    },
+    {
+      "group": "2026",
+      "name": "55–64",
+      "value": 15.7770193602259,
+      "order": 6,
+      "tip": "January–September 2026\nAges 55–64: 15.8%"
+    },
+    {
+      "group": "2026",
+      "name": "65+",
+      "value": 7.35592842544782,
+      "order": 7,
+      "tip": "January–September 2026\nAges 65+: 7.4%"
+    }
+  ]
+}

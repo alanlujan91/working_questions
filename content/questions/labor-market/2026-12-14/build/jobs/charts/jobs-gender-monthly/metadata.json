@@ -1,0 +1,22 @@
+{
+  "id": "jobs-gender-monthly",
+  "method_version": 1,
+  "series": [
+    "CES6562000001",
+    "CES0600000001",
+    "CES4300000001",
+    "CES4422000001",
+    "CES0000000001",
+    "CES0000000010"
+  ],
+  "seasonal": "SA",
+  "units": "thousands of jobs",
+  "population": "Nonfarm payroll employment (CES establishment survey), all employees, thousands",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "men_k": -42,
+    "women_k": 36
+  }
+}

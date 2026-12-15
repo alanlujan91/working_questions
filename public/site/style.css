@@ -108,6 +108,8 @@ footer.site{border-top:1px solid var(--rule);margin-top:36px;padding:18px 0 40px
 .briefing-figure .sub{font:400 14px/1.4 var(--body);color:var(--muted);margin:0 0 12px}
 .briefing-figure .cap{font:400 12.5px/1.45 var(--body);color:var(--muted);margin:8px 0 0}
 .briefing-figure .mount{display:flex;flex-direction:column}
+/* Static text twin of each chart for readers that do not run JS (AI agents, text browsers); the renderer replaces it when it draws. */
+.chart-text{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .briefing-figure .chart-figure{min-height:0}
 .briefing-figure .chart-controls{order:1;margin:14px 0 4px;padding-top:8px;border-top:1px solid #eef2f3}
 .briefing-figure .wpt-controls{align-items:center;gap:8px 10px}

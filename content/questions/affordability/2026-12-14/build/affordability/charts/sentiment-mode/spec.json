@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "sentiment-mode",
+  "title": "Two ways to compare the sentiment lows",
+  "type": "table",
+  "subtitle": "Consumer sentiment at two lows, index points.",
+  "caption": "University of Michigan, July 2026 special report. Mike Konczal.",
+  "row_key": "comparison",
+  "row_header": "Comparison",
+  "rows": [
+    {
+      "comparison": "Official series",
+      "june": 50,
+      "may": 44.8,
+      "change": -5.2
+    },
+    {
+      "comparison": "Web interviews in both months",
+      "june": 46.3,
+      "may": 44.8,
+      "change": -1.5
+    }
+  ],
+  "columns": [
+    {
+      "key": "june",
+      "label": "June 2022",
+      "decimals": 1
+    },
+    {
+      "key": "may",
+      "label": "May 2026",
+      "decimals": 1
+    },
+    {
+      "key": "change",
+      "label": "Change",
+      "decimals": 1
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "eci-wages-vs-cpi-quarterly",
+  "calc": "wages_vs_cpi",
+  "params": {
+    "mode": "quarterly",
+    "display_after_year": 2017
+  },
+  "seasonal": "SA",
+  "units": "percent, annualized",
+  "basket": "ECI wages and salaries, private industry (CIS2020000000000Q) against CPI-U all items SA (CUSR0000SA0)",
+  "denominator": "n/a",
+  "horizon": "3-month change annualized, from 2018 Q1; CPI-U 3-month change on the monthly series, joined at the ECI quarter-end month",
+  "source": {
+    "script": "02_ECI_analysis.R::eci_versus_inflation_graph (231-255) and draw_real_wage_ribbon (199-226)",
+    "outputs": "graphics/eci_difference.png",
+    "note": "Interpretive title 'Inflation Outran ECI Wages in Q3 2026' replaced by a neutral title. Two lines; the source's shaded gap (green where wages exceed CPI, red where CPI exceeds wages) is not drawn: the renderer has no band between two lines. Headline CPI-U is the only deflator, as in the source."
+  },
+  "series": {
+    "wages_private_sa": "CIS2020000000000Q",
+    "2": "CUSR0000SA0"
+  },
+  "run_id": "run-20261111T144509Z-bcd2",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "wages_pct": 3.23861,
+    "cpi_pct": 4.56234,
+    "wages_minus_cpi_pp": -1.32374
+  }
+}

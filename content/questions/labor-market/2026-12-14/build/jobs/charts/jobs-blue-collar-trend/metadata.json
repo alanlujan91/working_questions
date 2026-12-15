@@ -1,0 +1,20 @@
+{
+  "id": "jobs-blue-collar-trend",
+  "method_version": 1,
+  "series": [
+    "CES1000000001",
+    "CES2000000001",
+    "CES3000000001",
+    "CES4300000001",
+    "CES4422000001"
+  ],
+  "seasonal": "SA",
+  "units": "thousands of jobs",
+  "population": "Nonfarm payroll employment (CES), all employees, thousands",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "total_gap_to_trend_thousands": 327.4
+  }
+}

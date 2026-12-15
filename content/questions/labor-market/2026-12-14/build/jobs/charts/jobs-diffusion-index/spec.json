@@ -1,0 +1,595 @@
+{
+  "schema": 1,
+  "id": "jobs-diffusion-index",
+  "type": "line",
+  "title": "Share of private industries adding jobs (CES 1-month diffusion index)",
+  "subtitle": "The index counts industries with no change as half, so 50 means as many industries added jobs as cut them. A reading above 50 does not mean a majority added jobs.",
+  "caption": "BLS, CES, 1-month diffusion index, total private, seasonally adjusted. The 3-month average is the mean of the latest three months. Mike Konczal.",
+  "series": [
+    {
+      "key": "diffusion",
+      "label": "Monthly index",
+      "color": "rgba(44,50,84,0.45)"
+    },
+    {
+      "key": "diffusion_3m",
+      "label": "3-month average",
+      "color": "#2c3254"
+    }
+  ],
+  "y": {
+    "suffix": "%",
+    "decimals": 1
+  },
+  "ref_lines": [
+    {
+      "value": 50,
+      "color": "#ff8361"
+    }
+  ],
+  "show_latest": true,
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2025",
+      "label": "Since Jan 2025",
+      "start": "2025-01-01"
+    },
+    {
+      "id": "2024",
+      "label": "Since Jan 2024",
+      "start": "2024-01-01"
+    },
+    {
+      "id": "max",
+      "label": "Max (2018)",
+      "start": null
+    }
+  ],
+  "default_window": "max",
+  "data": [
+    {
+      "date": "2018-01-01",
+      "diffusion": 63.8,
+      "diffusion_3m": 60.8667
+    },
+    {
+      "date": "2018-02-01",
+      "diffusion": 67.6,
+      "diffusion_3m": 64.4
+    },
+    {
+      "date": "2018-03-01",
+      "diffusion": 67,
+      "diffusion_3m": 66.1333
+    },
+    {
+      "date": "2018-04-01",
+      "diffusion": 62.2,
+      "diffusion_3m": 65.6
+    },
+    {
+      "date": "2018-05-01",
+      "diffusion": 71,
+      "diffusion_3m": 66.7333
+    },
+    {
+      "date": "2018-06-01",
+      "diffusion": 65.2,
+      "diffusion_3m": 66.1333
+    },
+    {
+      "date": "2018-07-01",
+      "diffusion": 54.4,
+      "diffusion_3m": 63.5333
+    },
+    {
+      "date": "2018-08-01",
+      "diffusion": 63.6,
+      "diffusion_3m": 61.0667
+    },
+    {
+      "date": "2018-09-01",
+      "diffusion": 61.4,
+      "diffusion_3m": 59.8
+    },
+    {
+      "date": "2018-10-01",
+      "diffusion": 61.2,
+      "diffusion_3m": 62.0667
+    },
+    {
+      "date": "2018-11-01",
+      "diffusion": 54.8,
+      "diffusion_3m": 59.1333
+    },
+    {
+      "date": "2018-12-01",
+      "diffusion": 64.4,
+      "diffusion_3m": 60.1333
+    },
+    {
+      "date": "2019-01-01",
+      "diffusion": 68.4,
+      "diffusion_3m": 62.5333
+    },
+    {
+      "date": "2019-02-01",
+      "diffusion": 55.2,
+      "diffusion_3m": 62.6667
+    },
+    {
+      "date": "2019-03-01",
+      "diffusion": 62.2,
+      "diffusion_3m": 61.9333
+    },
+    {
+      "date": "2019-04-01",
+      "diffusion": 63.8,
+      "diffusion_3m": 60.4
+    },
+    {
+      "date": "2019-05-01",
+      "diffusion": 59.2,
+      "diffusion_3m": 61.7333
+    },
+    {
+      "date": "2019-06-01",
+      "diffusion": 61,
+      "diffusion_3m": 61.3333
+    },
+    {
+      "date": "2019-07-01",
+      "diffusion": 52.8,
+      "diffusion_3m": 57.6667
+    },
+    {
+      "date": "2019-08-01",
+      "diffusion": 55.4,
+      "diffusion_3m": 56.4
+    },
+    {
+      "date": "2019-09-01",
+      "diffusion": 58.2,
+      "diffusion_3m": 55.4667
+    },
+    {
+      "date": "2019-10-01",
+      "diffusion": 54,
+      "diffusion_3m": 55.8667
+    },
+    {
+      "date": "2019-11-01",
+      "diffusion": 61.8,
+      "diffusion_3m": 58
+    },
+    {
+      "date": "2019-12-01",
+      "diffusion": 53,
+      "diffusion_3m": 56.2667
+    },
+    {
+      "date": "2020-01-01",
+      "diffusion": 54.2,
+      "diffusion_3m": 56.3333
+    },
+    {
+      "date": "2020-02-01",
+      "diffusion": 51.8,
+      "diffusion_3m": 53
+    },
+    {
+      "date": "2020-03-01",
+      "diffusion": 24.8,
+      "diffusion_3m": 43.6
+    },
+    {
+      "date": "2020-04-01",
+      "diffusion": 3.6,
+      "diffusion_3m": 26.7333
+    },
+    {
+      "date": "2020-05-01",
+      "diffusion": 62,
+      "diffusion_3m": 30.1333
+    },
+    {
+      "date": "2020-06-01",
+      "diffusion": 75.2,
+      "diffusion_3m": 46.9333
+    },
+    {
+      "date": "2020-07-01",
+      "diffusion": 62.6,
+      "diffusion_3m": 66.6
+    },
+    {
+      "date": "2020-08-01",
+      "diffusion": 70.2,
+      "diffusion_3m": 69.3333
+    },
+    {
+      "date": "2020-09-01",
+      "diffusion": 74.4,
+      "diffusion_3m": 69.0667
+    },
+    {
+      "date": "2020-10-01",
+      "diffusion": 72.8,
+      "diffusion_3m": 72.4667
+    },
+    {
+      "date": "2020-11-01",
+      "diffusion": 63.8,
+      "diffusion_3m": 70.3333
+    },
+    {
+      "date": "2020-12-01",
+      "diffusion": 66.4,
+      "diffusion_3m": 67.6667
+    },
+    {
+      "date": "2021-01-01",
+      "diffusion": 55,
+      "diffusion_3m": 61.7333
+    },
+    {
+      "date": "2021-02-01",
+      "diffusion": 62.6,
+      "diffusion_3m": 61.3333
+    },
+    {
+      "date": "2021-03-01",
+      "diffusion": 75.4,
+      "diffusion_3m": 64.3333
+    },
+    {
+      "date": "2021-04-01",
+      "diffusion": 69.2,
+      "diffusion_3m": 69.0667
+    },
+    {
+      "date": "2021-05-01",
+      "diffusion": 64,
+      "diffusion_3m": 69.5333
+    },
+    {
+      "date": "2021-06-01",
+      "diffusion": 66.2,
+      "diffusion_3m": 66.4667
+    },
+    {
+      "date": "2021-07-01",
+      "diffusion": 74.4,
+      "diffusion_3m": 68.2
+    },
+    {
+      "date": "2021-08-01",
+      "diffusion": 74,
+      "diffusion_3m": 71.5333
+    },
+    {
+      "date": "2021-09-01",
+      "diffusion": 71.6,
+      "diffusion_3m": 73.3333
+    },
+    {
+      "date": "2021-10-01",
+      "diffusion": 71.8,
+      "diffusion_3m": 72.4667
+    },
+    {
+      "date": "2021-11-01",
+      "diffusion": 77.4,
+      "diffusion_3m": 73.6
+    },
+    {
+      "date": "2021-12-01",
+      "diffusion": 74.8,
+      "diffusion_3m": 74.6667
+    },
+    {
+      "date": "2022-01-01",
+      "diffusion": 60,
+      "diffusion_3m": 70.7333
+    },
+    {
+      "date": "2022-02-01",
+      "diffusion": 80.6,
+      "diffusion_3m": 71.8
+    },
+    {
+      "date": "2022-03-01",
+      "diffusion": 76.2,
+      "diffusion_3m": 72.2667
+    },
+    {
+      "date": "2022-04-01",
+      "diffusion": 71.8,
+      "diffusion_3m": 76.2
+    },
+    {
+      "date": "2022-05-01",
+      "diffusion": 70.2,
+      "diffusion_3m": 72.7333
+    },
+    {
+      "date": "2022-06-01",
+      "diffusion": 70.2,
+      "diffusion_3m": 70.7333
+    },
+    {
+      "date": "2022-07-01",
+      "diffusion": 73.8,
+      "diffusion_3m": 71.4
+    },
+    {
+      "date": "2022-08-01",
+      "diffusion": 62.4,
+      "diffusion_3m": 68.8
+    },
+    {
+      "date": "2022-09-01",
+      "diffusion": 65,
+      "diffusion_3m": 67.0667
+    },
+    {
+      "date": "2022-10-01",
+      "diffusion": 66.8,
+      "diffusion_3m": 64.7333
+    },
+    {
+      "date": "2022-11-01",
+      "diffusion": 63.4,
+      "diffusion_3m": 65.0667
+    },
+    {
+      "date": "2022-12-01",
+      "diffusion": 64.8,
+      "diffusion_3m": 65
+    },
+    {
+      "date": "2023-01-01",
+      "diffusion": 66.6,
+      "diffusion_3m": 64.9333
+    },
+    {
+      "date": "2023-02-01",
+      "diffusion": 60.4,
+      "diffusion_3m": 63.9333
+    },
+    {
+      "date": "2023-03-01",
+      "diffusion": 54.4,
+      "diffusion_3m": 60.4667
+    },
+    {
+      "date": "2023-04-01",
+      "diffusion": 55.2,
+      "diffusion_3m": 56.6667
+    },
+    {
+      "date": "2023-05-01",
+      "diffusion": 59,
+      "diffusion_3m": 56.2
+    },
+    {
+      "date": "2023-06-01",
+      "diffusion": 59.4,
+      "diffusion_3m": 57.8667
+    },
+    {
+      "date": "2023-07-01",
+      "diffusion": 55.6,
+      "diffusion_3m": 58
+    },
+    {
+      "date": "2023-08-01",
+      "diffusion": 61,
+      "diffusion_3m": 58.6667
+    },
+    {
+      "date": "2023-09-01",
+      "diffusion": 58.4,
+      "diffusion_3m": 58.3333
+    },
+    {
+      "date": "2023-10-01",
+      "diffusion": 55.8,
+      "diffusion_3m": 58.4
+    },
+    {
+      "date": "2023-11-01",
+      "diffusion": 51,
+      "diffusion_3m": 55.0667
+    },
+    {
+      "date": "2023-12-01",
+      "diffusion": 57.2,
+      "diffusion_3m": 54.6667
+    },
+    {
+      "date": "2024-01-01",
+      "diffusion": 56,
+      "diffusion_3m": 54.7333
+    },
+    {
+      "date": "2024-02-01",
+      "diffusion": 54.2,
+      "diffusion_3m": 55.8
+    },
+    {
+      "date": "2024-03-01",
+      "diffusion": 53.4,
+      "diffusion_3m": 54.5333
+    },
+    {
+      "date": "2024-04-01",
+      "diffusion": 51.4,
+      "diffusion_3m": 53
+    },
+    {
+      "date": "2024-05-01",
+      "diffusion": 49.2,
+      "diffusion_3m": 51.3333
+    },
+    {
+      "date": "2024-06-01",
+      "diffusion": 49.4,
+      "diffusion_3m": 50
+    },
+    {
+      "date": "2024-07-01",
+      "diffusion": 40.8,
+      "diffusion_3m": 46.4667
+    },
+    {
+      "date": "2024-08-01",
+      "diffusion": 44.6,
+      "diffusion_3m": 44.9333
+    },
+    {
+      "date": "2024-09-01",
+      "diffusion": 52,
+      "diffusion_3m": 45.8
+    },
+    {
+      "date": "2024-10-01",
+      "diffusion": 49.4,
+      "diffusion_3m": 48.6667
+    },
+    {
+      "date": "2024-11-01",
+      "diffusion": 51,
+      "diffusion_3m": 50.8
+    },
+    {
+      "date": "2024-12-01",
+      "diffusion": 55.6,
+      "diffusion_3m": 52
+    },
+    {
+      "date": "2025-01-01",
+      "diffusion": 47,
+      "diffusion_3m": 51.2
+    },
+    {
+      "date": "2025-02-01",
+      "diffusion": 50.6,
+      "diffusion_3m": 51.0667
+    },
+    {
+      "date": "2025-03-01",
+      "diffusion": 48,
+      "diffusion_3m": 48.5333
+    },
+    {
+      "date": "2025-04-01",
+      "diffusion": 47.6,
+      "diffusion_3m": 48.7333
+    },
+    {
+      "date": "2025-05-01",
+      "diffusion": 44.2,
+      "diffusion_3m": 46.6
+    },
+    {
+      "date": "2025-06-01",
+      "diffusion": 46,
+      "diffusion_3m": 45.9333
+    },
+    {
+      "date": "2025-07-01",
+      "diffusion": 45.8,
+      "diffusion_3m": 45.3333
+    },
+    {
+      "date": "2025-08-01",
+      "diffusion": 45.4,
+      "diffusion_3m": 45.7333
+    },
+    {
+      "date": "2025-09-01",
+      "diffusion": 50.4,
+      "diffusion_3m": 47.2
+    },
+    {
+      "date": "2025-10-01",
+      "diffusion": 48.6,
+      "diffusion_3m": 48.1333
+    },
+    {
+      "date": "2025-11-01",
+      "diffusion": 54.8,
+      "diffusion_3m": 51.2667
+    },
+    {
+      "date": "2025-12-01",
+      "diffusion": 49.6,
+      "diffusion_3m": 51
+    },
+    {
+      "date": "2026-01-01",
+      "diffusion": 51.6,
+      "diffusion_3m": 52
+    },
+    {
+      "date": "2026-02-01",
+      "diffusion": 50.8,
+      "diffusion_3m": 50.6667
+    },
+    {
+      "date": "2026-03-01",
+      "diffusion": 54,
+      "diffusion_3m": 52.1333
+    },
+    {
+      "date": "2026-04-01",
+      "diffusion": 54.6,
+      "diffusion_3m": 53.1333
+    },
+    {
+      "date": "2026-05-01",
+      "diffusion": 54.2,
+      "diffusion_3m": 54.2667
+    },
+    {
+      "date": "2026-06-01",
+      "diffusion": 53.6,
+      "diffusion_3m": 54.1333
+    },
+    {
+      "date": "2026-07-01",
+      "diffusion": 54.4,
+      "diffusion_3m": 54.0667
+    },
+    {
+      "date": "2026-08-01",
+      "diffusion": 59.4,
+      "diffusion_3m": 55.8
+    },
+    {
+      "date": "2026-09-01",
+      "diffusion": 51.6,
+      "diffusion_3m": 55.1333
+    },
+    {
+      "date": "2026-10-01",
+      "diffusion": 57,
+      "diffusion_3m": 56
+    },
+    {
+      "date": "2026-11-01",
+      "diffusion": 56.8,
+      "diffusion_3m": 55.1333
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

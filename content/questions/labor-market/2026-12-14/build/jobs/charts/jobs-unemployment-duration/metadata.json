@@ -1,0 +1,20 @@
+{
+  "id": "jobs-unemployment-duration",
+  "method_version": 1,
+  "series": [
+    "LNS13008276",
+    "LNS13008275"
+  ],
+  "seasonal": "SA",
+  "units": "weeks",
+  "population": "Unemployed persons, ages 16+ (CPS)",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "average_weeks": 27.4,
+    "median_weeks": 12.2,
+    "average_2024_mean": 21.66,
+    "median_2024_mean": 9.67
+  }
+}

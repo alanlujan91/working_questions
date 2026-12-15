@@ -151,19 +151,20 @@ emit("policy","taylor_rule","Quarterly effective and rule-implied federal funds 
           windows=list(list(id="2019",label="Since 2019",start="2019-01-01"),
                        list(id="2012",label="Since 2012",start="2012-01-01")),
           default_window="2019"))
-line <- function(id,data,labels,sub,cap,suffix="%") {
+line <- function(id,data,labels,sub,cap,suffix="%",extra=list()) {
   data <- filter(data,date>=as.Date("2000-01-01")) |> drop_na()
   series <- map(seq_along(labels),function(i) list(key=names(data)[i+1],label=labels[i],
                      color=c("#205871","#aa4938","#727132")[i]))
-  emit(id,"line",sub,cap,data,max(data$date),list(series=series,data=data,y=list(decimals=1,suffix=suffix)))
+  emit(id,"line",sub,cap,data,max(data$date),c(list(series=series,data=data,y=list(decimals=1,suffix=suffix)),extra))
 }
 spending <- quarterly |> transmute(date,across(c(PCE,PCEC96,PCEPI),~100*log(.x/lag(.x,4))))
 stopifnot(max(abs(with(spending,PCE-PCEC96-PCEPI)),na.rm=TRUE)<0.1)
 line("spending",spending,c("Nominal PCE","Real PCE","PCE prices"),"Four-quarter change, log points.",
      "BEA via FRED, seasonally adjusted. Mike Konczal.", " log pts")
 wages <- quarterly |> transmute(date,wage=pct(ECIWAG,4), benchmark=2+100*((OPHNFB/lag(OPHNFB,40))^(1/10)-1))
-line("wages",wages,c("Private wages","2% + productivity trend"),"Four-quarter wage growth and trend-based benchmark, percent.",
-     "BLS via FRED, seasonally adjusted. Productivity trend spans ten years. Mike Konczal.")
+line("wages",wages,c("Private wages","2% + productivity trend"),"Four-quarter wage growth and trend-based benchmark, percent. Shading shows whether wages are above or below benchmark.",
+     "BLS via FRED, seasonally adjusted. Productivity trend spans ten years. Mike Konczal.",
+     extra=list(difference_fill=list(opacity=0.14)))
 table_chart <- function(key,data,date,labels,sub,cap) {
   columns <- map2(names(data)[-1],labels,~list(key=.x,label=.y,decimals=2))
   emit(key,"table",sub,cap,data,date,list(row_key=names(data)[1],row_header=names(data)[1],columns=columns,rows=data))

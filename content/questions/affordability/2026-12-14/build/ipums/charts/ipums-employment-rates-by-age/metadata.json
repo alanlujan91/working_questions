@@ -1,0 +1,19 @@
+{
+  "id": "ipums-employment-rates-by-age",
+  "source": {
+    "path": "command_line_AI_projects/ongoing_young_unrate_college/update_2026_09/output/great_recession_2026-10-02/part2/age_educ_month_employment_population.csv",
+    "script": "command_line_AI_projects/ongoing_young_unrate_college/update_2026_09/20_collapse_refresh.py",
+    "vintage": "September refresh of the single-age and education totals",
+    "source_sha256": "eaad3092f586863cd5857f36ff7c88864fd1d387bf62bafd7bba8f78749a7cd4",
+    "script_sha256": "7d918c5ac87b3d1f58088264b06e0e5e703d9955b783753642254660ff7a6948",
+    "file": "age_employment.csv",
+    "sha256": "eaad3092f586863cd5857f36ff7c88864fd1d387bf62bafd7bba8f78749a7cd4"
+  },
+  "measure": "percent",
+  "params": null,
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "rows": 384
+  }
+}

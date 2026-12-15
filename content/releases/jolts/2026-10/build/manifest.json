@@ -1,8 +1,8 @@
 {
-  "build_id": "build-20261201T152058Z-8311",
+  "build_id": "build-20261215T022726Z-31e8",
   "run_id": "run-20261201T152033Z-8a59",
   "reference_month": "2026-10",
-  "built_at": "2026-12-01T15:20:59Z",
+  "built_at": "2026-12-15T02:27:27Z",
   "run_status": "complete",
   "rehearsal": false,
   "run_note": null,
@@ -17,7 +17,7 @@
   "code_sha256": {
     "collections/jolts/R/bls_api.R": "0d009bd99726f4f676029eeae29d65806053be3e9b5d3e0d78084aef419a7d89",
     "collections/jolts/R/calc.R": "887c01f727e2d135ffcbc7a67c5875624c32164c889a0e9145e74c482ed7615c",
-    "collections/jolts/R/charts.R": "1b19d387f445ffe4830daaa7257d17ab4d8d856c9c6cc2385cde1cfc72b0adf9",
+    "collections/jolts/R/charts.R": "564d2930ab357437ba8398b20687d73747101aba53aa2d2ce298fd5d3cd11cf8",
     "collections/jolts/R/checks.R": "d59b5b749378264c088c146ca93ba0ce6b1083ab58a4b664c7c2a0d41862284a",
     "collections/jolts/R/snapshot.R": "2fb55ad99ff35025f26a7b8679b49f9fd622bccd8b0f608cbd50bbce921f2b64",
     "collections/jolts/charts/jolts-beveridge-curve.yml": "2fd4b33180b8b7b6677bedfd017046cebe3ecbbc60ce476c3a92085d8862f84e",
@@ -35,7 +35,7 @@
     "collections/jolts/charts/jolts-three-measures-2017.yml": "ea3801b51f6699d31ea01637749229561953bb40c92e64190949abace1a25b21",
     "collections/jolts/charts/jolts-three-measures.yml": "90bae425919ba4319b05f68bff7e680289eac3e3d88c09e952409ee360c0de59",
     "collections/jolts/config.yml": "450d192122468202f2fe9d6cbffae268c7d71c071cc98552dcb10baf4a6c46ab",
-    "public/site/renderer.js": "7808d8a8a856c5d5c5092dee8676d49c6fe5f970f6d2f3442c8d7fe768859324"
+    "public/site/renderer.js": "0350420afc869c8ae6fde7b12f8d4846b2f11a91908c9026e93a6b628d54ec2e"
   },
   "cps_vintage": {
     "latest_month": "2026-10",
@@ -264,5 +264,5 @@
       }
     }
   },
-  "build_seconds": 2.5
+  "build_seconds": 4.5
 }

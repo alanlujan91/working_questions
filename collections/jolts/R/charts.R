@@ -118,12 +118,13 @@ build_openings_vs_unemployed <- function(ctx, ch) {
   if (nrow(last) != 1 || anyNA(last[c("openings", "unemployed")])) stop("Openings or unemployed is unavailable for the reference month (", ym(ctx$ref), ").", call. = FALSE)
   gaps <- gap_months(d, c("unemployed", "openings"))
   spec <- list(schema = 1L, id = ch$id, type = "line", title = ch$title_neutral,
-    subtitle = "Total nonfarm job openings and unemployed workers. Millions.",
+    subtitle = "Total nonfarm job openings and unemployed workers. Millions. Shading shows which is higher.",
     caption = credit(cfg, "BLS, JOLTS and CPS, seasonally adjusted.", paste0(
       " Openings through ", format(max(d$date[!is.na(d$openings)]), "%B %Y"), if (nzchar(preliminary_note(ctx, cfg$series$jolts$openings_level$id))) " (preliminary)" else "",
       "; unemployed through ", format(max(d$date[!is.na(d$unemployed)]), "%B %Y"), ".",
       if (length(gaps)) paste0(" No ", paste(format(gaps, "%B %Y"), collapse = ", "), " household survey.") else "")),
     series = list(list(key = "unemployed", label = "Unemployed workers", color = cl$coral), list(key = "openings", label = "Job openings", color = cl$navy)),
+    difference_fill = list(opacity = 0.14),
     bridge_dates = as.list(unlist(cfg$display$bridge_dates)),   # display only, as on the jobs page
     y = list(decimals = 1), show_latest = TRUE,
     windows = list(list(id = "1y", label = "1 Year", months = 12), list(id = "2y", label = "2 Years", months = 24), list(id = "max", label = max_label(p$display_start), start = NULL)),

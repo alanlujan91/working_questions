@@ -1,0 +1,21 @@
+{
+  "id": "ipums-workforce-college-age-distribution",
+  "source": {
+    "path": "command_line_AI_projects/ongoing_young_unrate_college/industry_age_2026_10_25/output/annual_age_distributions.csv",
+    "script": "command_line_AI_projects/ongoing_young_unrate_college/industry_age_2026_10_25/05_distributions.R",
+    "vintage": "IPUMS CPS 63",
+    "source_sha256": "78882f3ce7d6446fab25b54c576ef6ed201fe60f7d00fa162a2531bc03ca091c",
+    "script_sha256": "6ea69ccb4cdd33d97e2fa93499fdb86f2fbae111f7f83439ff0ca8978ba5aa7b",
+    "file": "age_distribution.csv",
+    "sha256": "78882f3ce7d6446fab25b54c576ef6ed201fe60f7d00fa162a2531bc03ca091c"
+  },
+  "measure": "percent",
+  "params": {
+    "population": "BA+"
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "rows": 14
+  }
+}

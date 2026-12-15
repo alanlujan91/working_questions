@@ -1,0 +1,29 @@
+{
+  "id": "eci-wages-vs-cpi-yoy",
+  "calc": "wages_vs_cpi",
+  "params": {
+    "mode": "yoy"
+  },
+  "seasonal": "SA",
+  "units": "percent",
+  "basket": "ECI wages and salaries, private industry, SA index (CIS2020000000000I) against CPI-U all items SA (CUSR0000SA0)",
+  "denominator": "the same quarter (ECI) and the same month (CPI-U) one year earlier",
+  "horizon": "4-quarter change in the index and 12-month change in CPI-U at the quarter-end month; full ECI history",
+  "source": {
+    "script": "02_ECI_analysis.R::compare_cpi_eci (259-277)",
+    "outputs": "graphics/eci_cpi_yoy.png",
+    "note": "Interpretive title 'This is the Story of a Cost-Push Shock Playing Out' replaced; 'cost-push shock' is an interpretation the series cannot establish. Wages are the unrounded index, so they differ slightly from BLS's own 12-month series. Two lines; the shaded gap is not drawn."
+  },
+  "series": {
+    "wages_private_index": "CIS2020000000000I",
+    "2": "CUSR0000SA0"
+  },
+  "run_id": "run-20261111T144509Z-bcd2",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "wages_pct": 3.1175,
+    "cpi_pct": 3.71725,
+    "wages_minus_cpi_pp": -0.59975
+  }
+}

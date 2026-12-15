@@ -1,8 +1,8 @@
 {
-  "build_id": "build-20261213T230106Z-859d",
+  "build_id": "build-20261215T022729Z-6f54",
   "run_id": "run-20261213T225451Z-528f",
   "reference_month": "2026-09",
-  "built_at": "2026-12-13T23:01:07Z",
+  "built_at": "2026-12-15T02:27:30Z",
   "run_status": "complete",
   "rehearsal": false,
   "run_note": "First pull: 2026 Q3 revised estimate (published 2026-12-08)",
@@ -16,10 +16,10 @@
   },
   "code_sha256": {
     "collections/productivity/R/bls_api.R": "f306eda866256489744e5678c77808c9b718ee5c29d6440d7e5a5ec573f9d3e2",
-    "collections/productivity/R/calc.R": "3d992a9bd975ccfe0cd5494393e9d8dab1c6227213130403f17222c395b30de1",
-    "collections/productivity/R/charts.R": "2744f2b04b6b76adf55ee2697afc760718c14b961c8ba52e488063834c3f5a49",
-    "collections/productivity/R/checks.R": "80113ad61bcc93a08b91fa88b7a59a5a9328aaef65497eb124efd09280e1e7e2",
-    "collections/productivity/R/snapshot.R": "498647edac91c43d612591fe8a00e961b9c504ca200c4c253c06b9a89faddb67",
+    "collections/productivity/R/calc.R": "ba3da11fbec87c37a00f27b64097b3e8b6b1eb3879b6c986c3e810adc26dc322",
+    "collections/productivity/R/charts.R": "1bcb3d08ba1ac34c27a47893fc939853925b7bf4ae1630d34639a36ea3c91f30",
+    "collections/productivity/R/checks.R": "af195b46c02c1d8d493a736e266d6130ee544d972c256c68dd9f6f72ae0196c4",
+    "collections/productivity/R/snapshot.R": "40bb547d373397d1601efea5a999075af9cd0e3bc48b8a12a1b94f4031e26d97",
     "collections/productivity/charts/labor-share.yml": "15f8cbb0877947b3ec1b48f235f34ec1e624732ed68493f6782a178581ce3eb1",
     "collections/productivity/charts/nfc-price-decomposition.yml": "8d1e0451ad9e0fa611df56d5bf407c28969e08c8c5d788abff40cff96b5128d5",
     "collections/productivity/charts/prod-eras.yml": "92b0f13fecbadfd4c901efdb03aef586c018d06e2f51dd3cd79ccee250f3d4ba",
@@ -29,8 +29,8 @@
     "collections/productivity/charts/ulc-growth.yml": "5bf39296135c0d71a090a36457d4e49fd3664124b9a8219659fdaa7116ab832a",
     "collections/productivity/charts/ulc-vs-prices.yml": "a35a6f762e5a090d12c574db856c798dc11d27f62e4785e6aa7f5cb72997c329",
     "collections/productivity/charts/wages-vs-benchmark.yml": "42b64f58f22254543400f5e4551c5ffeff712dfe0487168b93926dbdb050f400",
-    "collections/productivity/config.yml": "55e533e33a7ba1fb5050d7ae37cadb310277850ead94856b73830d9755431e44",
-    "public/site/renderer.js": "c5d9e7249090a4f137e56eed2f8235aab3210700d7a6e87c2bc6249bfe49d3b5"
+    "collections/productivity/config.yml": "af46debcafe45fb203a981978cc7b2ea2f571a906627a3a1231935880cf67cca",
+    "public/site/renderer.js": "0350420afc869c8ae6fde7b12f8d4846b2f11a91908c9026e93a6b628d54ec2e"
   },
   "reference_quarter": "2026 Q3",
   "estimate": "revised",
@@ -42,6 +42,7 @@
         "latest_quarter": "2026 Q3",
         "nfb_index": 93.279,
         "nfc_index": 92.06,
+        "nfc_latest_quarter": "2026 Q3",
         "nfb_change_since_2019q4_pct": -6.335,
         "nfb_min_index": 93.279,
         "nfb_min_quarter": "2026 Q3"
@@ -165,5 +166,5 @@
       }
     }
   },
-  "build_seconds": 1.8
+  "build_seconds": 1.9
 }

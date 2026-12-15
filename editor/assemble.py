@@ -176,6 +176,67 @@ def _json(obj) -> str:
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 
+def _fmt_value(v, y: dict) -> str:
+    """Python twin of renderer.js fmtValue, so the static text matches the numbers the chart shows."""
+    if v is None or (isinstance(v, float) and v != v):
+        return "no data"
+    d = 1 if y.get("decimals") is None else y["decimals"]
+    s = f"{abs(v):,.{d}f}"
+    sign = "" if float(s.replace(",", "")) == 0 else ("−" if v < 0 else ("+" if y.get("signed") and v > 0 else ""))
+    return sign + (y.get("prefix") or "") + s + (y.get("suffix") or "")
+
+
+def _period_label(date: str, neighbor: str | None) -> str:
+    """Label an observation date by the data's own spacing (days to an adjacent observation): quarterly -> "2026 Q3" (dates are the quarter's
+    last month), monthly -> "November 2026", else the ISO date."""
+    try:
+        cur = datetime.fromisoformat(date[:10])
+        gap = abs((cur - datetime.fromisoformat(neighbor[:10])).days) if neighbor else 30
+    except ValueError:
+        return date
+    if 80 <= gap <= 100 and cur.day == 1:
+        return f"{cur.year} Q{(cur.month - 1) // 3 + 1}"
+    if 27 <= gap <= 32 and cur.day == 1:
+        return f"{cur:%B} {cur.year}"
+    return cur.date().isoformat()
+
+
+def _chart_text(sp: dict, title: str) -> str:
+    """Plain-HTML stand-in for a JS chart, for readers that do not run scripts (AI agents, text browsers). It sits inside .mount, which the
+    renderer clears when it draws, and is visually hidden (.chart-text in style.css) so it never flashes. Title always; for dated series the
+    latest non-missing value of each series; for tables every cell. Values use the chart's own format (y, per-series and per-column overrides)."""
+    parts = [f"<p>Chart: {esc(title)}</p>"] if title else []
+    y = sp.get("y") if isinstance(sp.get("y"), dict) else {}
+    y = {**y, "decimals": y["tip_decimals"]} if y.get("tip_decimals") is not None else y
+    data, series = sp.get("data"), sp.get("series")
+    if sp.get("type") == "table" and isinstance(sp.get("rows"), list) and isinstance(sp.get("columns"), list):
+        cols, rk = sp["columns"], sp.get("row_key") or "industry"
+        def cell(c, v):
+            if v is None or (isinstance(v, float) and v != v): return ""
+            if c.get("format") == "text" or isinstance(v, str): return str(v)
+            if c.get("format") == "percent1": return _fmt_value(v * 100, {"decimals": 1, "suffix": "%"})
+            return _fmt_value(v, {"decimals": c.get("decimals") or 0, "suffix": c.get("suffix"), "signed": c.get("signed")})
+        head = "".join(f"<th>{esc(str(c.get('label', c.get('key', ''))))}</th>" for c in cols)
+        body = "".join(f"<tr><th>{esc(str(r.get(rk, '')))}</th>" + "".join(f"<td>{esc(cell(c, r.get(c.get('key'))))}</td>" for c in cols) + "</tr>"
+                       for r in sp["rows"] if isinstance(r, dict))
+        parts.append(f"<table><thead><tr><th>{esc(sp.get('row_header') or '')}</th>{head}</tr></thead><tbody>{body}</tbody></table>")
+    elif isinstance(series, list) and isinstance(data, list) and data and isinstance(data[0], dict) and "date" in data[0]:
+        items = []
+        for s in series:
+            if not isinstance(s, dict) or not s.get("key"):
+                continue
+            pts = [(row["date"], row[s["key"]]) for row in data if isinstance(row.get(s["key"]), (int, float)) and not isinstance(row.get(s["key"]), bool)]
+            if not pts:
+                continue
+            sy = {**y, **{k: s[k] for k in ("suffix", "decimals", "signed") if s.get(k) is not None}}
+            prev = pts[-2][0] if len(pts) > 1 else None
+            items.append(f"<li>{esc(str(s.get('label') or s['key']))}: {esc(_fmt_value(pts[-1][1], sy))} ({esc(_period_label(pts[-1][0], prev))})</li>")
+        if items:
+            first = _period_label(str(data[0]["date"]), str(data[1].get("date")) if len(data) > 1 and data[1].get("date") else None)
+            parts.append(f"<p>Data from {esc(first)}. Latest values:</p><ul>{''.join(items)}</ul>")
+    return f'<div class="chart-text">{"".join(parts)}</div>' if parts else ""
+
+
 def _card(b: Chart, r: dict, png_title: str) -> str:
     occ = b.occurrence
     if r.get("status") != "built":
@@ -192,7 +253,7 @@ def _card(b: Chart, r: dict, png_title: str) -> str:
     headline = f'<h3>{esc(png_title)}{tag}</h3>' if b.show_title else ""
     return (f'<figure class="{figure_class}" id="c-{occ}"><figcaption>{headline}'
             f'<p class="sub">{esc(sp.get("subtitle", ""))}</p></figcaption>'
-            f'<div class="mount" data-occ="{occ}"></div>{note}<p class="cap">{esc(sp.get("caption", ""))}</p></figure>')
+            f'<div class="mount" data-occ="{occ}">{_chart_text(sp, png_title)}</div>{note}<p class="cap">{esc(sp.get("caption", ""))}</p></figure>')
 
 
 MOUNT_JS = ('<script>(function(){var S=JSON.parse(document.getElementById("specs").textContent);'

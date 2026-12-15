@@ -3,7 +3,7 @@
   "id": "ulc-vs-prices",
   "type": "line",
   "title": "Unit labor costs and prices since the pandemic",
-  "subtitle": "Nonfarm business. Index, last quarter before the pandemic = 100.",
+  "subtitle": "Nonfarm business. Index, last quarter before the pandemic = 100. Shading shows which series is higher.",
   "caption": "BLS, Productivity and Costs, seasonally adjusted. Through 2026 Q3 (revised). Mike Konczal.",
   "series": [
     {
@@ -17,6 +17,9 @@
       "color": "#ff8361"
     }
   ],
+  "difference_fill": {
+    "opacity": 0.14
+  },
   "y": {
     "decimals": 1
   },

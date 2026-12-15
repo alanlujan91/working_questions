@@ -1,0 +1,17 @@
+{
+  "id": "jobs-diffusion-index",
+  "method_version": 1,
+  "series": [
+    "CES0500000021"
+  ],
+  "seasonal": "SA",
+  "units": "percent of industries; unchanged industries count as half",
+  "population": "Total private nonfarm payroll industries (CES establishment survey)",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "diffusion_index": 56.8,
+    "diffusion_3m_avg": 55.1
+  }
+}

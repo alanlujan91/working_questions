@@ -1,0 +1,31 @@
+{
+  "id": "eci-incentive-sa",
+  "calc": "incentive_sa",
+  "params": {
+    "display_start": "2018-01-01"
+  },
+  "seasonal": "NSA input, SA output computed here (X-13ARIMA-SEATS through R's seasonal package, default specification)",
+  "units": "percent, annualized",
+  "basket": "Wages and salaries, private industry, excluding incentive paid occupations (CIU2020000000710Q)",
+  "denominator": "n/a (index growth)",
+  "horizon": "3-month change annualized by compounding, from 2018 Q1; dashed line is the 2018-19 geometric average annual growth",
+  "source": {
+    "script": "02_ECI_analysis.R::seasonal_adjustment and draw_eci_SA_series (129-191)",
+    "outputs": "graphics/ECI_incentive_SA.png",
+    "note": "Interpretive title 'Fed's Favorite Measure Holds at 3.2%' replaced by a neutral title. The source's positional dating is kept and guarded: the build stops unless the first observation is a first-quarter value and the shifted dates equal the rows' own dates. The factors are re-estimated on the full series each run, so past adjusted values change."
+  },
+  "series": {
+    "wages_excl_incentive_nsa": "CIU2020000000710Q"
+  },
+  "run_id": "run-20261111T144509Z-bcd2",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "sa_annualized_pct": 3.1961,
+    "baseline_2018_19_pct": 3.00563,
+    "first_observation": "2006-03",
+    "seasonal_version": "1.10.0",
+    "x13binary_version": "1.1.61.2",
+    "adjustment": "seasonal::seas(ts(values, start = c(min(year), 2), frequency = 4)), defaults"
+  }
+}

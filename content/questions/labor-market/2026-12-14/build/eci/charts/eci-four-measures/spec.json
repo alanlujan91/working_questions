@@ -1,0 +1,336 @@
+{
+  "schema": 1,
+  "id": "eci-four-measures",
+  "type": "column",
+  "facet_type": "column",
+  "title": "ECI wage and compensation growth: private industry and all civilian workers",
+  "subtitle": "Three-month percent change, annualized.",
+  "caption": "BLS, ECI, seasonally adjusted. Quarterly through 2026 Q3. Mike Konczal.",
+  "series": [
+    {
+      "key": "Wages and salaries, private industry workers",
+      "label": "Wages and salaries, private industry workers",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Wages and salaries, all civilian workers",
+      "label": "Wages and salaries, all civilian workers",
+      "color": "#2D779C"
+    },
+    {
+      "key": "Total compensation, private industry workers",
+      "label": "Total compensation, private industry workers",
+      "color": "#ff8361"
+    },
+    {
+      "key": "Total compensation, all civilian workers",
+      "label": "Total compensation, all civilian workers",
+      "color": "#70ad8f"
+    }
+  ],
+  "facets": [
+    {
+      "id": "Wages and salaries, private industry workers",
+      "label": "Wages and salaries, private industry workers",
+      "title_lines": [
+        "Wages and salaries, private",
+        "industry workers"
+      ],
+      "series": [
+        {
+          "key": "Wages and salaries, private industry workers",
+          "label": "Wages and salaries, private industry workers",
+          "color": "#2c3254"
+        }
+      ]
+    },
+    {
+      "id": "Wages and salaries, all civilian workers",
+      "label": "Wages and salaries, all civilian workers",
+      "title_lines": [
+        "Wages and salaries, all",
+        "civilian workers"
+      ],
+      "series": [
+        {
+          "key": "Wages and salaries, all civilian workers",
+          "label": "Wages and salaries, all civilian workers",
+          "color": "#2D779C"
+        }
+      ]
+    },
+    {
+      "id": "Total compensation, private industry workers",
+      "label": "Total compensation, private industry workers",
+      "title_lines": [
+        "Total compensation, private",
+        "industry workers"
+      ],
+      "series": [
+        {
+          "key": "Total compensation, private industry workers",
+          "label": "Total compensation, private industry workers",
+          "color": "#ff8361"
+        }
+      ]
+    },
+    {
+      "id": "Total compensation, all civilian workers",
+      "label": "Total compensation, all civilian workers",
+      "title_lines": [
+        "Total compensation, all",
+        "civilian workers"
+      ],
+      "series": [
+        {
+          "key": "Total compensation, all civilian workers",
+          "label": "Total compensation, all civilian workers",
+          "color": "#70ad8f"
+        }
+      ]
+    }
+  ],
+  "facet_columns": 2,
+  "y": {
+    "suffix": "%",
+    "decimals": 1,
+    "domain": [0, 6.63]
+  },
+  "windows": [
+    {
+      "id": "4q",
+      "label": "4 Quarters",
+      "months": 12
+    },
+    {
+      "id": "8q",
+      "label": "8 Quarters",
+      "months": 24
+    },
+    {
+      "id": "max",
+      "label": "Max (2019 Q1)",
+      "start": null
+    }
+  ],
+  "default_window": "max",
+  "data": [
+    {
+      "date": "2019-03-01",
+      "Wages and salaries, private industry workers": 2.8295,
+      "Wages and salaries, all civilian workers": 2.8295,
+      "Total compensation, private industry workers": 2.8295,
+      "Total compensation, all civilian workers": 2.4217
+    },
+    {
+      "date": "2019-06-01",
+      "Wages and salaries, private industry workers": 2.8295,
+      "Wages and salaries, all civilian workers": 2.8295,
+      "Total compensation, private industry workers": 2.4217,
+      "Total compensation, all civilian workers": 2.8295
+    },
+    {
+      "date": "2019-09-01",
+      "Wages and salaries, private industry workers": 3.2386,
+      "Wages and salaries, all civilian workers": 3.2386,
+      "Total compensation, private industry workers": 2.8295,
+      "Total compensation, all civilian workers": 2.8295
+    },
+    {
+      "date": "2019-12-01",
+      "Wages and salaries, private industry workers": 2.8295,
+      "Wages and salaries, all civilian workers": 2.8295,
+      "Total compensation, private industry workers": 2.8295,
+      "Total compensation, all civilian workers": 2.8295
+    },
+    {
+      "date": "2020-03-01",
+      "Wages and salaries, private industry workers": 4.0604,
+      "Wages and salaries, all civilian workers": 3.6489,
+      "Total compensation, private industry workers": 3.2386,
+      "Total compensation, all civilian workers": 3.2386
+    },
+    {
+      "date": "2020-06-01",
+      "Wages and salaries, private industry workers": 1.6096,
+      "Wages and salaries, all civilian workers": 1.6096,
+      "Total compensation, private industry workers": 1.6096,
+      "Total compensation, all civilian workers": 2.0151
+    },
+    {
+      "date": "2020-09-01",
+      "Wages and salaries, private industry workers": 2.4217,
+      "Wages and salaries, all civilian workers": 1.6096,
+      "Total compensation, private industry workers": 2.0151,
+      "Total compensation, all civilian workers": 2.0151
+    },
+    {
+      "date": "2020-12-01",
+      "Wages and salaries, private industry workers": 3.2386,
+      "Wages and salaries, all civilian workers": 3.6489,
+      "Total compensation, private industry workers": 3.6489,
+      "Total compensation, all civilian workers": 3.2386
+    },
+    {
+      "date": "2021-03-01",
+      "Wages and salaries, private industry workers": 4.8871,
+      "Wages and salaries, all civilian workers": 4.4731,
+      "Total compensation, private industry workers": 4.0604,
+      "Total compensation, all civilian workers": 3.2386
+    },
+    {
+      "date": "2021-06-01",
+      "Wages and salaries, private industry workers": 3.6489,
+      "Wages and salaries, all civilian workers": 3.2386,
+      "Total compensation, private industry workers": 2.8295,
+      "Total compensation, all civilian workers": 2.8295
+    },
+    {
+      "date": "2021-09-01",
+      "Wages and salaries, private industry workers": 6.1364,
+      "Wages and salaries, all civilian workers": 5.7187,
+      "Total compensation, private industry workers": 6.1364,
+      "Total compensation, all civilian workers": 4.8871
+    },
+    {
+      "date": "2021-12-01",
+      "Wages and salaries, private industry workers": 5.3023,
+      "Wages and salaries, all civilian workers": 4.8871,
+      "Total compensation, private industry workers": 4.8871,
+      "Total compensation, all civilian workers": 4.8871
+    },
+    {
+      "date": "2022-03-01",
+      "Wages and salaries, private industry workers": 4.8871,
+      "Wages and salaries, all civilian workers": 4.8871,
+      "Total compensation, private industry workers": 5.7187,
+      "Total compensation, all civilian workers": 5.3023
+    },
+    {
+      "date": "2022-06-01",
+      "Wages and salaries, private industry workers": 6.1364,
+      "Wages and salaries, all civilian workers": 5.7187,
+      "Total compensation, private industry workers": 5.7187,
+      "Total compensation, all civilian workers": 5.3023
+    },
+    {
+      "date": "2022-09-01",
+      "Wages and salaries, private industry workers": 4.8871,
+      "Wages and salaries, all civilian workers": 5.3023,
+      "Total compensation, private industry workers": 4.4731,
+      "Total compensation, all civilian workers": 4.8871
+    },
+    {
+      "date": "2022-12-01",
+      "Wages and salaries, private industry workers": 4.8871,
+      "Wages and salaries, all civilian workers": 4.8871,
+      "Total compensation, private industry workers": 4.8871,
+      "Total compensation, all civilian workers": 4.8871
+    },
+    {
+      "date": "2023-03-01",
+      "Wages and salaries, private industry workers": 4.4731,
+      "Wages and salaries, all civilian workers": 4.4731,
+      "Total compensation, private industry workers": 4.0604,
+      "Total compensation, all civilian workers": 4.0604
+    },
+    {
+      "date": "2023-06-01",
+      "Wages and salaries, private industry workers": 4.4731,
+      "Wages and salaries, all civilian workers": 4.4731,
+      "Total compensation, private industry workers": 4.4731,
+      "Total compensation, all civilian workers": 4.4731
+    },
+    {
+      "date": "2023-09-01",
+      "Wages and salaries, private industry workers": 4.4731,
+      "Wages and salaries, all civilian workers": 4.4731,
+      "Total compensation, private industry workers": 4.0604,
+      "Total compensation, all civilian workers": 4.4731
+    },
+    {
+      "date": "2023-12-01",
+      "Wages and salaries, private industry workers": 4.0604,
+      "Wages and salaries, all civilian workers": 4.0604,
+      "Total compensation, private industry workers": 3.6489,
+      "Total compensation, all civilian workers": 3.6489
+    },
+    {
+      "date": "2024-03-01",
+      "Wages and salaries, private industry workers": 4.4731,
+      "Wages and salaries, all civilian workers": 4.4731,
+      "Total compensation, private industry workers": 4.0604,
+      "Total compensation, all civilian workers": 4.0604
+    },
+    {
+      "date": "2024-06-01",
+      "Wages and salaries, private industry workers": 3.2386,
+      "Wages and salaries, all civilian workers": 3.6489,
+      "Total compensation, private industry workers": 3.6489,
+      "Total compensation, all civilian workers": 3.6489
+    },
+    {
+      "date": "2024-09-01",
+      "Wages and salaries, private industry workers": 3.2386,
+      "Wages and salaries, all civilian workers": 3.2386,
+      "Total compensation, private industry workers": 3.2386,
+      "Total compensation, all civilian workers": 3.2386
+    },
+    {
+      "date": "2024-12-01",
+      "Wages and salaries, private industry workers": 3.6489,
+      "Wages and salaries, all civilian workers": 4.0604,
+      "Total compensation, private industry workers": 3.6489,
+      "Total compensation, all civilian workers": 3.6489
+    },
+    {
+      "date": "2025-03-01",
+      "Wages and salaries, private industry workers": 3.2386,
+      "Wages and salaries, all civilian workers": 3.2386,
+      "Total compensation, private industry workers": 3.2386,
+      "Total compensation, all civilian workers": 3.6489
+    },
+    {
+      "date": "2025-06-01",
+      "Wages and salaries, private industry workers": 4.0604,
+      "Wages and salaries, all civilian workers": 4.0604,
+      "Total compensation, private industry workers": 4.0604,
+      "Total compensation, all civilian workers": 3.6489
+    },
+    {
+      "date": "2025-09-01",
+      "Wages and salaries, private industry workers": 3.2386,
+      "Wages and salaries, all civilian workers": 3.2386,
+      "Total compensation, private industry workers": 3.2386,
+      "Total compensation, all civilian workers": 3.2386
+    },
+    {
+      "date": "2025-12-01",
+      "Wages and salaries, private industry workers": 2.8295,
+      "Wages and salaries, all civilian workers": 2.8295,
+      "Total compensation, private industry workers": 2.8295,
+      "Total compensation, all civilian workers": 2.8295
+    },
+    {
+      "date": "2026-03-01",
+      "Wages and salaries, private industry workers": 2.8295,
+      "Wages and salaries, all civilian workers": 3.2386,
+      "Total compensation, private industry workers": 3.6489,
+      "Total compensation, all civilian workers": 3.6489
+    },
+    {
+      "date": "2026-06-01",
+      "Wages and salaries, private industry workers": 3.6489,
+      "Wages and salaries, all civilian workers": 3.6489,
+      "Total compensation, private industry workers": 3.6489,
+      "Total compensation, all civilian workers": 3.6489
+    },
+    {
+      "date": "2026-09-01",
+      "Wages and salaries, private industry workers": 3.2386,
+      "Wages and salaries, all civilian workers": 2.8295,
+      "Total compensation, private industry workers": 3.2386,
+      "Total compensation, all civilian workers": 3.2386
+    }
+  ]
+}

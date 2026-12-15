@@ -1,0 +1,1426 @@
+{
+  "schema": 1,
+  "id": "jolts-hires-by-industry",
+  "type": "line",
+  "title": "Hires rate by industry against its 2019 average",
+  "subtitle": "Hires as a percent of employment.",
+  "caption": "BLS, JOLTS, seasonally adjusted. Latest month preliminary. Mike Konczal.",
+  "series": [
+    {
+      "key": "Construction",
+      "label": "Construction",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Financial activities",
+      "label": "Financial activities",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Information",
+      "label": "Information",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Leisure and hospitality",
+      "label": "Leisure and hospitality",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Manufacturing",
+      "label": "Manufacturing",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Mining and logging",
+      "label": "Mining and logging",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Other services",
+      "label": "Other services",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Private education and health services",
+      "label": "Private education and health services",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Professional/business services",
+      "label": "Professional/business services",
+      "color": "#2c3254"
+    },
+    {
+      "key": "State and local",
+      "label": "State and local",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Total nonfarm",
+      "label": "Total nonfarm",
+      "color": "#2c3254"
+    },
+    {
+      "key": "Trade and transportation",
+      "label": "Trade and transportation",
+      "color": "#2c3254"
+    }
+  ],
+  "facets": [
+    {
+      "id": "Construction",
+      "label": "Construction",
+      "title_lines": [
+        "Construction"
+      ],
+      "series": [
+        {
+          "key": "Construction",
+          "label": "Construction",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 5.5583,
+          "label": "2019 avg",
+          "color": "#ff8361",
+          "label_at": "start"
+        }
+      ]
+    },
+    {
+      "id": "Financial activities",
+      "label": "Financial activities",
+      "title_lines": [
+        "Financial activities"
+      ],
+      "series": [
+        {
+          "key": "Financial activities",
+          "label": "Financial activities",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 2.525,
+          "label": "2019 avg",
+          "color": "#ff8361",
+          "label_at": "start"
+        }
+      ]
+    },
+    {
+      "id": "Information",
+      "label": "Information",
+      "title_lines": [
+        "Information"
+      ],
+      "series": [
+        {
+          "key": "Information",
+          "label": "Information",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 3.3083,
+          "label": "2019 avg",
+          "color": "#ff8361",
+          "label_at": "start"
+        }
+      ]
+    },
+    {
+      "id": "Leisure and hospitality",
+      "label": "Leisure and hospitality",
+      "title_lines": [
+        "Leisure and hospitality"
+      ],
+      "series": [
+        {
+          "key": "Leisure and hospitality",
+          "label": "Leisure and hospitality",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 6.7917,
+          "label": "2019 avg",
+          "color": "#ff8361",
+          "label_at": "start"
+        }
+      ]
+    },
+    {
+      "id": "Manufacturing",
+      "label": "Manufacturing",
+      "title_lines": [
+        "Manufacturing"
+      ],
+      "series": [
+        {
+          "key": "Manufacturing",
+          "label": "Manufacturing",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 2.625,
+          "label": "2019 avg",
+          "color": "#ff8361",
+          "label_at": "start"
+        }
+      ]
+    },
+    {
+      "id": "Mining and logging",
+      "label": "Mining and logging",
+      "title_lines": [
+        "Mining and logging"
+      ],
+      "series": [
+        {
+          "key": "Mining and logging",
+          "label": "Mining and logging",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 3.475,
+          "label": "2019 avg",
+          "color": "#ff8361",
+          "label_at": "start"
+        }
+      ]
+    },
+    {
+      "id": "Other services",
+      "label": "Other services",
+      "title_lines": [
+        "Other services"
+      ],
+      "series": [
+        {
+          "key": "Other services",
+          "label": "Other services",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 3.6833,
+          "label": "2019 avg",
+          "color": "#ff8361",
+          "label_at": "start"
+        }
+      ]
+    },
+    {
+      "id": "Private education and health services",
+      "label": "Private education and health services",
+      "title_lines": [
+        "Private education and",
+        "health services"
+      ],
+      "series": [
+        {
+          "key": "Private education and health services",
+          "label": "Private education and health services",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 2.9917,
+          "label": "2019 avg",
+          "color": "#ff8361",
+          "label_at": "start"
+        }
+      ]
+    },
+    {
+      "id": "Professional/business services",
+      "label": "Professional/business services",
+      "title_lines": [
+        "Professional/business",
+        "services"
+      ],
+      "series": [
+        {
+          "key": "Professional/business services",
+          "label": "Professional/business services",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 5.3917,
+          "label": "2019 avg",
+          "color": "#ff8361",
+          "label_at": "start"
+        }
+      ]
+    },
+    {
+      "id": "State and local",
+      "label": "State and local",
+      "title_lines": [
+        "State and local"
+      ],
+      "series": [
+        {
+          "key": "State and local",
+          "label": "State and local",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 1.6333,
+          "label": "2019 avg",
+          "color": "#ff8361",
+          "label_at": "start"
+        }
+      ]
+    },
+    {
+      "id": "Total nonfarm",
+      "label": "Total nonfarm",
+      "title_lines": [
+        "Total nonfarm"
+      ],
+      "series": [
+        {
+          "key": "Total nonfarm",
+          "label": "Total nonfarm",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 3.8667,
+          "label": "2019 avg",
+          "color": "#ff8361",
+          "label_at": "start"
+        }
+      ]
+    },
+    {
+      "id": "Trade and transportation",
+      "label": "Trade and transportation",
+      "title_lines": [
+        "Trade and",
+        "transportation"
+      ],
+      "series": [
+        {
+          "key": "Trade and transportation",
+          "label": "Trade and transportation",
+          "color": "#2c3254"
+        }
+      ],
+      "ref_lines": [
+        {
+          "value": 4.1833,
+          "label": "2019 avg",
+          "color": "#ff8361",
+          "label_at": "start"
+        }
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "label": "Monthly rate",
+      "color": "#2c3254"
+    },
+    {
+      "label": "2019 average",
+      "color": "#ff8361",
+      "dash": "2,4"
+    }
+  ],
+  "facet_columns": 3,
+  "png_layout": "natural",
+  "y": {
+    "suffix": "%",
+    "decimals": 1
+  },
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "3y",
+      "label": "3 Years",
+      "months": 36
+    },
+    {
+      "id": "max",
+      "label": "Max (2021)",
+      "start": null
+    }
+  ],
+  "default_window": "max",
+  "data": [
+    {
+      "date": "2021-01-01",
+      "Construction": 4.5,
+      "Financial activities": 2.4,
+      "Information": 3.6,
+      "Leisure and hospitality": 7,
+      "Manufacturing": 2.9,
+      "Mining and logging": 2.4,
+      "Other services": 3.9,
+      "Private education and health services": 2.9,
+      "Professional/business services": 5.7,
+      "State and local": 1.8,
+      "Total nonfarm": 3.9,
+      "Trade and transportation": 4.5
+    },
+    {
+      "date": "2021-02-01",
+      "Construction": 4.9,
+      "Financial activities": 2.3,
+      "Information": 3.3,
+      "Leisure and hospitality": 8.5,
+      "Manufacturing": 3.3,
+      "Mining and logging": 2.3,
+      "Other services": 4.5,
+      "Private education and health services": 3,
+      "Professional/business services": 5.6,
+      "State and local": 1.5,
+      "Total nonfarm": 4.1,
+      "Trade and transportation": 4.3
+    },
+    {
+      "date": "2021-03-01",
+      "Construction": 5.9,
+      "Financial activities": 2.5,
+      "Information": 3.7,
+      "Leisure and hospitality": 8.2,
+      "Manufacturing": 3.6,
+      "Mining and logging": 4.8,
+      "Other services": 4,
+      "Private education and health services": 3.3,
+      "Professional/business services": 5.5,
+      "State and local": 1.8,
+      "Total nonfarm": 4.3,
+      "Trade and transportation": 4.8
+    },
+    {
+      "date": "2021-04-01",
+      "Construction": 4.6,
+      "Financial activities": 2.3,
+      "Information": 4.3,
+      "Leisure and hospitality": 9.5,
+      "Manufacturing": 3.1,
+      "Mining and logging": 3.8,
+      "Other services": 4.5,
+      "Private education and health services": 3.1,
+      "Professional/business services": 5.6,
+      "State and local": 1.7,
+      "Total nonfarm": 4.2,
+      "Trade and transportation": 4.6
+    },
+    {
+      "date": "2021-05-01",
+      "Construction": 4.3,
+      "Financial activities": 2.4,
+      "Information": 3.6,
+      "Leisure and hospitality": 8.8,
+      "Manufacturing": 3.4,
+      "Mining and logging": 3.5,
+      "Other services": 4,
+      "Private education and health services": 3.1,
+      "Professional/business services": 5.5,
+      "State and local": 1.5,
+      "Total nonfarm": 4.1,
+      "Trade and transportation": 4.7
+    },
+    {
+      "date": "2021-06-01",
+      "Construction": 4.8,
+      "Financial activities": 2.6,
+      "Information": 3.8,
+      "Leisure and hospitality": 8.6,
+      "Manufacturing": 3.7,
+      "Mining and logging": 3.3,
+      "Other services": 4.4,
+      "Private education and health services": 3.3,
+      "Professional/business services": 5.8,
+      "State and local": 1.9,
+      "Total nonfarm": 4.5,
+      "Trade and transportation": 5.5
+    },
+    {
+      "date": "2021-07-01",
+      "Construction": 4.6,
+      "Financial activities": 2.7,
+      "Information": 4.3,
+      "Leisure and hospitality": 9.9,
+      "Manufacturing": 3.9,
+      "Mining and logging": 3.3,
+      "Other services": 4.7,
+      "Private education and health services": 3.2,
+      "Professional/business services": 6.2,
+      "State and local": 1.7,
+      "Total nonfarm": 4.6,
+      "Trade and transportation": 5
+    },
+    {
+      "date": "2021-08-01",
+      "Construction": 4.9,
+      "Financial activities": 2.4,
+      "Information": 4,
+      "Leisure and hospitality": 8.2,
+      "Manufacturing": 3.9,
+      "Mining and logging": 3.6,
+      "Other services": 3.8,
+      "Private education and health services": 3.4,
+      "Professional/business services": 5.7,
+      "State and local": 1.8,
+      "Total nonfarm": 4.3,
+      "Trade and transportation": 5
+    },
+    {
+      "date": "2021-09-01",
+      "Construction": 4.7,
+      "Financial activities": 3.2,
+      "Information": 4.2,
+      "Leisure and hospitality": 8.1,
+      "Manufacturing": 4,
+      "Mining and logging": 2.7,
+      "Other services": 4.1,
+      "Private education and health services": 3.6,
+      "Professional/business services": 6.2,
+      "State and local": 1.6,
+      "Total nonfarm": 4.5,
+      "Trade and transportation": 5
+    },
+    {
+      "date": "2021-10-01",
+      "Construction": 5,
+      "Financial activities": 2.6,
+      "Information": 4.8,
+      "Leisure and hospitality": 7.9,
+      "Manufacturing": 4,
+      "Mining and logging": 3.8,
+      "Other services": 4,
+      "Private education and health services": 3.6,
+      "Professional/business services": 6.3,
+      "State and local": 1.7,
+      "Total nonfarm": 4.5,
+      "Trade and transportation": 5
+    },
+    {
+      "date": "2021-11-01",
+      "Construction": 5.9,
+      "Financial activities": 2.8,
+      "Information": 3.7,
+      "Leisure and hospitality": 8.2,
+      "Manufacturing": 4,
+      "Mining and logging": 3.3,
+      "Other services": 4.4,
+      "Private education and health services": 3.6,
+      "Professional/business services": 6.4,
+      "State and local": 1.8,
+      "Total nonfarm": 4.6,
+      "Trade and transportation": 5.1
+    },
+    {
+      "date": "2021-12-01",
+      "Construction": 5.1,
+      "Financial activities": 2.8,
+      "Information": 3.7,
+      "Leisure and hospitality": 8.2,
+      "Manufacturing": 3.9,
+      "Mining and logging": 3.8,
+      "Other services": 4.5,
+      "Private education and health services": 3.6,
+      "Professional/business services": 6,
+      "State and local": 1.8,
+      "Total nonfarm": 4.5,
+      "Trade and transportation": 4.8
+    },
+    {
+      "date": "2022-01-01",
+      "Construction": 4.2,
+      "Financial activities": 2.8,
+      "Information": 4.5,
+      "Leisure and hospitality": 7.9,
+      "Manufacturing": 3.8,
+      "Mining and logging": 3.7,
+      "Other services": 3.6,
+      "Private education and health services": 3.5,
+      "Professional/business services": 5.7,
+      "State and local": 1.8,
+      "Total nonfarm": 4.3,
+      "Trade and transportation": 4.7
+    },
+    {
+      "date": "2022-02-01",
+      "Construction": 5.2,
+      "Financial activities": 2.9,
+      "Information": 2.6,
+      "Leisure and hospitality": 7.6,
+      "Manufacturing": 3.9,
+      "Mining and logging": 3.3,
+      "Other services": 4.5,
+      "Private education and health services": 3.7,
+      "Professional/business services": 6.2,
+      "State and local": 1.9,
+      "Total nonfarm": 4.5,
+      "Trade and transportation": 5.1
+    },
+    {
+      "date": "2022-03-01",
+      "Construction": 5.3,
+      "Financial activities": 2.8,
+      "Information": 3.6,
+      "Leisure and hospitality": 7.7,
+      "Manufacturing": 4.1,
+      "Mining and logging": 4.1,
+      "Other services": 4,
+      "Private education and health services": 3.4,
+      "Professional/business services": 5.9,
+      "State and local": 1.8,
+      "Total nonfarm": 4.4,
+      "Trade and transportation": 4.7
+    },
+    {
+      "date": "2022-04-01",
+      "Construction": 4.6,
+      "Financial activities": 3.1,
+      "Information": 3.6,
+      "Leisure and hospitality": 7.5,
+      "Manufacturing": 3.9,
+      "Mining and logging": 4.3,
+      "Other services": 3.9,
+      "Private education and health services": 3.5,
+      "Professional/business services": 5.8,
+      "State and local": 1.8,
+      "Total nonfarm": 4.3,
+      "Trade and transportation": 4.7
+    },
+    {
+      "date": "2022-05-01",
+      "Construction": 4.9,
+      "Financial activities": 2.6,
+      "Information": 3.6,
+      "Leisure and hospitality": 7.6,
+      "Manufacturing": 3.5,
+      "Mining and logging": 4.2,
+      "Other services": 4,
+      "Private education and health services": 3.5,
+      "Professional/business services": 5.9,
+      "State and local": 1.9,
+      "Total nonfarm": 4.2,
+      "Trade and transportation": 4.3
+    },
+    {
+      "date": "2022-06-01",
+      "Construction": 4.8,
+      "Financial activities": 2.6,
+      "Information": 3.9,
+      "Leisure and hospitality": 7.4,
+      "Manufacturing": 3.8,
+      "Mining and logging": 4.4,
+      "Other services": 3.8,
+      "Private education and health services": 3.6,
+      "Professional/business services": 5.7,
+      "State and local": 1.9,
+      "Total nonfarm": 4.3,
+      "Trade and transportation": 4.5
+    },
+    {
+      "date": "2022-07-01",
+      "Construction": 5,
+      "Financial activities": 2.5,
+      "Information": 3.3,
+      "Leisure and hospitality": 7.4,
+      "Manufacturing": 3.4,
+      "Mining and logging": 4,
+      "Other services": 3.8,
+      "Private education and health services": 3.7,
+      "Professional/business services": 5.6,
+      "State and local": 2.1,
+      "Total nonfarm": 4.2,
+      "Trade and transportation": 4.4
+    },
+    {
+      "date": "2022-08-01",
+      "Construction": 4.9,
+      "Financial activities": 2.6,
+      "Information": 3.7,
+      "Leisure and hospitality": 7.4,
+      "Manufacturing": 3.7,
+      "Mining and logging": 2.8,
+      "Other services": 4,
+      "Private education and health services": 3.5,
+      "Professional/business services": 5.2,
+      "State and local": 1.8,
+      "Total nonfarm": 4.2,
+      "Trade and transportation": 4.7
+    },
+    {
+      "date": "2022-09-01",
+      "Construction": 4.9,
+      "Financial activities": 2.5,
+      "Information": 3.1,
+      "Leisure and hospitality": 7.1,
+      "Manufacturing": 3.1,
+      "Mining and logging": 3.8,
+      "Other services": 4.1,
+      "Private education and health services": 3.4,
+      "Professional/business services": 5.2,
+      "State and local": 1.8,
+      "Total nonfarm": 4,
+      "Trade and transportation": 4.4
+    },
+    {
+      "date": "2022-10-01",
+      "Construction": 4.5,
+      "Financial activities": 2.4,
+      "Information": 3.4,
+      "Leisure and hospitality": 7.5,
+      "Manufacturing": 3.4,
+      "Mining and logging": 3.6,
+      "Other services": 3.9,
+      "Private education and health services": 3.3,
+      "Professional/business services": 5.1,
+      "State and local": 1.8,
+      "Total nonfarm": 4,
+      "Trade and transportation": 4.2
+    },
+    {
+      "date": "2022-11-01",
+      "Construction": 4.1,
+      "Financial activities": 2.9,
+      "Information": 3.5,
+      "Leisure and hospitality": 7.1,
+      "Manufacturing": 3.3,
+      "Mining and logging": 3.6,
+      "Other services": 3.6,
+      "Private education and health services": 3.4,
+      "Professional/business services": 5,
+      "State and local": 2,
+      "Total nonfarm": 4,
+      "Trade and transportation": 4.4
+    },
+    {
+      "date": "2022-12-01",
+      "Construction": 4.7,
+      "Financial activities": 2.4,
+      "Information": 2.8,
+      "Leisure and hospitality": 7,
+      "Manufacturing": 3.2,
+      "Mining and logging": 3.6,
+      "Other services": 4.3,
+      "Private education and health services": 3.6,
+      "Professional/business services": 4.7,
+      "State and local": 1.9,
+      "Total nonfarm": 4,
+      "Trade and transportation": 4.4
+    },
+    {
+      "date": "2023-01-01",
+      "Construction": 4.8,
+      "Financial activities": 2.5,
+      "Information": 2.3,
+      "Leisure and hospitality": 7.2,
+      "Manufacturing": 3.3,
+      "Mining and logging": 4.4,
+      "Other services": 3.5,
+      "Private education and health services": 3.7,
+      "Professional/business services": 4.8,
+      "State and local": 2,
+      "Total nonfarm": 4.1,
+      "Trade and transportation": 4.9
+    },
+    {
+      "date": "2023-02-01",
+      "Construction": 4.4,
+      "Financial activities": 2.3,
+      "Information": 2.7,
+      "Leisure and hospitality": 7,
+      "Manufacturing": 3.4,
+      "Mining and logging": 4.3,
+      "Other services": 3.6,
+      "Private education and health services": 3.4,
+      "Professional/business services": 4.6,
+      "State and local": 1.7,
+      "Total nonfarm": 3.9,
+      "Trade and transportation": 4.2
+    },
+    {
+      "date": "2023-03-01",
+      "Construction": 5.1,
+      "Financial activities": 2.1,
+      "Information": 3.4,
+      "Leisure and hospitality": 6.6,
+      "Manufacturing": 3.1,
+      "Mining and logging": 3.6,
+      "Other services": 4.1,
+      "Private education and health services": 3.5,
+      "Professional/business services": 4.6,
+      "State and local": 1.7,
+      "Total nonfarm": 3.8,
+      "Trade and transportation": 4.1
+    },
+    {
+      "date": "2023-04-01",
+      "Construction": 4.8,
+      "Financial activities": 2.3,
+      "Information": 2.6,
+      "Leisure and hospitality": 6.3,
+      "Manufacturing": 2.9,
+      "Mining and logging": 3.8,
+      "Other services": 3.6,
+      "Private education and health services": 3.1,
+      "Professional/business services": 5.1,
+      "State and local": 1.7,
+      "Total nonfarm": 3.8,
+      "Trade and transportation": 4.2
+    },
+    {
+      "date": "2023-05-01",
+      "Construction": 4.6,
+      "Financial activities": 2.2,
+      "Information": 2.1,
+      "Leisure and hospitality": 6.5,
+      "Manufacturing": 3.4,
+      "Mining and logging": 4.5,
+      "Other services": 3.7,
+      "Private education and health services": 3.8,
+      "Professional/business services": 4.5,
+      "State and local": 1.8,
+      "Total nonfarm": 3.9,
+      "Trade and transportation": 4.6
+    },
+    {
+      "date": "2023-06-01",
+      "Construction": 4.7,
+      "Financial activities": 2,
+      "Information": 2.4,
+      "Leisure and hospitality": 6.7,
+      "Manufacturing": 3.1,
+      "Mining and logging": 4.1,
+      "Other services": 4.2,
+      "Private education and health services": 3.8,
+      "Professional/business services": 4.6,
+      "State and local": 1.7,
+      "Total nonfarm": 3.8,
+      "Trade and transportation": 3.9
+    },
+    {
+      "date": "2023-07-01",
+      "Construction": 4.7,
+      "Financial activities": 2,
+      "Information": 2.5,
+      "Leisure and hospitality": 6.1,
+      "Manufacturing": 3.1,
+      "Mining and logging": 4.1,
+      "Other services": 3.5,
+      "Private education and health services": 3.5,
+      "Professional/business services": 4.5,
+      "State and local": 1.7,
+      "Total nonfarm": 3.6,
+      "Trade and transportation": 3.9
+    },
+    {
+      "date": "2023-08-01",
+      "Construction": 4.5,
+      "Financial activities": 2.3,
+      "Information": 2.1,
+      "Leisure and hospitality": 6.5,
+      "Manufacturing": 3,
+      "Mining and logging": 4,
+      "Other services": 3.6,
+      "Private education and health services": 3.7,
+      "Professional/business services": 4.5,
+      "State and local": 1.7,
+      "Total nonfarm": 3.7,
+      "Trade and transportation": 4
+    },
+    {
+      "date": "2023-09-01",
+      "Construction": 3.8,
+      "Financial activities": 2,
+      "Information": 2.4,
+      "Leisure and hospitality": 7.1,
+      "Manufacturing": 2.9,
+      "Mining and logging": 3.5,
+      "Other services": 3.7,
+      "Private education and health services": 3.4,
+      "Professional/business services": 4.4,
+      "State and local": 1.6,
+      "Total nonfarm": 3.7,
+      "Trade and transportation": 4.1
+    },
+    {
+      "date": "2023-10-01",
+      "Construction": 4.8,
+      "Financial activities": 2.2,
+      "Information": 1.6,
+      "Leisure and hospitality": 6.4,
+      "Manufacturing": 2.9,
+      "Mining and logging": 3.3,
+      "Other services": 3.4,
+      "Private education and health services": 3.5,
+      "Professional/business services": 4.7,
+      "State and local": 1.7,
+      "Total nonfarm": 3.7,
+      "Trade and transportation": 3.9
+    },
+    {
+      "date": "2023-11-01",
+      "Construction": 4.6,
+      "Financial activities": 2.2,
+      "Information": 2.4,
+      "Leisure and hospitality": 6,
+      "Manufacturing": 2.8,
+      "Mining and logging": 2.9,
+      "Other services": 3.6,
+      "Private education and health services": 3.5,
+      "Professional/business services": 3.9,
+      "State and local": 1.7,
+      "Total nonfarm": 3.5,
+      "Trade and transportation": 3.8
+    },
+    {
+      "date": "2023-12-01",
+      "Construction": 4.4,
+      "Financial activities": 2.2,
+      "Information": 2.6,
+      "Leisure and hospitality": 6,
+      "Manufacturing": 2.8,
+      "Mining and logging": 2.7,
+      "Other services": 3.4,
+      "Private education and health services": 3.2,
+      "Professional/business services": 4.7,
+      "State and local": 1.8,
+      "Total nonfarm": 3.6,
+      "Trade and transportation": 3.7
+    },
+    {
+      "date": "2024-01-01",
+      "Construction": 4.5,
+      "Financial activities": 2.2,
+      "Information": 2.5,
+      "Leisure and hospitality": 6.2,
+      "Manufacturing": 2.9,
+      "Mining and logging": 3.3,
+      "Other services": 3.8,
+      "Private education and health services": 3.3,
+      "Professional/business services": 4.7,
+      "State and local": 1.8,
+      "Total nonfarm": 3.6,
+      "Trade and transportation": 3.4
+    },
+    {
+      "date": "2024-02-01",
+      "Construction": 4.6,
+      "Financial activities": 2.1,
+      "Information": 2.8,
+      "Leisure and hospitality": 6,
+      "Manufacturing": 2.5,
+      "Mining and logging": 3.3,
+      "Other services": 3.7,
+      "Private education and health services": 3.3,
+      "Professional/business services": 4.6,
+      "State and local": 1.8,
+      "Total nonfarm": 3.6,
+      "Trade and transportation": 3.8
+    },
+    {
+      "date": "2024-03-01",
+      "Construction": 4.3,
+      "Financial activities": 2,
+      "Information": 2.7,
+      "Leisure and hospitality": 6.1,
+      "Manufacturing": 2.5,
+      "Mining and logging": 3.1,
+      "Other services": 2.8,
+      "Private education and health services": 3.3,
+      "Professional/business services": 4.7,
+      "State and local": 1.7,
+      "Total nonfarm": 3.5,
+      "Trade and transportation": 3.5
+    },
+    {
+      "date": "2024-04-01",
+      "Construction": 4.1,
+      "Financial activities": 2.1,
+      "Information": 2.4,
+      "Leisure and hospitality": 5.7,
+      "Manufacturing": 2.9,
+      "Mining and logging": 2.2,
+      "Other services": 3.4,
+      "Private education and health services": 3.4,
+      "Professional/business services": 4.4,
+      "State and local": 1.6,
+      "Total nonfarm": 3.5,
+      "Trade and transportation": 3.9
+    },
+    {
+      "date": "2024-05-01",
+      "Construction": 4.7,
+      "Financial activities": 2.2,
+      "Information": 2.7,
+      "Leisure and hospitality": 5.4,
+      "Manufacturing": 2.7,
+      "Mining and logging": 3,
+      "Other services": 3.7,
+      "Private education and health services": 3.3,
+      "Professional/business services": 4.5,
+      "State and local": 1.6,
+      "Total nonfarm": 3.5,
+      "Trade and transportation": 3.7
+    },
+    {
+      "date": "2024-06-01",
+      "Construction": 3.9,
+      "Financial activities": 2.5,
+      "Information": 2.4,
+      "Leisure and hospitality": 4.7,
+      "Manufacturing": 2.6,
+      "Mining and logging": 2.8,
+      "Other services": 3.5,
+      "Private education and health services": 3.1,
+      "Professional/business services": 4.1,
+      "State and local": 1.4,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.8
+    },
+    {
+      "date": "2024-07-01",
+      "Construction": 4.2,
+      "Financial activities": 2.2,
+      "Information": 2.5,
+      "Leisure and hospitality": 5.5,
+      "Manufacturing": 2.7,
+      "Mining and logging": 3,
+      "Other services": 3.8,
+      "Private education and health services": 3.4,
+      "Professional/business services": 4,
+      "State and local": 1.8,
+      "Total nonfarm": 3.4,
+      "Trade and transportation": 3.8
+    },
+    {
+      "date": "2024-08-01",
+      "Construction": 4.1,
+      "Financial activities": 2.2,
+      "Information": 2.7,
+      "Leisure and hospitality": 5.6,
+      "Manufacturing": 2.4,
+      "Mining and logging": 2.9,
+      "Other services": 3.8,
+      "Private education and health services": 3,
+      "Professional/business services": 4.4,
+      "State and local": 1.6,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.3
+    },
+    {
+      "date": "2024-09-01",
+      "Construction": 4,
+      "Financial activities": 2.2,
+      "Information": 2.7,
+      "Leisure and hospitality": 5.7,
+      "Manufacturing": 2.7,
+      "Mining and logging": 3.4,
+      "Other services": 4.2,
+      "Private education and health services": 3.3,
+      "Professional/business services": 4.4,
+      "State and local": 1.6,
+      "Total nonfarm": 3.4,
+      "Trade and transportation": 3.6
+    },
+    {
+      "date": "2024-10-01",
+      "Construction": 4,
+      "Financial activities": 2,
+      "Information": 2.3,
+      "Leisure and hospitality": 5.4,
+      "Manufacturing": 2.5,
+      "Mining and logging": 2.9,
+      "Other services": 4.2,
+      "Private education and health services": 3.2,
+      "Professional/business services": 4.2,
+      "State and local": 1.6,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.5
+    },
+    {
+      "date": "2024-11-01",
+      "Construction": 3.9,
+      "Financial activities": 2,
+      "Information": 2.5,
+      "Leisure and hospitality": 5.6,
+      "Manufacturing": 2.4,
+      "Mining and logging": 3.4,
+      "Other services": 3.8,
+      "Private education and health services": 3.1,
+      "Professional/business services": 4,
+      "State and local": 1.5,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.6
+    },
+    {
+      "date": "2024-12-01",
+      "Construction": 3.6,
+      "Financial activities": 2.3,
+      "Information": 2.7,
+      "Leisure and hospitality": 5.3,
+      "Manufacturing": 2.4,
+      "Mining and logging": 3.4,
+      "Other services": 3.9,
+      "Private education and health services": 3.1,
+      "Professional/business services": 4.4,
+      "State and local": 1.6,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.7
+    },
+    {
+      "date": "2025-01-01",
+      "Construction": 4,
+      "Financial activities": 2.3,
+      "Information": 2.2,
+      "Leisure and hospitality": 5.1,
+      "Manufacturing": 2.5,
+      "Mining and logging": 3.1,
+      "Other services": 4.1,
+      "Private education and health services": 3,
+      "Professional/business services": 4.3,
+      "State and local": 1.6,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.6
+    },
+    {
+      "date": "2025-02-01",
+      "Construction": 4.2,
+      "Financial activities": 2.3,
+      "Information": 2.6,
+      "Leisure and hospitality": 4.9,
+      "Manufacturing": 2.4,
+      "Mining and logging": 3.2,
+      "Other services": 3.9,
+      "Private education and health services": 3,
+      "Professional/business services": 4.6,
+      "State and local": 1.5,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.7
+    },
+    {
+      "date": "2025-03-01",
+      "Construction": 3.6,
+      "Financial activities": 2.6,
+      "Information": 2.7,
+      "Leisure and hospitality": 5.3,
+      "Manufacturing": 2.4,
+      "Mining and logging": 2.9,
+      "Other services": 4.1,
+      "Private education and health services": 3,
+      "Professional/business services": 4.7,
+      "State and local": 1.5,
+      "Total nonfarm": 3.4,
+      "Trade and transportation": 3.6
+    },
+    {
+      "date": "2025-04-01",
+      "Construction": 4.2,
+      "Financial activities": 2.3,
+      "Information": 2.9,
+      "Leisure and hospitality": 5.6,
+      "Manufacturing": 2.5,
+      "Mining and logging": 3.9,
+      "Other services": 3.7,
+      "Private education and health services": 3.1,
+      "Professional/business services": 4.9,
+      "State and local": 1.5,
+      "Total nonfarm": 3.4,
+      "Trade and transportation": 3.3
+    },
+    {
+      "date": "2025-05-01",
+      "Construction": 4.2,
+      "Financial activities": 2.4,
+      "Information": 2.7,
+      "Leisure and hospitality": 6.4,
+      "Manufacturing": 2.2,
+      "Mining and logging": 2.9,
+      "Other services": 3.2,
+      "Private education and health services": 2.8,
+      "Professional/business services": 4.6,
+      "State and local": 1.5,
+      "Total nonfarm": 3.4,
+      "Trade and transportation": 3.4
+    },
+    {
+      "date": "2025-06-01",
+      "Construction": 4.2,
+      "Financial activities": 2.2,
+      "Information": 2.9,
+      "Leisure and hospitality": 6.1,
+      "Manufacturing": 2.3,
+      "Mining and logging": 3.4,
+      "Other services": 2.5,
+      "Private education and health services": 2.9,
+      "Professional/business services": 4.6,
+      "State and local": 1.5,
+      "Total nonfarm": 3.4,
+      "Trade and transportation": 3.6
+    },
+    {
+      "date": "2025-07-01",
+      "Construction": 4,
+      "Financial activities": 2.3,
+      "Information": 2.4,
+      "Leisure and hospitality": 5.6,
+      "Manufacturing": 2.3,
+      "Mining and logging": 2.7,
+      "Other services": 3.2,
+      "Private education and health services": 2.9,
+      "Professional/business services": 4.7,
+      "State and local": 1.4,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.5
+    },
+    {
+      "date": "2025-08-01",
+      "Construction": 4.1,
+      "Financial activities": 2.1,
+      "Information": 2.4,
+      "Leisure and hospitality": 5.6,
+      "Manufacturing": 2.4,
+      "Mining and logging": 3.4,
+      "Other services": 3.2,
+      "Private education and health services": 2.9,
+      "Professional/business services": 4.6,
+      "State and local": 1.3,
+      "Total nonfarm": 3.2,
+      "Trade and transportation": 3.3
+    },
+    {
+      "date": "2025-09-01",
+      "Construction": 4.1,
+      "Financial activities": 2.3,
+      "Information": 2.5,
+      "Leisure and hospitality": 5.5,
+      "Manufacturing": 2.4,
+      "Mining and logging": 2.9,
+      "Other services": 3,
+      "Private education and health services": 3.3,
+      "Professional/business services": 4.5,
+      "State and local": 1.6,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.3
+    },
+    {
+      "date": "2025-10-01",
+      "Construction": 3.6,
+      "Financial activities": 2.1,
+      "Information": 2.5,
+      "Leisure and hospitality": 5.6,
+      "Manufacturing": 2.4,
+      "Mining and logging": 3,
+      "Other services": 3.4,
+      "Private education and health services": 3,
+      "Professional/business services": 4.4,
+      "State and local": 1.5,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.5
+    },
+    {
+      "date": "2025-11-01",
+      "Construction": 4,
+      "Financial activities": 1.9,
+      "Information": 2.7,
+      "Leisure and hospitality": 5.8,
+      "Manufacturing": 2.2,
+      "Mining and logging": 2.8,
+      "Other services": 3.5,
+      "Private education and health services": 2.8,
+      "Professional/business services": 4.4,
+      "State and local": 1.2,
+      "Total nonfarm": 3.2,
+      "Trade and transportation": 3.2
+    },
+    {
+      "date": "2025-12-01",
+      "Construction": 3.9,
+      "Financial activities": 2.3,
+      "Information": 3.1,
+      "Leisure and hospitality": 6.2,
+      "Manufacturing": 2.2,
+      "Mining and logging": 3.3,
+      "Other services": 3.2,
+      "Private education and health services": 3,
+      "Professional/business services": 4.2,
+      "State and local": 1.4,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.5
+    },
+    {
+      "date": "2026-01-01",
+      "Construction": 4.4,
+      "Financial activities": 1.7,
+      "Information": 3.2,
+      "Leisure and hospitality": 6.4,
+      "Manufacturing": 2.3,
+      "Mining and logging": 2.4,
+      "Other services": 3.3,
+      "Private education and health services": 2.9,
+      "Professional/business services": 4.5,
+      "State and local": 1.4,
+      "Total nonfarm": 3.4,
+      "Trade and transportation": 3.5
+    },
+    {
+      "date": "2026-02-01",
+      "Construction": 3.5,
+      "Financial activities": 2,
+      "Information": 2.5,
+      "Leisure and hospitality": 5.4,
+      "Manufacturing": 2.2,
+      "Mining and logging": 3.2,
+      "Other services": 3.5,
+      "Private education and health services": 2.6,
+      "Professional/business services": 4,
+      "State and local": 1.5,
+      "Total nonfarm": 3.1,
+      "Trade and transportation": 3.4
+    },
+    {
+      "date": "2026-03-01",
+      "Construction": 3.7,
+      "Financial activities": 2.2,
+      "Information": 3.2,
+      "Leisure and hospitality": 5.9,
+      "Manufacturing": 2.4,
+      "Mining and logging": 3.4,
+      "Other services": 3.9,
+      "Private education and health services": 2.9,
+      "Professional/business services": 4.7,
+      "State and local": 1.4,
+      "Total nonfarm": 3.5,
+      "Trade and transportation": 4.2
+    },
+    {
+      "date": "2026-04-01",
+      "Construction": 3.8,
+      "Financial activities": 2,
+      "Information": 2.8,
+      "Leisure and hospitality": 5.7,
+      "Manufacturing": 2.3,
+      "Mining and logging": 3.8,
+      "Other services": 3.5,
+      "Private education and health services": 2.6,
+      "Professional/business services": 4.3,
+      "State and local": 1.5,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.9
+    },
+    {
+      "date": "2026-05-01",
+      "Construction": 3.4,
+      "Financial activities": 1.9,
+      "Information": 2.8,
+      "Leisure and hospitality": 5.6,
+      "Manufacturing": 2.4,
+      "Mining and logging": 4,
+      "Other services": 3.4,
+      "Private education and health services": 2.6,
+      "Professional/business services": 4.8,
+      "State and local": 1.5,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.8
+    },
+    {
+      "date": "2026-06-01",
+      "Construction": 3.8,
+      "Financial activities": 2,
+      "Information": 2.6,
+      "Leisure and hospitality": 5.1,
+      "Manufacturing": 2.6,
+      "Mining and logging": 3.5,
+      "Other services": 3.8,
+      "Private education and health services": 2.9,
+      "Professional/business services": 4.8,
+      "State and local": 1.4,
+      "Total nonfarm": 3.4,
+      "Trade and transportation": 3.9
+    },
+    {
+      "date": "2026-07-01",
+      "Construction": 4.3,
+      "Financial activities": 1.8,
+      "Information": 2.2,
+      "Leisure and hospitality": 5.4,
+      "Manufacturing": 2.3,
+      "Mining and logging": 3.5,
+      "Other services": 4.1,
+      "Private education and health services": 2.8,
+      "Professional/business services": 4,
+      "State and local": 1.3,
+      "Total nonfarm": 3.2,
+      "Trade and transportation": 3.8
+    },
+    {
+      "date": "2026-08-01",
+      "Construction": 3.7,
+      "Financial activities": 1.8,
+      "Information": 2.5,
+      "Leisure and hospitality": 5.2,
+      "Manufacturing": 2.7,
+      "Mining and logging": 4,
+      "Other services": 3.9,
+      "Private education and health services": 2.9,
+      "Professional/business services": 4.3,
+      "State and local": 1.6,
+      "Total nonfarm": 3.3,
+      "Trade and transportation": 3.9
+    },
+    {
+      "date": "2026-09-01",
+      "Construction": 4.5,
+      "Financial activities": 1.7,
+      "Information": 3.2,
+      "Leisure and hospitality": 6.1,
+      "Manufacturing": 2.4,
+      "Mining and logging": 3.4,
+      "Other services": 3.4,
+      "Private education and health services": 2.9,
+      "Professional/business services": 4.4,
+      "State and local": 1.4,
+      "Total nonfarm": 3.4,
+      "Trade and transportation": 4
+    },
+    {
+      "date": "2026-10-01",
+      "Construction": 4.5,
+      "Financial activities": 2,
+      "Information": 3.9,
+      "Leisure and hospitality": 5.9,
+      "Manufacturing": 2.5,
+      "Mining and logging": 3.8,
+      "Other services": 3.2,
+      "Private education and health services": 2.7,
+      "Professional/business services": 4.4,
+      "State and local": 1.5,
+      "Total nonfarm": 3.4,
+      "Trade and transportation": 3.7
+    }
+  ]
+}

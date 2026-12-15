@@ -1,0 +1,32 @@
+{
+  "id": "eci-four-measures",
+  "calc": "four_measures",
+  "params": {
+    "display_start": "2019-01-01"
+  },
+  "seasonal": "SA",
+  "units": "percent, annualized",
+  "basket": "Wages and salaries and total compensation, private industry and all civilian workers (CIS2020000000000Q, CIS1020000000000Q, CIS2010000000000Q, CIS1010000000000Q)",
+  "denominator": "n/a (index growth)",
+  "horizon": "3-month change annualized by compounding (BLS's one-decimal rate), from 2019 Q1",
+  "source": {
+    "script": "02_ECI_analysis.R::draw_toplines_graphic_quick (296-331)",
+    "outputs": "graphics/four_bars.png",
+    "note": "Interpretive title 'ECI Wage Growth Cools Across All Four Measures in Q3 2026' replaced by a neutral title. The source subtitle described only private wages; the panel titles name all four. Value labels (from 2021 Q3) are not drawn."
+  },
+  "series": {
+    "wages_private_sa": "CIS2020000000000Q",
+    "wages_civilian_sa": "CIS1020000000000Q",
+    "comp_private_sa": "CIS2010000000000Q",
+    "comp_civilian_sa": "CIS1010000000000Q"
+  },
+  "run_id": "run-20261111T144509Z-bcd2",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "wages_private_pct": 3.23861,
+    "wages_civilian_pct": 2.82954,
+    "comp_private_pct": 3.23861,
+    "comp_civilian_pct": 3.23861
+  }
+}

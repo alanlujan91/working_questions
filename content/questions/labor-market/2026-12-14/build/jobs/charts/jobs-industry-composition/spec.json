@@ -1,0 +1,422 @@
+{
+  "schema": 1,
+  "id": "jobs-industry-composition",
+  "type": "stacked_column",
+  "title": "Monthly change in nonfarm employment: health care, blue-collar industries, all other",
+  "subtitle": "Monthly job gains, total nonfarm, thousands. November 2026: health care +24k, blue-collar +8k, all other -38k (total -6k).",
+  "caption": "CES, seasonally adjusted. Dotted red line marks Liberation Day (April 2025). Blue-collar: mining, logging, construction, manufacturing, transportation, warehousing, and utilities (definition via Joey Politano). Mike Konczal.",
+  "series": [
+    {
+      "key": "health_care",
+      "label": "Health care and social assistance",
+      "color": "#1B7F5A"
+    },
+    {
+      "key": "blue_collar",
+      "label": "Blue-collar industries",
+      "color": "#2c3254"
+    },
+    {
+      "key": "other_jobs",
+      "label": "All other jobs",
+      "color": "#6A3D9A"
+    }
+  ],
+  "y": {
+    "suffix": "k",
+    "decimals": 0,
+    "tip_decimals": 1,
+    "signed": true
+  },
+  "vlines": [
+    {
+      "date": "2025-04-01",
+      "label": "Liberation Day",
+      "color": "#B23A48"
+    }
+  ],
+  "bar_labels": true,
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2025",
+      "label": "Since Jan 2025",
+      "start": "2025-01-01"
+    },
+    {
+      "id": "2023",
+      "label": "Since Jan 2023",
+      "start": "2023-01-01"
+    },
+    {
+      "id": "max",
+      "label": "Since Jan 2022",
+      "start": null
+    }
+  ],
+  "default_window": "2025",
+  "data": [
+    {
+      "date": "2022-01-01",
+      "health_care": -23.2,
+      "blue_collar": 53.1,
+      "other_jobs": 160.1
+    },
+    {
+      "date": "2022-02-01",
+      "health_care": 96.1,
+      "blue_collar": 172,
+      "other_jobs": 550.9
+    },
+    {
+      "date": "2022-03-01",
+      "health_care": 60.2,
+      "blue_collar": 150.7,
+      "other_jobs": 279.1
+    },
+    {
+      "date": "2022-04-01",
+      "health_care": 64.3,
+      "blue_collar": 84.4,
+      "other_jobs": 159.3
+    },
+    {
+      "date": "2022-05-01",
+      "health_care": 53.7,
+      "blue_collar": 74.1,
+      "other_jobs": 173.2
+    },
+    {
+      "date": "2022-06-01",
+      "health_care": 78.8,
+      "blue_collar": 73.6,
+      "other_jobs": 281.6
+    },
+    {
+      "date": "2022-07-01",
+      "health_care": 103.4,
+      "blue_collar": 85.7,
+      "other_jobs": 524.9
+    },
+    {
+      "date": "2022-08-01",
+      "health_care": 68.1,
+      "blue_collar": 31,
+      "other_jobs": 190.9
+    },
+    {
+      "date": "2022-09-01",
+      "health_care": 81.5,
+      "blue_collar": 39.3,
+      "other_jobs": 99.2
+    },
+    {
+      "date": "2022-10-01",
+      "health_care": 88.7,
+      "blue_collar": 67.9,
+      "other_jobs": 200.4
+    },
+    {
+      "date": "2022-11-01",
+      "health_care": 76.1,
+      "blue_collar": 12.8,
+      "other_jobs": 214.1
+    },
+    {
+      "date": "2022-12-01",
+      "health_care": 86.6,
+      "blue_collar": 15.6,
+      "other_jobs": -2.2
+    },
+    {
+      "date": "2023-01-01",
+      "health_care": 85.9,
+      "blue_collar": 69.4,
+      "other_jobs": 278.7
+    },
+    {
+      "date": "2023-02-01",
+      "health_care": 66.5,
+      "blue_collar": -24.2,
+      "other_jobs": 247.7
+    },
+    {
+      "date": "2023-03-01",
+      "health_care": 70.8,
+      "blue_collar": -33.5,
+      "other_jobs": 30.7
+    },
+    {
+      "date": "2023-04-01",
+      "health_care": 68.5,
+      "blue_collar": 33.9,
+      "other_jobs": 138.6
+    },
+    {
+      "date": "2023-05-01",
+      "health_care": 73,
+      "blue_collar": 24,
+      "other_jobs": 183
+    },
+    {
+      "date": "2023-06-01",
+      "health_care": 81.8,
+      "blue_collar": 34.6,
+      "other_jobs": 108.6
+    },
+    {
+      "date": "2023-07-01",
+      "health_care": 112.4,
+      "blue_collar": -2.5,
+      "other_jobs": 53.1
+    },
+    {
+      "date": "2023-08-01",
+      "health_care": 100.1,
+      "blue_collar": 12,
+      "other_jobs": 105.9
+    },
+    {
+      "date": "2023-09-01",
+      "health_care": 85,
+      "blue_collar": 45.3,
+      "other_jobs": 25.7
+    },
+    {
+      "date": "2023-10-01",
+      "health_care": 77.5,
+      "blue_collar": 8.8,
+      "other_jobs": 72.7
+    },
+    {
+      "date": "2023-11-01",
+      "health_care": 106.2,
+      "blue_collar": 26.7,
+      "other_jobs": -5.9
+    },
+    {
+      "date": "2023-12-01",
+      "health_care": 73.3,
+      "blue_collar": -20.9,
+      "other_jobs": 101.6
+    },
+    {
+      "date": "2024-01-01",
+      "health_care": 76.9,
+      "blue_collar": 24.5,
+      "other_jobs": 73.6
+    },
+    {
+      "date": "2024-02-01",
+      "health_care": 95.6,
+      "blue_collar": 27.3,
+      "other_jobs": 83.1
+    },
+    {
+      "date": "2024-03-01",
+      "health_care": 85.4,
+      "blue_collar": 27.7,
+      "other_jobs": 114.9
+    },
+    {
+      "date": "2024-04-01",
+      "health_care": 82.6,
+      "blue_collar": 16.9,
+      "other_jobs": -35.5
+    },
+    {
+      "date": "2024-05-01",
+      "health_care": 65.4,
+      "blue_collar": 8.4,
+      "other_jobs": 4.2
+    },
+    {
+      "date": "2024-06-01",
+      "health_care": 69.1,
+      "blue_collar": 9.4,
+      "other_jobs": 8.5
+    },
+    {
+      "date": "2024-07-01",
+      "health_care": 48.2,
+      "blue_collar": 4.9,
+      "other_jobs": -0.1
+    },
+    {
+      "date": "2024-08-01",
+      "health_care": 44.8,
+      "blue_collar": -9.5,
+      "other_jobs": -26.3
+    },
+    {
+      "date": "2024-09-01",
+      "health_care": 86.9,
+      "blue_collar": 25.4,
+      "other_jobs": 42.7
+    },
+    {
+      "date": "2024-10-01",
+      "health_care": 81.2,
+      "blue_collar": -62.9,
+      "other_jobs": 14.7
+    },
+    {
+      "date": "2024-11-01",
+      "health_care": 76.8,
+      "blue_collar": 30.6,
+      "other_jobs": 26.6
+    },
+    {
+      "date": "2024-12-01",
+      "health_care": 69.8,
+      "blue_collar": -8,
+      "other_jobs": 175.2
+    },
+    {
+      "date": "2025-01-01",
+      "health_care": 59,
+      "blue_collar": -29.2,
+      "other_jobs": -77.8
+    },
+    {
+      "date": "2025-02-01",
+      "health_care": 47.9,
+      "blue_collar": 27,
+      "other_jobs": -32.9
+    },
+    {
+      "date": "2025-03-01",
+      "health_care": 67.7,
+      "blue_collar": -16.8,
+      "other_jobs": 16.1
+    },
+    {
+      "date": "2025-04-01",
+      "health_care": 76,
+      "blue_collar": -21.6,
+      "other_jobs": 53.6
+    },
+    {
+      "date": "2025-05-01",
+      "health_care": 65,
+      "blue_collar": -14.3,
+      "other_jobs": -37.7
+    },
+    {
+      "date": "2025-06-01",
+      "health_care": 60.5,
+      "blue_collar": -18.5,
+      "other_jobs": -62
+    },
+    {
+      "date": "2025-07-01",
+      "health_care": 82.6,
+      "blue_collar": -18.7,
+      "other_jobs": 0.1
+    },
+    {
+      "date": "2025-08-01",
+      "health_care": 22.8,
+      "blue_collar": -37.8,
+      "other_jobs": -55
+    },
+    {
+      "date": "2025-09-01",
+      "health_care": 55.3,
+      "blue_collar": -28.3,
+      "other_jobs": 49
+    },
+    {
+      "date": "2025-10-01",
+      "health_care": 47.6,
+      "blue_collar": -18.9,
+      "other_jobs": -168.7
+    },
+    {
+      "date": "2025-11-01",
+      "health_care": 59.9,
+      "blue_collar": -32,
+      "other_jobs": 13.1
+    },
+    {
+      "date": "2025-12-01",
+      "health_care": 41.8,
+      "blue_collar": -25.1,
+      "other_jobs": -33.7
+    },
+    {
+      "date": "2026-01-01",
+      "health_care": 106.9,
+      "blue_collar": 67.8,
+      "other_jobs": -14.7
+    },
+    {
+      "date": "2026-02-01",
+      "health_care": -30.4,
+      "blue_collar": -64.9,
+      "other_jobs": -60.7
+    },
+    {
+      "date": "2026-03-01",
+      "health_care": 92.7,
+      "blue_collar": 57.6,
+      "other_jobs": 63.7
+    },
+    {
+      "date": "2026-04-01",
+      "health_care": 57.1,
+      "blue_collar": 46.4,
+      "other_jobs": 44.5
+    },
+    {
+      "date": "2026-05-01",
+      "health_care": 34.8,
+      "blue_collar": 4.6,
+      "other_jobs": 23.6
+    },
+    {
+      "date": "2026-06-01",
+      "health_care": 38.6,
+      "blue_collar": 3.9,
+      "other_jobs": -11.5
+    },
+    {
+      "date": "2026-07-01",
+      "health_care": 13.3,
+      "blue_collar": 46.4,
+      "other_jobs": -69.7
+    },
+    {
+      "date": "2026-08-01",
+      "health_care": 29.2,
+      "blue_collar": 48.2,
+      "other_jobs": 108.6
+    },
+    {
+      "date": "2026-09-01",
+      "health_care": 9.9,
+      "blue_collar": 30,
+      "other_jobs": -36.9
+    },
+    {
+      "date": "2026-10-01",
+      "health_care": 52.1,
+      "blue_collar": 41.7,
+      "other_jobs": 50.2
+    },
+    {
+      "date": "2026-11-01",
+      "health_care": 24.5,
+      "blue_collar": 8,
+      "other_jobs": -38.5
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

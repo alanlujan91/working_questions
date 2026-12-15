@@ -1,0 +1,26 @@
+{
+  "id": "ipums-employment-by-nativity",
+  "source": {
+    "path": "GitHub/blogs_2026_09_deportations_any_native_benefit/output/b2_h15_monthly_levels.csv",
+    "script": "GitHub/blogs_2026_09_deportations_any_native_benefit/R/40_batch2_micro.R",
+    "vintage": "IPUMS CPS 55 through August 2026",
+    "source_sha256": "61320565eb4775430483ea2d71e885b75e2ea90964c8f808068596abe2e3437f",
+    "script_sha256": "7d4d55a21c8ac38188b8bd372ca87612c06cb255c30fe8bc2e0d957e9bdabf3e",
+    "file": "nativity.csv",
+    "sha256": "61320565eb4775430483ea2d71e885b75e2ea90964c8f808068596abe2e3437f"
+  },
+  "measure": "millions",
+  "params": {
+    "date": ["yr", "mo"],
+    "scale": 0.001,
+    "labels": {
+      "emp_nat": "Native-born",
+      "emp_for": "Foreign-born"
+    }
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-08",
+    "rows": 278
+  }
+}

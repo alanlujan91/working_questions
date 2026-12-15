@@ -1,0 +1,19 @@
+{
+  "id": "ipums-native-mothers-employment",
+  "source": {
+    "path": "command_line_AI_projects/ongoing_young_unrate_college/mothers_young_children/output/independent_refresh/native_mothers_rolling.csv",
+    "script": "command_line_AI_projects/ongoing_young_unrate_college/mothers_young_children/R/78_independent_mothers_analysis.R",
+    "vintage": "IPUMS CPS 55 plus September-only CPS 62",
+    "source_sha256": "5e9b1e5046ebc28d7f73043329d6fead1635f8a3e840da4bc0b8ae7a1c17bed0",
+    "script_sha256": "039a2956cb486a8214e1ab6d7252462228568715d93099cdfd880d28a4379590",
+    "file": "mothers_native.csv",
+    "sha256": "5e9b1e5046ebc28d7f73043329d6fead1635f8a3e840da4bc0b8ae7a1c17bed0"
+  },
+  "measure": "percent",
+  "params": null,
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "rows": 210
+  }
+}

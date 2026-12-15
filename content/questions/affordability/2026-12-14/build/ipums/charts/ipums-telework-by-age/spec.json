@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "ipums-telework-by-age",
+  "title": "Telework by age in jobs that can be done remotely",
+  "subtitle": "College-educated workers who teleworked for pay last week (%).",
+  "caption": "Current Population Survey via IPUMS, not seasonally adjusted. Mike Konczal.",
+  "y": {
+    "decimals": 1,
+    "suffix": "%"
+  },
+  "type": "line",
+  "series": [
+    {
+      "key": "s1",
+      "label": "Ages 22–28",
+      "color": "#2c3254"
+    },
+    {
+      "key": "s2",
+      "label": "Ages 29–64",
+      "color": "#19765b",
+      "dash": "7 4"
+    }
+  ],
+  "annual": true,
+  "bridge_gaps": false,
+  "show_latest": true,
+  "windows": null,
+  "default_window": null,
+  "data": [
+    {
+      "date": "2023-12-01",
+      "s1": 40.6,
+      "s2": 45.1
+    },
+    {
+      "date": "2024-12-01",
+      "s1": 43.9,
+      "s2": 50.5
+    },
+    {
+      "date": "2025-12-01",
+      "s1": 40.2,
+      "s2": 49
+    }
+  ]
+}

@@ -1,3 +1,24 @@
-# Private beta: keep out of search indexes until public launch.
+# Private beta: keep out of search indexes until public launch, but let AI agents read the site.
+# A crawler follows the most specific group that names it, so the AI groups below override the catch-all.
+# Site map for AI agents: llms.txt
+
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: anthropic-ai
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: CCBot
+User-agent: cohere-ai
+User-agent: MistralAI-User
+User-agent: DuckAssistBot
+Allow: /
+
 User-agent: *
 Disallow: /

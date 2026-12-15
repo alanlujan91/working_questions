@@ -1,0 +1,27 @@
+{
+  "id": "ipums-construction-by-nativity",
+  "source": {
+    "path": "GitHub/blogs_2026_09_deportations_any_native_benefit/output/h9_construction_native_emp_jan_aug.csv",
+    "script": "GitHub/blogs_2026_09_deportations_any_native_benefit/R/68_construction_native_emp.R",
+    "vintage": "IPUMS CPS 55 through August 2026",
+    "source_sha256": "ed464acad0a9cff2eda263d82dae00acd68cc54948170f7c556fd4c2cd874f4f",
+    "script_sha256": "6fdbffcb0aa871c65046bd29adf5ca75776da58d5fba85c1dfc32d4fb52e523b",
+    "file": "construction.csv",
+    "sha256": "ed464acad0a9cff2eda263d82dae00acd68cc54948170f7c556fd4c2cd874f4f"
+  },
+  "measure": "millions",
+  "params": {
+    "date": "yr",
+    "end_month": 8,
+    "comparison_month": 8,
+    "labels": {
+      "D_nat_con_emp_mil": "Native-born",
+      "D_for_con_emp_mil": "Foreign-born"
+    }
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-08",
+    "rows": 24
+  }
+}

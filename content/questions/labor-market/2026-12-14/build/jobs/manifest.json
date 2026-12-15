@@ -1,0 +1,334 @@
+{
+  "build_id": "build-20261211T004734Z-ca93",
+  "run_id": "run-20261204T204109Z-cebd",
+  "built_at": "2026-12-11T00:47:35Z",
+  "run_status": "complete",
+  "run_note": null,
+  "r_version": "R version 4.4.2 (2024-10-31)",
+  "packages": {
+    "dplyr": "1.2.1",
+    "tidyr": "1.3.2",
+    "jsonlite": "2.0.0",
+    "yaml": "2.3.12",
+    "lubridate": "1.9.5"
+  },
+  "code_sha256": {
+    "collections/jobs/R/calculations/blue_collar_trend.R": "30aec9ddfaab66661f65e8c96b0c09bef1effbdd64a655be6410da86baf3c489",
+    "collections/jobs/R/calculations/composition.R": "6a834950c2a0a8b91cf67de6bb84ba74ab600904b68ab25c42efc73f78ded9de",
+    "collections/jobs/R/calculations/diffusion_index.R": "7e5c9c8e6317dd6f825c59eba35bbb14baf300135b32a96413fd67554a0056ac",
+    "collections/jobs/R/calculations/flows.R": "9f10ba41f84c9f33a82e0b8c9ac7a34294626410bf37cdcbea81a94c5b283ee0",
+    "collections/jobs/R/calculations/g3_loglinear.R": "74c474180617ba3b9df773f593c44f027d853753b15d2e3e2738aced2764dbe5",
+    "collections/jobs/R/calculations/headline_revisions.R": "94286a780c4edc444a56432ab4c7bc7b777f35dda8b03f66c244a280772f9ed1",
+    "collections/jobs/R/calculations/jobs_table.R": "15606e4c046264b59a5f35c9643c527d63bb7c1139369829f685cfbd53fd2bd2",
+    "collections/jobs/R/calculations/native_unemployment_by_month.R": "0d8c7b248ab42c97a4887bd4514d625c97032afead25493632467a5779f9de93",
+    "collections/jobs/R/calculations/prime_age.R": "cf841ad7028dfd370663687bdd0a005e4e02cc4df934d9ab93fd4cf9f8ab5c57",
+    "collections/jobs/R/calculations/sahm_rule.R": "893fbcbe68f81c53515811259f583fcee5f6c2bf6e7bd0f52098fbb90799f974",
+    "collections/jobs/R/calculations/unemployment_duration.R": "a2b519774599d61ca4eaf28549b87a319be14d32f38e7a261b0d7b718590a9a1",
+    "collections/jobs/R/calculations/unemployment_reasons.R": "dbacb93bcf06daa364d9e215462474171523d89cb0d541bad08c8fa48ebf02e8",
+    "collections/jobs/R/calculations/unrate_change_by_group.R": "e7903d45e7e40f01b562dbc0d1cf5beed54eb59c92e6e8edab4a654ebe7da167",
+    "collections/jobs/R/calculations/wage_momentum.R": "4f02d09aa7e67c1c0a77f06693333dca5bd4d32c697b775e006daaa3b94c28f9",
+    "collections/jobs/R/calculations/youth_unemployment.R": "da98db06d49526c6845fb27fdf86853fe175b43e0524132a4352aab5cda00a0f",
+    "collections/jobs/R/checks.R": "bae8105353178014acfecdcb6e9ad7f8bc66d49cc5917301c9e317c69015ff90",
+    "collections/jobs/R/hooks.R": "740db702697ae86e6fc3d3a6a1677dc3506164e35950a1c41cbbd2aadd47ae8f",
+    "collections/jobs/R/registry.R": "cffdb78c9be206d4280d571ce75ada1844821950f33ac641065b0a1dd97401b4",
+    "collections/jobs/R/sources/bls_api.R": "a82a788e1f1c28a29185ac523db7437bae1175b0d0732b2150f99486500b914c",
+    "collections/jobs/R/sources/ces_revisions.R": "dd469caef5b338b759a4aefe84ab78a2cec28e2de1b458296f97554c287306dd",
+    "collections/jobs/charts/jobs-blue-collar-trend.yml": "38363f2dfe093dc1c7de20fbeba81c922007ff74e95c63be9883baf08a079568",
+    "collections/jobs/charts/jobs-cyclical-industries.yml": "fc2b2d26b96b926d08e1c8cadcb3e2cb39dee25ea7dc0ab343c87b2c6796409e",
+    "collections/jobs/charts/jobs-diffusion-index.yml": "a17f080aca9435573fd4fe8b766b4ab52d08e4b39514808beae20816de842af3",
+    "collections/jobs/charts/jobs-flow-contributions.yml": "2520591f92a3cfa869839f99f456948feec3b7e5a5d74174f30eda92749cd1cc",
+    "collections/jobs/charts/jobs-flow-counterfactual.yml": "04c39b112b5bc8915853f69d5cb2bd77479e193f27bc50dcc0582377d44da2f1",
+    "collections/jobs/charts/jobs-flow-map.yml": "033ebf181a34f620e87ec53f945571d03e3371e1ff7cfaa4c72af68b17b101f1",
+    "collections/jobs/charts/jobs-flow-rates-panel.yml": "aa4aab34046c743e5997d96f9c590c5498dd56a433c2e1112bd5c18e2c2ecc9b",
+    "collections/jobs/charts/jobs-flow-waterfall.yml": "afa7bc69d8ce4a79bdfeb21e8d0b9a4c1e868b5dd9f8a52764fcc81acd23797a",
+    "collections/jobs/charts/jobs-flows-four-types.yml": "80a825e84fd4a0c1b5461eed698475690e0ca35314873d97d6e5e41b4e1d1be5",
+    "collections/jobs/charts/jobs-gender-12m.yml": "143fc05f6e0c05624153ef109afe26313dd624fbaa772f67b7fdea9dda2433e6",
+    "collections/jobs/charts/jobs-gender-cumulative.yml": "75c081c05a561612c2db09c2af52f9e55a117cf8ac38ef25e9b7f78722c8dc92",
+    "collections/jobs/charts/jobs-gender-monthly.yml": "809a30f921ad0d8e8d30e699cda62cfed19e52d0e855abb66ae15af403665991",
+    "collections/jobs/charts/jobs-health-care-12m.yml": "c7f68c47fe87a52180abee9fb541f567dc50878a8eb34a7405d06c435c9a32ce",
+    "collections/jobs/charts/jobs-health-care-cumulative.yml": "5c90341b089dab1cc2abe69ee159caeffeb0b050f4f1ee3f84435f6d0a0353f0",
+    "collections/jobs/charts/jobs-hire-fire-scatter.yml": "ef480015f7381bc4c10dce89bee97893604cfe6c15cf846dc16d2d02f2507358",
+    "collections/jobs/charts/jobs-industry-composition.yml": "00420e4b35f41fdc76c1dd33eec7f70c1cdfe6025fb9b9e0ca1cb2a69b135a1c",
+    "collections/jobs/charts/jobs-jobs-table.yml": "599ea72d86f7eae87d1f0edebe2c8abbe68ec24cb16eedc53315fa10039a1a05",
+    "collections/jobs/charts/jobs-markov-matrix.yml": "5820a4b5b2cf3e5d02cc8a7a6264620fb2ec8bdc01a5e7c3caf98b3f7dcf566a",
+    "collections/jobs/charts/jobs-native-unemployment-by-month.yml": "ff3ea137755e2659669501b7d20b664370f5914b65f09e39645184e120d2b7f5",
+    "collections/jobs/charts/jobs-openings-vs-unemployed.yml": "d256c617dda53be1da6d89934e136a2db2de3a32581a63120a5aaa2b94961366",
+    "collections/jobs/charts/jobs-payroll-revisions.yml": "e0dee93512724a6b8f21cdf4c8c10aa5c2c5fe24704144fa50cf58df859220b1",
+    "collections/jobs/charts/jobs-prime-age.yml": "a30283d83dd0d8770f4f4701dbea1fbe2eafbd91fa048699be9c8a553d8b765d",
+    "collections/jobs/charts/jobs-sahm-rule.yml": "370d3b729415ec19be30fe46daa0c603ce5c42ce3a9c2442fb777387a23fc630",
+    "collections/jobs/charts/jobs-tub-cumulative.yml": "ffe4cbd6159664dc06f19c2d11c8b95fdd6072a0839cc30e2a69485be134f535",
+    "collections/jobs/charts/jobs-tub-schematic.yml": "077a45e351d41913ece17c95990115547ebb7c64181aacb4d6e6bfe014a1c5f2",
+    "collections/jobs/charts/jobs-tub-water-line.yml": "1d35211d97624aa4eaddb41ee5cc19feaa89e3e8146f06590a1e9ddfa9c72d59",
+    "collections/jobs/charts/jobs-u-to-nlf.yml": "ca1b5b9af754a5a79098f6e5ad803f9ac6a4249b66db20f75e5fd19f39ebf255",
+    "collections/jobs/charts/jobs-unemployment-duration.yml": "83b801174d85cd4c3224afc23221be43192ff682d246902584483fce237e55ab",
+    "collections/jobs/charts/jobs-unemployment-rate.yml": "7f7d3ce9422690c01fd789aed3341501c37d56b802a85f861f1a8273d517ccb9",
+    "collections/jobs/charts/jobs-unemployment-reasons.yml": "de20674376a8256b1701a120f380ae74d1340a1da0292de60a84b4655db22d85",
+    "collections/jobs/charts/jobs-unrate-change-by-group.yml": "6325b2c91ba35deb055acd147a30e677016299db9e1ba540edc11d2ab95c85f2",
+    "collections/jobs/charts/jobs-wage-dispersion.yml": "dfe25a8ba6effe8a559add49cd2d70f48bcd200dc8df25f83ccf8a0fb82fcd13",
+    "collections/jobs/charts/jobs-wage-momentum.yml": "282d097923018aeb78ed7c5aed69ec29318fb1bb89da7c70c00681a4fef3389c",
+    "collections/jobs/charts/jobs-youth-unemployment.yml": "1733280aecaafaa02842e2dc359944aa2af9b83f5c3bfebbeab9e1a6fb98523c",
+    "collections/jobs/config.yml": "32e4901327da9acb0e918422e4bd5ad20ee68ccc13ca9a03cef8e9d695936c07",
+    "public/site/renderer.js": "72560195db5347e0d42372d386712a62008baa855e2d3a15b537b859edf366c0",
+    "collections/jobs/python/requirements.lock.txt": "502aaf72a41d78f1a8691843ff8a7b14d911a61d8a8497c0270942b49b7d38bc",
+    "collections/jobs/python/requirements.txt": "d3cc80472b3e819520cef91dda70bc868af536ec8f44b658ca3d152b010c1c92",
+    "collections/jobs/python/scrape_revisions.py": "ef1f24fa9a9927f38af264d60d22bc438c83966ae3283b3acef8cbc6b0f6b856"
+  },
+  "results": {
+    "jobs-blue-collar-trend": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "total_gap_to_trend_thousands": 327.4
+      }
+    },
+    "jobs-cyclical-industries": {
+      "status": "held",
+      "reason": "OPTIONAL, deferred by Mike (2026-11-05: not needed right now; revisit later). Held for sample and coverage decision (Mike). Needs the CES flat file (getBLSFiles), not the API. Runner supplies unemployment history from 2011 while the script describes a 1991-2019 regression window; it unconditionally drops the newest CES month; it joins by industry NAME, not code. Extending history changes estimation, so it is not fixed silently. Estimation start years are distinct from retrieval start years."
+    },
+    "jobs-diffusion-index": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "diffusion_index": 56.8,
+        "diffusion_3m_avg": 55.1
+      }
+    },
+    "jobs-flow-contributions": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "du_pp": -0.113,
+        "decomposition_max_error_pp": 2.26e-15,
+        "stock_reconciliation_max_gap_k": 2,
+        "latest_margin_residual_pp": 0.015,
+        "max_abs_margin_since_2019_pp": 0.026
+      }
+    },
+    "jobs-flow-counterfactual": {
+      "status": "held",
+      "reason": "Needs a categorical bar chart type. Also a stationary-flow model result (research extension per spec section 4): requires a recorded method decision before publication."
+    },
+    "jobs-flow-map": {
+      "status": "held",
+      "reason": "Diagram (nodes and arrows); no renderer support."
+    },
+    "jobs-flow-rates-panel": {
+      "status": "held",
+      "reason": "Needs small-multiple panels and recession shading (renderer has neither). Calculation = flow / lagged origin stock; ranks since 1994 INCLUDE 2020 while plotted lines omit 2020-03..2020-12."
+    },
+    "jobs-flow-waterfall": {
+      "status": "held",
+      "reason": "Needs a categorical waterfall chart type. Same decomposition as jobs-flow-contributions, latest month only."
+    },
+    "jobs-flows-four-types": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "du_pp": -0.113,
+        "eu_pct_lf": 0.686,
+        "un_pct_lf": -0.942
+      }
+    },
+    "jobs-gender-12m": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "share_12m": 0.8013,
+        "share_since_base": 0.9171,
+        "base_month": "2024-12"
+      }
+    },
+    "jobs-gender-cumulative": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "share_12m": 0.8013,
+        "share_since_base": 0.9171,
+        "base_month": "2024-12"
+      }
+    },
+    "jobs-gender-monthly": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "men_k": -42,
+        "women_k": 36
+      }
+    },
+    "jobs-health-care-12m": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "share_12m": 0.6191,
+        "share_since_base": 1.2484,
+        "base_month": "2024-12"
+      }
+    },
+    "jobs-health-care-cumulative": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "share_12m": 0.6191,
+        "share_since_base": 1.2484,
+        "base_month": "2024-12"
+      }
+    },
+    "jobs-hire-fire-scatter": {
+      "status": "held",
+      "reason": "Needs a scatter/path chart type. Legacy title asserts 'Frozen, Not Collapsing' (interpretation, not carried forward)."
+    },
+    "jobs-industry-composition": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "health_care_k": 24.5,
+        "blue_collar_k": 8,
+        "other_jobs_k": -38.5
+      }
+    },
+    "jobs-jobs-table": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "all_jobs_1mo_thousands": -6,
+        "wage_blank_structural": "All jobs; Federal; Local government; State government"
+      }
+    },
+    "jobs-markov-matrix": {
+      "status": "held",
+      "reason": "Held for renderer: needs a heatmap type. Also 10e_2 (nine-cell history) and 10e_3 (chain diagram)."
+    },
+    "jobs-native-unemployment-by-month": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "native_unrate_pct": 3.9
+      }
+    },
+    "jobs-openings-vs-unemployed": {
+      "status": "held",
+      "reason": "EXCLUDED from the jobs page by Mike (2026-11-05): to be done in the JOLTS module. Belongs to JOLTS or a clearly dated cross-release context; must not appear as wholly new jobs-release evidence. Cross-release charts declare a home release and versioned local dataset dependencies (jobs module must not source another module). Untracked in the original repo; verbatim copy retained for reference."
+    },
+    "jobs-payroll-revisions": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "latest_first_estimate_k": -6,
+        "prior_two_months_revision_k": -78,
+        "prior_two_months_direction": "revised down",
+        "ytd_avg_k": 71,
+        "prior_year_avg_k": 10,
+        "revisions_run": "revrun-20261204T133322Z-849c",
+        "reconciliation_max_abs_diff": 0,
+        "reconciliation_verdict": "ok"
+      }
+    },
+    "jobs-prime-age": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "benchmark_year": 2019,
+        "lfpr_pct": 83.5,
+        "epop_pct": 80.7
+      }
+    },
+    "jobs-sahm-rule": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "sahm_pp": -0.02,
+        "at_or_above_threshold": false
+      }
+    },
+    "jobs-tub-cumulative": {
+      "status": "held",
+      "reason": "Not ported: not reviewed in this pass; likely a column/cumulative type."
+    },
+    "jobs-tub-schematic": {
+      "status": "held",
+      "reason": "Diagram; no renderer support."
+    },
+    "jobs-tub-water-line": {
+      "status": "held",
+      "reason": "Not ported: patchwork panels not supported by the renderer; calculation not yet reviewed."
+    },
+    "jobs-u-to-nlf": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "value_pct_lf": 0.942
+      }
+    },
+    "jobs-unemployment-duration": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "average_weeks": 27.4,
+        "median_weeks": 12.2,
+        "average_2024_mean": 21.66,
+        "median_2024_mean": 9.67
+      }
+    },
+    "jobs-unemployment-rate": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "unrate_pct": 4.03,
+        "months_in_default_window": 24
+      }
+    },
+    "jobs-unemployment-reasons": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "job_leavers_pct": 0.49,
+        "entrants_pct": 1.71,
+        "temp_layoff_pct": 0.43,
+        "not_temp_layoff_pct": 1.38,
+        "max_abs_component_sum_gap_pp": 0.076
+      }
+    },
+    "jobs-unrate-change-by-group": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "baseline": "2024-12",
+        "total_rate_pct": 4,
+        "total_change_pp": -0.1,
+        "n_groups": 17,
+        "max_change_pp": 1.2
+      }
+    },
+    "jobs-wage-dispersion": {
+      "status": "held",
+      "reason": "DEFERRED by Mike (2026-11-05: stays held until after the pilot). Held for coverage review. Needs the detailed CES flat file. The saved export (data/14_wage_dispersion_latest.csv) has only 3 industries although the chart label cites roughly 250; coverage over time, not just the newest date, must be inspected. Must not reuse the smaller 16_jobs_chart.R API panel as detailed-industry coverage."
+    },
+    "jobs-wage-momentum": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "level_usd": 38.1,
+        "one_month_ann_pct": 2.6,
+        "three_month_ann_pct": 3.7,
+        "six_month_ann_pct": 3.3
+      }
+    },
+    "jobs-youth-unemployment": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "men_pct": 7.4,
+        "women_pct": 7.9
+      }
+    }
+  },
+  "aux_runs": {
+    "ces_revisions": {
+      "run_id": "revrun-20261204T133322Z-849c",
+      "kind": "ces_revisions",
+      "status": "stale",
+      "reference_month": "2026-11",
+      "sha256sums_sha256": "d75cca110db0ac85d077162e030a507312b054482f9474a543913bbbf659472e"
+    }
+  }
+}

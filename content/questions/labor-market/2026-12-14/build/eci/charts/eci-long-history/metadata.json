@@ -1,0 +1,28 @@
+{
+  "id": "eci-long-history",
+  "calc": "long_history",
+  "params": {},
+  "seasonal": "SA (NAICS series); the frozen SIC series as BLS published it",
+  "units": "percent, annualized",
+  "basket": "Wages and salaries, private industry (CIS2020000000000Q) and the frozen SIC history (support/eci_long.csv)",
+  "denominator": "n/a (index growth)",
+  "horizon": "3-month change annualized by compounding, full history; dashed line at the latest NAICS value",
+  "source": {
+    "script": "02_ECI_analysis.R::draw_long_eci_graphic (110-145) and load_eci_long_data (43-50)",
+    "outputs": "graphics/ECI_long.png",
+    "note": "Interpretive title 'Nominal Wages in Line With Late 1990s Values.' replaced by a neutral title. The two classifications are drawn where they overlap (2001 Q1 to 2005 Q3). The frozen file stores the month after quarter end and is shifted back one month, as in the source."
+  },
+  "series": {
+    "wages_private_sa": "CIS2020000000000Q"
+  },
+  "run_id": "run-20261111T144509Z-bcd2",
+  "summary": {
+    "latest_observation": "2026-09",
+    "latest_quarter": "2026 Q3",
+    "naics_pct": 3.23861,
+    "sic_first": "1980-03",
+    "sic_last": "2005-09",
+    "naics_first": "2001-03",
+    "overlap_quarters": 19
+  }
+}

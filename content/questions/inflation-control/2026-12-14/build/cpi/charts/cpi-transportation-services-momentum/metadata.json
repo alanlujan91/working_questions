@@ -1,0 +1,29 @@
+{
+  "id": "cpi-transportation-services-momentum",
+  "calc": "momentum",
+  "params": {
+    "item_name": "Transportation services",
+    "table": "sa",
+    "baseline": false,
+    "display_start": "2018-01-01"
+  },
+  "seasonal": "SA",
+  "basket": "Transportation services (SAS4)",
+  "denominator": "n/a (index growth)",
+  "horizon": "1, 3, 6 months, calendar-matched, annualized",
+  "weight_column": "none",
+  "source": {
+    "script": "0_run_analysis.R (object T)",
+    "outputs": "graphics/T.png",
+    "note": "Filled table, as in the source."
+  },
+  "series": "CUSR0000SAS4",
+  "items_unmatched": [],
+  "run_id": "run-20261210T133621Z-6f0e",
+  "summary": {
+    "latest_observation": "2026-11",
+    "m1_pct": 3.704,
+    "m3_pct": 7.132,
+    "m6_pct": 4.305
+  }
+}

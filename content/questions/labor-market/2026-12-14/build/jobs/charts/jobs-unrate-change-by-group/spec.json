@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "id": "jobs-unrate-change-by-group",
+  "type": "category_bar",
+  "title": "Unemployment rate change since December 2024",
+  "subtitle": "November 2026 unemployment rate minus December 2024 (percentage points). Seasonally adjusted.",
+  "caption": "BLS, CPS, seasonally adjusted. Groups are ordered as in the original chart: age and education by group, others by size of change. Mike Konczal.",
+  "groups": [
+    {
+      "id": "Age",
+      "label": "Age"
+    },
+    {
+      "id": "Education (25+)",
+      "label": "Education (25+)"
+    },
+    {
+      "id": "Gender",
+      "label": "Gender"
+    },
+    {
+      "id": "Overall",
+      "label": "Overall"
+    },
+    {
+      "id": "Race/Ethnicity",
+      "label": "Race/Ethnicity"
+    }
+  ],
+  "series": [],
+  "color": "#28587B",
+  "y": {
+    "suffix": " pp",
+    "decimals": 1,
+    "signed": true
+  },
+  "data": [
+    {
+      "group": "Overall",
+      "name": "Total",
+      "order": 4,
+      "value": -0.1,
+      "latest": 4,
+      "baseline": 4.1,
+      "latest_date": "2026-11-01",
+      "tip": "Total\nChange: -0.1 pp\nNovember 2026: 4.0%\nDecember 2024: 4.1%"
+    },
+    {
+      "group": "Gender",
+      "name": "Men",
+      "order": 6,
+      "value": -0.2,
+      "latest": 4,
+      "baseline": 4.2,
+      "latest_date": "2026-11-01",
+      "tip": "Men\nChange: -0.2 pp\nNovember 2026: 4.0%\nDecember 2024: 4.2%"
+    },
+    {
+      "group": "Gender",
+      "name": "Women",
+      "order": 3,
+      "value": -0.1,
+      "latest": 4,
+      "baseline": 4.1,
+      "latest_date": "2026-11-01",
+      "tip": "Women\nChange: -0.1 pp\nNovember 2026: 4.0%\nDecember 2024: 4.1%"
+    },
+    {
+      "group": "Race/Ethnicity",
+      "name": "White",
+      "order": 5,
+      "value": -0.1,
+      "latest": 3.5,
+      "baseline": 3.6,
+      "latest_date": "2026-11-01",
+      "tip": "White\nChange: -0.1 pp\nNovember 2026: 3.5%\nDecember 2024: 3.6%"
+    },
+    {
+      "group": "Race/Ethnicity",
+      "name": "Black",
+      "order": 1,
+      "value": 0.3,
+      "latest": 6.4,
+      "baseline": 6.1,
+      "latest_date": "2026-11-01",
+      "tip": "Black\nChange: +0.3 pp\nNovember 2026: 6.4%\nDecember 2024: 6.1%"
+    },
+    {
+      "group": "Race/Ethnicity",
+      "name": "Hispanic or Latino",
+      "order": 7,
+      "value": -0.6,
+      "latest": 4.5,
+      "baseline": 5.1,
+      "latest_date": "2026-11-01",
+      "tip": "Hispanic or Latino\nChange: -0.6 pp\nNovember 2026: 4.5%\nDecember 2024: 5.1%"
+    },
+    {
+      "group": "Age",
+      "name": "16-19",
+      "order": 9,
+      "value": 1.2,
+      "latest": 13.5,
+      "baseline": 12.3,
+      "latest_date": "2026-11-01",
+      "tip": "16-19\nChange: +1.2 pp\nNovember 2026: 13.5%\nDecember 2024: 12.3%"
+    },
+    {
+      "group": "Age",
+      "name": "20-24",
+      "order": 11,
+      "value": 0.2,
+      "latest": 7.7,
+      "baseline": 7.5,
+      "latest_date": "2026-11-01",
+      "tip": "20-24\nChange: +0.2 pp\nNovember 2026: 7.7%\nDecember 2024: 7.5%"
+    },
+    {
+      "group": "Age",
+      "name": "25-34",
+      "order": 13,
+      "value": -0.4,
+      "latest": 4.1,
+      "baseline": 4.5,
+      "latest_date": "2026-11-01",
+      "tip": "25-34\nChange: -0.4 pp\nNovember 2026: 4.1%\nDecember 2024: 4.5%"
+    },
+    {
+      "group": "Age",
+      "name": "35-44",
+      "order": 15,
+      "value": -0.3,
+      "latest": 3.1,
+      "baseline": 3.4,
+      "latest_date": "2026-11-01",
+      "tip": "35-44\nChange: -0.3 pp\nNovember 2026: 3.1%\nDecember 2024: 3.4%"
+    },
+    {
+      "group": "Age",
+      "name": "45-54",
+      "order": 16,
+      "value": 0.3,
+      "latest": 2.8,
+      "baseline": 2.5,
+      "latest_date": "2026-11-01",
+      "tip": "45-54\nChange: +0.3 pp\nNovember 2026: 2.8%\nDecember 2024: 2.5%"
+    },
+    {
+      "group": "Age",
+      "name": "55+",
+      "order": 17,
+      "value": -0.3,
+      "latest": 2.8,
+      "baseline": 3.1,
+      "latest_date": "2026-11-01",
+      "tip": "55+\nChange: -0.3 pp\nNovember 2026: 2.8%\nDecember 2024: 3.1%"
+    },
+    {
+      "group": "Education (25+)",
+      "name": "< High school",
+      "order": 8,
+      "value": -0.7,
+      "latest": 5,
+      "baseline": 5.7,
+      "latest_date": "2026-11-01",
+      "tip": "< High school\nChange: -0.7 pp\nNovember 2026: 5.0%\nDecember 2024: 5.7%"
+    },
+    {
+      "group": "Education (25+)",
+      "name": "High school, no college",
+      "order": 10,
+      "value": -0.6,
+      "latest": 3.8,
+      "baseline": 4.4,
+      "latest_date": "2026-11-01",
+      "tip": "High school, no college\nChange: -0.6 pp\nNovember 2026: 3.8%\nDecember 2024: 4.4%"
+    },
+    {
+      "group": "Education (25+)",
+      "name": "BA+",
+      "order": 14,
+      "value": -0.1,
+      "latest": 2.4,
+      "baseline": 2.5,
+      "latest_date": "2026-11-01",
+      "tip": "BA+\nChange: -0.1 pp\nNovember 2026: 2.4%\nDecember 2024: 2.5%"
+    },
+    {
+      "group": "Education (25+)",
+      "name": "Some college / AA",
+      "order": 12,
+      "value": 0.3,
+      "latest": 3.7,
+      "baseline": 3.4,
+      "latest_date": "2026-11-01",
+      "tip": "Some college / AA\nChange: +0.3 pp\nNovember 2026: 3.7%\nDecember 2024: 3.4%"
+    },
+    {
+      "group": "Race/Ethnicity",
+      "name": "Asian",
+      "order": 2,
+      "value": 0,
+      "latest": 3.5,
+      "baseline": 3.5,
+      "latest_date": "2026-11-01",
+      "tip": "Asian\nChange: +0.0 pp\nNovember 2026: 3.5%\nDecember 2024: 3.5%"
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ipums-telework-by-age",
+  "source": {
+    "path": "command_line_AI_projects/young_college_working_from_home/data/results.rds",
+    "table": "tel_byyear",
+    "script": "command_line_AI_projects/young_college_working_from_home/01_analysis.R",
+    "vintage": "Saved CPS analysis by age in teleworkable occupations",
+    "source_sha256": "881f03d422b0ddea43ea510894d6d8950f2a89222c1adbb742a892b451b6ac11",
+    "script_sha256": "f59563068f2bff58152e159ff0eb294ccf69a59ede307fe6196880e86ff4bfa3",
+    "file": "telework.csv",
+    "sha256": "bdb0a1ec683cc787525cbcaa1b42dff54d65a5eab5b9881c46d4c234c8845935"
+  },
+  "measure": "percent",
+  "params": {
+    "date": "Year",
+    "labels": {
+      "Younger (<29)": "Ages 22–28",
+      "Experienced (29-64)": "Ages 29–64"
+    }
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2025-12",
+    "rows": 6
+  }
+}

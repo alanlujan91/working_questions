@@ -1,0 +1,30 @@
+{
+  "id": "jolts-openings-vs-unemployed",
+  "calc": "openings_vs_unemployed",
+  "params": {
+    "display_start": "2023-01-01"
+  },
+  "seasonal": "SA",
+  "units": "millions",
+  "population": "Total nonfarm job openings; civilian unemployed, 16 and over",
+  "denominator": "n/a (levels)",
+  "horizon": "monthly levels since January 2023",
+  "source": {
+    "script": "Jobs repo 15_openings_vs_unemployed.R (verbatim copy at collections/jobs/support/legacy_snapshot/) -> 15_openings_vs_unemployed.png. Assigned to the JOLTS module by Mike, 2026-11-05 (collections/jobs/charts/jobs-openings-vs-unemployed.yml). The legacy title was chosen by the data; a neutral title is used."
+  },
+  "series": [
+    "JTS000000000000000JOL",
+    "LNS13000000"
+  ],
+  "run_id": "run-20261201T152033Z-8a59",
+  "summary": {
+    "latest_observation": "2026-10",
+    "openings_millions": 7.739,
+    "unemployed_millions": 7.068,
+    "openings_per_unemployed": 1.0949,
+    "unemployed_through": "2026-10",
+    "months_without_unemployed": [
+      "2025-10"
+    ]
+  }
+}

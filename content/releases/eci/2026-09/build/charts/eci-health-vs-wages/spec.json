@@ -3,7 +3,7 @@
   "id": "eci-health-vs-wages",
   "type": "line",
   "title": "Employer health insurance costs and wages in the ECI, 12-month change",
-  "subtitle": "Employer cost per hour, private industry, twelve-month percent change.",
+  "subtitle": "Employer cost per hour, private industry, twelve-month percent change. Shading shows which series is rising faster.",
   "caption": "BLS, ECI, not seasonally adjusted. Quarterly through 2026 Q3. Mike Konczal.",
   "series": [
     {
@@ -17,6 +17,9 @@
       "color": "#2c3254"
     }
   ],
+  "difference_fill": {
+    "opacity": 0.14
+  },
   "y": {
     "suffix": "%",
     "decimals": 1

@@ -1,0 +1,740 @@
+{
+  "schema": 1,
+  "id": "pce-real-spending-categories",
+  "type": "line",
+  "title": "Real consumer spending by category against its earlier trend",
+  "subtitle": "Real personal consumption expenditures by category. Billions of chained dollars, annual rate.",
+  "caption": "BEA, chained (2017) dollars, seasonally adjusted annual rate. Mike Konczal.",
+  "series": [
+    {
+      "key": "durable",
+      "label": "Durable goods",
+      "color": "#2c3254"
+    },
+    {
+      "key": "durable_trend",
+      "label": "Durable goods trend",
+      "color": "#ff8361"
+    },
+    {
+      "key": "housing",
+      "label": "Housing",
+      "color": "#2c3254"
+    },
+    {
+      "key": "housing_trend",
+      "label": "Housing trend",
+      "color": "#ff8361"
+    },
+    {
+      "key": "nondurable",
+      "label": "Nondurable goods",
+      "color": "#2c3254"
+    },
+    {
+      "key": "nondurable_trend",
+      "label": "Nondurable goods trend",
+      "color": "#ff8361"
+    },
+    {
+      "key": "nhs",
+      "label": "Services excluding energy and housing",
+      "color": "#2c3254"
+    },
+    {
+      "key": "nhs_trend",
+      "label": "Services excluding energy and housing trend",
+      "color": "#ff8361"
+    }
+  ],
+  "facets": [
+    {
+      "id": "durable",
+      "label": "Durable goods",
+      "series": [
+        {
+          "key": "durable",
+          "label": "Durable goods",
+          "color": "#2c3254"
+        },
+        {
+          "key": "durable_trend",
+          "label": "Trend",
+          "color": "#ff8361",
+          "dash": "2,5"
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "label": "Housing",
+      "series": [
+        {
+          "key": "housing",
+          "label": "Housing",
+          "color": "#2c3254"
+        },
+        {
+          "key": "housing_trend",
+          "label": "Trend",
+          "color": "#ff8361",
+          "dash": "2,5"
+        }
+      ]
+    },
+    {
+      "id": "nondurable",
+      "label": "Nondurable goods",
+      "series": [
+        {
+          "key": "nondurable",
+          "label": "Nondurable goods",
+          "color": "#2c3254"
+        },
+        {
+          "key": "nondurable_trend",
+          "label": "Trend",
+          "color": "#ff8361",
+          "dash": "2,5"
+        }
+      ]
+    },
+    {
+      "id": "nhs",
+      "label": "Services excluding energy and housing",
+      "series": [
+        {
+          "key": "nhs",
+          "label": "Services excluding energy and housing",
+          "color": "#2c3254"
+        },
+        {
+          "key": "nhs_trend",
+          "label": "Trend",
+          "color": "#ff8361",
+          "dash": "2,5"
+        }
+      ]
+    }
+  ],
+  "legend": [
+    {
+      "label": "Real spending",
+      "color": "#2c3254"
+    },
+    {
+      "label": "Log-linear trend, December 2021 to December 2024",
+      "color": "#ff8361",
+      "dash": "2,5"
+    }
+  ],
+  "facet_columns": 2,
+  "y": {
+    "prefix": "$",
+    "decimals": 0,
+    "tip_decimals": 1
+  },
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2y",
+      "label": "2 Years",
+      "months": 24
+    },
+    {
+      "id": "max",
+      "label": "Max (2022)",
+      "start": null
+    }
+  ],
+  "default_window": "max",
+  "data": [
+    {
+      "date": "2022-06-01",
+      "durable": 1892.13,
+      "durable_trend": 1907.1004,
+      "housing": 2243.441,
+      "housing_trend": 2243.6854,
+      "nondurable": 3330.227,
+      "nondurable_trend": 3313.6521,
+      "nhs": 7537.962,
+      "nhs_trend": 7516.6936
+    },
+    {
+      "date": "2022-07-01",
+      "durable": 1896.418,
+      "durable_trend": 1912.4113,
+      "housing": 2247.838,
+      "housing_trend": 2247.0913,
+      "nondurable": 3293.997,
+      "nondurable_trend": 3317.3418,
+      "nhs": 7559.966,
+      "nhs_trend": 7536.5668
+    },
+    {
+      "date": "2022-08-01",
+      "durable": 1915.317,
+      "durable_trend": 1917.9147,
+      "housing": 2252.081,
+      "housing_trend": 2250.6162,
+      "nondurable": 3314.174,
+      "nondurable_trend": 3321.1589,
+      "nhs": 7592.597,
+      "nhs_trend": 7557.1577
+    },
+    {
+      "date": "2022-09-01",
+      "durable": 1903.091,
+      "durable_trend": 1923.434,
+      "housing": 2256.278,
+      "housing_trend": 2254.1466,
+      "nondurable": 3323.646,
+      "nondurable_trend": 3324.9803,
+      "nhs": 7617.668,
+      "nhs_trend": 7577.8048
+    },
+    {
+      "date": "2022-10-01",
+      "durable": 1924.59,
+      "durable_trend": 1928.7903,
+      "housing": 2260.323,
+      "housing_trend": 2257.5684,
+      "nondurable": 3319.671,
+      "nondurable_trend": 3328.6827,
+      "nhs": 7618.687,
+      "nhs_trend": 7597.8396
+    },
+    {
+      "date": "2022-11-01",
+      "durable": 1869.099,
+      "durable_trend": 1934.3409,
+      "housing": 2264.385,
+      "housing_trend": 2261.1097,
+      "nondurable": 3301.38,
+      "nondurable_trend": 3332.5128,
+      "nhs": 7624.458,
+      "nhs_trend": 7618.5979
+    },
+    {
+      "date": "2022-12-01",
+      "durable": 1858.591,
+      "durable_trend": 1939.7276,
+      "housing": 2268.185,
+      "housing_trend": 2264.5421,
+      "nondurable": 3287.976,
+      "nondurable_trend": 3336.2235,
+      "nhs": 7629.772,
+      "nhs_trend": 7638.7405
+    },
+    {
+      "date": "2023-01-01",
+      "durable": 1991.232,
+      "durable_trend": 1945.3096,
+      "housing": 2271.837,
+      "housing_trend": 2268.0944,
+      "nondurable": 3321.493,
+      "nondurable_trend": 3340.0623,
+      "nhs": 7715.401,
+      "nhs_trend": 7659.6106
+    },
+    {
+      "date": "2023-02-01",
+      "durable": 1954.769,
+      "durable_trend": 1950.9077,
+      "housing": 2275.564,
+      "housing_trend": 2271.6522,
+      "nondurable": 3333.342,
+      "nondurable_trend": 3343.9055,
+      "nhs": 7696.106,
+      "nhs_trend": 7680.5376
+    },
+    {
+      "date": "2023-03-01",
+      "durable": 1941.132,
+      "durable_trend": 1955.9779,
+      "housing": 2279.188,
+      "housing_trend": 2274.8705,
+      "nondurable": 3299.679,
+      "nondurable_trend": 3347.3806,
+      "nhs": 7709.815,
+      "nhs_trend": 7699.4886
+    },
+    {
+      "date": "2023-04-01",
+      "durable": 1967.638,
+      "durable_trend": 1961.6067,
+      "housing": 2282.649,
+      "housing_trend": 2278.439,
+      "nondurable": 3322.812,
+      "nondurable_trend": 3351.2322,
+      "nhs": 7713.46,
+      "nhs_trend": 7720.5246
+    },
+    {
+      "date": "2023-05-01",
+      "durable": 1961.921,
+      "durable_trend": 1967.0694,
+      "housing": 2286.099,
+      "housing_trend": 2281.8976,
+      "nondurable": 3314.443,
+      "nondurable_trend": 3354.9638,
+      "nhs": 7724.081,
+      "nhs_trend": 7740.9367
+    },
+    {
+      "date": "2023-06-01",
+      "durable": 1964.194,
+      "durable_trend": 1972.7301,
+      "housing": 2289.441,
+      "housing_trend": 2285.4771,
+      "nondurable": 3328.326,
+      "nondurable_trend": 3358.8241,
+      "nhs": 7748.49,
+      "nhs_trend": 7762.086
+    },
+    {
+      "date": "2023-07-01",
+      "durable": 1986.511,
+      "durable_trend": 1978.2237,
+      "housing": 2292.555,
+      "housing_trend": 2288.9465,
+      "nondurable": 3342.055,
+      "nondurable_trend": 3362.5642,
+      "nhs": 7749.566,
+      "nhs_trend": 7782.608
+    },
+    {
+      "date": "2023-08-01",
+      "durable": 1991.836,
+      "durable_trend": 1983.9165,
+      "housing": 2295.608,
+      "housing_trend": 2292.537,
+      "nondurable": 3349.22,
+      "nondurable_trend": 3366.4333,
+      "nhs": 7751.796,
+      "nhs_trend": 7803.8711
+    },
+    {
+      "date": "2023-09-01",
+      "durable": 1992.782,
+      "durable_trend": 1989.6257,
+      "housing": 2298.715,
+      "housing_trend": 2296.1332,
+      "nondurable": 3356.302,
+      "nondurable_trend": 3370.3068,
+      "nhs": 7777.474,
+      "nhs_trend": 7825.1923
+    },
+    {
+      "date": "2023-10-01",
+      "durable": 1980.61,
+      "durable_trend": 1995.1664,
+      "housing": 2301.653,
+      "housing_trend": 2299.6187,
+      "nondurable": 3365.842,
+      "nondurable_trend": 3374.0596,
+      "nhs": 7817.539,
+      "nhs_trend": 7845.8811
+    },
+    {
+      "date": "2023-11-01",
+      "durable": 1979.875,
+      "durable_trend": 2000.908,
+      "housing": 2304.521,
+      "housing_trend": 2303.226,
+      "nondurable": 3375.378,
+      "nondurable_trend": 3377.942,
+      "nhs": 7860.954,
+      "nhs_trend": 7867.3171
+    },
+    {
+      "date": "2023-12-01",
+      "durable": 1998.031,
+      "durable_trend": 2006.4801,
+      "housing": 2307.517,
+      "housing_trend": 2306.7223,
+      "nondurable": 3387.289,
+      "nondurable_trend": 3381.7033,
+      "nhs": 7890.87,
+      "nhs_trend": 7888.1173
+    },
+    {
+      "date": "2024-01-01",
+      "durable": 1972.691,
+      "durable_trend": 2012.2542,
+      "housing": 2310.328,
+      "housing_trend": 2310.3407,
+      "nondurable": 3359.411,
+      "nondurable_trend": 3385.5944,
+      "nhs": 7895.234,
+      "nhs_trend": 7909.6687
+    },
+    {
+      "date": "2024-02-01",
+      "durable": 1979.413,
+      "durable_trend": 2018.045,
+      "housing": 2313.354,
+      "housing_trend": 2313.9648,
+      "nondurable": 3350.926,
+      "nondurable_trend": 3389.49,
+      "nhs": 7952.244,
+      "nhs_trend": 7931.2789
+    },
+    {
+      "date": "2024-03-01",
+      "durable": 1987.317,
+      "durable_trend": 2023.4772,
+      "housing": 2316.256,
+      "housing_trend": 2317.3602,
+      "nondurable": 3384.989,
+      "nondurable_trend": 3393.1383,
+      "nhs": 7953.844,
+      "nhs_trend": 7951.5484
+    },
+    {
+      "date": "2024-04-01",
+      "durable": 1997.999,
+      "durable_trend": 2029.3002,
+      "housing": 2319.468,
+      "housing_trend": 2320.9954,
+      "nondurable": 3384.435,
+      "nondurable_trend": 3397.0426,
+      "nhs": 7970.44,
+      "nhs_trend": 7973.273
+    },
+    {
+      "date": "2024-05-01",
+      "durable": 2034.213,
+      "durable_trend": 2034.9514,
+      "housing": 2322.531,
+      "housing_trend": 2324.5186,
+      "nondurable": 3398.999,
+      "nondurable_trend": 3400.8252,
+      "nhs": 7993.276,
+      "nhs_trend": 7994.3534
+    },
+    {
+      "date": "2024-06-01",
+      "durable": 2037.58,
+      "durable_trend": 2040.8075,
+      "housing": 2325.915,
+      "housing_trend": 2328.165,
+      "nondurable": 3415.256,
+      "nondurable_trend": 3404.7383,
+      "nhs": 8019.746,
+      "nhs_trend": 8016.195
+    },
+    {
+      "date": "2024-07-01",
+      "durable": 2058.635,
+      "durable_trend": 2046.4907,
+      "housing": 2329.274,
+      "housing_trend": 2331.6991,
+      "nondurable": 3428.138,
+      "nondurable_trend": 3408.5295,
+      "nhs": 8036.757,
+      "nhs_trend": 8037.3889
+    },
+    {
+      "date": "2024-08-01",
+      "durable": 2049.71,
+      "durable_trend": 2052.3799,
+      "housing": 2332.824,
+      "housing_trend": 2335.3567,
+      "nondurable": 3416.506,
+      "nondurable_trend": 3412.4514,
+      "nhs": 8063.505,
+      "nhs_trend": 8059.348
+    },
+    {
+      "date": "2024-09-01",
+      "durable": 2079.021,
+      "durable_trend": 2058.2862,
+      "housing": 2336.296,
+      "housing_trend": 2339.0201,
+      "nondurable": 3466.566,
+      "nondurable_trend": 3416.3779,
+      "nhs": 8078.157,
+      "nhs_trend": 8081.3672
+    },
+    {
+      "date": "2024-10-01",
+      "durable": 2081.733,
+      "durable_trend": 2064.018,
+      "housing": 2339.819,
+      "housing_trend": 2342.5707,
+      "nondurable": 3453.01,
+      "nondurable_trend": 3420.1821,
+      "nhs": 8108.798,
+      "nhs_trend": 8102.7334
+    },
+    {
+      "date": "2024-11-01",
+      "durable": 2115.548,
+      "durable_trend": 2069.9577,
+      "housing": 2343.287,
+      "housing_trend": 2346.2454,
+      "nondurable": 3453.778,
+      "nondurable_trend": 3424.1175,
+      "nhs": 8141.001,
+      "nhs_trend": 8124.8711
+    },
+    {
+      "date": "2024-12-01",
+      "durable": 2168.224,
+      "durable_trend": 2075.7221,
+      "housing": 2346.69,
+      "housing_trend": 2349.807,
+      "nondurable": 3489.253,
+      "nondurable_trend": 3427.9302,
+      "nhs": 8168.354,
+      "nhs_trend": 8146.3523
+    },
+    {
+      "date": "2025-01-01",
+      "durable": 2074.034,
+      "durable_trend": 2081.6955,
+      "housing": 2350.324,
+      "housing_trend": 2353.493,
+      "nondurable": 3458.575,
+      "nondurable_trend": 3431.8745,
+      "nhs": 8152.142,
+      "nhs_trend": 8168.6092
+    },
+    {
+      "date": "2025-02-01",
+      "durable": 2067.078,
+      "durable_trend": 2087.6861,
+      "housing": 2353.709,
+      "housing_trend": 2357.1848,
+      "nondurable": 3482.992,
+      "nondurable_trend": 3435.8233,
+      "nhs": 8129.72,
+      "nhs_trend": 8190.9269
+    },
+    {
+      "date": "2025-03-01",
+      "durable": 2140.44,
+      "durable_trend": 2093.1118,
+      "housing": 2357.041,
+      "housing_trend": 2360.5243,
+      "nondurable": 3490.808,
+      "nondurable_trend": 3439.3939,
+      "nhs": 8170.087,
+      "nhs_trend": 8211.1372
+    },
+    {
+      "date": "2025-04-01",
+      "durable": 2143.524,
+      "durable_trend": 2099.1352,
+      "housing": 2360.187,
+      "housing_trend": 2364.2271,
+      "nondurable": 3488.653,
+      "nondurable_trend": 3443.3514,
+      "nhs": 8175.222,
+      "nhs_trend": 8233.5711
+    },
+    {
+      "date": "2025-05-01",
+      "durable": 2099.599,
+      "durable_trend": 2104.9808,
+      "housing": 2363.235,
+      "housing_trend": 2367.816,
+      "nondurable": 3485.78,
+      "nondurable_trend": 3447.1856,
+      "nhs": 8192.285,
+      "nhs_trend": 8255.3396
+    },
+    {
+      "date": "2025-06-01",
+      "durable": 2099.255,
+      "durable_trend": 2111.0384,
+      "housing": 2365.958,
+      "housing_trend": 2371.5302,
+      "nondurable": 3510.271,
+      "nondurable_trend": 3451.1521,
+      "nhs": 8225.293,
+      "nhs_trend": 8277.8943
+    },
+    {
+      "date": "2025-07-01",
+      "durable": 2120.456,
+      "durable_trend": 2116.9172,
+      "housing": 2368.727,
+      "housing_trend": 2375.1302,
+      "nondurable": 3518.294,
+      "nondurable_trend": 3454.9949,
+      "nhs": 8276.05,
+      "nhs_trend": 8299.78
+    },
+    {
+      "date": "2025-08-01",
+      "durable": 2122.027,
+      "durable_trend": 2123.0091,
+      "housing": 2371.518,
+      "housing_trend": 2378.8559,
+      "nondurable": 3536.736,
+      "nondurable_trend": 3458.9704,
+      "nhs": 8302.02,
+      "nhs_trend": 8322.4561
+    },
+    {
+      "date": "2025-09-01",
+      "durable": 2125.424,
+      "durable_trend": 2129.1186,
+      "housing": 2373.923,
+      "housing_trend": 2382.5875,
+      "nondurable": 3524.46,
+      "nondurable_trend": 3462.9504,
+      "nhs": 8326.855,
+      "nhs_trend": 8345.1941
+    },
+    {
+      "date": "2025-10-01",
+      "durable": 2126.417,
+      "durable_trend": 2135.0477,
+      "housing": 2376.306,
+      "housing_trend": 2386.2043,
+      "nondurable": 3529.337,
+      "nondurable_trend": 3466.8064,
+      "nhs": 8344.257,
+      "nhs_trend": 8367.2578
+    },
+    {
+      "date": "2025-11-01",
+      "durable": 2141.481,
+      "durable_trend": 2141.1919,
+      "housing": 2378.606,
+      "housing_trend": 2389.9474,
+      "nondurable": 3534.165,
+      "nondurable_trend": 3470.7954,
+      "nhs": 8353.892,
+      "nhs_trend": 8390.1183
+    },
+    {
+      "date": "2025-12-01",
+      "durable": 2135.163,
+      "durable_trend": 2147.1546,
+      "housing": 2380.759,
+      "housing_trend": 2393.5753,
+      "nondurable": 3526.192,
+      "nondurable_trend": 3474.6601,
+      "nhs": 8352.879,
+      "nhs_trend": 8412.3007
+    },
+    {
+      "date": "2026-01-01",
+      "durable": 2110.145,
+      "durable_trend": 2153.3336,
+      "housing": 2382.769,
+      "housing_trend": 2397.33,
+      "nondurable": 3523.243,
+      "nondurable_trend": 3478.6582,
+      "nhs": 8361.769,
+      "nhs_trend": 8435.2842
+    },
+    {
+      "date": "2026-02-01",
+      "durable": 2148.664,
+      "durable_trend": 2159.5303,
+      "housing": 2384.672,
+      "housing_trend": 2401.0906,
+      "nondurable": 3529.02,
+      "nondurable_trend": 3482.6609,
+      "nhs": 8362.281,
+      "nhs_trend": 8458.3305
+    },
+    {
+      "date": "2026-03-01",
+      "durable": 2170.531,
+      "durable_trend": 2165.1427,
+      "housing": 2386.566,
+      "housing_trend": 2404.4923,
+      "nondurable": 3546.158,
+      "nondurable_trend": 3486.2801,
+      "nhs": 8375.26,
+      "nhs_trend": 8479.2006
+    },
+    {
+      "date": "2026-04-01",
+      "durable": 2163.185,
+      "durable_trend": 2171.3734,
+      "housing": 2388.921,
+      "housing_trend": 2408.264,
+      "nondurable": 3558.682,
+      "nondurable_trend": 3490.2916,
+      "nhs": 8422.008,
+      "nhs_trend": 8502.3669
+    },
+    {
+      "date": "2026-05-01",
+      "durable": 2179.508,
+      "durable_trend": 2177.4202,
+      "housing": 2391.123,
+      "housing_trend": 2411.9198,
+      "nondurable": 3552.916,
+      "nondurable_trend": 3494.178,
+      "nhs": 8460.203,
+      "nhs_trend": 8524.8461
+    },
+    {
+      "date": "2026-06-01",
+      "durable": 2201.832,
+      "durable_trend": 2183.6863,
+      "housing": 2393.296,
+      "housing_trend": 2415.7032,
+      "nondurable": 3567.076,
+      "nondurable_trend": 3498.1986,
+      "nhs": 8493.283,
+      "nhs_trend": 8548.1371
+    },
+    {
+      "date": "2026-07-01",
+      "durable": 2175.124,
+      "durable_trend": 2189.7674,
+      "housing": 2395.465,
+      "housing_trend": 2419.3703,
+      "nondurable": 3574.563,
+      "nondurable_trend": 3502.0938,
+      "nhs": 8527.143,
+      "nhs_trend": 8570.7373
+    },
+    {
+      "date": "2026-08-01",
+      "durable": 2219.737,
+      "durable_trend": 2196.0689,
+      "housing": 2397.501,
+      "housing_trend": 2423.1654,
+      "nondurable": 3614.314,
+      "nondurable_trend": 3506.1234,
+      "nhs": 8550.785,
+      "nhs_trend": 8594.1537
+    },
+    {
+      "date": "2026-09-01",
+      "durable": 2216.905,
+      "durable_trend": 2202.3887,
+      "housing": 2399.558,
+      "housing_trend": 2426.9665,
+      "nondurable": 3621.741,
+      "nondurable_trend": 3510.1577,
+      "nhs": 8559.921,
+      "nhs_trend": 8617.634
+    },
+    {
+      "date": "2026-10-01",
+      "durable": 2209.839,
+      "durable_trend": 2208.5218,
+      "housing": 2401.666,
+      "housing_trend": 2430.6506,
+      "nondurable": 3615.141,
+      "nondurable_trend": 3514.0663,
+      "nhs": 8569.478,
+      "nhs_trend": 8640.418
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "id": "pce-contribution-table",
+  "type": "table",
+  "title": "Breakdown of weighted contribution to October 2026 PCE inflation",
+  "subtitle": "Contribution to total PCE inflation by category, annualized percentage points.",
+  "caption": "BEA, seasonally adjusted. Weights are nominal spending shares; rows may not sum to the total. Mike Konczal.",
+  "row_key": "category",
+  "row_header": "Category",
+  "banded": true,
+  "groups": [
+    "Total",
+    "Components"
+  ],
+  "columns": [
+    {
+      "key": "m1_ann",
+      "label": "Past 1 Month",
+      "decimals": 2,
+      "suffix": "%"
+    },
+    {
+      "key": "m3_ann",
+      "label": "Past 3 Months",
+      "decimals": 2,
+      "suffix": "%"
+    },
+    {
+      "key": "m6_ann",
+      "label": "Past 6 Months",
+      "decimals": 2,
+      "suffix": "%"
+    },
+    {
+      "key": "since_d",
+      "label": "2026 (So far)",
+      "decimals": 2,
+      "suffix": "%"
+    },
+    {
+      "key": "yoy_2024",
+      "label": "2024",
+      "decimals": 2,
+      "suffix": "%"
+    },
+    {
+      "key": "a_1819",
+      "label": "2018-2019",
+      "decimals": 2,
+      "suffix": "%"
+    }
+  ],
+  "rows": [
+    {
+      "category": "Total PCE Inflation",
+      "group": "Total",
+      "emphasis": true,
+      "m1_ann": 3.8773,
+      "m3_ann": 4.7095,
+      "m6_ann": 3.1327,
+      "since_d": 3.9814,
+      "yoy_2024": 2.6478,
+      "a_1819": 1.7141
+    },
+    {
+      "category": "Food and Energy",
+      "group": "Components",
+      "m1_ann": 0.7228,
+      "m3_ann": 1.5491,
+      "m6_ann": 0.4837,
+      "since_d": 1.0402,
+      "yoy_2024": 0.0733,
+      "a_1819": 0.1323
+    },
+    {
+      "category": "Core Goods",
+      "group": "Components",
+      "m1_ann": 0.9281,
+      "m3_ann": 0.5236,
+      "m6_ann": 0.3262,
+      "since_d": 0.5338,
+      "yoy_2024": -0.0667,
+      "a_1819": -0.0768
+    },
+    {
+      "category": "Core Non-Housing Services",
+      "group": "Components",
+      "m1_ann": 1.697,
+      "m3_ann": 2.1959,
+      "m6_ann": 1.8276,
+      "since_d": 1.9027,
+      "yoy_2024": 1.9284,
+      "a_1819": 1.1645
+    },
+    {
+      "category": "Housing",
+      "group": "Components",
+      "m1_ann": 0.5448,
+      "m3_ann": 0.5012,
+      "m6_ann": 0.4994,
+      "since_d": 0.5321,
+      "yoy_2024": 0.7404,
+      "a_1819": 0.5091
+    }
+  ]
+}

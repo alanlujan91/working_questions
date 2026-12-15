@@ -1,0 +1,219 @@
+{
+  "build_id": "build-20261123T014930Z-c0e6",
+  "run_id": "run-20261123T013938Z-ae5f",
+  "reference_month": "2026-09",
+  "built_at": "2026-11-23T01:49:31Z",
+  "run_status": "complete",
+  "run_note": "Pilot assembled from saved aggregate exports. No fresh IPUMS retrieval.",
+  "code_sha256": {
+    "config.yml": "c5588230cdc3d3fa1b7a4ee8dca0bc9a6129c78d05ba1f56a27e2203abec7d52",
+    "inputs.yml": "c6a5b0a811576279af197813e4832b4879ddc3422129d4ad8be85cbd09ef6154",
+    "charts/ipums-construction-by-nativity.yml": "107f3a243fa60cf37245a914ed1ba4a609f5b8495d8b92ead4cf764a2c6e0bc1",
+    "charts/ipums-employment-by-nativity.yml": "30b6dd8a28d99ee56e636f8f02ac137c8170d1fda48688176026a00a0ce987f0",
+    "charts/ipums-employment-rate-age-profile.yml": "49ee7310fd899df13c3c1686a7b9ac207f658890946eccd9908c320e83eaa2ee",
+    "charts/ipums-employment-rates-by-age.yml": "6cc807be1134928fbb2f2f828fc83356191a671c8b0833c528a85c06efba0fbc",
+    "charts/ipums-job-finding-by-nativity.yml": "191d9be1930afa1f9d6abcd31a9cb3957aa60249dc22dd9b5eb2e194ee3c821c",
+    "charts/ipums-linked-wage-growth.yml": "e54befea9b98ed590f696701496c4d527a03587ea59136c90e7321e29b56b91e",
+    "charts/ipums-mothers-child-age.yml": "94b4f17ec1083b1ee087a9c3c6502ad08612e67de29323d4165937f7d7ab1e8b",
+    "charts/ipums-mothers-employment.yml": "f9cc456c3ad73db567df9ffbc87fa83cec3c02339584f476c3cef6ee47bfaac7",
+    "charts/ipums-mothers-participation.yml": "d4fdba85069a77686939598d56df4605a417b4d177a09938b0b4bb30c4275485",
+    "charts/ipums-native-mothers-employment.yml": "714eefc6f958a98e003a67cde06e992858d56f4f3919cf3b401b89f60dd83e7b",
+    "charts/ipums-nominal-hourly-wage-growth.yml": "279f3c3091fd4475b9f09d86fe9175cb27e978db3569a15e4bd530b646e7e6ff",
+    "charts/ipums-occupation-industry-switching.yml": "966d34f44a51f51efad7029a4c65614611ac9da3b3431d11562d31297dcbe571",
+    "charts/ipums-prime-age-employment-by-sex.yml": "cdb2dbfe936c0a6fc5efa5245be02feec82102980997394b3b54da94513cd131",
+    "charts/ipums-real-hourly-wage-growth.yml": "b0df5e9e6c258fe7fb775556c0c85b7ccef86a1b589424b484f0608af4aa032c",
+    "charts/ipums-telework-by-age.yml": "fb4cff224f2463bf6623dff57543048be3a368ab16d18b2be4f7d9ab01f88eb1",
+    "charts/ipums-unemployment-duration.yml": "d6949c83996f175d9ab9d687b89d6e6595a19cb497180e90a876632ebf2270a8",
+    "charts/ipums-workforce-age-distribution.yml": "b34eee4d3c82d7cc4d131271cab265827bb13ac16fd74c60f0a56c716210f9f3",
+    "charts/ipums-workforce-college-age-distribution.yml": "50507021d4ab6aa10420ec78299b2d34784a38d2cd21ff7429cf777aa0ec6ca7",
+    "charts/ipums-young-college-age-gap.yml": "ced629efd0fdec6bb470e4fa81ede94708c85a4040488dc87dce9112db7de911",
+    "charts/ipums-young-college-employment.yml": "6eadf95feda8b65cf547e270b57d6bfcb7db205d1eb1955295a6cf206562e994",
+    "charts/ipums-young-college-enrollment.yml": "6896228eff703d3f6d5fcf5d106fe53becf2d7b6dc9719101d747bd644414ba4",
+    "charts/ipums-young-college-monthly.yml": "ab74f9ba76dd1769306f7ef72086fe22a5dd3ee58ef602715e87ec569383da53",
+    "charts/ipums-young-college-unemployment.yml": "10e888e0a50f33079ff2cbb46a80f7bbea0b17b21c3f57ae442559dc7d064f4c",
+    "charts/ipums-young-unemployment-relative.yml": "26337a0d57e3105ff89e3371acad7c9bc75ba23ac07d63d77669df947852a36e",
+    "charts/ipums-young-workers-by-industry.yml": "7d09ff687ec8f52ad6524f5b6a6e98a23db3ebf3e4f9f6641f414d20d6823787",
+    "R/artifacts.R": "d69a69af606850e37c1d5528e2fb4e3c12197752439a92b6149fc2f90077578e",
+    "R/charts.R": "363b3438553c5d801c56e1e49131ed51bde1ae2f1f85c3390402b2bf04512256",
+    "scripts/import.R": "1ae99c4c18e836f4dd5bb58274112c6a00952757bfcf3488e1477f7dd9748928",
+    "scripts/build.R": "123cd4f4899bbd5c7a1d692e0710858f93556840d12ddaa88cd5f7cdd55e1c49",
+    "public/site/renderer.js": "47e5bb87efd0289388c71fb75a29ea2a6fa29c03946a82a6a8d9ed27cfe94b50"
+  },
+  "results": {
+    "ipums-young-unemployment-relative": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 810
+      }
+    },
+    "ipums-young-college-unemployment": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 20
+      }
+    },
+    "ipums-young-college-monthly": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 116
+      }
+    },
+    "ipums-young-college-employment": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 20
+      }
+    },
+    "ipums-young-college-enrollment": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 20
+      }
+    },
+    "ipums-young-college-age-gap": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 114
+      }
+    },
+    "ipums-mothers-participation": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 232
+      }
+    },
+    "ipums-mothers-employment": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 232
+      }
+    },
+    "ipums-mothers-child-age": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 348
+      }
+    },
+    "ipums-native-mothers-employment": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 210
+      }
+    },
+    "ipums-prime-age-employment-by-sex": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-08",
+        "rows": 86
+      }
+    },
+    "ipums-employment-rate-age-profile": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 682
+      }
+    },
+    "ipums-workforce-age-distribution": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 14
+      }
+    },
+    "ipums-workforce-college-age-distribution": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 14
+      }
+    },
+    "ipums-employment-rates-by-age": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 384
+      }
+    },
+    "ipums-young-workers-by-industry": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 36
+      }
+    },
+    "ipums-real-hourly-wage-growth": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-08",
+        "rows": 348
+      }
+    },
+    "ipums-nominal-hourly-wage-growth": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-08",
+        "rows": 176
+      }
+    },
+    "ipums-linked-wage-growth": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-08",
+        "rows": 110
+      }
+    },
+    "ipums-unemployment-duration": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-08",
+        "rows": 24
+      }
+    },
+    "ipums-job-finding-by-nativity": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-07",
+        "rows": 274
+      }
+    },
+    "ipums-employment-by-nativity": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-08",
+        "rows": 278
+      }
+    },
+    "ipums-construction-by-nativity": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-08",
+        "rows": 24
+      }
+    },
+    "ipums-telework-by-age": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2025-12",
+        "rows": 6
+      }
+    },
+    "ipums-occupation-industry-switching": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "rows": 366
+      }
+    }
+  }
+}

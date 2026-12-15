@@ -14,7 +14,7 @@ window.RELEASES_INDEX = {
     "eci": {
       "title": "ECI Briefing",
       "latest": "2026-09",
-      "last_published_at": "2026-11-11T19:13:35Z",
+      "last_published_at": "2026-12-15T02:18:01Z",
       "months": [
         "2026-09"
       ],
@@ -51,7 +51,7 @@ window.RELEASES_INDEX = {
     "jolts": {
       "title": "JOLTS Briefing",
       "latest": "2026-10",
-      "last_published_at": "2026-12-01T15:21:43Z",
+      "last_published_at": "2026-12-15T02:27:37Z",
       "months": [
         "2026-10",
         "2026-09"
@@ -71,7 +71,7 @@ window.RELEASES_INDEX = {
     "productivity": {
       "title": "Productivity Briefing",
       "latest": "2026-09",
-      "last_published_at": "2026-12-13T23:36:16Z",
+      "last_published_at": "2026-12-15T02:28:07Z",
       "months": [
         "2026-09"
       ],

@@ -1,0 +1,19 @@
+{
+  "id": "ipums-young-college-age-gap",
+  "source": {
+    "path": "command_line_AI_projects/ongoing_young_unrate_college/update_2026_09/output/age_resid_annual_cps_00057.csv",
+    "script": "command_line_AI_projects/ongoing_young_unrate_college/update_2026_09/03_age_residuals.R",
+    "vintage": "IPUMS CPS 61 under the CPS 57 compatibility filename",
+    "source_sha256": "4ed62cb404ad1f8ed40228a0c624816dbbc035f64a931ac4fdb54a650dc0f31f",
+    "script_sha256": "419876d6266ecd420cfb3d692da91f903532cf4f981e3bbb1838a6663e039c37",
+    "file": "age_residuals.csv",
+    "sha256": "4ed62cb404ad1f8ed40228a0c624816dbbc035f64a931ac4fdb54a650dc0f31f"
+  },
+  "measure": "percentage points",
+  "params": null,
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "rows": 114
+  }
+}

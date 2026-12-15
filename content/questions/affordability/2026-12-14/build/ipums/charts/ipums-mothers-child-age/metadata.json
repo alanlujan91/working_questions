@@ -1,0 +1,23 @@
+{
+  "id": "ipums-mothers-child-age",
+  "source": {
+    "path": "command_line_AI_projects/ongoing_young_unrate_college/update_2026_09/output/refresh_2026-10-23/mothers_monthly.csv",
+    "script": "command_line_AI_projects/ongoing_young_unrate_college/update_2026_09/21_september_tables.R",
+    "vintage": "IPUMS CPS 61",
+    "source_sha256": "45a800036b09134368abf92a45434f6d4c343fdbf99a51ae31cad3b479bc5b50",
+    "script_sha256": "f665d896e438e5e3c68cbd3dab32c141ad7cecaee0ea4d89f736000f39bd50c7",
+    "file": "mothers.csv",
+    "sha256": "45a800036b09134368abf92a45434f6d4c343fdbf99a51ae31cad3b479bc5b50"
+  },
+  "measure": "percent",
+  "params": {
+    "measure": "participation",
+    "ages": "25-54",
+    "groups": ["Under 3", "Under 5", "Under 6"]
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "rows": 348
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "jobs-flow-contributions",
+  "method_version": 1,
+  "series": [
+    "LNS17000000",
+    "LNS17100000",
+    "LNS17200000",
+    "LNS17300000",
+    "LNS17400000",
+    "LNS17500000",
+    "LNS17600000",
+    "LNS17700000",
+    "LNS17800000",
+    "LNS17900000",
+    "LNS18000000",
+    "LNS18100000",
+    "LNS12000000",
+    "LNS13000000",
+    "LNS11000000",
+    "LNS15000000"
+  ],
+  "seasonal": "SA",
+  "units": "percentage points of the unemployment rate",
+  "population": "Civilian noninstitutional population, 16 and over (CPS gross flows)",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": null,
+  "summary": {
+    "latest_observation": "2026-11",
+    "du_pp": -0.113,
+    "decomposition_max_error_pp": 2.26e-15,
+    "stock_reconciliation_max_gap_k": 2,
+    "latest_margin_residual_pp": 0.015,
+    "max_abs_margin_since_2019_pp": 0.026
+  }
+}

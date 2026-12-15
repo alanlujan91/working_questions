@@ -1,0 +1,35 @@
+{
+  "id": "jolts-three-measures",
+  "calc": "three_measures",
+  "params": {
+    "display_start": "2021-01-01",
+    "baseline_start": "2019-01-01",
+    "baseline_end": "2019-12-01",
+    "baseline_label": "2019 avg",
+    "baseline_legend": "2019"
+  },
+  "seasonal": "SA",
+  "units": "percent",
+  "population": "Total nonfarm",
+  "denominator": "Employment (hires, quits); employment plus job openings (openings)",
+  "horizon": "monthly rate; each dashed line is the mean over the baseline window, in its own line's color",
+  "source": {
+    "script": "01_monthly_analysis.R:46-48 / scripts/02_jolts_scripts.R::draw_three_headlines -> graphics/three_measures.png. Interpretive title 'Hires and Quits Sit Below 2019 Levels; Job Openings Have Nearly Returned' replaced by a neutral title."
+  },
+  "series": [
+    "JTS000000000000000HIR",
+    "JTS000000000000000QUR",
+    "JTS000000000000000JOR"
+  ],
+  "run_id": "run-20261201T152033Z-8a59",
+  "summary": {
+    "latest_observation": "2026-10",
+    "baseline_window": "2019-01-01 to 2019-12-01 (inclusive)",
+    "hires_rate_pct": 3.4,
+    "quits_rate_pct": 2.1,
+    "openings_rate_pct": 4.6,
+    "hires_baseline_pct": 3.86667,
+    "quits_baseline_pct": 2.31667,
+    "openings_baseline_pct": 4.525
+  }
+}

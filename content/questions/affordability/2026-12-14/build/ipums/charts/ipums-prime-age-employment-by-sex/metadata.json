@@ -1,0 +1,28 @@
+{
+  "id": "ipums-prime-age-employment-by-sex",
+  "source": {
+    "path": "GitHub/blogs_2026_09_deportations_any_native_benefit/output/h3_native_prime_epop_by_sex_monthly.csv",
+    "script": "GitHub/blogs_2026_09_deportations_any_native_benefit/R/63_women_childcare.R",
+    "vintage": "IPUMS CPS 55 through August 2026",
+    "source_sha256": "6af018b0221eae31060955d02408f565278014a5884386c5bccb9247c8ba049b",
+    "script_sha256": "bac21611c03e23223acd5e4cd30d80b3e63c08e3c74b9b31a873a96a0842821e",
+    "file": "prime_sex.csv",
+    "sha256": "6af018b0221eae31060955d02408f565278014a5884386c5bccb9247c8ba049b"
+  },
+  "measure": "percent",
+  "params": {
+    "date": ["yr", "mo"],
+    "group": "sex",
+    "measure": "epop",
+    "scale": 100,
+    "labels": {
+      "Women": "Women",
+      "Men": "Men"
+    }
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-08",
+    "rows": 86
+  }
+}

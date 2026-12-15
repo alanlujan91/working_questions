@@ -1,0 +1,28 @@
+{
+  "id": "ipums-job-finding-by-nativity",
+  "source": {
+    "path": "GitHub/blogs_2026_09_deportations_any_native_benefit/output/h7_flows_monthly.csv",
+    "script": "GitHub/blogs_2026_09_deportations_any_native_benefit/R/06_flows.R",
+    "vintage": "IPUMS CPS 55 through August 2026",
+    "source_sha256": "b6eac6869b60aa835be4f5621bef15d4c056f82d0158cee2e389a5845161ed1e",
+    "script_sha256": "7c22bedb57b4406deaa29ade2881d72d7687f780389fca4e99c898811fcd7ce5",
+    "file": "flows.csv",
+    "sha256": "b6eac6869b60aa835be4f5621bef15d4c056f82d0158cee2e389a5845161ed1e"
+  },
+  "measure": "percent",
+  "params": {
+    "date": "date",
+    "scale": 100,
+    "group": "grp",
+    "measure": "UE",
+    "labels": {
+      "Native prime-age": "Native-born",
+      "Foreign-born prime-age": "Foreign-born"
+    }
+  },
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-07",
+    "rows": 274
+  }
+}

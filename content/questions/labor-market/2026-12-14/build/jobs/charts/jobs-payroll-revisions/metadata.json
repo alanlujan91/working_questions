@@ -1,0 +1,23 @@
+{
+  "id": "jobs-payroll-revisions",
+  "method_version": 1,
+  "series": [
+    "CES0000000001"
+  ],
+  "seasonal": "SA",
+  "units": "thousands of jobs, change over the month",
+  "population": "Total nonfarm payrolls (CES), establishment survey",
+  "run_id": "run-20261204T204109Z-cebd",
+  "aux_run_id": "revrun-20261204T133322Z-849c",
+  "summary": {
+    "latest_observation": "2026-11",
+    "latest_first_estimate_k": -6,
+    "prior_two_months_revision_k": -78,
+    "prior_two_months_direction": "revised down",
+    "ytd_avg_k": 71,
+    "prior_year_avg_k": 10,
+    "revisions_run": "revrun-20261204T133322Z-849c",
+    "reconciliation_max_abs_diff": 0,
+    "reconciliation_verdict": "ok"
+  }
+}

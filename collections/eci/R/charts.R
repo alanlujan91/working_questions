@@ -125,15 +125,16 @@ build_union <- function(ctx, ch) {
 # BLS's 12-month change, NSA, private industry: health insurance (CIU2150000000000A) and wages and salaries (CIU2020000000000A), from
 # display_start (the source's year >= 2002) where both exist. The source draws two windows (from 2002 and from 2018) and, in the long one only,
 # two dotted markers; here one chart carries both windows and both markers (the 2025 marker also shows in the short window).
-# The ECI is an index of employer cost per hour: this is cost growth, not dollars. The shaded gap is not drawn.
+# The ECI is an index of employer cost per hour: this is cost growth, not dollars. Faint difference shading shows which series is rising faster.
 build_health_vs_wages <- function(ctx, ch) {
   p <- ch$params; cfg <- ctx$cfg; cl <- pal(cfg); h <- get_eci(ctx, "health_12m_nsa"); w <- get_eci(ctx, "wages_12m_nsa")
   stop_if_stale(h$date, ctx$ref, "Health insurance"); stop_if_stale(w$date, ctx$ref, "Wages and salaries")
   d <- merge(data.frame(date = w$date, wages = w$value), data.frame(date = h$date, health = h$value), by = "date"); d <- d[order(d$date), ]; d <- d[as.integer(format(d$date, "%Y")) >= as.integer(p$display_start_year), ]
   last <- d[d$date == ctx$ref, ]; if (nrow(last) != 1) stop("Health insurance and wages are unavailable for the reference quarter (", quarter_label(ctx$ref), ").", call. = FALSE)
   spec <- list(schema = 1L, id = ch$id, type = "line", title = ch$title_neutral,
-    subtitle = "Employer cost per hour, private industry, twelve-month percent change.", caption = credit(ctx, source = "BLS, ECI, not seasonally adjusted."),
+    subtitle = "Employer cost per hour, private industry, twelve-month percent change. Shading shows which series is rising faster.", caption = credit(ctx, source = "BLS, ECI, not seasonally adjusted."),
     series = list(list(key = "health", label = "Health insurance", color = cl$coral), list(key = "wages", label = "Wages and salaries", color = cl$navy)),
+    difference_fill = list(opacity = 0.14),
     y = list(suffix = "%", decimals = 1), show_latest = TRUE,
     vlines = lapply(p$vlines, \(v) list(date = v$date, label = v$label, color = cl[[v$color]])),
     windows = list(list(id = "2018", label = "Since 2018 Q1", start = "2018-01-01"), list(id = "max", label = paste0("Max (", quarter_label(d$date[1]), ")"), start = NULL)),

@@ -1,0 +1,19 @@
+{
+  "id": "ipums-young-workers-by-industry",
+  "source": {
+    "path": "command_line_AI_projects/ongoing_young_unrate_college/industry_age_2026_10_25/output/annual_age_profiles.csv",
+    "script": "command_line_AI_projects/ongoing_young_unrate_college/industry_age_2026_10_25/03_analyze.R",
+    "vintage": "IPUMS CPS 63",
+    "source_sha256": "53f44986c8ec39a51a6d66eb055815c3198807ca4fbfca0f458fb4734e62823b",
+    "script_sha256": "c6bda2bd643cc0d55e27af94566b9cbccda502e42cb51ed536a1bdab88660843",
+    "file": "age_profiles.csv",
+    "sha256": "53f44986c8ec39a51a6d66eb055815c3198807ca4fbfca0f458fb4734e62823b"
+  },
+  "measure": "percent",
+  "params": null,
+  "run_id": "run-20261123T013938Z-ae5f",
+  "summary": {
+    "latest_observation": "2026-09",
+    "rows": 36
+  }
+}

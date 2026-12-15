@@ -1,0 +1,747 @@
+{
+  "schema": 1,
+  "id": "jobs-unemployment-reasons",
+  "type": "line",
+  "title": "Unemployment rate by category of unemployment",
+  "subtitle": "Unemployed persons in each category as a share of the civilian labor force, in percentage points of the unemployment rate. Latest: November 2026.",
+  "caption": "BLS, CPS, seasonally adjusted. Each category is its SA unemployment level divided by the SA civilian labor force level. Dashed lines are each category's 2024 average. No observation for October 2025. The line is drawn straight across the missing month for display only. Mike Konczal.",
+  "series": [
+    {
+      "key": "job_leavers",
+      "label": "Job Leavers Unemployment Rate",
+      "color": "#2c3254"
+    },
+    {
+      "key": "not_on_temporary_layoff",
+      "label": "Job Losers Not on Temporary Layoff",
+      "color": "#2D779C"
+    },
+    {
+      "key": "on_temporary_layoff",
+      "label": "Job Losers on Temporary Layoff",
+      "color": "#ff8361"
+    },
+    {
+      "key": "entrants",
+      "label": "New Entrants and Reentrants",
+      "color": "#70ad8f"
+    }
+  ],
+  "y": {
+    "suffix": "%",
+    "decimals": 2
+  },
+  "ref_lines": [
+    {
+      "value": 0.4812,
+      "label": null,
+      "color": "#2c3254"
+    },
+    {
+      "value": 1.4235,
+      "label": null,
+      "color": "#2D779C"
+    },
+    {
+      "value": 0.511,
+      "label": null,
+      "color": "#ff8361"
+    },
+    {
+      "value": 1.6026,
+      "label": null,
+      "color": "#70ad8f"
+    }
+  ],
+  "show_latest": true,
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2025",
+      "label": "Since Jan 2025",
+      "start": "2025-01-01"
+    },
+    {
+      "id": "2023",
+      "label": "Since Jan 2023",
+      "start": "2023-01-01"
+    },
+    {
+      "id": "max",
+      "label": "Max (2019)",
+      "start": null
+    }
+  ],
+  "default_window": "2023",
+  "data": [
+    {
+      "date": "2019-01-01",
+      "job_leavers": 0.4952,
+      "not_on_temporary_layoff": 1.3267,
+      "on_temporary_layoff": 0.5897,
+      "entrants": 1.5832
+    },
+    {
+      "date": "2019-02-01",
+      "job_leavers": 0.5129,
+      "not_on_temporary_layoff": 1.2448,
+      "on_temporary_layoff": 0.4804,
+      "entrants": 1.5393
+    },
+    {
+      "date": "2019-03-01",
+      "job_leavers": 0.4757,
+      "not_on_temporary_layoff": 1.2081,
+      "on_temporary_layoff": 0.5175,
+      "entrants": 1.6034
+    },
+    {
+      "date": "2019-04-01",
+      "job_leavers": 0.4441,
+      "not_on_temporary_layoff": 1.2326,
+      "on_temporary_layoff": 0.4681,
+      "entrants": 1.5543
+    },
+    {
+      "date": "2019-05-01",
+      "job_leavers": 0.5081,
+      "not_on_temporary_layoff": 1.1103,
+      "on_temporary_layoff": 0.5358,
+      "entrants": 1.5048
+    },
+    {
+      "date": "2019-06-01",
+      "job_leavers": 0.5497,
+      "not_on_temporary_layoff": 1.1712,
+      "on_temporary_layoff": 0.4768,
+      "entrants": 1.4243
+    },
+    {
+      "date": "2019-07-01",
+      "job_leavers": 0.5141,
+      "not_on_temporary_layoff": 1.211,
+      "on_temporary_layoff": 0.5324,
+      "entrants": 1.4396
+    },
+    {
+      "date": "2019-08-01",
+      "job_leavers": 0.4848,
+      "not_on_temporary_layoff": 1.223,
+      "on_temporary_layoff": 0.4952,
+      "entrants": 1.4221
+    },
+    {
+      "date": "2019-09-01",
+      "job_leavers": 0.5064,
+      "not_on_temporary_layoff": 1.0982,
+      "on_temporary_layoff": 0.4656,
+      "entrants": 1.398
+    },
+    {
+      "date": "2019-10-01",
+      "job_leavers": 0.5079,
+      "not_on_temporary_layoff": 1.1714,
+      "on_temporary_layoff": 0.5018,
+      "entrants": 1.4092
+    },
+    {
+      "date": "2019-11-01",
+      "job_leavers": 0.4675,
+      "not_on_temporary_layoff": 1.2171,
+      "on_temporary_layoff": 0.4857,
+      "entrants": 1.3733
+    },
+    {
+      "date": "2019-12-01",
+      "job_leavers": 0.5052,
+      "not_on_temporary_layoff": 1.1809,
+      "on_temporary_layoff": 0.4888,
+      "entrants": 1.3667
+    },
+    {
+      "date": "2020-01-01",
+      "job_leavers": 0.5062,
+      "not_on_temporary_layoff": 1.2039,
+      "on_temporary_layoff": 0.3869,
+      "entrants": 1.4935
+    },
+    {
+      "date": "2020-02-01",
+      "job_leavers": 0.4657,
+      "not_on_temporary_layoff": 1.1613,
+      "on_temporary_layoff": 0.467,
+      "entrants": 1.4124
+    },
+    {
+      "date": "2020-03-01",
+      "job_leavers": 0.4343,
+      "not_on_temporary_layoff": 1.3109,
+      "on_temporary_layoff": 1.258,
+      "entrants": 1.4358
+    },
+    {
+      "date": "2020-04-01",
+      "job_leavers": 0.3513,
+      "not_on_temporary_layoff": 1.6587,
+      "on_temporary_layoff": 11.5519,
+      "entrants": 1.1915
+    },
+    {
+      "date": "2020-05-01",
+      "job_leavers": 0.3485,
+      "not_on_temporary_layoff": 1.8431,
+      "on_temporary_layoff": 9.6837,
+      "entrants": 1.377
+    },
+    {
+      "date": "2020-06-01",
+      "job_leavers": 0.3519,
+      "not_on_temporary_layoff": 2.2745,
+      "on_temporary_layoff": 6.5846,
+      "entrants": 1.7901
+    },
+    {
+      "date": "2020-07-01",
+      "job_leavers": 0.3666,
+      "not_on_temporary_layoff": 2.2962,
+      "on_temporary_layoff": 5.7877,
+      "entrants": 1.7692
+    },
+    {
+      "date": "2020-08-01",
+      "job_leavers": 0.3827,
+      "not_on_temporary_layoff": 2.5438,
+      "on_temporary_layoff": 3.8337,
+      "entrants": 1.6042
+    },
+    {
+      "date": "2020-09-01",
+      "job_leavers": 0.5026,
+      "not_on_temporary_layoff": 2.787,
+      "on_temporary_layoff": 2.885,
+      "entrants": 1.637
+    },
+    {
+      "date": "2020-10-01",
+      "job_leavers": 0.4751,
+      "not_on_temporary_layoff": 2.7857,
+      "on_temporary_layoff": 1.9838,
+      "entrants": 1.5584
+    },
+    {
+      "date": "2020-11-01",
+      "job_leavers": 0.4283,
+      "not_on_temporary_layoff": 2.9073,
+      "on_temporary_layoff": 1.7431,
+      "entrants": 1.5726
+    },
+    {
+      "date": "2020-12-01",
+      "job_leavers": 0.4691,
+      "not_on_temporary_layoff": 2.6321,
+      "on_temporary_layoff": 1.9049,
+      "entrants": 1.7282
+    },
+    {
+      "date": "2021-01-01",
+      "job_leavers": 0.406,
+      "not_on_temporary_layoff": 2.6774,
+      "on_temporary_layoff": 1.7116,
+      "entrants": 1.6217
+    },
+    {
+      "date": "2021-02-01",
+      "job_leavers": 0.4399,
+      "not_on_temporary_layoff": 2.7052,
+      "on_temporary_layoff": 1.4016,
+      "entrants": 1.7111
+    },
+    {
+      "date": "2021-03-01",
+      "job_leavers": 0.4762,
+      "not_on_temporary_layoff": 2.5923,
+      "on_temporary_layoff": 1.2665,
+      "entrants": 1.7496
+    },
+    {
+      "date": "2021-04-01",
+      "job_leavers": 0.5081,
+      "not_on_temporary_layoff": 2.6263,
+      "on_temporary_layoff": 1.3153,
+      "entrants": 1.6692
+    },
+    {
+      "date": "2021-05-01",
+      "job_leavers": 0.4963,
+      "not_on_temporary_layoff": 2.4402,
+      "on_temporary_layoff": 1.1417,
+      "entrants": 1.6734
+    },
+    {
+      "date": "2021-06-01",
+      "job_leavers": 0.5893,
+      "not_on_temporary_layoff": 2.4497,
+      "on_temporary_layoff": 1.0744,
+      "entrants": 1.7338
+    },
+    {
+      "date": "2021-07-01",
+      "job_leavers": 0.5738,
+      "not_on_temporary_layoff": 2.3071,
+      "on_temporary_layoff": 0.7905,
+      "entrants": 1.7221
+    },
+    {
+      "date": "2021-08-01",
+      "job_leavers": 0.5145,
+      "not_on_temporary_layoff": 1.9873,
+      "on_temporary_layoff": 0.7652,
+      "entrants": 1.8115
+    },
+    {
+      "date": "2021-09-01",
+      "job_leavers": 0.4881,
+      "not_on_temporary_layoff": 1.8253,
+      "on_temporary_layoff": 0.6999,
+      "entrants": 1.6909
+    },
+    {
+      "date": "2021-10-01",
+      "job_leavers": 0.5225,
+      "not_on_temporary_layoff": 1.6397,
+      "on_temporary_layoff": 0.6251,
+      "entrants": 1.6638
+    },
+    {
+      "date": "2021-11-01",
+      "job_leavers": 0.5153,
+      "not_on_temporary_layoff": 1.5261,
+      "on_temporary_layoff": 0.527,
+      "entrants": 1.5723
+    },
+    {
+      "date": "2021-12-01",
+      "job_leavers": 0.4432,
+      "not_on_temporary_layoff": 1.4212,
+      "on_temporary_layoff": 0.4776,
+      "entrants": 1.5899
+    },
+    {
+      "date": "2022-01-01",
+      "job_leavers": 0.5788,
+      "not_on_temporary_layoff": 1.4045,
+      "on_temporary_layoff": 0.6039,
+      "entrants": 1.4779
+    },
+    {
+      "date": "2022-02-01",
+      "job_leavers": 0.5861,
+      "not_on_temporary_layoff": 1.3038,
+      "on_temporary_layoff": 0.5275,
+      "entrants": 1.4453
+    },
+    {
+      "date": "2022-03-01",
+      "job_leavers": 0.4773,
+      "not_on_temporary_layoff": 1.2297,
+      "on_temporary_layoff": 0.4462,
+      "entrants": 1.5249
+    },
+    {
+      "date": "2022-04-01",
+      "job_leavers": 0.484,
+      "not_on_temporary_layoff": 1.2158,
+      "on_temporary_layoff": 0.5493,
+      "entrants": 1.4459
+    },
+    {
+      "date": "2022-05-01",
+      "job_leavers": 0.4733,
+      "not_on_temporary_layoff": 1.1401,
+      "on_temporary_layoff": 0.4989,
+      "entrants": 1.5088
+    },
+    {
+      "date": "2022-06-01",
+      "job_leavers": 0.5114,
+      "not_on_temporary_layoff": 1.1136,
+      "on_temporary_layoff": 0.4602,
+      "entrants": 1.508
+    },
+    {
+      "date": "2022-07-01",
+      "job_leavers": 0.5144,
+      "not_on_temporary_layoff": 1.091,
+      "on_temporary_layoff": 0.5248,
+      "entrants": 1.4036
+    },
+    {
+      "date": "2022-08-01",
+      "job_leavers": 0.5484,
+      "not_on_temporary_layoff": 1.1837,
+      "on_temporary_layoff": 0.495,
+      "entrants": 1.358
+    },
+    {
+      "date": "2022-09-01",
+      "job_leavers": 0.5487,
+      "not_on_temporary_layoff": 1.047,
+      "on_temporary_layoff": 0.4898,
+      "entrants": 1.3758
+    },
+    {
+      "date": "2022-10-01",
+      "job_leavers": 0.5236,
+      "not_on_temporary_layoff": 1.1202,
+      "on_temporary_layoff": 0.5084,
+      "entrants": 1.4306
+    },
+    {
+      "date": "2022-11-01",
+      "job_leavers": 0.5024,
+      "not_on_temporary_layoff": 1.1837,
+      "on_temporary_layoff": 0.4781,
+      "entrants": 1.4276
+    },
+    {
+      "date": "2022-12-01",
+      "job_leavers": 0.4958,
+      "not_on_temporary_layoff": 1.1128,
+      "on_temporary_layoff": 0.4758,
+      "entrants": 1.4044
+    },
+    {
+      "date": "2023-01-01",
+      "job_leavers": 0.5303,
+      "not_on_temporary_layoff": 1.104,
+      "on_temporary_layoff": 0.4574,
+      "entrants": 1.4282
+    },
+    {
+      "date": "2023-02-01",
+      "job_leavers": 0.5347,
+      "not_on_temporary_layoff": 1.177,
+      "on_temporary_layoff": 0.4921,
+      "entrants": 1.4131
+    },
+    {
+      "date": "2023-03-01",
+      "job_leavers": 0.5033,
+      "not_on_temporary_layoff": 1.2645,
+      "on_temporary_layoff": 0.4859,
+      "entrants": 1.2969
+    },
+    {
+      "date": "2023-04-01",
+      "job_leavers": 0.4716,
+      "not_on_temporary_layoff": 1.1369,
+      "on_temporary_layoff": 0.4428,
+      "entrants": 1.3979
+    },
+    {
+      "date": "2023-05-01",
+      "job_leavers": 0.4638,
+      "not_on_temporary_layoff": 1.317,
+      "on_temporary_layoff": 0.4668,
+      "entrants": 1.4075
+    },
+    {
+      "date": "2023-06-01",
+      "job_leavers": 0.4786,
+      "not_on_temporary_layoff": 1.2045,
+      "on_temporary_layoff": 0.4756,
+      "entrants": 1.3932
+    },
+    {
+      "date": "2023-07-01",
+      "job_leavers": 0.5109,
+      "not_on_temporary_layoff": 1.1856,
+      "on_temporary_layoff": 0.4193,
+      "entrants": 1.4273
+    },
+    {
+      "date": "2023-08-01",
+      "job_leavers": 0.4793,
+      "not_on_temporary_layoff": 1.2673,
+      "on_temporary_layoff": 0.4876,
+      "entrants": 1.489
+    },
+    {
+      "date": "2023-09-01",
+      "job_leavers": 0.474,
+      "not_on_temporary_layoff": 1.2264,
+      "on_temporary_layoff": 0.4901,
+      "entrants": 1.5555
+    },
+    {
+      "date": "2023-10-01",
+      "job_leavers": 0.4772,
+      "not_on_temporary_layoff": 1.3146,
+      "on_temporary_layoff": 0.5249,
+      "entrants": 1.4899
+    },
+    {
+      "date": "2023-11-01",
+      "job_leavers": 0.4866,
+      "not_on_temporary_layoff": 1.2856,
+      "on_temporary_layoff": 0.5319,
+      "entrants": 1.3832
+    },
+    {
+      "date": "2023-12-01",
+      "job_leavers": 0.4941,
+      "not_on_temporary_layoff": 1.297,
+      "on_temporary_layoff": 0.5442,
+      "entrants": 1.4368
+    },
+    {
+      "date": "2024-01-01",
+      "job_leavers": 0.4728,
+      "not_on_temporary_layoff": 1.3042,
+      "on_temporary_layoff": 0.517,
+      "entrants": 1.4488
+    },
+    {
+      "date": "2024-02-01",
+      "job_leavers": 0.4237,
+      "not_on_temporary_layoff": 1.4293,
+      "on_temporary_layoff": 0.4935,
+      "entrants": 1.5474
+    },
+    {
+      "date": "2024-03-01",
+      "job_leavers": 0.4893,
+      "not_on_temporary_layoff": 1.3501,
+      "on_temporary_layoff": 0.4721,
+      "entrants": 1.546
+    },
+    {
+      "date": "2024-04-01",
+      "job_leavers": 0.4675,
+      "not_on_temporary_layoff": 1.4018,
+      "on_temporary_layoff": 0.5104,
+      "entrants": 1.5066
+    },
+    {
+      "date": "2024-05-01",
+      "job_leavers": 0.432,
+      "not_on_temporary_layoff": 1.4111,
+      "on_temporary_layoff": 0.4964,
+      "entrants": 1.6054
+    },
+    {
+      "date": "2024-06-01",
+      "job_leavers": 0.4487,
+      "not_on_temporary_layoff": 1.411,
+      "on_temporary_layoff": 0.4886,
+      "entrants": 1.6854
+    },
+    {
+      "date": "2024-07-01",
+      "job_leavers": 0.5089,
+      "not_on_temporary_layoff": 1.4478,
+      "on_temporary_layoff": 0.6479,
+      "entrants": 1.6782
+    },
+    {
+      "date": "2024-08-01",
+      "job_leavers": 0.5033,
+      "not_on_temporary_layoff": 1.4564,
+      "on_temporary_layoff": 0.5152,
+      "entrants": 1.682
+    },
+    {
+      "date": "2024-09-01",
+      "job_leavers": 0.485,
+      "not_on_temporary_layoff": 1.3844,
+      "on_temporary_layoff": 0.5348,
+      "entrants": 1.5985
+    },
+    {
+      "date": "2024-10-01",
+      "job_leavers": 0.4763,
+      "not_on_temporary_layoff": 1.5095,
+      "on_temporary_layoff": 0.4858,
+      "entrants": 1.6348
+    },
+    {
+      "date": "2024-11-01",
+      "job_leavers": 0.5064,
+      "not_on_temporary_layoff": 1.5543,
+      "on_temporary_layoff": 0.4571,
+      "entrants": 1.6969
+    },
+    {
+      "date": "2024-12-01",
+      "job_leavers": 0.5608,
+      "not_on_temporary_layoff": 1.4219,
+      "on_temporary_layoff": 0.5133,
+      "entrants": 1.6017
+    },
+    {
+      "date": "2025-01-01",
+      "job_leavers": 0.5331,
+      "not_on_temporary_layoff": 1.416,
+      "on_temporary_layoff": 0.4903,
+      "entrants": 1.6403
+    },
+    {
+      "date": "2025-02-01",
+      "job_leavers": 0.5368,
+      "not_on_temporary_layoff": 1.4715,
+      "on_temporary_layoff": 0.4805,
+      "entrants": 1.6927
+    },
+    {
+      "date": "2025-03-01",
+      "job_leavers": 0.5093,
+      "not_on_temporary_layoff": 1.4668,
+      "on_temporary_layoff": 0.4794,
+      "entrants": 1.7141
+    },
+    {
+      "date": "2025-04-01",
+      "job_leavers": 0.4993,
+      "not_on_temporary_layoff": 1.5095,
+      "on_temporary_layoff": 0.5104,
+      "entrants": 1.724
+    },
+    {
+      "date": "2025-05-01",
+      "job_leavers": 0.4141,
+      "not_on_temporary_layoff": 1.5133,
+      "on_temporary_layoff": 0.5156,
+      "entrants": 1.7743
+    },
+    {
+      "date": "2025-06-01",
+      "job_leavers": 0.4842,
+      "not_on_temporary_layoff": 1.4309,
+      "on_temporary_layoff": 0.5089,
+      "entrants": 1.6921
+    },
+    {
+      "date": "2025-07-01",
+      "job_leavers": 0.4606,
+      "not_on_temporary_layoff": 1.4506,
+      "on_temporary_layoff": 0.5516,
+      "entrants": 1.8667
+    },
+    {
+      "date": "2025-08-01",
+      "job_leavers": 0.4597,
+      "not_on_temporary_layoff": 1.4981,
+      "on_temporary_layoff": 0.5212,
+      "entrants": 1.812
+    },
+    {
+      "date": "2025-09-01",
+      "job_leavers": 0.5022,
+      "not_on_temporary_layoff": 1.5649,
+      "on_temporary_layoff": 0.4928,
+      "entrants": 1.8387
+    },
+    {
+      "date": "2025-10-01"
+    },
+    {
+      "date": "2025-11-01",
+      "job_leavers": 0.5019,
+      "not_on_temporary_layoff": 1.4912,
+      "on_temporary_layoff": 0.5841,
+      "entrants": 1.9669
+    },
+    {
+      "date": "2025-12-01",
+      "job_leavers": 0.4851,
+      "not_on_temporary_layoff": 1.4834,
+      "on_temporary_layoff": 0.5417,
+      "entrants": 1.8525
+    },
+    {
+      "date": "2026-01-01",
+      "job_leavers": 0.6089,
+      "not_on_temporary_layoff": 1.5587,
+      "on_temporary_layoff": 0.4922,
+      "entrants": 1.7388
+    },
+    {
+      "date": "2026-02-01",
+      "job_leavers": 0.5086,
+      "not_on_temporary_layoff": 1.5802,
+      "on_temporary_layoff": 0.5426,
+      "entrants": 1.833
+    },
+    {
+      "date": "2026-03-01",
+      "job_leavers": 0.528,
+      "not_on_temporary_layoff": 1.4851,
+      "on_temporary_layoff": 0.5156,
+      "entrants": 1.745
+    },
+    {
+      "date": "2026-04-01",
+      "job_leavers": 0.4965,
+      "not_on_temporary_layoff": 1.5265,
+      "on_temporary_layoff": 0.5394,
+      "entrants": 1.8159
+    },
+    {
+      "date": "2026-05-01",
+      "job_leavers": 0.5386,
+      "not_on_temporary_layoff": 1.5322,
+      "on_temporary_layoff": 0.4574,
+      "entrants": 1.7798
+    },
+    {
+      "date": "2026-06-01",
+      "job_leavers": 0.4582,
+      "not_on_temporary_layoff": 1.4827,
+      "on_temporary_layoff": 0.4535,
+      "entrants": 1.7767
+    },
+    {
+      "date": "2026-07-01",
+      "job_leavers": 0.469,
+      "not_on_temporary_layoff": 1.4122,
+      "on_temporary_layoff": 0.5447,
+      "entrants": 1.7056
+    },
+    {
+      "date": "2026-08-01",
+      "job_leavers": 0.5384,
+      "not_on_temporary_layoff": 1.4172,
+      "on_temporary_layoff": 0.4942,
+      "entrants": 1.6722
+    },
+    {
+      "date": "2026-09-01",
+      "job_leavers": 0.4352,
+      "not_on_temporary_layoff": 1.3826,
+      "on_temporary_layoff": 0.4963,
+      "entrants": 1.8248
+    },
+    {
+      "date": "2026-10-01",
+      "job_leavers": 0.4488,
+      "not_on_temporary_layoff": 1.4061,
+      "on_temporary_layoff": 0.4488,
+      "entrants": 1.8016
+    },
+    {
+      "date": "2026-11-01",
+      "job_leavers": 0.4938,
+      "not_on_temporary_layoff": 1.3771,
+      "on_temporary_layoff": 0.4334,
+      "entrants": 1.7102
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}
