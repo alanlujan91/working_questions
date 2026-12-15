@@ -15,6 +15,7 @@ root <- file.path(dirname(cal), "public")   # analysis_url values are relative t
 out_path <- args$out %||% file.path(root, "calendar", "assets", "calendar.json")
 snap_root <- args[["snapshot-root"]] %||% file.path(cal, "work", "snapshots")
 cov_path <- args$coverage %||% file.path(cal, "config", "coverage.csv")
+urls_path <- args[["release-urls"]] %||% file.path(cal, "config", "release_urls.csv")
 accept_review <- isTRUE(args[["accept-review"]])
 dir.create(dirname(out_path), recursive = TRUE, showWarnings = FALSE)
 
@@ -32,7 +33,8 @@ run <- function() {
   })
   current <- load_calendar_json(out_path)
   cov <- read_coverage(cov_path, root)
-  body <- assemble_calendar(snaps, current, cov)
+  release_urls <- read_release_urls(urls_path)
+  body <- assemble_calendar(snaps, current, cov, release_urls)
 
   build_id <- sprintf("build-%s-%s", utc_compact(), substr(body$content_hash, 1, 4))
   bdir <- file.path(cal, "work", "builds", build_id)
@@ -45,7 +47,9 @@ run <- function() {
   dir.create(bdir, recursive = TRUE)   # only successful builds leave a record
   file.copy(tmp, file.path(bdir, "calendar.json"))
   jsonlite::write_json(list(build_id = build_id, built_at = utc_now(), content_hash = body$content_hash, snapshots = ids,
-                            accepted_review = accept_review, coverage_sha256 = sha256_file(cov_path), event_count = nrow(body$events),
+                            accepted_review = accept_review, coverage_sha256 = sha256_file(cov_path),
+                            release_urls_sha256 = if (file.exists(urls_path)) sha256_file(urls_path) else NA_character_,
+                            event_count = nrow(body$events),
                             covered_events = sum(body$events$covered)),
                        file.path(bdir, "build.json"), auto_unbox = TRUE, pretty = TRUE)
   # Same content as a script file so pages also work when opened directly from disk (fetch is blocked on file://).

@@ -136,5 +136,19 @@ check("build accepts a current calendar that predates target_month",
         nrow(r$events) == nrow(ev) + nrow(u) && "target_month" %in% names(r$events) })
 check("built file with wrong count fails validation", length(validate_built(out, tmp, 1)) > 0)
 
+## --- Canonical release URLs ----------------------------------------------------------------------------------
+write_urls <- function(rows) { p <- file.path(tmp, "urls.csv"); writeLines(c(paste(RELEASE_URL_COLS, collapse = ","), rows), p); p }
+rurls <- read_release_urls(write_urls(c("BLS,producer-price-index,https://www.bls.gov/ppi/", "BEA,gdp,https://www.bea.gov/data/gdp/gross-domestic-product")))
+cal_u <- assemble_calendar(list(mk_snap(ev, "BLS", "snap-a"), mk_snap(bn, "BEA", "snap-b")), NULL, cov, rurls)
+check("BLS release uses canonical release_url from release_urls.csv",
+      cal_u$events$release_url[cal_u$events$release_type == "producer-price-index"] == "https://www.bls.gov/ppi/")
+check("BEA published release keeps specific news URL while future BEA release gets canonical landing page",
+      cal_u$events$release_url[grepl("Advance", cal_u$events$official_title)] == "https://www.bea.gov/news/2026/gdp-advance-q4-2025" &&
+        cal_u$events$release_url[grepl("Second Estimate", cal_u$events$official_title)] == "https://www.bea.gov/data/gdp/gross-domestic-product")
+check("unmapped release falls back to source_url",
+      cal_u$events$release_url[cal_u$events$release_type == "real-earnings"] == cal_u$events$source_url[cal_u$events$release_type == "real-earnings"])
+check("duplicate release_urls row is rejected", fails(read_release_urls(write_urls(c("BLS,ppi,https://www.bls.gov/ppi/", "BLS,ppi,https://www.bls.gov/ppi/"))), "duplicate"))
+check("real release_urls.csv validates cleanly", nrow(read_release_urls(file.path(cal, "config", "release_urls.csv"))) >= 70)
+
 cat(sprintf("\n%d passed, %d failed\n", n_pass, n_fail))
 if (n_fail) quit(status = 1)

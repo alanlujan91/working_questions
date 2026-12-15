@@ -221,11 +221,14 @@ var WQ = (function () {
         var p = e.release_date.split('-'), dow = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay();
         var li = el('li', e.release_date === todayIso ? 'is-today' : '');
         var href = e.covered && idx && WQ.briefingFor(e, idx);
+        var coveredHref = href || WQ.latestFor(e);
+        var extHref = !e.covered && e.release_url;
         var a = el('a', 'when', DAYS[dow].slice(0, 3) + ', ' + MONTHS[+p[1] - 1].slice(0, 3) + ' ' + (+p[2]) + (e.release_date === todayIso ? ' (Today)' : ''));
-        a.href = href || WQ.latestFor(e) || ('calendar/index.html#' + e.release_date);
+        a.href = coveredHref || extHref || ('calendar/index.html#' + e.release_date);
+        if (extHref) { a.target = '_blank'; a.rel = 'noopener'; }
         li.appendChild(a);
         li.appendChild(el('span', 'what', e.official_title + (e.reference_period && e.official_title.indexOf(e.reference_period) < 0 ? ' · ' + e.reference_period : '')));
-        var meta = el('span', 'meta', clock(e.release_time) + ' · ' + e.agency); li.appendChild(meta);
+        var meta = el('span', 'meta', clock(e.release_time) + ' · ' + e.agency + (extHref ? ' ↗' : '')); li.appendChild(meta);
         if (e.covered) { li.appendChild(document.createTextNode(' ')); li.appendChild(el('span', 'tag', href ? 'Briefing posted' : 'Covered here')); }
         ag.appendChild(li);
       });
