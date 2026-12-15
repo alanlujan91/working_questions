@@ -14,20 +14,45 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 
 /* Editorial breakout figure on the About page */
 .about-fig{margin:30px 0 34px;padding:18px 0 16px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);background:var(--bg)}
-.about-fig-wide{width:min(880px, calc(100vw - 44px));margin-left:50%;transform:translateX(-50%)}
+.about-fig-wide{width:min(900px, calc(100vw - 44px));margin-left:50%;transform:translateX(-50%)}
 .about-fig svg{display:block;width:100%;height:auto;font-family:var(--body)}
-.about-fig figcaption{font:400 13.5px/1.5 var(--body);color:var(--muted);margin:12px 0 0}
+.about-fig figcaption{font:400 13.5px/1.5 var(--body);color:var(--muted);margin:14px 0 0}
 
-.ab-ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px;margin-top:12px;padding:12px 14px;background:var(--wash)}
-.ab-btns{display:flex;flex-wrap:wrap;gap:6px}
-.ab-step,.ab-replay{appearance:none;border:1px solid var(--rule);border-radius:var(--radius);background:var(--bg);color:var(--ink);font:500 13px/1.2 var(--body);padding:6px 11px;cursor:pointer;transition:background-color .14s ease,border-color .14s ease,color .14s ease}
-.ab-step:hover,.ab-replay:hover{border-color:var(--accent);background:var(--tint)}
-.ab-step[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#ffffff}
-.ab-replay{color:var(--accent)}
-.ab-step:focus-visible,.ab-replay:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.ab-status{font:400 13.5px/1.5 var(--body);color:var(--ink);margin:0;flex:1 1 280px}
-.ab-status strong{color:var(--accent);font-weight:600}
-.ab-status .warn{color:#d55e00;font-weight:600}
+/* Static 3-stage labor-augmenting task model */
+.tm-legend{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin:0 0 14px;font:500 12.5px/1.2 var(--body);color:var(--muted)}
+.tm-leg-item{display:inline-flex;align-items:center;gap:7px}
+.tm-sw{width:13px;height:13px;border-radius:var(--radius);flex-shrink:0;display:inline-block}
+.tm-sw-ai{background:var(--ink)}
+.tm-sw-me{background:var(--accent)}
+.tm-sw-new{background:var(--chart-2)}
+.tm-sw-offload{background:var(--wash);border:1px solid var(--rule)}
 
+.tm-grid{display:grid;grid-template-columns:195px minmax(0,1fr);gap:0 20px;align-items:stretch}
+.tm-spectrum{grid-column:2;display:flex;justify-content:space-between;font:600 11.5px/1.2 var(--body);margin:0 0 10px;padding:0 2px}
+.tm-spectrum-left{color:var(--muted)}
+.tm-spectrum-right{color:var(--accent)}
+.tm-row{display:contents}
+.tm-rail{padding:14px 0 18px;border-top:1px solid var(--rule);display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.tm-stage{padding:14px 0 18px;border-top:1px solid var(--rule);min-width:0;display:flex;align-items:center}
+.tm-row:first-of-type .tm-rail,.tm-row:first-of-type .tm-stage{border-top:none;padding-top:4px}
+.tm-title{margin:0 0 4px;font:600 14.5px/1.25 var(--body);color:var(--ink)}
+.tm-title-warn{color:var(--chart-2)}
+.tm-title-teal{color:var(--accent)}
+.prose p.tm-desc,.tm-desc{margin:0;font:400 13px/1.45 var(--body);color:var(--muted)}
+
+.tm-week{margin-top:4px}
+.tm-week-lbl{display:flex;justify-content:space-between;gap:8px;font:500 11px/1.2 var(--body);color:var(--muted);margin-bottom:4px;font-variant-numeric:tabular-nums}
+.tm-week-warn{color:var(--chart-2);font-weight:600}
+.tm-week-teal{color:var(--accent);font-weight:600}
+.tm-bar{display:flex;height:10px;width:100%;border:1px solid var(--ink);background:var(--bg);overflow:hidden}
+.tm-seg-me{background:var(--accent)}
+.tm-seg-new{background:var(--chart-2)}
+.tm-seg-freed{background:var(--wash)}
+
+@media(max-width:740px){
+  .tm-grid{grid-template-columns:1fr;gap:0}
+  .tm-spectrum{grid-column:1;margin-top:8px}
+  .tm-rail{padding:14px 0 8px;border-top:1px solid var(--rule)}
+  .tm-stage{padding:4px 0 16px;border-top:none}
+}
 @media(max-width:600px){.prose h2{font-size:26px}.prose p,.prose ul,.prose ol{font-size:17px}.about-fig-wide{width:100%;margin-left:0;transform:none}}
-@media(prefers-reduced-motion:reduce){.ab-step,.ab-replay{transition:none}}

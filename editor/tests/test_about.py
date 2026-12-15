@@ -51,12 +51,15 @@ class AboutRenderTest(unittest.TestCase):
             self.assertIn(f'data-fmt="{fmt}"', html)
         self.assertIn('id="link-dialog"', html)
 
-    def test_labor_augmenting_figure_marker_renders_and_loads_script(self):
+    def test_labor_augmenting_figure_marker_renders_static_three_stages(self):
         plain = about.render("Just text.\n")
-        self.assertNotIn("about-task-model.js", plain)
+        self.assertNotIn('id="wq-labor-model"', plain)
         with_fig = about.render(f"Intro.\n\n{about.TASK_MODEL_MARKER}\n\nOutro.\n")
         self.assertIn('id="wq-labor-model"', with_fig)
-        self.assertIn("about-task-model.js", with_fig)
+        self.assertIn("1. Before AI", with_fig)
+        self.assertIn("2. Automation (displacement)", with_fig)
+        self.assertIn("3. Augmentation &amp; new tasks", with_fig)
+        self.assertNotIn("about-task-model.js", with_fig)
         self.assertNotIn(about.TASK_MODEL_MARKER, with_fig)
 
 
