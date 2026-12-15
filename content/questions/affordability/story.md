@@ -16,7 +16,7 @@ So why is that?
 
 ## Real Wages Falling
 
-Certainly, in 2026, the most obvious answer is that real wages have been falling since the start of the Iran War. The Iran War put energy prices, in particular, quite high, which, deflating with headline inflation below, we can see has negative year-over-year growth. This is robust to many different measurements.
+Certainly, in 2026, the most obvious answer is that real wages have been falling since the start of the Iran War. The Iran War put energy prices, in particular, quite high; deflating wages with headline inflation below, we can see negative year-over-year growth. This is robust to many different measurements.
 
 {{chart affordability/wages-real-yoy}}
 
@@ -28,9 +28,9 @@ This is sufficient, but it's obviously the case that consumer sentiment, after h
 
 **Housing.** Even after the large increase in housing prices during the pandemic, there is still a struggle to be able to afford a down payment, especially as interest rates continue to climb.
 
-**Energy.** Energy prices have been increasing in 2025 through a combination of many pre-Iran War factors, including the data center buildout. The Iran War obviously added to this dramatically.
+**Energy.** Energy prices were increasing in 2025 through a combination of many pre-Iran War factors, including the data center buildout. The Iran War obviously added to this dramatically.
 
-This chart below gives you a sense of this in a chart that you can click to see how each of them has increased.
+The chart below gives you a sense of this; you can click to see how each of them has increased.
 
 {{chart affordability/cost-drivers}}
 

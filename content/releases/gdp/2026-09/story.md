@@ -1,4 +1,4 @@
-## Where The Revisions Were
+## Where the Revisions Were
 
 The second estimate raised third-quarter real GDP growth to 4.3 percent at an annual rate, up from 3.4 percent in the advance estimate. That turns a decent quarter into a strong one, against 2.2 percent in the second quarter. The income side agrees: GDI grew 4.4 percent, so the average of the two is also 4.4 percent. No earlier quarter's output components were revised.
 
@@ -40,7 +40,7 @@ The offset is large. Imports of computers, peripherals and parts subtracted 1.36
 
 {{chart gdp/gdp-ai-net-revision}}
 
-So the second estimate does not just revise this contribution, it creates it. Of the net 0.35 points, 0.37 is revision. Over four quarters the net contribution is 0.50 points, which is large for a handful of categories but well under the gross figure, and the quarterly pattern is lumpy because it follows import surges and pullbacks.
+So the second estimate does not just revise this contribution; it creates it. Of the net 0.35 points, 0.37 is revision. Over four quarters the net contribution is 0.50 points, which is large for a handful of categories but well under the gross figure, and the quarterly pattern is lumpy because it follows import surges and pullbacks.
 
 {{chart gdp/gdp-ai-net-contribution}}
 

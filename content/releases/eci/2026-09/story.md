@@ -4,7 +4,7 @@ Wage and compensation growth for private industry and all civilian workers, thre
 
 {{chart eci/eci-four-measures}}
 
-Private industry wages excluding incentive paid occupations, seasonally adjusted.
+Private industry wages excluding incentive-paid occupations, seasonally adjusted.
 
 {{chart eci/eci-incentive-sa}}
 

@@ -1,51 +1,53 @@
+*(This is more AI-driven than the rest of the site for now.)*
+
 ## Productivity Is Running Strong
 
-Quarterly productivity numbers are noisy, so don't get too carried away by a single bar. Nonfarm business output per hour jumped at a 4.9 percent annual rate in the revised third-quarter numbers, which is huge, but the line is what really matters here. Productivity is up 2.4 percent over the past year, and that four-quarter rate has stayed above 2 percent for thirteen straight quarters, going back to the middle of 2023.
+Quarterly productivity numbers are noisy, so don't get carried away by a single bar. Nonfarm business output per hour jumped at a 4.9% annual rate in the revised Q3 numbers, which is huge, but the line is what matters here. Productivity is up 2.4% over the past year, and that four-quarter rate has now stayed above 2% for thirteen straight quarters, going back to mid-2023.
 
 {{chart productivity/prod-quarterly}}
 
-Zoom out and the same picture holds up. Productivity has grown 2.3 percent a year since the end of 2019, and 2.8 percent a year since the end of 2022. Both are well above the sluggish 1.6 percent pace we got from 2004 to 2019, and the post-2022 stretch is starting to look a lot like the 3.1 percent pace of the 1995–2004 IT boom.
+Longer windows show the same thing. Productivity has grown 2.3% a year since the end of 2019, and 2.8% a year since the end of 2022. Both easily beat the sluggish 1.6% pace from 2004 to 2019, and the post-2022 run is getting close to the 3.1% pace of the 1995–2004 IT boom.
 
-Start dates matter a lot here, though. Productivity actually fell in 2022, so some of that 2.8 percent figure is just bouncing back from a low base.
+Start dates matter, though. Productivity fell in 2022, so starting at the end of 2022 flatters the recent pace by measuring off a low base.
 
 {{chart productivity/prod-eras}}
 
-I like checking this against the pre-pandemic trend from the last full business cycle, 2007 Q4 to 2019 Q4, when output per hour grew 1.5 percent a year. You can see the 2020 spike clearly, and that was mostly a compositional artifact from low-wage hours disappearing during the lockdowns. By late 2022, it had completely washed out and we were right back on the old line. What's happened since 2023 looks different. Productivity is now about 5 percent above where that pre-pandemic trend would put us.
+I like checking this against the pre-pandemic trend from the last full business cycle, 2007 Q4 to 2019 Q4, when output per hour grew 1.5% a year. You can see the 2020 spike right away, mostly a compositional quirk from low-wage hours vanishing during lockdowns. By late 2022 it had completely washed out, putting us right back on the old trend line. What's happened since 2023 is different. Productivity is now roughly 5% above that pre-pandemic trend.
 
 {{chart productivity/prod-vs-trend}}
 
 ## Labor Costs Aren't Pushing Up Inflation
 
-Unit labor costs measure what businesses actually pay workers for each unit of output: hourly compensation growth minus productivity growth. They fell at a 2.0 percent annual rate in the third quarter and are up just 1.8 percent over the past year. If labor's share of income holds steady, unit labor costs and prices have to move together over time, which puts roughly 2 percent as the pace consistent with the Fed's target. We're sitting right at or below that line.
+Unit labor costs are what businesses actually pay workers per unit of output: hourly compensation growth minus productivity growth. They fell at a 2.0% annual rate in Q3 and are up just 1.8% over the past year. If labor's share of income stays flat, unit labor costs and prices have to track each other over time, which makes roughly 2% the pace consistent with the Fed's inflation target. We're right at or below it.
 
 {{chart productivity/ulc-growth}}
 
-You can flip the same math around and ask what it means for wages. Pay can grow at 2 percent plus productivity growth without pushing unit labor costs above 2 percent. If you think we're still stuck on the pre-pandemic productivity trend, that gives you a benchmark around 3.5 percent. If you think the post-2019 pace is real, it's closer to 4.3 percent.
+You can flip the same math around for wages: pay can grow at 2% plus productivity growth without pushing unit labor costs over 2%. On the pre-pandemic productivity trend, that puts the wage benchmark around 3.5%; if the post-2019 pace holds, it's closer to 4.3%.
 
-Right now, ECI and average hourly earnings are running at 3.1 to 3.2 percent, underneath both lines. Hourly compensation in the productivity data runs hotter at 4.2 percent, and even that stays below the higher benchmark. Take the lines as a rough guide rather than a hard ceiling, since they assume a flat labor share and treat consumer and business output prices as the same thing.
+Right now ECI and average hourly earnings are sitting at 3.1% to 3.2%, below both lines, and even the hotter hourly compensation series in the productivity data (4.2%) stays under the higher benchmark. Treat those lines as rough guides, not hard ceilings, since they assume a constant labor share and treat consumer prices and business output prices as the same thing.
 
 {{chart productivity/wages-vs-benchmark}}
 
 ## Prices Have Outrun Labor Costs
 
-Back in 2022, Jason Furman and Wilson Powell compared nonfarm business unit labor costs and output prices, both indexed to 100 at the end of 2019. In the data we have today, labor costs ran ahead through 2020 and most of 2021, then prices pulled past at the end of 2021 and never looked back. Since 2019 Q4, unit labor costs are up 2.7 percent a year while output prices have climbed 3.7 percent a year.
+Back in 2022, Jason Furman and Wilson Powell plotted nonfarm business unit labor costs against output prices, both indexed to 100 at the end of 2019. In today's data, labor costs led through 2020 and most of 2021, then prices pulled past at the end of 2021 and never looked back. Since 2019 Q4, unit labor costs are up 2.7% a year while output prices have climbed 3.7% a year.
 
-Because the labor share is literally unit labor costs divided by output prices, the gap between those two lines is the whole story: a 6.3 percent drop in labor's share of income since the end of 2019.
+Because the labor share is literally unit labor costs divided by output prices, that gap is the entire story: a 6.3% drop in labor's share of income since the end of 2019.
 
 {{chart productivity/ulc-vs-prices}}
 
-For nonfinancial corporations, BLS breaks the price of output into three pieces per unit: labor costs, nonlabor costs (depreciation, interest, and taxes on production), and profits. Over the past year, corporate prices rose 2.6 percent. Unit profits accounted for 3.2 percentage points of that, while labor and nonlabor costs both subtracted slightly. Going back to the end of 2022, profits make up about 41 percent of total price growth, even though they were only around 13 percent of the price back in 2017.
+For nonfinancial corporations, BLS breaks the price of output into three pieces per unit: labor costs, nonlabor costs (depreciation, interest, and taxes on production), and profits. Over the past year, corporate prices rose 2.6%, and unit profits accounted for 3.2 percentage points of that while labor and nonlabor costs both subtracted a bit. Since the end of 2022, profits account for about 41% of total price growth, even though profits were only around 13% of the price back in 2017.
 
-That's an accounting identity, not a causal story. Profits are whatever is left over after costs are paid, so this shows where the money from higher prices ended up, not what drove prices up in the first place.
+Keep in mind this is accounting, not causation. Profits are the residual left after costs, so this tells us who captured the revenue from higher prices, not what drove prices up in the first place.
 
 {{chart productivity/nfc-price-decomposition}}
 
 ## Who Gets the Gains
 
-The nonfarm business labor share is sitting at its lowest level since the series starts in 1947. Measuring this requires imputing a wage for the self-employed, and different assumptions move the level around (you can test those choices yourself in our [labor share Lab piece](../../../lab/labor-share/index.html)). Either way, the recent drop is hard to miss: the nonfarm business index is down 6.3 percent since the end of 2019, and the nonfinancial corporate index—which doesn't have the self-employment problem—is down 7.9 percent, also a series low.
+The nonfarm business labor share is at its lowest reading since the series started in 1947. Measuring it requires imputing pay for the self-employed, and different assumptions move the level around (you can play with those choices in our [labor share Lab piece](../../../lab/labor-share/index.html)). Either way, the recent drop is hard to miss: the nonfarm business index is down 6.3% since late 2019, and the nonfinancial corporate index (which sidesteps the self-employment problem) is down 7.9%, also a series low.
 
 {{chart productivity/labor-share}}
 
-Over the long run, the wedge between productivity and pay opens up in two separate places. Since the end of 1973, productivity is up 168 percent. Hourly compensation deflated by what the business sector actually produces is up 121 percent, and the gap between those two lines is the falling labor share. Deflate compensation by consumer prices instead, and it's up only 66 percent, because consumer prices have risen faster than business output prices. Keep in mind that both pay lines are averages that include benefits and the top of the distribution; median-wage versions like EPI's show an even wider gap.
+Over the long run, productivity and pay pull apart in two separate places. Since the end of 1973, productivity is up 168%. Hourly compensation deflated by what businesses actually produce is up 121%, and the wedge between those two lines is the falling labor share. Deflate pay by consumer prices instead and it's up just 66%, because consumer prices have risen faster than business output prices. Both pay lines are averages that include benefits and top earners; median-wage versions like EPI's show an even bigger gap.
 
 {{chart productivity/prod-vs-pay}}

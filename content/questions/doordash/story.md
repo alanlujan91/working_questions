@@ -4,7 +4,7 @@ answer: No. Households headed by someone under 25 spent 6.6% of their budgets on
 ---
 A consistent argument I hear is that young people waste their money on DoorDash and other related food delivery services. This explains everything from low homeownership rates to disappointment in the economy.
 
-However that's false. Using data from the Consumer Expenditure Survey (CEX) consumer units with a reference person under 25 spent 6.6% of their budgets on food away from home in 2025, compared with 7.2% in 2015–2019. The share spent on food at home was 8.1%, up from 7.2% before the pandemic but below 8.9% in 2024.
+However, that's false. In the Consumer Expenditure Survey (CEX), consumer units with a reference person under 25 spent 6.6% of their budgets on food away from home in 2025, compared with 7.2% in 2015–2019. The share spent on food at home was 8.1%, up from 7.2% before the pandemic but below 8.9% in 2024.
 
 Food away from home includes delivery, takeout, and restaurant meals. These data can tell us how much of the budget went to that combined category. They cannot tell us how much went to DoorDash or what a delivery order would otherwise have replaced. I first walked through these CEX numbers and the broader debate on my Substack in [Stop Blaming DoorDash for the Affordability Crisis](https://newsletter.mikekonczal.com/p/stop-blaming-doordash-for-the-affordability) (February 2026).
 

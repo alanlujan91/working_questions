@@ -2,9 +2,9 @@ The JOLTS survey gives us our best view into how frozen the labor market is thes
 
 {{chart jolts/jolts-three-measures-2017-18}}
 
-Notably job openings are about where they were, they are just not being hired at the same rate.
+Notably, job openings are about where they were; they are just not being filled at the same rate.
 
-There are arguments that openings and unemployment in the same range of each other, v/u ratio of 1, is healthy (Michaillat and Saez, 2022). Currently it's about that range, with the levels of openings and the unemployed moving around each other.
+There are arguments that having openings and unemployment in the same range, a v/u ratio of 1, is healthy (Michaillat and Saez, 2022). Currently it's about that range, with the levels of openings and the unemployed moving around each other.
 
 {{chart jolts/jolts-openings-vs-unemployed}}
 

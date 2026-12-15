@@ -153,7 +153,7 @@
     },
     {
       id: 'ipp',
-      q: 'Is software and R&D an investment or a business cost?',
+      q: 'Should software and R&D count as investment or a business cost?',
       economyOnly: true,
       debate: 'Before 1999, BEA treated software and R&D as routine business expenses. Today it counts them as capital investment, adding them to GDP and capital income. Koh, Santaeulàlia-Llopis, and Zheng (2020) showed that this revision explains a large share of the measured post-1980 drop.',
       options: [

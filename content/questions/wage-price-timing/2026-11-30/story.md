@@ -4,7 +4,7 @@ answer: During the inflation wave after the pandemic, prices tended to move earl
 ---
 When it comes to inflation and the labor market, one of the more interesting questions is whether or not the price of things versus wages tends to move first. There can only be so much divergence between the two. Conceptually and historically they tend to move together. But which is leading at any point and which is lagging?
 
-The interactive chart below compares quarterly growth in private-industry wages and salaries, measured by the Employment Cost Index, with quarterly inflation. Bars on the left pair prices with wages in a later quarter. Bars on the right pair wages with prices in a later quarter. On the left, prices are leading wages, which is to say prices are moving first. On the right, it's the opposite. The middle bar compares the same quarter. A taller positive bar means the two growth rates moved together, they were correlated together, more closely over the selected period.
+The interactive chart below compares quarterly growth in private-industry wages and salaries, measured by the Employment Cost Index, with quarterly inflation. Bars on the left pair prices with wages in a later quarter. Bars on the right pair wages with prices in a later quarter. On the left, prices are leading wages, which is to say prices are moving first. On the right, it's the opposite. The middle bar compares the same quarter. A taller positive bar means the two growth rates moved together, they were correlated, more closely over the selected period.
 
 {{chart wageprices/wage-price-timing}}
 

@@ -34,7 +34,7 @@ BLS splits the price of nonfinancial corporate output into three parts per unit:
 
 ## Who Gets the Gains
 
-The nonfarm business labor share is at its lowest level since the series starts in 1947. That measure assigns the self-employed a wage, and other choices change the level. You can try them in our [labor share Lab piece](../../../lab/labor-share/index.html). The recent decline is large on any of them: the index is down 6.3 percent since the end of 2019. The nonfinancial corporate share is down 7.9 percent and is also at a series low.
+The nonfarm business labor share is at its lowest level since the series started in 1947. That measure assigns the self-employed a wage, and other choices change the level. You can try them in our [labor share Lab piece](../../../lab/labor-share/index.html). The recent decline is large on any of them: the index is down 6.3 percent since the end of 2019. The nonfinancial corporate share is down 7.9 percent and is also at a series low.
 
 {{chart productivity/labor-share}}
 
