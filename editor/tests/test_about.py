@@ -51,6 +51,14 @@ class AboutRenderTest(unittest.TestCase):
             self.assertIn(f'data-fmt="{fmt}"', html)
         self.assertIn('id="link-dialog"', html)
 
+    def test_labor_augmenting_figure_marker_renders_and_loads_script(self):
+        plain = about.render("Just text.\n")
+        self.assertNotIn("about-task-model.js", plain)
+        with_fig = about.render(f"Intro.\n\n{about.TASK_MODEL_MARKER}\n\nOutro.\n")
+        self.assertIn('id="wq-labor-model"', with_fig)
+        self.assertIn("about-task-model.js", with_fig)
+        self.assertNotIn(about.TASK_MODEL_MARKER, with_fig)
+
 
 if __name__ == "__main__":
     unittest.main()

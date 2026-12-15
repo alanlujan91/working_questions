@@ -237,6 +237,27 @@
     return Object.assign({}, spec, { ref_lines: rls.filter(function (r) { return !r.series || keys.indexOf(r.series) >= 0; }) });
   }
 
+  // Infer column bar width in whole months from the median gap between consecutive dates
+  // (1 for monthly, 3 for quarterly, 12 for annual). Explicit spec.bar_months overrides.
+  function barStepMonths(spec, rows) {
+    if (spec.bar_months != null) return Math.max(1, Math.round(spec.bar_months));
+    if (spec.annual) return 12;
+    if (!rows || rows.length < 2) return 1;
+    var diffs = [];
+    for (var i = 1; i < rows.length; i++) {
+      var a = rows[i - 1].date, b = rows[i].date;
+      if (!(a instanceof Date) || !(b instanceof Date)) continue;
+      var dm = (b.getUTCFullYear() - a.getUTCFullYear()) * 12 + (b.getUTCMonth() - a.getUTCMonth());
+      if (dm > 0) diffs.push(dm);
+    }
+    if (!diffs.length) return 1;
+    diffs.sort(function (a, b) { return a - b; });
+    var med = diffs[Math.floor(diffs.length / 2)];
+    if (med >= 11 && med <= 13) return 12;
+    if (med >= 2 && med <= 4) return 3;
+    return 1;
+  }
+
   function buildPlot(spec, rows, start, width, opts) {
     opts = opts || {};
     var view = rows.filter(function (r) { return r.date >= start; });
@@ -244,10 +265,18 @@
     spec = withSeriesRefLines(spec);   // drop ref lines whose series (ref_lines[].series) is hidden
     var height = opts.height || Math.round(Math.max(300, Math.min(560, width * 0.56)));   // [G3 additive] opts.height for facet panels
     var yDomain = y.domain || null;
+    var stepMonths = barStepMonths(spec, rows);
+    // Phase-preserving interval: quarterly collections date quarters at quarter-end months (Mar/Jun/Sep/Dec),
+    // so Plot's built-in "quarter" interval (Jan/Apr/Jul/Oct) would shift bars off their dates.
+    var barInterval = stepMonths === 1 ? "month" : {
+      floor: function (d) { return d3.utcMonth.floor(d); },
+      offset: function (d, k) { return d3.utcMonth.offset(d, (k == null ? 1 : k) * stepMonths); }
+    };
+    var barMid = function (d) { return new Date((+d + +d3.utcMonth.offset(d, stepMonths)) / 2); };
     // [G3 additive] vlines: [{date,label,color}] dotted vertical markers (descriptive date annotations).
     var vlineMarks = function (inView, centered) {
       (spec.vlines || []).forEach(function (vl) {
-        var d0 = new Date(vl.date + "T00:00:00Z"), d = centered ? new Date((+d0 + +d3.utcMonth.offset(d0, 1)) / 2) : d0;
+        var d0 = new Date(vl.date + "T00:00:00Z"), d = centered ? barMid(d0) : d0;
         if (!inView(d0)) return;
         marks.push(Plot.ruleX([d], { stroke: vl.color || C2, strokeDasharray: "2,4", strokeWidth: 1.4, strokeOpacity: 0.7 }));
         if (vl.label) marks.push(Plot.text([d], { x: function (q) { return q; }, text: function () { return vl.label; },
@@ -286,9 +315,9 @@
         if (b.label) marks.push(Plot.text([b.label], { x: new Date((+x1 + +x2) / 2), frameAnchor: "top", dy: 10,
           fill: NAVY, fillOpacity: 0.45, fontWeight: 700, fontSize: 15 }));
       });
-      // [G4 additive] series with mark:"bar" draw as light columns (one rect per month) UNDER the lines.
+      // [G4 additive] series with mark:"bar" draw as light columns (one rect per period) UNDER the lines.
       series.forEach(function (s) { if (s.mark === "bar")
-        marks.push(Plot.rectY(view, { x: "date", interval: "month", y: s.key, fill: s.color, fillOpacity: 0.25 })); });
+        marks.push(Plot.rectY(view, { x: "date", interval: barInterval, y: s.key, fill: s.color, fillOpacity: 0.25 })); });
       series.forEach(function (s) { if (s.mark !== "bar")
         marks.push(Plot.lineY(bridgeRows(spec, view, s.key), { x: "date", y: s.key, stroke: s.color, strokeWidth: s.width || 2.6, strokeOpacity: s.opacity == null ? 1 : s.opacity, curve: "linear", strokeDasharray: s.dash }));
       });
@@ -389,27 +418,30 @@
         if (r[s.key] != null) long.push({ date: r.date, series: s.label, key: s.key, value: r[s.key], color: s.color }); }); });
       var colorMap = {}; ser.forEach(function (s) { colorMap[s.label] = s.color; });
       marks.push(Plot.ruleY([0], { stroke: "#444", strokeWidth: 1 }));
-      // [G2 additive fix] The original barY + band-scale + interval:"month" drew full-height bars.
-      // Columns now use a temporal (utc) x scale and rectY with a month interval (the pattern the
-      // line chart's mark:"bar" already uses). rectY stacks series per month; fills are literal CSS colors.
-      marks.push(Plot.rectY(long, { x: "date", interval: "month", y: "value", insetLeft: 1, insetRight: 1,
+      // [G2 additive fix] Columns use a temporal (utc) x scale and rectY sized to the series cadence
+      // (1 month for monthly, 3 months for quarterly, 12 for annual). Drop inset on very dense views so bars never vanish.
+      var nSlots = view.length ? Math.max(1, ((view[view.length - 1].date.getUTCFullYear() - view[0].date.getUTCFullYear()) * 12 +
+        (view[view.length - 1].date.getUTCMonth() - view[0].date.getUTCMonth())) / stepMonths + 1) : 1;
+      var slotPx = Math.max(80, width - 68) / nSlots;
+      var barInset = slotPx >= 5 ? 1 : (slotPx >= 2.5 ? 0.5 : 0);
+      marks.push(Plot.rectY(long, { x: "date", interval: barInterval, y: "value", insetLeft: barInset, insetRight: barInset,
         fill: function (d) { return (!stacked && spec.diverging_colors && d.value < 0) ? spec.diverging_colors[1] : d.color; } }));
-      // [G3 additive] vlines on column charts, drawn through the middle of the month's bar.
+      // [G3 additive] vlines on column charts, drawn through the middle of the bar.
       vlineMarks(function (d) { return view.some(function (r) { return +r.date === +d; }); }, true);
       // [G3 additive] bar_labels: white value labels centred in each stacked segment, only where the segment is tall
-      // enough to hold one (>= 15px) and the window shows <= 30 months. Stacking order = series order.
+      // enough to hold one (>= 15px) and the window shows <= 30 periods. Stacking order = series order.
       if (stacked && spec.bar_labels && view.length <= 30) {
         var yd = yDomain || stackedDomain(view, ser), plotH = height - 70, span = (yd[1] - yd[0]) || 1, labs = [];
-        view.forEach(function (r) { var pos = 0, neg = 0, cx = new Date((+r.date + +d3.utcMonth.offset(r.date, 1)) / 2);
+        view.forEach(function (r) { var pos = 0, neg = 0, cx = barMid(r.date);
           ser.forEach(function (s) { var v = r[s.key]; if (v == null) return; var mid;
             if (v >= 0) { mid = pos + v / 2; pos += v; } else { mid = neg + v / 2; neg += v; }
             if (Math.abs(v) / span * plotH >= 15) labs.push({ cx: cx, mid: mid, text: fmtValue(v, Object.assign({}, y, { suffix: "", signed: false })) }); }); });
         marks.push(Plot.text(labs, { x: "cx", y: "mid", text: "text", fill: "#fff", fontWeight: 700, fontSize: 12 }));
       }
+      view.forEach(function (r) { r._xc = barMid(r.date); });
       // [G5 additive] overlay_lines: [{key,label,color,width,suffix,decimals,signed}] drawn over columns/stacked
-      // columns at the bar centre (bars span [month, month+1)); _xc is that centre. Domain includes overlay values.
+      // columns at the bar centre (bars span [date, date + stepMonths)); _xc is that centre. Domain includes overlay values.
       if (spec.overlay_lines) {
-        view.forEach(function (r) { r._xc = new Date(+r.date + 15 * 864e5); });
         spec.overlay_lines.forEach(function (s) {
           marks.push(Plot.lineY(bridgeRows(spec, view, s.key), { x: "_xc", y: s.key, stroke: s.color, strokeWidth: s.width || 2.4 }));
           marks.push(Plot.dot(view, { x: "_xc", y: s.key, fill: s.color, r: 2.6 })); });
@@ -441,7 +473,7 @@
       var v = null; series.forEach(function (s) { if (v == null && r[s.key] != null) v = r[s.key]; });
       if (v == null) v = lastY; else lastY = v; r._y = v; });
     if (spec.type !== "grouped_column") {
-    var px = spec.overlay_lines ? "_xc" : "date";   // [G5 additive] bar centre when overlay lines are present
+    var px = spec.type !== "line" ? "_xc" : "date";   // bar centre for columns/stacked columns; data date for lines
     // Use a common pointer y-coordinate in small multiples so the nearest
     // month depends only on horizontal position. Marks keep their actual y.
     var pointer = opts.panel ? { py: d3.mean(view, function (r) { return r._y; }), maxRadius: Infinity } : {};
@@ -483,10 +515,14 @@
         ticks: fxDomain.filter(function (_, i) { return (fxDomain.length - 1 - i) % tickStep === 0; }) };
       conf.color = undefined;
     } else if (spec.type !== "line") {
-      // band x scale: label every nth month so ticks stay readable
       // [G2 additive fix] temporal x scale for column/stacked_column (see rectY above).
-      conf.x = { label: null, type: "utc", tickFormat: AXIS_LABEL,
-        ticks: xTicks ? xTicks.map(function (d) { return new Date(+d + 15 * 864e5); }) : Math.max(4, Math.floor(width / 90)) };   // bar centres: each label under its own month's bar, none after the last
+      // Place each tick at its bar centre, but format using the bar's own data date (so a 3-month bar
+      // starting Sep 1 whose midpoint lands in Oct still labels as "Sep\n2026").
+      var tickDateByMid = {};
+      var colTicks = xTicks ? xTicks.map(function (d) { var m = barMid(d); tickDateByMid[+m] = d; return m; }) : null;
+      conf.x = { label: null, type: "utc",
+        tickFormat: function (d) { var orig = tickDateByMid[+d] || d; return spec.annual ? fmtYear(orig) : AXIS_LABEL(orig); },
+        ticks: colTicks || Math.max(4, Math.floor(width / 90)) };
     }
     if (yDomain) conf.y.domain = yDomain;
     if (y.ticks) conf.y.ticks = y.ticks;   // G1 additive: approximate tick count hint
@@ -791,7 +827,7 @@
       outer.style.overflow = "visible";
       spec.facets.forEach(function (f, i) {
         var cx = (i % cols) * (pw + gap), cy = Math.floor(i / cols) * (ph + head + 8);
-        var sub = { type: spec.facet_type || "line", series: f.series, y: spec.y, annual: spec.annual, ref_lines: f.ref_lines, bridge_dates: spec.bridge_dates, show_latest: (spec.facet_type || "line") === "line", data: spec.data };   // only line panels carry an end label; columns get no dead right margin
+        var sub = { type: spec.facet_type || "line", series: f.series, y: spec.y, annual: spec.annual, bar_months: spec.bar_months, ref_lines: f.ref_lines, bridge_dates: spec.bridge_dates, show_latest: (spec.facet_type || "line") === "line", data: spec.data };   // only line panels carry an end label; columns get no dead right margin
         var p = buildPlot(sub, rows, start, pw, { height: ph, panel: true, compact: wrapTitles });
         p.setAttribute("x", cx); p.setAttribute("y", cy + head);
         // Unpainted space in a nested SVG targets its parent rather than the panel's pointer handler.

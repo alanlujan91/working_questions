@@ -11,4 +11,23 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 .prose p,.prose ul,.prose ol,.prose blockquote{margin:0 0 16px;font:400 18px/1.65 var(--prose)}
 .prose ul,.prose ol{padding-left:22px}
 .prose blockquote{padding-left:16px;border-left:3px solid var(--accent);color:var(--muted)}
-@media(max-width:600px){.prose h2{font-size:26px}.prose p,.prose ul,.prose ol{font-size:17px}}
+
+/* Editorial breakout figure on the About page */
+.about-fig{margin:30px 0 34px;padding:18px 0 16px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);background:var(--bg)}
+.about-fig-wide{width:min(880px, calc(100vw - 44px));margin-left:50%;transform:translateX(-50%)}
+.about-fig svg{display:block;width:100%;height:auto;font-family:var(--body)}
+.about-fig figcaption{font:400 13.5px/1.5 var(--body);color:var(--muted);margin:12px 0 0}
+
+.ab-ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px;margin-top:12px;padding:12px 14px;background:var(--wash)}
+.ab-btns{display:flex;flex-wrap:wrap;gap:6px}
+.ab-step,.ab-replay{appearance:none;border:1px solid var(--rule);border-radius:var(--radius);background:var(--bg);color:var(--ink);font:500 13px/1.2 var(--body);padding:6px 11px;cursor:pointer;transition:background-color .14s ease,border-color .14s ease,color .14s ease}
+.ab-step:hover,.ab-replay:hover{border-color:var(--accent);background:var(--tint)}
+.ab-step[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#ffffff}
+.ab-replay{color:var(--accent)}
+.ab-step:focus-visible,.ab-replay:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ab-status{font:400 13.5px/1.5 var(--body);color:var(--ink);margin:0;flex:1 1 280px}
+.ab-status strong{color:var(--accent);font-weight:600}
+.ab-status .warn{color:#d55e00;font-weight:600}
+
+@media(max-width:600px){.prose h2{font-size:26px}.prose p,.prose ul,.prose ol{font-size:17px}.about-fig-wide{width:100%;margin-left:0;transform:none}}
+@media(prefers-reduced-motion:reduce){.ab-step,.ab-replay{transition:none}}

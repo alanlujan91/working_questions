@@ -16,6 +16,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 .home-intro{display:flex;align-items:center;gap:26px;padding:22px 0 18px;border-bottom:1px solid var(--rule)}
 .home-intro-art{width:205px;height:auto;flex-shrink:0;display:block;mix-blend-mode:multiply}
 .home-intro p{flex:1 1 0;min-width:0;font:400 18px/1.5 var(--body);color:var(--ink)}
+.home-intro p a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:1px;text-underline-offset:4px;transition:color .15s ease,text-decoration-color .15s ease}
+.home-intro p a:hover{color:var(--accent);text-decoration-color:var(--accent)}
 
 /* Release desk dateline */
 .desk{margin:0 0 40px;border-bottom:1px solid var(--rule)}
