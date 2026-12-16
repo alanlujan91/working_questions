@@ -131,32 +131,23 @@ class PublishTests(unittest.TestCase):
         self.assertEqual(d, page.replace("../../../", "../../").replace('data-edition-kind=', 'data-edition-root="1" data-edition-kind=', 1))
         self.assertEqual((pub / "jobs/library.html").read_text(), (pub / "jobs" / self.month / "library.html").read_text().replace("../../../", "../../").replace('data-edition-kind=', 'data-edition-root="1" data-edition-kind=', 1))
         self.assertNotIn("Previous edition", page); self.assertNotIn("Next edition", page); self.assertNotIn("All editions", page)   # no footer edition links
-        self.assertNotIn("<select", page)                                                # one month: no visible control...
-        self.assertIn(f'data-edition-months="{self.month}"', page); self.assertIn("/editions.js", page)   # ...but the script may add one later
+        self.assertNotIn("<select", page)                                                # latest-only site: no edition dropdown or script
+        self.assertNotIn("/editions.js", page)
 
-    def test_republishing_a_month_leaves_other_months_alone_and_links_previous(self):
-        from datetime import datetime
-        month_label = datetime.strptime(self.month, "%Y-%m").strftime("%B %Y")
+    def test_publishing_a_month_prunes_older_months_and_omits_dropdown(self):
         old = self.tmp / "public/releases/jobs/2026-09"; old.mkdir(parents=True)
         (old / "index.html").write_text("old page"); (old / "status.json").write_text(json.dumps({"published_at": "2026-10-02T00:00:00Z"}))
-        (self.tmp / "content/releases/jobs/2026-09").mkdir(parents=True); (self.tmp / "content/releases/jobs/2026-09/edition.json").write_text("{}")
+        old_content = self.tmp / "content/releases/jobs/2026-09"; old_content.mkdir(parents=True); (old_content / "edition.json").write_text("{}")
         self.publish(); self.publish(self.text + "\nMore.\n", "rev2")
-        self.assertEqual((old / "index.html").read_text(), "old page")
+        self.assertFalse(old.exists())
+        self.assertFalse(old_content.exists())
         for kind in ("index.html", "library.html"):
             h = (self.month_dir() / kind).read_text()
-            self.assertIn('<select class="edition-select" aria-label="Edition">', h)
-            self.assertIn(f'<option value="{self.month}" selected>{month_label} (latest)</option><option value="2026-09">September 2026</option>', h)   # newest first, own month selected, (latest) on the newest only
-            self.assertEqual(h.count("(latest)"), 1); self.assertIn(f'data-edition-kind="{kind}"', h)
+            self.assertNotIn("edition-select", h)
+            self.assertNotIn("/editions.js", h)
             self.assertNotIn("Previous edition", h); self.assertNotIn("Next edition", h); self.assertNotIn("All editions", h)
-        self.assertLess(h.index('class="edition-select"'), h.index("</header>")); self.assertLess(h.index('class="brand"'), h.index('class="edition-select"'))
-        self.assertEqual(json.loads((self.tmp / "public/releases/index.json").read_text())["collections"]["jobs"]["months"], [self.month, "2026-09"])
+        self.assertEqual(json.loads((self.tmp / "public/releases/index.json").read_text())["collections"]["jobs"]["months"], [self.month])
         self.assertIn(f'data-edition-current="{self.month}"', (self.tmp / "public/releases/jobs/index.html").read_text())
-        # a newer month (here with no page yet) falls back to a redirect; the older page is not rewritten
-        before = (self.month_dir() / "index.html").read_bytes()
-        (self.tmp / "public/releases/jobs/2099-01").mkdir(); (self.tmp / "public/releases/jobs/2099-01/status.json").write_text(json.dumps({"published_at": "2099-02-05T00:00:00Z"}))
-        from editor import editions; editions.refresh_indexes(self.tmp / "public")
-        self.assertIn("url=2099-01/index.html", (self.tmp / "public/releases/jobs/index.html").read_text())
-        self.assertEqual((self.month_dir() / "index.html").read_bytes(), before)
 
     def test_draft_output_has_no_dropdown(self):
         out = self.tmp / "draft"; self.service.render_files(self.page, self.text, out, mode="draft", refs=self.refs)

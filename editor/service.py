@@ -1,10 +1,12 @@
 """Orchestration: story text + registry + collection adapters -> reader files. Shared by the CLI and the (step 4) web service."""
+import concurrent.futures
 import hashlib
 import importlib
 import json
 import os
 import re
 import shutil
+import threading
 from pathlib import Path
 
 from . import frontmatter, assemble, editions, questions, registry
@@ -12,6 +14,7 @@ from .adapters.base import BuildError, CollectionAdapter
 from .story import Chart, directive_text, parse
 
 ROOT = registry.ROOT
+_ASSETS_LOCK = threading.Lock()
 
 
 def build_adapters(collections: dict) -> dict:
@@ -116,8 +119,7 @@ def render_files(page, text: str, out_dir: Path, mode: str = "draft", refs: dict
         asset_href = os.path.relpath(pub / "assets" / ver, final).replace(os.sep, "/")
         vendor_href = os.path.relpath(pub / "site" / "vendor", final).replace(os.sep, "/")
         home = os.path.relpath(pub / "index.html", final).replace(os.sep, "/")
-        frozen = editions.snapshots if question else editions.months
-        known = sorted(set(frozen(editions.editions_dir(page, content_root))) | {month}, reverse=True)   # frozen months (or snapshot dates), newest first
+        known = [month]
         ed_info = {"slug": slug, "months": known, "current": month, "frequency": page.frequency, **({"section": "questions"} if question else {})}
     else:
         ver = assemble.copy_assets(out_dir)
@@ -241,9 +243,10 @@ def _activate(stage: Path, public_root: Path, month_dir: Path, ver: str, record:
     """Add the shared assets (immutable, added first), then replace library.html and, as the commit point, index.html; status.json last.
     A failure before the commit point leaves the previous pages untouched."""
     assets = public_root / "assets"; assets.mkdir(parents=True, exist_ok=True)
-    if not (assets / ver).exists():
-        tmp = assets / f".{ver}.tmp"; shutil.rmtree(tmp, ignore_errors=True)
-        shutil.copytree(stage / "assets" / ver, tmp); os.replace(tmp, assets / ver)
+    with _ASSETS_LOCK:
+        if not (assets / ver).exists():
+            tmp = assets / f".{ver}.tmp"; shutil.rmtree(tmp, ignore_errors=True)
+            shutil.copytree(stage / "assets" / ver, tmp); os.replace(tmp, assets / ver)
     if _fail_before_entry: raise RuntimeError("injected failure before the commit point")
     month_dir.mkdir(parents=True, exist_ok=True)
     library = month_dir / "library.html"
@@ -354,7 +357,11 @@ def publish(page, text: str, refs: dict, story_revision: str, stage_root: Path, 
                                            headlines=Path(ref.edition) if ref.edition else None)
         month_dir = public_root / page.route / key
         _activate(stage, public_root, month_dir, ver, record, _fail_before_entry)
-        editions.place_frozen(frozen, editions.editions_dir(page, content_root) / key)
+        ed_dir = editions.editions_dir(page, content_root)
+        editions.place_frozen(frozen, ed_dir / key)
+        key_re = editions.edition_key_re(page)
+        editions.prune_old_editions(public_root / page.route, key, key_re)
+        editions.prune_old_editions(ed_dir, key, key_re)
         if question:
             questions.write_index(public_root, content_root, titles={slug: page.title})
             questions.sync_homepage(public_root, content_root)      # the title/answer in the published text reach the homepage list
@@ -415,49 +422,60 @@ def publish_graphics(page, stage_root: Path, public_root: Path | None = None, co
 
 
 def rebuild_site(pages: dict, public_root: Path | None = None, content_root: Path | None = None) -> dict:
-    """Regenerate every published reader page from the frozen editions, then rewrite the redirects and releases/index.json and delete
-    public/assets/<hash>/ folders no page references. Published times come from edition.json, never from the clock, so a rebuild is
-    reproducible. Chart data come from each edition's own build/ (hashes verified). Nothing under content/ is modified.
-    NOT self-contained: the resolver also reads the current working tree, namely the CURRENT collections/<name>/charts/*.yml (seq, section, title_neutral and, for jobs, the series and seasonal fields that jobs_credit turns into the caption), the CURRENT collections/<name>/config.yml library labels, collections/jobs/R/hooks.R, and public/site/ and assemble.py for markup and assets. A later edit to any of
-    these changes older editions on the next rebuild (open decision: freeze a registry and config snapshot into each edition)."""
+    """Regenerate the latest published reader page for each release and question from its newest frozen edition, prune older dated folders
+    from public/, rewrite the redirects and indexes, and delete unreferenced public/assets/<hash>/ folders. Published times come from
+    edition.json, never the clock, so a rebuild is reproducible. Nothing under content/ is modified."""
     import tempfile
     from .adapters.base import BuildRef, verify_hashes
     public_root = public_root or ROOT / "public"
-    done = []
+    jobs = []
     for page in pages.values():
         slug = editions.page_slug(page)
         if not slug: continue
         question = editions.is_question(page)
         ed_dir = editions.editions_dir(page, content_root)
-        for key in (editions.snapshots if question else editions.months)(ed_dir):
-            fz = ed_dir / key
-            rec = json.loads((fz / "edition.json").read_text())
-            if question:
-                refs = {}
-                for src in rec["sources"]:
-                    c = src["collection"]; verify_hashes(fz / "build" / c)
-                    ref = BuildRef(src["build_id"], src["run_id"], src["reference_month"], src.get("built_at", ""), edition_id=src.get("edition_id"),
-                                   retrieved_at=src.get("retrieved_at"), dir=str(fz / "build" / c))
-                    ref.edition = str(fz / "headlines" / f"{c}.yml") if (fz / "headlines" / f"{c}.yml").is_file() else None
-                    ref.rehearsal = False; ref.preview_only = False
-                    refs[c] = ref
-            else:
-                verify_hashes(fz / "build")
-                ref = BuildRef(rec["build_id"], rec["run_id"], rec["reference_month"], rec.get("built_at", ""), edition_id=rec.get("edition_id"),
-                               retrieved_at=rec.get("retrieved_at"), dir=str(fz / "build"))
-                ref.edition = str(fz / "headlines.yml") if (fz / "headlines.yml").is_file() else None
+        keys = (editions.snapshots if question else editions.months)(ed_dir)
+        if not keys: continue
+        jobs.append((page, slug, question, ed_dir, keys[-1]))
+
+    def _rebuild_one(job):
+        page, slug, question, ed_dir, key = job
+        fz = ed_dir / key
+        rec = json.loads((fz / "edition.json").read_text())
+        if question:
+            refs = {}
+            for src in rec["sources"]:
+                c = src["collection"]; verify_hashes(fz / "build" / c)
+                ref = BuildRef(src["build_id"], src["run_id"], src["reference_month"], src.get("built_at", ""), edition_id=src.get("edition_id"),
+                               retrieved_at=src.get("retrieved_at"), dir=str(fz / "build" / c))
+                ref.edition = str(fz / "headlines" / f"{c}.yml") if (fz / "headlines" / f"{c}.yml").is_file() else None
                 ref.rehearsal = False; ref.preview_only = False
-                refs = {rec["collection"]: ref}
-            text = (fz / "story.md").read_text(); titles = _read_json(fz / "png-titles.json") or {}
-            with tempfile.TemporaryDirectory() as td:
-                stage = Path(td) / "stage"
-                s = render_files(page, text, stage, mode="published", refs=refs, published_at=rec["published_at"], png_titles=titles,
-                                 prior_publication={"first_published_at": rec.get("first_published_at"), "published_at": rec["published_at"]},
-                                 public_root=public_root, content_root=content_root, text_updated_at=rec.get("text_updated_at") if question else None)
-                ver = validate_candidate(stage, s["charts"], public_root)
-                status = {**rec, "assets": ver, "content_hash": hashlib.sha256((stage / "index.html").read_bytes()).hexdigest()}
-                _activate(stage, public_root, public_root / page.route / key, ver, status)
-            done.append(f"{slug}/{key}")
+                refs[c] = ref
+        else:
+            verify_hashes(fz / "build")
+            ref = BuildRef(rec["build_id"], rec["run_id"], rec["reference_month"], rec.get("built_at", ""), edition_id=rec.get("edition_id"),
+                           retrieved_at=rec.get("retrieved_at"), dir=str(fz / "build"))
+            ref.edition = str(fz / "headlines.yml") if (fz / "headlines.yml").is_file() else None
+            ref.rehearsal = False; ref.preview_only = False
+            refs = {rec["collection"]: ref}
+        text = (fz / "story.md").read_text(); titles = _read_json(fz / "png-titles.json") or {}
+        with tempfile.TemporaryDirectory() as td:
+            stage = Path(td) / "stage"
+            s = render_files(page, text, stage, mode="published", refs=refs, published_at=rec["published_at"], png_titles=titles,
+                             prior_publication={"first_published_at": rec.get("first_published_at"), "published_at": rec["published_at"]},
+                             public_root=public_root, content_root=content_root, text_updated_at=rec.get("text_updated_at") if question else None)
+            ver = validate_candidate(stage, s["charts"], public_root)
+            status = {**rec, "assets": ver, "content_hash": hashlib.sha256((stage / "index.html").read_bytes()).hexdigest()}
+            _activate(stage, public_root, public_root / page.route / key, ver, status)
+        editions.prune_old_editions(public_root / page.route, key, editions.edition_key_re(page))
+        return f"{slug}/{key}"
+
+    max_workers = min(len(jobs) or 1, min(8, os.cpu_count() or 4))
+    if max_workers <= 1:
+        done = [_rebuild_one(j) for j in jobs]
+    else:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as pool:
+            done = list(pool.map(_rebuild_one, jobs))
     titles = {editions.release_slug(p): p.title for p in pages.values() if editions.release_slug(p)}
     editions.refresh_indexes(public_root, titles, {editions.release_slug(p): p.frequency for p in pages.values() if editions.release_slug(p)})
     questions.write_index(public_root, content_root, titles={editions.question_slug(p): p.title for p in pages.values() if editions.question_slug(p)})

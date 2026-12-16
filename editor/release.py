@@ -317,7 +317,7 @@ def print_status() -> int:
     rel_idx = json.loads(rel_idx_path.read_text()) if rel_idx_path.is_file() else {"collections": {}}
     colls = rel_idx.get("collections", {})
 
-    print("Macro Desk — Release Status")
+    print("Working Macro — Release Status")
     print("Credentials:", ", ".join(f"{k}={'set' if env.get(k) else 'MISSING'}" for k in ("BLS_KEY", "BLS_CONTACT_EMAIL")))
     print()
     print(f"{'Collection':12} {'Published':12} {'Local latest':14} {'Needs':20}")

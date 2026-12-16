@@ -322,10 +322,10 @@ def _shell(*, title, body, ver, mode, home_href, footer, scripts, rehearsal=Fals
     v = vendor_href or a                       # published pages load d3 and Plot straight from public/site/vendor/
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{robots}'
             f'<title>{esc(title)}</title><link rel="stylesheet" href="{a}/theme.css"><link rel="stylesheet" href="{a}/style.css"></head><body>{banner}'
-            f'<header class="site"{edition_attrs(editions)}><div class="wrap"><a class="brand" href="{esc(home_href)}"><img class="brand-mark" src="{a}/mike-workbench.png" width="72" height="53" alt=""><span class="brand-name">Macro Desk</span></a>{_site_nav(home_href)}{edition_select(editions)}'
+            f'<header class="site"{edition_attrs(editions)}><div class="wrap"><a class="brand" href="{esc(home_href)}"><img class="brand-mark" src="{a}/mike-workbench.png" width="72" height="53" alt=""><span class="brand-name">Working Macro</span></a>{_site_nav(home_href)}{edition_select(editions)}'
             f'</div></header><main class="wrap">{body}</main>'
             + (f'<footer class="site"><div class="wrap">{footer}</div></footer>' if footer else '')
-            + (f'<script src="{v}/d3-7.9.0.min.js"></script><script src="{v}/plot-0.6.16.umd.min.js"></script><script src="{a}/png-export.js"></script><script src="{a}/video-export.js"></script><script src="{a}/renderer.js"></script>' if libs else '') + (f'<script src="{a}/editions.js"></script>' if editions and editions.get("section") != "questions" else '') + f'{scripts}</body></html>')
+            + (f'<script src="{v}/d3-7.9.0.min.js"></script><script src="{v}/plot-0.6.16.umd.min.js"></script><script src="{a}/png-export.js"></script><script src="{a}/video-export.js"></script><script src="{a}/renderer.js"></script>' if libs else '') + f'{scripts}</body></html>')
 
 
 def _date(stamp):
@@ -368,15 +368,8 @@ def edition_attrs(ed) -> str:
 
 
 def edition_select(ed) -> str:
-    """Edition dropdown for the site header: every published month, newest first, the page's own month selected, the newest marked (latest).
-    Navigates to the same kind of page (index.html or library.html) of the chosen month. None when there is nothing to choose between;
-    editions.js refreshes the list from releases/index.json and re-applies that rule."""
-    if not ed or ed.get("section") == "questions" or len(ed["months"]) < 2:
-        return ""
-    label = date_label if ed.get("section") == "questions" else quarter_label if ed.get("frequency") == "quarterly" else month_label
-    opts = "".join(f'<option value="{esc(m)}"{" selected" if m == ed["current"] else ""}>{esc(label(m))}{" (latest)" if i == 0 else ""}</option>'
-                   for i, m in enumerate(ed["months"]))
-    return f'<select class="edition-select" aria-label="Edition">{opts}</select>'
+    """Latest-only site: never render an edition switcher dropdown."""
+    return ""
 
 
 def page_heading(page, meta) -> str:

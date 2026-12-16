@@ -134,6 +134,18 @@ def place_frozen(staged: Path, final: Path) -> None:
     shutil.rmtree(old, ignore_errors=True)
 
 
+def prune_old_editions(parent_dir: Path, keep_key: str, key_re) -> list:
+    """Delete edition folders in `parent_dir` matching `key_re` other than `keep_key`. Returns pruned folder names."""
+    if not parent_dir.is_dir():
+        return []
+    gone = []
+    for d in sorted(parent_dir.iterdir()):
+        if d.is_dir() and key_re.match(d.name) and d.name != keep_key:
+            shutil.rmtree(d)
+            gone.append(d.name)
+    return gone
+
+
 def read_json(p: Path):
     try:
         return json.loads(p.read_text())

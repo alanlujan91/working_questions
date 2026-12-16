@@ -245,7 +245,7 @@ def picker_html(pieces: list) -> str:
     body = f'<ul class="piece-list">{"".join(cards)}</ul>' if cards else "<p>No pieces published yet.</p>"
     return ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>Data Visualization Lab</title><link rel="stylesheet" href="../site/theme.css?v=8"><link rel="stylesheet" href="../site/lab.css"></head>\n'
-            '<body><main class="wrap lab-index"><p class="back"><a href="../index.html">Macro Desk</a></p><h1>Data Visualization Lab</h1>'
+            '<body><main class="wrap lab-index"><p class="back"><a href="../index.html">Working Macro</a></p><h1>Data Visualization Lab</h1>'
             f'{body}</main></body></html>\n')
 
 

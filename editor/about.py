@@ -208,7 +208,7 @@ def render(markdown_text: str, title: str | None = None) -> str:
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
         f'<title>{html.escape(heading)}</title>'
         '<link rel="stylesheet" href="../site/theme.css?v=8"><link rel="stylesheet" href="../site/about.css?v=3"></head>\n'
-        '<body><header class="site"><div class="wrap"><a class="brand" href="../index.html"><img class="brand-mark" src="../site/mike-workbench.png?v=3" width="72" height="53" alt=""><span class="brand-name">Macro Desk</span></a>'
+        '<body><header class="site"><div class="wrap"><a class="brand" href="../index.html"><img class="brand-mark" src="../site/mike-workbench.png?v=3" width="72" height="53" alt=""><span class="brand-name">Working Macro</span></a>'
         '<nav class="site-nav" aria-label="Site"><a href="../questions/index.html">Questions</a><a href="../index.html#t-monthly">Releases</a><a href="../index.html#t-lab">Data Viz</a><a href="../calendar/index.html">Calendar</a><a href="index.html" aria-current="page">About</a></nav></div></header>'
         '<main class="about">'
         f'<h1>{html.escape(heading)}</h1>'

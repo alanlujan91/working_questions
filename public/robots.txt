@@ -1,28 +1,5 @@
-# Private beta: open to Google (Search and Gemini) and AI agents; every other crawler stays out until public launch.
-# A crawler follows the most specific group that names it, so the AI groups below override the catch-all.
-# Site map for AI agents: llms.txt
-
-User-agent: Googlebot
-User-agent: Googlebot-Image
-User-agent: Google-InspectionTool
-User-agent: GoogleOther
-User-agent: ClaudeBot
-User-agent: Claude-User
-User-agent: Claude-SearchBot
-User-agent: anthropic-ai
-User-agent: GPTBot
-User-agent: ChatGPT-User
-User-agent: OAI-SearchBot
-User-agent: PerplexityBot
-User-agent: Perplexity-User
-User-agent: Google-Extended
-User-agent: Applebot-Extended
-User-agent: meta-externalagent
-User-agent: CCBot
-User-agent: cohere-ai
-User-agent: MistralAI-User
-User-agent: DuckAssistBot
-Allow: /
+# Open to search engines, social previews, and AI agents.
+# Site map for AI agents: https://workingmacro.org/llms.txt
 
 User-agent: *
-Disallow: /
+Allow: /

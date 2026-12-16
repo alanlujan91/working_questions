@@ -1,4 +1,4 @@
-/* Generalized browser-side MP4 video export for Macro Desk time-series charts.
+/* Generalized browser-side MP4 video export for Working Macro time-series charts.
  * Supports line (including mixed mark:"bar" underlays), column, stacked_column (+ overlay_lines),
  * and grouped_column specs. Lazy-loads vendored Mediabunny (WebCodecs H.264) only on export click. */
 (function (global) {

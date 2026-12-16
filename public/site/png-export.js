@@ -1,4 +1,4 @@
-/* Shared canonical PNG export for Macro Desk (briefings, questions, releases, and Data Visualization Lab).
+/* Shared canonical PNG export for Working Macro (briefings, questions, releases, and Data Visualization Lab).
  * Produces a 2x retina social-ready PNG: 1200px wide (or natural/wider when needed),
  * Newsreader display title, Jost subtitle/legend/caption, 1px footer rule,
  * left-aligned source caption (stripping trailing Mike Konczal attribution),

@@ -4,7 +4,7 @@ Links are absolute because agents read this file as text, outside any page that 
 import json
 from pathlib import Path
 
-SITE_URL = "https://macro.mikekonczal.com/"
+SITE_URL = "https://workingmacro.org/"
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
 
@@ -32,7 +32,7 @@ def render(public_root: Path) -> str:
         lab = published_pieces(public_root)
     except Exception:          # a malformed Lab record must not block a release or question publish
         lab = []
-    out = ["# Macro Desk", "",
+    out = ["# Working Macro", "",
            "> Mike Konczal's desk for U.S. macroeconomic data: briefings on each major data release (jobs, CPI, PCE, JOLTS, GDP, ECI and more), "
            "ongoing questions on current economic debates, and interactive data tools.", "",
            "Charts are drawn with JavaScript. Each chart's title, subtitle, source line and latest values are also in the page HTML as plain text, "
@@ -49,7 +49,7 @@ def render(public_root: Path) -> str:
         # A dated piece's bare URL is a meta-refresh redirect, which many agents do not follow: link its newest version directly.
         out += ["## Data tools", ""] + [_line(p.get("title") or p["slug"], f"lab/{p['slug']}/" + ("" if p.get("layout") == "single" else f"{p['versions'][0]}/") + "index.html",
                                               p.get("description") or "") for p in lab if p.get("listed", True)] + [""]
-    out += ["## About", "", _line("About Macro Desk", "about/index.html"), _line("Release calendar", "calendar/index.html"), ""]
+    out += ["## About", "", _line("About Working Macro", "about/index.html"), _line("Release calendar", "calendar/index.html"), ""]
     archived = [q for q in qs if q.get("status") != "current" and q.get("latest") and not q.get("href")]
     if archived:
         out += ["## Optional", ""] + [_line(q["title"] + " (archived)", f"questions/{q['slug']}/index.html", q.get("answer") or q.get("summary") or "") for q in archived] + [""]

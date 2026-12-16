@@ -2,11 +2,11 @@
   "slug": "gdp-gdi",
   "title": "GDP and GDI",
   "description": "Trace spending and income through the national accounts, from household consumption to the assets behind business investment.",
-  "date": "2026-12-14",
-  "published_at": "2026-12-14T23:50:17-05:00",
+  "date": "2026-12-16",
+  "published_at": "2026-12-16T14:35:43-05:00",
   "data_mode": "static",
   "thumbnail": "thumb.png",
-  "assets": "3041fd7240",
+  "assets": "ae74f9b102",
   "data": {
     "accounts.json": "d204c09e5a45a51ab687371b0a337d84bb7740a4ac28096f7dcafd3f6ffb1e3e",
     "cards.json": "dd9a13864ef7d2d89d7d301c75683abc686e862c1597d677d22a24e5ce27b9b1"

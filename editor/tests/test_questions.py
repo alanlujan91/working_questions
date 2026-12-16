@@ -11,8 +11,10 @@ from editor.adapters.base import BuildError, BuildRef, verify_hashes
 REAL = Path(__file__).resolve().parents[2]
 
 
-def frozen_ref(release, month):
+def frozen_ref(release, month=None):
     """A BuildRef over a committed frozen edition's build/ folder (what rebuild-site does), never over the gitignored work/builds."""
+    if month is None:
+        month = editions.months(REAL / "content/releases" / release)[-1]
     fz = REAL / "content/releases" / release / month; rec = json.loads((fz / "edition.json").read_text())
     ref = BuildRef(rec["build_id"], rec["run_id"], rec["reference_month"], rec.get("built_at", ""), edition_id=rec.get("edition_id"), retrieved_at=rec.get("retrieved_at"), dir=str(fz / "build"))
     ref.edition = str(fz / "headlines.yml") if (fz / "headlines.yml").is_file() else None
@@ -21,7 +23,7 @@ def frozen_ref(release, month):
 
 
 def frozen_builds():
-    return {"jobs": frozen_ref("jobs", "2026-10"), "jolts": frozen_ref("jolts", "2026-09")}
+    return {"jobs": frozen_ref("jobs"), "jolts": frozen_ref("jolts")}
 
 
 PAGES = """
@@ -145,28 +147,31 @@ class SnapshotTests(unittest.TestCase):
         self.assertEqual(editions.snapshots(self.content / "questions/test-q"), [a["snapshot_date"]])
         self.assertIn("More.", (self.public / "questions/test-q" / a["snapshot_date"] / "index.html").read_text())
 
-    def test_rebuild_is_reproducible_and_lists_older_snapshots_in_archive_and_dropdown(self):
+    def test_rebuild_is_reproducible_and_prunes_older_public_snapshots(self):
         rec = self.publish(); day = rec["snapshot_date"]
-        old = "2026-01-05"                                    # a second, earlier snapshot made by copying the frozen folder and re-dating it
+        old = "2026-01-05"                                    # an older snapshot in content/ and public/
         shutil.copytree(self.content / "questions/test-q" / day, self.content / "questions/test-q" / old)
         e = self.content / "questions/test-q" / old / "edition.json"; r = json.loads(e.read_text())
         r.update(snapshot_date=old, published_at="2026-01-05T15:00:00Z", first_published_at="2026-01-05T15:00:00Z"); e.write_text(json.dumps(r))
+        (self.public / "questions/test-q" / old).mkdir(parents=True)
+        (self.public / "questions/test-q" / old / "index.html").write_text("stale")
         res = service.rebuild_site(self.pages, self.public, self.content)
-        self.assertEqual(sorted(res["rebuilt"]), [f"test-q/{old}", f"test-q/{day}"])
-        before = {p: (self.public / "questions/test-q" / p).read_bytes() for p in (f"{day}/index.html", f"{old}/index.html", f"{day}/status.json", "index.html")}
+        self.assertEqual(res["rebuilt"], [f"test-q/{day}"])
+        self.assertFalse((self.public / "questions/test-q" / old).exists())
+        before = {p: (self.public / "questions/test-q" / p).read_bytes() for p in (f"{day}/index.html", f"{day}/status.json", "index.html")}
         service.rebuild_site(self.pages, self.public, self.content)
         for p, b in before.items(): self.assertEqual((self.public / "questions/test-q" / p).read_bytes(), b, p)   # times from edition.json, not the clock
         new = (self.public / "questions/test-q" / day / "index.html").read_text()
         self.assertNotIn("edition-select", new)                                                          # question pages intentionally omit the header edition dropdown
         index = json.loads((self.public / "questions/index.json").read_text())["questions"][0]
-        self.assertEqual((index["latest"], index["snapshots"]), (day, [day, old]))
+        self.assertEqual((index["latest"], index["snapshots"]), (day, [day]))
         arch = (self.public / "questions/index.html").read_text(); self.assertIn('href="test-q/index.html"', arch); self.assertIn("Does the test pass?", arch); self.assertIn("Current", arch)
         self.assertEqual(res["pruned_assets"], [])                                                       # question pages' assets are not pruned
 
     def _latest(self, **kw):
         """What the adapters would report as the newest eligible build, without touching work/builds."""
         def make(c):
-            r = frozen_ref(*{"jobs": ("jobs", "2026-10"), "jolts": ("jolts", "2026-09")}[c])
+            r = frozen_ref(c)
             for k, v in kw.get(c, {}).items(): setattr(r, k, v)
             return r
         return {c: mock.patch.object(service.ADAPTERS[c], "select_build", lambda root, notes, c=c: make(c)) for c in ("jobs", "jolts")}
@@ -269,12 +274,13 @@ class RefreshTests(unittest.TestCase):
 
     def test_refresh_publishes_a_new_snapshot_with_the_story_byte_identical_and_text_date_carried_forward(self):
         first = self.publish(); self.assertEqual(first["text_updated_at"], self.D1); self.assertEqual(first["graphics_updated_at"], self.D1)
+        first_story = (self.ed / "2026-11-11/story.md").read_bytes()
         self.adapters(jolts=self.new_jolts)
         res = self.refresh(self.D2)
         self.assertEqual(res["status"], "published"); self.assertEqual(res["snapshot"], "2026-11-12")
         self.assertEqual([(c["collection"], c["old"]["build_id"], c["new"]["build_id"]) for c in res["changes"]], [("jolts", self.old["jolts"].build_id, self.new_jolts.build_id)])
-        self.assertEqual(editions.snapshots(self.ed), ["2026-11-11", "2026-11-12"])
-        self.assertEqual((self.ed / "2026-11-12/story.md").read_bytes(), (self.ed / "2026-11-11/story.md").read_bytes())           # story byte-identical
+        self.assertEqual(editions.snapshots(self.ed), ["2026-11-12"])
+        self.assertEqual((self.ed / "2026-11-12/story.md").read_bytes(), first_story)                                                # story byte-identical
         rec = json.loads((self.ed / "2026-11-12/edition.json").read_text())
         self.assertEqual(rec["text_updated_at"], self.D1); self.assertEqual(rec["graphics_updated_at"], self.D2)                    # text date NOT moved by a graphics refresh
         self.assertEqual(rec["story_sha256"], first["story_sha256"])
@@ -327,8 +333,8 @@ class RefreshTests(unittest.TestCase):
              mock.patch.object(service.ADAPTERS["jobs"], "rejected_builds", return_value=[]), \
              mock.patch.object(service.ADAPTERS["jolts"], "rejected_builds", return_value=[("build-20300202T000000Z-ffff", "rehearsal build")]):
             self.assertEqual(self.refresh(self.D2)["status"], "published")
-        # the refusals left nothing behind; only the initial snapshot and the allowed refresh exist
-        self.assertEqual(editions.snapshots(self.ed), ["2026-11-11", "2026-11-12"])
+        # the refusals left nothing behind; only the allowed refresh survives (latest-only)
+        self.assertEqual(editions.snapshots(self.ed), ["2026-11-12"])
 
     def test_the_publish_gate_blocks_a_refresh_when_a_used_chart_is_not_built_in_the_new_build(self):
         """Refresh must not bypass the editor's publish gate: a chart the story uses that is pending, held or absent in the newer build would otherwise go live as a

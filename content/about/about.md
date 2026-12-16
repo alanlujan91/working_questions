@@ -2,7 +2,7 @@ I'm Mike Konczal. I'm Vice President of Policy and Research at the [Economic Sec
 
 I've been using AI a lot this past year to research new topics, and I realized my old system of random GitHub folders and batches of R scripts that I've used to keep myself informed felt very antiquated. More so, since AI was allowing me to track more things, it was hard to keep up with my old systems.
 
-In response, I've launched Macro Desk, which is this website designed to try to automate the data analysis so I can focus more cleanly on the questions that truly matter for working people and what conclusions I can draw from them. So that's what this site is: an experiment where I try to feed the vast amount of information AI has allowed me to see into a system that can process and make meaning of it.
+In response, I've launched Working Macro, which is this website designed to try to automate the data analysis so I can focus more cleanly on the questions that truly matter for working people and what conclusions I can draw from them. So that's what this site is: an experiment where I try to feed the vast amount of information AI has allowed me to see into a system that can process and make meaning of it.
 
 On one hand, we'll have the monthly data updates on jobs and inflation. In parallel, there'll be a list of questions that are animating the economic debates of the day. There are also some data visualizations to try to help people understand the nature of the labor market, output, and labor share. These are three ways I process what's happening in the economy, and I'm hoping this website will allow me to do more.
 
@@ -12,7 +12,7 @@ On the front page I joke that I'm trying to model the labor-augmenting AI I want
 
 In the task-based framework economists use for automation (Acemoglu and Restrepo 2019), handing off data cleaning, building new charts, and policy summaries to AI is displacement first. Over 40% of a representative econ work week opens up. If the story stops there, pay falls, hours shrink, or fewer people do the job.
 
-For AI to actually be labor-augmenting, two other things have to happen. Freed hours have to move deeper into the parts of the work that still bind—macro monitoring (upgraded into living data systems like Macro Desk), judgment and tradeoffs, real-world and political reality, and making a public argument—while AI raises what each hour in those tasks produces. And genuinely new work that used to be too expensive to bother with has to open up: stress-testing ideas through adversarial debate and carrying microsimulation tools across silos into healthcare and family policy.
+For AI to actually be labor-augmenting, two other things have to happen. Freed hours have to move deeper into the parts of the work that still bind—macro monitoring (upgraded into living data systems like Working Macro), judgment and tradeoffs, real-world and political reality, and making a public argument—while AI raises what each hour in those tasks produces. And genuinely new work that used to be too expensive to bother with has to open up: stress-testing ideas through adversarial debate and carrying microsimulation tools across silos into healthcare and family policy.
 
 [[figure:labor-augmenting-model]]
 

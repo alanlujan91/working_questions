@@ -5,9 +5,7 @@ window.RELEASES_INDEX = {
       "latest": "2026-11",
       "last_published_at": "2026-12-10T13:38:13Z",
       "months": [
-        "2026-11",
-        "2026-10",
-        "2026-09"
+        "2026-11"
       ],
       "frequency": "monthly"
     },
@@ -43,8 +41,7 @@ window.RELEASES_INDEX = {
       "latest": "2026-11",
       "last_published_at": "2026-12-11T00:47:49Z",
       "months": [
-        "2026-11",
-        "2026-10"
+        "2026-11"
       ],
       "frequency": "monthly"
     },
@@ -53,8 +50,7 @@ window.RELEASES_INDEX = {
       "latest": "2026-10",
       "last_published_at": "2026-12-15T02:27:37Z",
       "months": [
-        "2026-10",
-        "2026-09"
+        "2026-10"
       ],
       "frequency": "monthly"
     },
@@ -63,8 +59,7 @@ window.RELEASES_INDEX = {
       "latest": "2026-10",
       "last_published_at": "2026-11-25T19:56:15Z",
       "months": [
-        "2026-10",
-        "2026-09"
+        "2026-10"
       ],
       "frequency": "monthly"
     },
