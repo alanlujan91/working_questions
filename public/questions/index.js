@@ -10,10 +10,10 @@ window.QUESTIONS_INDEX = {
       "summary": "Hiring, unemployment spells, industry growth, and what paychecks buy.",
       "answer": "Employment is holding up, but hiring is slow, job searches take longer, and real wages are negative.",
       "href": null,
-      "latest": "2026-12-14",
-      "last_published_at": "2026-12-15T02:29:10Z",
+      "latest": "2026-12-16",
+      "last_published_at": "2026-12-16T22:13:28Z",
       "snapshots": [
-        "2026-12-14"
+        "2026-12-16"
       ]
     },
     {
@@ -26,10 +26,10 @@ window.QUESTIONS_INDEX = {
       "summary": "Young graduates’ employment, historical benchmarks, and unemployment misses by age.",
       "answer": "Aggregate employment has barely moved around major AI launches, while young college graduates face a tougher market whose timing predates generative AI.",
       "href": null,
-      "latest": "2026-12-11",
-      "last_published_at": "2026-12-12T01:41:56Z",
+      "latest": "2026-12-16",
+      "last_published_at": "2026-12-16T22:13:29Z",
       "snapshots": [
-        "2026-12-11"
+        "2026-12-16"
       ]
     },
     {
@@ -42,10 +42,10 @@ window.QUESTIONS_INDEX = {
       "summary": "Price breadth, wage pressure, bond markets, and an interactive Taylor rule.",
       "answer": "Inflation is closer to 3% than 2% on key metrics and is broader than what is consistent with specific supply shocks.",
       "href": null,
-      "latest": "2026-12-14",
-      "last_published_at": "2026-12-15T02:28:34Z",
+      "latest": "2026-12-16",
+      "last_published_at": "2026-12-16T22:13:14Z",
       "snapshots": [
-        "2026-12-14"
+        "2026-12-16"
       ]
     },
     {
@@ -58,10 +58,10 @@ window.QUESTIONS_INDEX = {
       "summary": "Consumer sentiment by party and age, the shift to web interviews, and the bills households face.",
       "answer": "Real wages have fallen over the past year, but even before that, some key elements of modern life have gotten quite unaffordable.",
       "href": null,
-      "latest": "2026-12-14",
-      "last_published_at": "2026-12-15T02:18:03Z",
+      "latest": "2026-12-16",
+      "last_published_at": "2026-12-16T22:13:31Z",
       "snapshots": [
-        "2026-12-14"
+        "2026-12-16"
       ]
     },
     {
@@ -106,10 +106,10 @@ window.QUESTIONS_INDEX = {
       "summary": "Real yields, Fed repricing, curve inversion, neutral-rate benchmarks, and term premiums.",
       "answer": "The 10-year Treasury yield rose nearly a point in a year. Investors are pricing in higher real rates for years to come. How much of that can we pin on the Fed?",
       "href": null,
-      "latest": "2026-12-09",
-      "last_published_at": "2026-12-09T13:22:27Z",
+      "latest": "2026-12-16",
+      "last_published_at": "2026-12-16T21:57:13Z",
       "snapshots": [
-        "2026-12-09"
+        "2026-12-16"
       ]
     },
     {
@@ -170,10 +170,10 @@ window.QUESTIONS_INDEX = {
       "summary": "Cumulative payroll gains by gender and a shift-share decomposition across historical windows since 2015.",
       "answer": "Women have accounted for 91.7% of net payroll gains since December 2024, driven overwhelmingly by faster growth in female-heavy industries such as health care rather than shifts within industries.",
       "href": null,
-      "latest": "2026-12-10",
-      "last_published_at": "2026-12-11T00:47:55Z",
+      "latest": "2026-12-16",
+      "last_published_at": "2026-12-16T22:13:32Z",
       "snapshots": [
-        "2026-12-10"
+        "2026-12-16"
       ]
     },
     {
@@ -186,10 +186,10 @@ window.QUESTIONS_INDEX = {
       "summary": "Unemployment, prime-age employment, education groups, state exposure, bottom-half wages, and job-finding rates for native-born workers.",
       "answer": "Across unemployment, prime-age employment, non-college workers, state comparisons, bottom-half wages, and job-finding rates, the data show no broad employment or wage payoff for native-born workers.",
       "href": null,
-      "latest": "2026-12-10",
-      "last_published_at": "2026-12-11T00:47:56Z",
+      "latest": "2026-12-16",
+      "last_published_at": "2026-12-16T22:13:33Z",
       "snapshots": [
-        "2026-12-10"
+        "2026-12-16"
       ]
     }
   ],

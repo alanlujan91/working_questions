@@ -1,0 +1,46 @@
+{
+  "run_id": "run-20261216T215458Z-aa79",
+  "reference_month": "2026-11",
+  "retrieved_utc": "2026-12-10T13:36:21Z",
+  "inputs": {
+    "jobs": {
+      "run_id": "run-20261204T204109Z-cebd",
+      "reference_month": "2026-11",
+      "retrieved_utc": "2026-12-04T20:41:13Z",
+      "file": "series_long.csv",
+      "sha256": "231df1f09d067aac91c453f358834bfc98ddc569b69a654eb47922153088a3d1"
+    },
+    "cpi": {
+      "run_id": "run-20261210T133621Z-6f0e",
+      "reference_month": "2026-11",
+      "retrieved_utc": "2026-12-10T13:36:21Z",
+      "file": "cpi_weighted.csv.gz",
+      "sha256": "95930fa587cc937e878453778946954be55c9dafabf3a38b34fd811a1359407d"
+    },
+    "eci": {
+      "run_id": "run-20261111T144509Z-bcd2",
+      "reference_month": "2026-09",
+      "retrieved_utc": "2026-11-11T14:45:09Z",
+      "file": "series_long.csv",
+      "sha256": "078ecaf06e9c4776481d6719432f87fc43e7c558d799c46687616d95f04235d7"
+    }
+  },
+  "build_id": "build-20261216T215458Z-aa79",
+  "run_status": "complete",
+  "built_at": "2026-12-16T21:54:58Z",
+  "results": {
+    "labormarket-wages-vs-cpi": {
+      "status": "built",
+      "summary": {
+        "latest_ahe_month": "2026-11",
+        "latest_ahe_yoy_pct": 2.973,
+        "latest_cpi_month": "2026-11",
+        "latest_cpi_yoy_pct": 3.7325,
+        "ahe_at_latest_cpi_pct": 2.973,
+        "latest_eci_month": "2026-09",
+        "latest_eci_yoy_pct": 3.1175,
+        "cpi_at_latest_eci_pct": 3.7173
+      }
+    }
+  }
+}

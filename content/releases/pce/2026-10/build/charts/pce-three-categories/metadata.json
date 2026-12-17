@@ -38,7 +38,11 @@
     "core_goods_pp": 0.91612,
     "housing_pp": 0.53757,
     "core_services_ex_housing_pp": 1.67598,
-    "values_dropped_by_filter": [],
+    "values_dropped_by_filter": {
+      "Core services excluding housing": [
+        "2001-09"
+      ]
+    },
     "bar_floor": -0.02
   }
 }

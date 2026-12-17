@@ -54,7 +54,7 @@ def main():
                 fetch("https://fred.stlouisfed.org/graph/fredgraph.csv?" + hist_params),
             )
 
-            # 2a. Core Treasury yields & TIPS/breakevens (2018-present, <=12 series per FRED request)
+            # 2a. Core Treasury yields & TIPS/breakevens (2000-present, <=12 series per FRED request)
             yield_ids = ",".join([
                 "DGS3MO", "DGS1", "DGS2", "DGS5", "DGS10", "DGS30",
                 "DFII5", "DFII10", "T5YIE", "T10YIE", "T5YIFR",
@@ -62,7 +62,7 @@ def main():
             zf.writestr(
                 "fred_yields.csv",
                 fetch("https://fred.stlouisfed.org/graph/fredgraph.csv?" + urlencode(
-                    dict(id=yield_ids, cosd="2018-01-01", coed=today), safe=","
+                    dict(id=yield_ids, cosd="2000-01-01", coed=today), safe=","
                 )),
             )
 
@@ -70,7 +70,7 @@ def main():
             zf.writestr(
                 "oecd-10y.csv",
                 fetch("https://fred.stlouisfed.org/graph/fredgraph.csv?" + urlencode(
-                    dict(id=international, cosd="2018-01-01", coed=today), safe=","
+                    dict(id=international, cosd="2000-01-01", coed=today), safe=","
                 )),
             )
 
@@ -82,7 +82,7 @@ def main():
             zf.writestr(
                 "fred_macro.zip",
                 fetch("https://fred.stlouisfed.org/graph/fredgraph.csv?" + urlencode(
-                    dict(id=macro_ids, cosd="2018-01-01", coed=today), safe=","
+                    dict(id=macro_ids, cosd="2000-01-01", coed=today), safe=","
                 )),
             )
 

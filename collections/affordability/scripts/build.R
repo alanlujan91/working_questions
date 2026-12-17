@@ -68,12 +68,12 @@ age <- series(c("national","18-34","35-54","55+"), c("U.S.","Ages 18–34","Ages
               c("#8b95a0", "#d55e00", "#0f5c66", "#2f7eb2"))
 redesign_s <- series(c("ICS_ALL"), c("Official sentiment"), c("#0f5c66"))
 unified <- left_join(headline, wide, by = "date") |> arrange(date)
-emit("headline", "line", "Overall sentiment, current conditions, and expectations. Monthly index, 1966 Q1 = 100.",
+emit("headline", "line", "Consumer sentiment survey index, monthly, 1966 Q1 = 100.",
      "University of Michigan Surveys of Consumers; July 2026 special report for June 2022 web benchmark. Mike Konczal.",
      unified, max(headline$date), list(data = unified, y = index_units, show_latest = TRUE,
      windows = windows, default_window = "recent", series = overall_s,
      views = list(
-       list(label = "Overall", subtitle = "Overall sentiment, current conditions, and expectations. Monthly index, 1966 Q1 = 100.",
+       list(label = "Overall", subtitle = "Consumer sentiment survey index, monthly, 1966 Q1 = 100.",
             windows = windows, default_window = "recent", series = overall_s),
        list(label = "By party", subtitle = "Consumer sentiment by political party identification. Monthly index, 1966 Q1 = 100.",
             windows = group_windows, default_window = "recent", series = party),
@@ -103,7 +103,7 @@ emit("mode", "table", "Consumer sentiment at two lows, index points.",
      list(row_key = "comparison", row_header = "Comparison", rows = mode,
           columns = map2(c("june","may","change"), c("June 2022","May 2026","Change"),
                          ~list(key = .x, label = .y, decimals = 1L))))
-emit("reasons", "line", "Respondents citing each reason for worse household finances, percent.",
+emit("reasons", "line", "Percent of survey respondents.",
      "University of Michigan, Table 7. Respondents can give multiple reasons. Mike Konczal.",
      reasons, max(reasons$date), list(data = reasons, y = list(suffix = "%", decimals = 0L),
        series = series(c("higher_prices_pct","lower_income_pct"), c("Higher prices","Lower income"))))
@@ -233,7 +233,7 @@ ess_cat_s <- list(
   list(key = "healthcare", label = "Health care", color = "#7c4d8b")
 )
 emit("essentials", "line",
-     "Törnqvist-chained PCE price index for essentials vs. overall PCE, December 2019 = 100.",
+     "Chained PCE price index, December 2019 = 100.",
      "BEA NIPA Tables U20404 and U20405, seasonally adjusted. Mike Konczal.",
      ess_rows, max(ess_rows$date),
      list(data = ess_rows, y = list(suffix = "", decimals = 1L), show_latest = TRUE,
@@ -241,11 +241,11 @@ emit("essentials", "line",
           ref_lines = list(list(value = 100, label = "Dec 2019 = 100", color = "#8b95a0")),
           views = list(
             list(label = "Essentials vs. overall",
-                 subtitle = "Törnqvist-chained PCE price index for essentials vs. overall PCE, December 2019 = 100.",
+                 subtitle = "Chained PCE price index, December 2019 = 100.",
                  windows = ess_windows, default_window = "2019", series = ess_main_s,
                  ref_lines = list(list(value = 100, label = "Dec 2019 = 100", color = "#8b95a0"))),
             list(label = "By category",
-                 subtitle = "PCE price indexes for five major household essential categories, December 2019 = 100.",
+                 subtitle = "PCE price index, December 2019 = 100.",
                  windows = ess_windows, default_window = "2019", series = ess_cat_s,
                  ref_lines = list(list(value = 100, label = "Dec 2019 = 100", color = "#8b95a0"))))),
      chart = "essentials-prices")

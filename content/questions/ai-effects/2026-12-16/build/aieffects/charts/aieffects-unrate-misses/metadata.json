@@ -1,0 +1,13 @@
+{
+  "id": "aieffects-unrate-misses",
+  "run_id": "run-20261216T215504Z-17ab",
+  "summary": {
+    "latest_observation": "2026-11",
+    "top_6m_group": "BA+ (25+)",
+    "top_6m_pp": 0.68,
+    "bottom_6m_group": "< High school (25+)",
+    "bottom_6m_pp": -1.16,
+    "ba_plus_6m_pp": 0.68,
+    "age_20_24_6m_pp": 0.1
+  }
+}

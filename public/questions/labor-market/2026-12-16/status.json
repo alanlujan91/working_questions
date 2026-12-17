@@ -1,0 +1,52 @@
+{
+  "page": "labor-market",
+  "kind": "question",
+  "state": "published",
+  "snapshot_date": "2026-12-16",
+  "first_published_at": "2026-12-16T22:13:28Z",
+  "published_at": "2026-12-16T22:13:28Z",
+  "sources": [
+    {
+      "collection": "jobs",
+      "reference_month": "2026-11",
+      "run_id": "run-20261204T204109Z-cebd",
+      "build_id": "build-20261216T215610Z-61d8",
+      "built_at": "2026-12-16T21:56:12Z",
+      "retrieved_at": "2026-12-04T20:41:13Z",
+      "edition_id": null
+    },
+    {
+      "collection": "jolts",
+      "reference_month": "2026-10",
+      "run_id": "run-20261201T152033Z-8a59",
+      "build_id": "build-20261216T215454Z-a075",
+      "built_at": "2026-12-16T21:54:55Z",
+      "retrieved_at": "2026-12-01T15:20:33Z",
+      "edition_id": null
+    },
+    {
+      "collection": "eci",
+      "reference_month": "2026-09",
+      "run_id": "run-20261111T144509Z-bcd2",
+      "build_id": "build-20261215T021753Z-f05f",
+      "built_at": "2026-12-15T02:17:53Z",
+      "retrieved_at": "2026-11-11T14:45:09Z",
+      "edition_id": null
+    },
+    {
+      "collection": "labormarket",
+      "reference_month": "2026-11",
+      "run_id": "run-20261216T215458Z-aa79",
+      "build_id": "build-20261216T215458Z-aa79",
+      "built_at": "2026-12-16T21:54:58Z",
+      "retrieved_at": "2026-12-10T13:36:21Z",
+      "edition_id": null
+    }
+  ],
+  "story_revision": "7d98a73fbe38f33",
+  "story_sha256": "7d98a73fbe38f3382174e3e547bb29290653ab7244a1175c977958c930c7ed6e",
+  "graphics_updated_at": "2026-12-16T22:13:28Z",
+  "text_updated_at": "2026-12-04T17:22:28Z",
+  "assets": "250b813c92",
+  "content_hash": "52d68191a87282f4bd71a223b6cee61caa0d14abf6f965297d11c874f8b8a6be"
+}

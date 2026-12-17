@@ -168,7 +168,7 @@ def build():
         "id": CHART_ID,
         "type": "line",
         "title": "Private wages and headline CPI, year over year",
-        "subtitle": "Monthly percent change from a year earlier. Average hourly earnings and headline CPI-U. Shading shows which series is rising faster.",
+        "subtitle": "Percent change from a year earlier, monthly. Shading shows which series is rising faster.",
         "caption": "BLS, CES, ECI, and CPI-U, seasonally adjusted. October 2025 CPI interpolated. Mike Konczal.",
         "series": ahe_series,
         "difference_fill": {"opacity": 0.14},
@@ -179,14 +179,14 @@ def build():
         "views": [
             {
                 "label": "Average hourly earnings",
-                "subtitle": "Monthly percent change from a year earlier. Average hourly earnings and headline CPI-U. Shading shows which series is rising faster.",
+                "subtitle": "Percent change from a year earlier, monthly. Shading shows which series is rising faster.",
                 "series": ahe_series,
                 "windows": ahe_windows,
                 "default_window": "max",
             },
             {
                 "label": "ECI private wages",
-                "subtitle": "Quarterly percent change from a year earlier. ECI private wages and headline CPI-U. Shading shows which series is rising faster.",
+                "subtitle": "Percent change from a year earlier, quarterly. Shading shows which series is rising faster.",
                 "series": eci_series,
                 "windows": eci_windows,
                 "default_window": "max",

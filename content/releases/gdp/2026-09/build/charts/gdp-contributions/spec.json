@@ -79,7 +79,7 @@
     "suffix": " pp",
     "decimals": 1,
     "signed": true,
-    "domain": [-4.72, 5.17]
+    "shared": true
   },
   "windows": [
     {
@@ -93,13 +93,2149 @@
       "months": 24
     },
     {
+      "id": "2023",
+      "label": "Since 2023 Q1",
+      "start": "2023-01-01"
+    },
+    {
+      "id": "2000",
+      "label": "Since 2000 Q1",
+      "start": "2000-01-01"
+    },
+    {
+      "id": "1980",
+      "label": "Since 1980 Q1",
+      "start": "1980-01-01"
+    },
+    {
       "id": "max",
-      "label": "Max (2023 Q1)",
+      "label": "Max (1947 Q2)",
       "start": null
     }
   ],
-  "default_window": "max",
+  "default_window": "2023",
   "data": [
+    {
+      "date": "1947-06-01",
+      "Consumption": 4.3,
+      "Investment": -4.71,
+      "Net exports": -0.68,
+      "Government": 0.04
+    },
+    {
+      "date": "1947-09-01",
+      "Consumption": 0.94,
+      "Investment": -1.83,
+      "Net exports": -0.16,
+      "Government": 0.23
+    },
+    {
+      "date": "1947-12-01",
+      "Consumption": 0.25,
+      "Investment": 10.69,
+      "Net exports": -4.23,
+      "Government": -0.29
+    },
+    {
+      "date": "1948-03-01",
+      "Consumption": 1.51,
+      "Investment": 6.28,
+      "Net exports": -2.98,
+      "Government": 1.36
+    },
+    {
+      "date": "1948-06-01",
+      "Consumption": 3.12,
+      "Investment": 4.32,
+      "Net exports": -3,
+      "Government": 2.34
+    },
+    {
+      "date": "1948-09-01",
+      "Consumption": 0.37,
+      "Investment": 0.92,
+      "Net exports": -0.32,
+      "Government": 1.36
+    },
+    {
+      "date": "1948-12-01",
+      "Consumption": 1.83,
+      "Investment": -3.04,
+      "Net exports": -0.6,
+      "Government": 2.26
+    },
+    {
+      "date": "1949-03-01",
+      "Consumption": 0.17,
+      "Investment": -9.91,
+      "Net exports": 2.85,
+      "Government": 1.5
+    },
+    {
+      "date": "1949-06-01",
+      "Consumption": 3.57,
+      "Investment": -7.86,
+      "Net exports": 0.02,
+      "Government": 2.92
+    },
+    {
+      "date": "1949-09-01",
+      "Consumption": 0.15,
+      "Investment": 4.98,
+      "Net exports": -1.32,
+      "Government": 0.39
+    },
+    {
+      "date": "1949-12-01",
+      "Consumption": 3.28,
+      "Investment": -2.51,
+      "Net exports": -2.86,
+      "Government": -1.21
+    },
+    {
+      "date": "1950-03-01",
+      "Consumption": 4.03,
+      "Investment": 14.11,
+      "Net exports": -0.57,
+      "Government": -0.9
+    },
+    {
+      "date": "1950-06-01",
+      "Consumption": 4.02,
+      "Investment": 7.61,
+      "Net exports": -0.49,
+      "Government": 1.63
+    },
+    {
+      "date": "1950-09-01",
+      "Consumption": 13.41,
+      "Investment": 6.43,
+      "Net exports": -2.77,
+      "Government": -0.69
+    },
+    {
+      "date": "1950-12-01",
+      "Consumption": -7.72,
+      "Investment": 9.63,
+      "Net exports": 1.25,
+      "Government": 4.72
+    },
+    {
+      "date": "1951-03-01",
+      "Consumption": 6.32,
+      "Investment": -8.88,
+      "Net exports": 0.8,
+      "Government": 7.31
+    },
+    {
+      "date": "1951-06-01",
+      "Consumption": -6.88,
+      "Investment": 1.66,
+      "Net exports": 2.33,
+      "Government": 10.01
+    },
+    {
+      "date": "1951-09-01",
+      "Consumption": 2.88,
+      "Investment": -5.58,
+      "Net exports": 1.96,
+      "Government": 9.23
+    },
+    {
+      "date": "1951-12-01",
+      "Consumption": 1.31,
+      "Investment": -5.41,
+      "Net exports": 0.15,
+      "Government": 4.83
+    },
+    {
+      "date": "1952-03-01",
+      "Consumption": 0.35,
+      "Investment": 1.72,
+      "Net exports": -0.76,
+      "Government": 3.03
+    },
+    {
+      "date": "1952-06-01",
+      "Consumption": 4.47,
+      "Investment": -4.71,
+      "Net exports": -2.23,
+      "Government": 3.33
+    },
+    {
+      "date": "1952-09-01",
+      "Consumption": 1.05,
+      "Investment": 3.27,
+      "Net exports": -2.41,
+      "Government": 1.01
+    },
+    {
+      "date": "1952-12-01",
+      "Consumption": 8.59,
+      "Investment": 4.67,
+      "Net exports": -1.28,
+      "Government": 1.82
+    },
+    {
+      "date": "1953-03-01",
+      "Consumption": 2.81,
+      "Investment": 1.35,
+      "Net exports": 0.24,
+      "Government": 3.24
+    },
+    {
+      "date": "1953-06-01",
+      "Consumption": 1.32,
+      "Investment": 0.41,
+      "Net exports": -0.7,
+      "Government": 2.11
+    },
+    {
+      "date": "1953-09-01",
+      "Consumption": -0.72,
+      "Investment": -1.2,
+      "Net exports": 0.68,
+      "Government": -0.98
+    },
+    {
+      "date": "1953-12-01",
+      "Consumption": -1.78,
+      "Investment": -4.25,
+      "Net exports": 0.24,
+      "Government": -0.14
+    },
+    {
+      "date": "1954-03-01",
+      "Consumption": 0.66,
+      "Investment": -0.16,
+      "Net exports": 0.13,
+      "Government": -2.52
+    },
+    {
+      "date": "1954-06-01",
+      "Consumption": 2.96,
+      "Investment": 0.07,
+      "Net exports": 0.67,
+      "Government": -3.25
+    },
+    {
+      "date": "1954-09-01",
+      "Consumption": 3.18,
+      "Investment": 3.02,
+      "Net exports": 0.36,
+      "Government": -1.96
+    },
+    {
+      "date": "1954-12-01",
+      "Consumption": 5.09,
+      "Investment": 2.9,
+      "Net exports": 0.48,
+      "Government": -0.42
+    },
+    {
+      "date": "1955-03-01",
+      "Consumption": 5.55,
+      "Investment": 6.42,
+      "Net exports": -0.39,
+      "Government": 0.34
+    },
+    {
+      "date": "1955-06-01",
+      "Consumption": 4.63,
+      "Investment": 4.08,
+      "Net exports": -1.37,
+      "Government": -0.66
+    },
+    {
+      "date": "1955-09-01",
+      "Consumption": 2.96,
+      "Investment": 1.06,
+      "Net exports": 0.7,
+      "Government": 0.79
+    },
+    {
+      "date": "1955-12-01",
+      "Consumption": 3.07,
+      "Investment": 1.55,
+      "Net exports": -0.56,
+      "Government": -1.63
+    },
+    {
+      "date": "1956-03-01",
+      "Consumption": 0.37,
+      "Investment": -2.11,
+      "Net exports": 0.07,
+      "Government": 0.13
+    },
+    {
+      "date": "1956-06-01",
+      "Consumption": 0.78,
+      "Investment": -0.58,
+      "Net exports": 1.25,
+      "Government": 1.89
+    },
+    {
+      "date": "1956-09-01",
+      "Consumption": 0.51,
+      "Investment": -0.61,
+      "Net exports": 0.43,
+      "Government": -0.68
+    },
+    {
+      "date": "1956-12-01",
+      "Consumption": 3.35,
+      "Investment": -0.54,
+      "Net exports": 1.63,
+      "Government": 2.3
+    },
+    {
+      "date": "1957-03-01",
+      "Consumption": 1.65,
+      "Investment": -0.96,
+      "Net exports": -0.01,
+      "Government": 1.9
+    },
+    {
+      "date": "1957-06-01",
+      "Consumption": 0.41,
+      "Investment": -0.06,
+      "Net exports": -0.8,
+      "Government": -0.42
+    },
+    {
+      "date": "1957-09-01",
+      "Consumption": 1.94,
+      "Investment": 1.43,
+      "Net exports": -0.26,
+      "Government": 0.86
+    },
+    {
+      "date": "1957-12-01",
+      "Consumption": 0.13,
+      "Investment": -5.18,
+      "Net exports": -0.61,
+      "Government": 1.59
+    },
+    {
+      "date": "1958-03-01",
+      "Consumption": -3.25,
+      "Investment": -4.12,
+      "Net exports": -2.05,
+      "Government": -0.57
+    },
+    {
+      "date": "1958-06-01",
+      "Consumption": 2.13,
+      "Investment": -1.24,
+      "Net exports": -0.63,
+      "Government": 2.4
+    },
+    {
+      "date": "1958-09-01",
+      "Consumption": 4.27,
+      "Investment": 4.41,
+      "Net exports": 0.28,
+      "Government": 0.62
+    },
+    {
+      "date": "1958-12-01",
+      "Consumption": 3.51,
+      "Investment": 5.26,
+      "Net exports": -0.97,
+      "Government": 1.9
+    },
+    {
+      "date": "1959-03-01",
+      "Consumption": 4.59,
+      "Investment": 3.82,
+      "Net exports": 0.63,
+      "Government": -1.15
+    },
+    {
+      "date": "1959-06-01",
+      "Consumption": 3.92,
+      "Investment": 5.34,
+      "Net exports": -1.02,
+      "Government": 1.08
+    },
+    {
+      "date": "1959-09-01",
+      "Consumption": 2.6,
+      "Investment": -4.44,
+      "Net exports": 1.41,
+      "Government": 0.7
+    },
+    {
+      "date": "1959-12-01",
+      "Consumption": 0.32,
+      "Investment": 2.05,
+      "Net exports": -0.46,
+      "Government": -0.77
+    },
+    {
+      "date": "1960-03-01",
+      "Consumption": 2.39,
+      "Investment": 6.63,
+      "Net exports": 1.72,
+      "Government": -1.44
+    },
+    {
+      "date": "1960-06-01",
+      "Consumption": 3.05,
+      "Investment": -6.61,
+      "Net exports": 0.46,
+      "Government": 0.96
+    },
+    {
+      "date": "1960-09-01",
+      "Consumption": -0.97,
+      "Investment": -0.17,
+      "Net exports": 0.96,
+      "Government": 2.15
+    },
+    {
+      "date": "1960-12-01",
+      "Consumption": 0.34,
+      "Investment": -6.92,
+      "Net exports": 0.91,
+      "Government": 0.64
+    },
+    {
+      "date": "1961-03-01",
+      "Consumption": -0.07,
+      "Investment": 1.52,
+      "Net exports": -0.07,
+      "Government": 1.35
+    },
+    {
+      "date": "1961-06-01",
+      "Consumption": 3.69,
+      "Investment": 4.16,
+      "Net exports": -1.14,
+      "Government": 0.25
+    },
+    {
+      "date": "1961-09-01",
+      "Consumption": 1.23,
+      "Investment": 4.86,
+      "Net exports": -0.17,
+      "Government": 1.98
+    },
+    {
+      "date": "1961-12-01",
+      "Consumption": 4.9,
+      "Investment": 1.22,
+      "Net exports": -0.07,
+      "Government": 2.03
+    },
+    {
+      "date": "1962-03-01",
+      "Consumption": 2.58,
+      "Investment": 3.56,
+      "Net exports": -0.61,
+      "Government": 1.8
+    },
+    {
+      "date": "1962-06-01",
+      "Consumption": 2.95,
+      "Investment": -0.47,
+      "Net exports": 0.73,
+      "Government": 0.46
+    },
+    {
+      "date": "1962-09-01",
+      "Consumption": 1.96,
+      "Investment": 1.15,
+      "Net exports": -0.24,
+      "Government": 2.15
+    },
+    {
+      "date": "1962-12-01",
+      "Consumption": 3.39,
+      "Investment": -1.9,
+      "Net exports": -0.82,
+      "Government": 0.66
+    },
+    {
+      "date": "1963-03-01",
+      "Consumption": 1.71,
+      "Investment": 3.28,
+      "Net exports": 0.68,
+      "Government": -1.23
+    },
+    {
+      "date": "1963-06-01",
+      "Consumption": 2.29,
+      "Investment": 1.06,
+      "Net exports": 1.13,
+      "Government": 0.09
+    },
+    {
+      "date": "1963-09-01",
+      "Consumption": 3.32,
+      "Investment": 2.15,
+      "Net exports": -0.5,
+      "Government": 4.12
+    },
+    {
+      "date": "1963-12-01",
+      "Consumption": 1.99,
+      "Investment": 0.83,
+      "Net exports": 0.81,
+      "Government": -0.98
+    },
+    {
+      "date": "1964-03-01",
+      "Consumption": 4.75,
+      "Investment": 2.6,
+      "Net exports": 1.04,
+      "Government": 0.31
+    },
+    {
+      "date": "1964-06-01",
+      "Consumption": 4.24,
+      "Investment": -0.18,
+      "Net exports": -0.44,
+      "Government": 0.81
+    },
+    {
+      "date": "1964-09-01",
+      "Consumption": 4.48,
+      "Investment": 1.58,
+      "Net exports": 0.21,
+      "Government": 0.13
+    },
+    {
+      "date": "1964-12-01",
+      "Consumption": 0.7,
+      "Investment": 0.59,
+      "Net exports": -0.03,
+      "Government": -0.03
+    },
+    {
+      "date": "1965-03-01",
+      "Consumption": 5.47,
+      "Investment": 6.38,
+      "Net exports": -1.79,
+      "Government": -0.02
+    },
+    {
+      "date": "1965-06-01",
+      "Consumption": 2.68,
+      "Investment": 0.17,
+      "Net exports": 1.23,
+      "Government": 1.07
+    },
+    {
+      "date": "1965-09-01",
+      "Consumption": 4.2,
+      "Investment": 2.53,
+      "Net exports": -0.52,
+      "Government": 2.99
+    },
+    {
+      "date": "1965-12-01",
+      "Consumption": 6.78,
+      "Investment": 0.61,
+      "Net exports": 0.41,
+      "Government": 1.74
+    },
+    {
+      "date": "1966-03-01",
+      "Consumption": 3.59,
+      "Investment": 5.71,
+      "Net exports": -0.95,
+      "Government": 1.74
+    },
+    {
+      "date": "1966-06-01",
+      "Consumption": 0.6,
+      "Investment": -1.06,
+      "Net exports": 0.16,
+      "Government": 1.67
+    },
+    {
+      "date": "1966-09-01",
+      "Consumption": 2.7,
+      "Investment": -0.51,
+      "Net exports": -1.23,
+      "Government": 2.47
+    },
+    {
+      "date": "1966-12-01",
+      "Consumption": 0.99,
+      "Investment": 0.42,
+      "Net exports": 0.31,
+      "Government": 1.6
+    },
+    {
+      "date": "1967-03-01",
+      "Consumption": 1.37,
+      "Investment": -1.72,
+      "Net exports": -0.01,
+      "Government": 3.96
+    },
+    {
+      "date": "1967-06-01",
+      "Consumption": 3.21,
+      "Investment": -2.46,
+      "Net exports": -0.11,
+      "Government": -0.4
+    },
+    {
+      "date": "1967-09-01",
+      "Consumption": 1.23,
+      "Investment": 1.91,
+      "Net exports": -0.39,
+      "Government": 1.09
+    },
+    {
+      "date": "1967-12-01",
+      "Consumption": 1.46,
+      "Investment": 1.42,
+      "Net exports": -0.58,
+      "Government": 0.75
+    },
+    {
+      "date": "1968-03-01",
+      "Consumption": 5.71,
+      "Investment": 1.44,
+      "Net exports": -0.54,
+      "Government": 1.81
+    },
+    {
+      "date": "1968-06-01",
+      "Consumption": 3.64,
+      "Investment": 2.62,
+      "Net exports": 0.05,
+      "Government": 0.55
+    },
+    {
+      "date": "1968-09-01",
+      "Consumption": 4.42,
+      "Investment": -1.85,
+      "Net exports": 0.25,
+      "Government": 0.3
+    },
+    {
+      "date": "1968-12-01",
+      "Consumption": 1.07,
+      "Investment": 0.71,
+      "Net exports": -0.3,
+      "Government": 0.1
+    },
+    {
+      "date": "1969-03-01",
+      "Consumption": 2.65,
+      "Investment": 3.98,
+      "Net exports": -0.47,
+      "Government": 0.25
+    },
+    {
+      "date": "1969-06-01",
+      "Consumption": 1.52,
+      "Investment": -0.4,
+      "Net exports": 0.4,
+      "Government": -0.3
+    },
+    {
+      "date": "1969-09-01",
+      "Consumption": 1.15,
+      "Investment": 1.42,
+      "Net exports": -0.09,
+      "Government": 0.19
+    },
+    {
+      "date": "1969-12-01",
+      "Consumption": 1.88,
+      "Investment": -3.31,
+      "Net exports": 0.77,
+      "Government": -1.28
+    },
+    {
+      "date": "1970-03-01",
+      "Consumption": 1.47,
+      "Investment": -1.94,
+      "Net exports": 0.35,
+      "Government": -0.48
+    },
+    {
+      "date": "1970-06-01",
+      "Consumption": 1.1,
+      "Investment": 0.14,
+      "Net exports": 0.44,
+      "Government": -1.11
+    },
+    {
+      "date": "1970-09-01",
+      "Consumption": 2.14,
+      "Investment": 1.05,
+      "Net exports": 0.14,
+      "Government": 0.4
+    },
+    {
+      "date": "1970-12-01",
+      "Consumption": -0.59,
+      "Investment": -3.42,
+      "Net exports": -0.27,
+      "Government": 0.06
+    },
+    {
+      "date": "1971-03-01",
+      "Consumption": 4.81,
+      "Investment": 7.31,
+      "Net exports": 0.5,
+      "Government": -1.31
+    },
+    {
+      "date": "1971-06-01",
+      "Consumption": 2.25,
+      "Investment": 1.85,
+      "Net exports": -1.71,
+      "Government": -0.21
+    },
+    {
+      "date": "1971-09-01",
+      "Consumption": 1.94,
+      "Investment": 0.84,
+      "Net exports": 0.61,
+      "Government": -0.05
+    },
+    {
+      "date": "1971-12-01",
+      "Consumption": 3.97,
+      "Investment": -1.82,
+      "Net exports": -0.55,
+      "Government": -0.66
+    },
+    {
+      "date": "1972-03-01",
+      "Consumption": 3.21,
+      "Investment": 4.54,
+      "Net exports": -0.71,
+      "Government": 0.51
+    },
+    {
+      "date": "1972-06-01",
+      "Consumption": 4.61,
+      "Investment": 4.15,
+      "Net exports": 0.22,
+      "Government": 0.41
+    },
+    {
+      "date": "1972-09-01",
+      "Consumption": 3.67,
+      "Investment": 1.09,
+      "Net exports": 0.79,
+      "Government": -1.72
+    },
+    {
+      "date": "1972-12-01",
+      "Consumption": 5.64,
+      "Investment": 0.57,
+      "Net exports": -0.11,
+      "Government": 0.77
+    },
+    {
+      "date": "1973-03-01",
+      "Consumption": 4.46,
+      "Investment": 4.39,
+      "Net exports": 0.58,
+      "Government": 0.84
+    },
+    {
+      "date": "1973-06-01",
+      "Consumption": -0.11,
+      "Investment": 3.24,
+      "Net exports": 1.9,
+      "Government": -0.59
+    },
+    {
+      "date": "1973-09-01",
+      "Consumption": 0.83,
+      "Investment": -2.67,
+      "Net exports": 0.75,
+      "Government": -1
+    },
+    {
+      "date": "1973-12-01",
+      "Consumption": -0.7,
+      "Investment": 2.8,
+      "Net exports": 1.12,
+      "Government": 0.63
+    },
+    {
+      "date": "1974-03-01",
+      "Consumption": -2.1,
+      "Investment": -4.15,
+      "Net exports": 1.35,
+      "Government": 1.52
+    },
+    {
+      "date": "1974-06-01",
+      "Consumption": 0.9,
+      "Investment": -0.24,
+      "Net exports": -0.14,
+      "Government": 0.43
+    },
+    {
+      "date": "1974-09-01",
+      "Consumption": 1.08,
+      "Investment": -3.79,
+      "Net exports": -1.22,
+      "Government": 0.2
+    },
+    {
+      "date": "1974-12-01",
+      "Consumption": -3.48,
+      "Investment": 0.29,
+      "Net exports": 1.2,
+      "Government": 0.45
+    },
+    {
+      "date": "1975-03-01",
+      "Consumption": 2.06,
+      "Investment": -11.57,
+      "Net exports": 3.7,
+      "Government": 1.03
+    },
+    {
+      "date": "1975-06-01",
+      "Consumption": 4.05,
+      "Investment": -1.9,
+      "Net exports": 1.47,
+      "Government": -0.74
+    },
+    {
+      "date": "1975-09-01",
+      "Consumption": 3.55,
+      "Investment": 4.54,
+      "Net exports": -2.8,
+      "Government": 1.75
+    },
+    {
+      "date": "1975-12-01",
+      "Consumption": 2.65,
+      "Investment": 1.78,
+      "Net exports": 0.25,
+      "Government": 0.82
+    },
+    {
+      "date": "1976-03-01",
+      "Consumption": 4.92,
+      "Investment": 6.26,
+      "Net exports": -2.06,
+      "Government": 0.18
+    },
+    {
+      "date": "1976-06-01",
+      "Consumption": 2.23,
+      "Investment": 2.73,
+      "Net exports": -1.02,
+      "Government": -0.98
+    },
+    {
+      "date": "1976-09-01",
+      "Consumption": 2.57,
+      "Investment": 0.25,
+      "Net exports": -0.38,
+      "Government": -0.24
+    },
+    {
+      "date": "1976-12-01",
+      "Consumption": 3.21,
+      "Investment": 0.49,
+      "Net exports": -0.75,
+      "Government": -0.02
+    },
+    {
+      "date": "1977-03-01",
+      "Consumption": 2.98,
+      "Investment": 3.14,
+      "Net exports": -2.05,
+      "Government": 0.76
+    },
+    {
+      "date": "1977-06-01",
+      "Consumption": 1.41,
+      "Investment": 5.22,
+      "Net exports": 0.55,
+      "Government": 0.81
+    },
+    {
+      "date": "1977-09-01",
+      "Consumption": 2.35,
+      "Investment": 3.95,
+      "Net exports": 0.75,
+      "Government": 0.35
+    },
+    {
+      "date": "1977-12-01",
+      "Consumption": 3.61,
+      "Investment": -1.89,
+      "Net exports": -1.49,
+      "Government": -0.23
+    },
+    {
+      "date": "1978-03-01",
+      "Consumption": 1.32,
+      "Investment": 1.69,
+      "Net exports": -1.7,
+      "Government": -0.03
+    },
+    {
+      "date": "1978-06-01",
+      "Consumption": 5.45,
+      "Investment": 5.68,
+      "Net exports": 3.12,
+      "Government": 2.13
+    },
+    {
+      "date": "1978-09-01",
+      "Consumption": 1,
+      "Investment": 2.48,
+      "Net exports": -0.13,
+      "Government": 0.73
+    },
+    {
+      "date": "1978-12-01",
+      "Consumption": 1.95,
+      "Investment": 2.02,
+      "Net exports": 0.79,
+      "Government": 0.73
+    },
+    {
+      "date": "1979-03-01",
+      "Consumption": 1.23,
+      "Investment": 0.14,
+      "Net exports": 0.13,
+      "Government": -0.79
+    },
+    {
+      "date": "1979-06-01",
+      "Consumption": -0.18,
+      "Investment": -0.07,
+      "Net exports": -0.1,
+      "Government": 0.77
+    },
+    {
+      "date": "1979-09-01",
+      "Consumption": 2.32,
+      "Investment": -1.39,
+      "Net exports": 1.84,
+      "Government": 0.24
+    },
+    {
+      "date": "1979-12-01",
+      "Consumption": 0.56,
+      "Investment": -1.46,
+      "Net exports": 1.38,
+      "Government": 0.52
+    },
+    {
+      "date": "1980-03-01",
+      "Consumption": -0.4,
+      "Investment": -0.56,
+      "Net exports": 1.05,
+      "Government": 1.18
+    },
+    {
+      "date": "1980-06-01",
+      "Consumption": -5.48,
+      "Investment": -6.68,
+      "Net exports": 3.99,
+      "Government": 0.18
+    },
+    {
+      "date": "1980-09-01",
+      "Consumption": 2.66,
+      "Investment": -4.95,
+      "Net exports": 2.96,
+      "Government": -1.15
+    },
+    {
+      "date": "1980-12-01",
+      "Consumption": 3.38,
+      "Investment": 6.54,
+      "Net exports": -2.26,
+      "Government": 0
+    },
+    {
+      "date": "1981-03-01",
+      "Consumption": 0.89,
+      "Investment": 6.96,
+      "Net exports": -0.89,
+      "Government": 1.11
+    },
+    {
+      "date": "1981-06-01",
+      "Consumption": 0.04,
+      "Investment": -3.32,
+      "Net exports": 0.18,
+      "Government": 0.16
+    },
+    {
+      "date": "1981-09-01",
+      "Consumption": 1.15,
+      "Investment": 4.33,
+      "Net exports": -0.34,
+      "Government": -0.26
+    },
+    {
+      "date": "1981-12-01",
+      "Consumption": -1.63,
+      "Investment": -2.81,
+      "Net exports": -0.9,
+      "Government": 1.05
+    },
+    {
+      "date": "1982-03-01",
+      "Consumption": 1.8,
+      "Investment": -7.33,
+      "Net exports": -0.49,
+      "Government": -0.05
+    },
+    {
+      "date": "1982-06-01",
+      "Consumption": 0.75,
+      "Investment": -0.05,
+      "Net exports": 0.81,
+      "Government": 0.34
+    },
+    {
+      "date": "1982-09-01",
+      "Consumption": 1.64,
+      "Investment": -0.62,
+      "Net exports": -3.22,
+      "Government": 0.68
+    },
+    {
+      "date": "1982-12-01",
+      "Consumption": 4.34,
+      "Investment": -5.38,
+      "Net exports": -0.1,
+      "Government": 1.3
+    },
+    {
+      "date": "1983-03-01",
+      "Consumption": 2.52,
+      "Investment": 2.34,
+      "Net exports": -0.3,
+      "Government": 0.81
+    },
+    {
+      "date": "1983-06-01",
+      "Consumption": 5.21,
+      "Investment": 5.95,
+      "Net exports": -2.47,
+      "Government": 0.73
+    },
+    {
+      "date": "1983-09-01",
+      "Consumption": 4.6,
+      "Investment": 4.4,
+      "Net exports": -2.26,
+      "Government": 1.49
+    },
+    {
+      "date": "1983-12-01",
+      "Consumption": 4.1,
+      "Investment": 6.95,
+      "Net exports": -1.14,
+      "Government": -1.3
+    },
+    {
+      "date": "1984-03-01",
+      "Consumption": 2.21,
+      "Investment": 7.23,
+      "Net exports": -2.31,
+      "Government": 0.92
+    },
+    {
+      "date": "1984-06-01",
+      "Consumption": 3.57,
+      "Investment": 2.57,
+      "Net exports": -0.87,
+      "Government": 1.82
+    },
+    {
+      "date": "1984-09-01",
+      "Consumption": 1.88,
+      "Investment": 1.7,
+      "Net exports": -0.36,
+      "Government": 0.69
+    },
+    {
+      "date": "1984-12-01",
+      "Consumption": 3.22,
+      "Investment": -1.07,
+      "Net exports": -0.56,
+      "Government": 1.74
+    },
+    {
+      "date": "1985-03-01",
+      "Consumption": 4.22,
+      "Investment": -2.14,
+      "Net exports": 0.94,
+      "Government": 0.92
+    },
+    {
+      "date": "1985-06-01",
+      "Consumption": 2.29,
+      "Investment": 1.34,
+      "Net exports": -1.91,
+      "Government": 1.85
+    },
+    {
+      "date": "1985-09-01",
+      "Consumption": 4.76,
+      "Investment": -0.43,
+      "Net exports": -0.01,
+      "Government": 1.93
+    },
+    {
+      "date": "1985-12-01",
+      "Consumption": 0.52,
+      "Investment": 2.81,
+      "Net exports": -0.67,
+      "Government": 0.35
+    },
+    {
+      "date": "1986-03-01",
+      "Consumption": 2.16,
+      "Investment": 0.04,
+      "Net exports": 0.93,
+      "Government": 0.66
+    },
+    {
+      "date": "1986-06-01",
+      "Consumption": 2.7,
+      "Investment": -1.3,
+      "Net exports": -1.33,
+      "Government": 1.75
+    },
+    {
+      "date": "1986-09-01",
+      "Consumption": 4.43,
+      "Investment": -1.97,
+      "Net exports": -0.45,
+      "Government": 1.87
+    },
+    {
+      "date": "1986-12-01",
+      "Consumption": 1.55,
+      "Investment": 0.24,
+      "Net exports": 0.71,
+      "Government": -0.34
+    },
+    {
+      "date": "1987-03-01",
+      "Consumption": 0.25,
+      "Investment": 1.99,
+      "Net exports": 0.23,
+      "Government": 0.53
+    },
+    {
+      "date": "1987-06-01",
+      "Consumption": 3.47,
+      "Investment": 0.08,
+      "Net exports": 0.14,
+      "Government": 0.7
+    },
+    {
+      "date": "1987-09-01",
+      "Consumption": 2.91,
+      "Investment": 0.03,
+      "Net exports": 0.45,
+      "Government": 0.13
+    },
+    {
+      "date": "1987-12-01",
+      "Consumption": 0.57,
+      "Investment": 4.96,
+      "Net exports": 0.18,
+      "Government": 1.33
+    },
+    {
+      "date": "1988-03-01",
+      "Consumption": 4.45,
+      "Investment": -3.64,
+      "Net exports": 1.94,
+      "Government": -0.67
+    },
+    {
+      "date": "1988-06-01",
+      "Consumption": 1.9,
+      "Investment": 1.73,
+      "Net exports": 1.44,
+      "Government": 0.29
+    },
+    {
+      "date": "1988-09-01",
+      "Consumption": 2.25,
+      "Investment": 0.38,
+      "Net exports": -0.31,
+      "Government": 0.03
+    },
+    {
+      "date": "1988-12-01",
+      "Consumption": 2.91,
+      "Investment": 1.12,
+      "Net exports": -0.21,
+      "Government": 1.62
+    },
+    {
+      "date": "1989-03-01",
+      "Consumption": 1.19,
+      "Investment": 2.43,
+      "Net exports": 0.86,
+      "Government": -0.34
+    },
+    {
+      "date": "1989-06-01",
+      "Consumption": 1.19,
+      "Investment": -0.71,
+      "Net exports": 1.35,
+      "Government": 1.26
+    },
+    {
+      "date": "1989-09-01",
+      "Consumption": 2.46,
+      "Investment": -0.64,
+      "Net exports": 0.44,
+      "Government": 0.75
+    },
+    {
+      "date": "1989-12-01",
+      "Consumption": 1.11,
+      "Investment": -0.54,
+      "Net exports": -0.2,
+      "Government": 0.42
+    },
+    {
+      "date": "1990-03-01",
+      "Consumption": 2.17,
+      "Investment": 0.7,
+      "Net exports": 0.25,
+      "Government": 1.33
+    },
+    {
+      "date": "1990-06-01",
+      "Consumption": 0.77,
+      "Investment": 0.03,
+      "Net exports": 0.52,
+      "Government": 0.13
+    },
+    {
+      "date": "1990-09-01",
+      "Consumption": 1,
+      "Investment": -1.29,
+      "Net exports": 0.44,
+      "Government": 0.13
+    },
+    {
+      "date": "1990-12-01",
+      "Consumption": -1.96,
+      "Investment": -3.66,
+      "Net exports": 1.47,
+      "Government": 0.55
+    },
+    {
+      "date": "1991-03-01",
+      "Consumption": -1,
+      "Investment": -2.04,
+      "Net exports": 0.69,
+      "Government": 0.49
+    },
+    {
+      "date": "1991-06-01",
+      "Consumption": 2.11,
+      "Investment": 0.05,
+      "Net exports": 0.65,
+      "Government": 0.35
+    },
+    {
+      "date": "1991-09-01",
+      "Consumption": 1.27,
+      "Investment": 1.21,
+      "Net exports": -0.21,
+      "Government": -0.23
+    },
+    {
+      "date": "1991-12-01",
+      "Consumption": -0.12,
+      "Investment": 2.15,
+      "Net exports": -0.02,
+      "Government": -0.61
+    },
+    {
+      "date": "1992-03-01",
+      "Consumption": 4.83,
+      "Investment": -1.16,
+      "Net exports": 0.44,
+      "Government": 0.77
+    },
+    {
+      "date": "1992-06-01",
+      "Consumption": 1.78,
+      "Investment": 3.4,
+      "Net exports": -0.63,
+      "Government": -0.14
+    },
+    {
+      "date": "1992-09-01",
+      "Consumption": 2.77,
+      "Investment": 0.5,
+      "Net exports": 0.19,
+      "Government": 0.55
+    },
+    {
+      "date": "1992-12-01",
+      "Consumption": 3.08,
+      "Investment": 1.92,
+      "Net exports": -0.77,
+      "Government": 0.01
+    },
+    {
+      "date": "1993-03-01",
+      "Consumption": 0.98,
+      "Investment": 1.49,
+      "Net exports": -0.79,
+      "Government": -1.01
+    },
+    {
+      "date": "1993-06-01",
+      "Consumption": 2.35,
+      "Investment": 0.39,
+      "Net exports": -0.4,
+      "Government": 0.01
+    },
+    {
+      "date": "1993-09-01",
+      "Consumption": 2.88,
+      "Investment": -0.42,
+      "Net exports": -0.66,
+      "Government": 0.11
+    },
+    {
+      "date": "1993-12-01",
+      "Consumption": 2.31,
+      "Investment": 3.4,
+      "Net exports": -0.45,
+      "Government": 0.3
+    },
+    {
+      "date": "1994-03-01",
+      "Consumption": 2.98,
+      "Investment": 2.56,
+      "Net exports": -0.63,
+      "Government": -0.97
+    },
+    {
+      "date": "1994-06-01",
+      "Consumption": 2.05,
+      "Investment": 3.39,
+      "Net exports": -0.3,
+      "Government": 0.4
+    },
+    {
+      "date": "1994-09-01",
+      "Consumption": 1.98,
+      "Investment": -1.14,
+      "Net exports": 0.22,
+      "Government": 1.3
+    },
+    {
+      "date": "1994-12-01",
+      "Consumption": 2.83,
+      "Investment": 2.81,
+      "Net exports": -0.32,
+      "Government": -0.66
+    },
+    {
+      "date": "1995-03-01",
+      "Consumption": 0.66,
+      "Investment": 0.69,
+      "Net exports": -0.2,
+      "Government": 0.28
+    },
+    {
+      "date": "1995-06-01",
+      "Consumption": 2.28,
+      "Investment": -1.5,
+      "Net exports": 0.15,
+      "Government": 0.26
+    },
+    {
+      "date": "1995-09-01",
+      "Consumption": 2.38,
+      "Investment": -0.41,
+      "Net exports": 1.67,
+      "Government": -0.19
+    },
+    {
+      "date": "1995-12-01",
+      "Consumption": 1.82,
+      "Investment": 1.69,
+      "Net exports": 0.02,
+      "Government": -0.78
+    },
+    {
+      "date": "1996-03-01",
+      "Consumption": 2.41,
+      "Investment": 1.12,
+      "Net exports": -1.01,
+      "Government": 0.51
+    },
+    {
+      "date": "1996-06-01",
+      "Consumption": 2.85,
+      "Investment": 3.37,
+      "Net exports": -0.33,
+      "Government": 0.96
+    },
+    {
+      "date": "1996-09-01",
+      "Consumption": 1.58,
+      "Investment": 3.21,
+      "Net exports": -1.17,
+      "Government": 0.01
+    },
+    {
+      "date": "1996-12-01",
+      "Consumption": 2.08,
+      "Investment": -0.09,
+      "Net exports": 1.71,
+      "Government": 0.52
+    },
+    {
+      "date": "1997-03-01",
+      "Consumption": 2.74,
+      "Investment": 1.43,
+      "Net exports": -1.18,
+      "Government": -0.38
+    },
+    {
+      "date": "1997-06-01",
+      "Consumption": 1.21,
+      "Investment": 4.48,
+      "Net exports": 0.19,
+      "Government": 0.96
+    },
+    {
+      "date": "1997-09-01",
+      "Consumption": 4.4,
+      "Investment": 1.06,
+      "Net exports": -0.72,
+      "Government": 0.34
+    },
+    {
+      "date": "1997-12-01",
+      "Consumption": 3.09,
+      "Investment": 1.11,
+      "Net exports": -1.1,
+      "Government": 0.37
+    },
+    {
+      "date": "1998-03-01",
+      "Consumption": 2.63,
+      "Investment": 3.31,
+      "Net exports": -1.61,
+      "Government": -0.25
+    },
+    {
+      "date": "1998-06-01",
+      "Consumption": 4.56,
+      "Investment": -0.46,
+      "Net exports": -1.59,
+      "Government": 1.25
+    },
+    {
+      "date": "1998-09-01",
+      "Consumption": 3.42,
+      "Investment": 1.98,
+      "Net exports": -0.83,
+      "Government": 0.56
+    },
+    {
+      "date": "1998-12-01",
+      "Consumption": 3.81,
+      "Investment": 2.35,
+      "Net exports": -0.01,
+      "Government": 0.45
+    },
+    {
+      "date": "1999-03-01",
+      "Consumption": 2.69,
+      "Investment": 2.1,
+      "Net exports": -1.5,
+      "Government": 0.52
+    },
+    {
+      "date": "1999-06-01",
+      "Consumption": 4.01,
+      "Investment": 0.03,
+      "Net exports": -0.92,
+      "Government": 0.27
+    },
+    {
+      "date": "1999-09-01",
+      "Consumption": 2.99,
+      "Investment": 2.15,
+      "Net exports": -0.61,
+      "Government": 0.88
+    },
+    {
+      "date": "1999-12-01",
+      "Consumption": 3.91,
+      "Investment": 2.13,
+      "Net exports": -0.45,
+      "Government": 1.14
+    },
+    {
+      "date": "2000-03-01",
+      "Consumption": 3.99,
+      "Investment": -0.56,
+      "Net exports": -1.46,
+      "Government": -0.51
+    },
+    {
+      "date": "2000-06-01",
+      "Consumption": 2.54,
+      "Investment": 4.69,
+      "Net exports": -0.47,
+      "Government": 0.73
+    },
+    {
+      "date": "2000-09-01",
+      "Consumption": 2.52,
+      "Investment": -0.79,
+      "Net exports": -1.02,
+      "Government": -0.3
+    },
+    {
+      "date": "2000-12-01",
+      "Consumption": 2.31,
+      "Investment": 0.17,
+      "Net exports": -0.51,
+      "Government": 0.44
+    },
+    {
+      "date": "2001-03-01",
+      "Consumption": 0.94,
+      "Investment": -3.6,
+      "Net exports": 0.23,
+      "Government": 1.12
+    },
+    {
+      "date": "2001-06-01",
+      "Consumption": 0.52,
+      "Investment": 0.15,
+      "Net exports": 0.59,
+      "Government": 1.26
+    },
+    {
+      "date": "2001-09-01",
+      "Consumption": 0.9,
+      "Investment": -1.57,
+      "Net exports": -0.85,
+      "Government": -0.08
+    },
+    {
+      "date": "2001-12-01",
+      "Consumption": 4.27,
+      "Investment": -3.57,
+      "Net exports": -0.81,
+      "Government": 1.21
+    },
+    {
+      "date": "2002-03-01",
+      "Consumption": 0.58,
+      "Investment": 2.17,
+      "Net exports": -0.67,
+      "Government": 1.3
+    },
+    {
+      "date": "2002-06-01",
+      "Consumption": 1.34,
+      "Investment": 1.22,
+      "Net exports": -0.66,
+      "Government": 0.57
+    },
+    {
+      "date": "2002-09-01",
+      "Consumption": 1.86,
+      "Investment": -0.04,
+      "Net exports": -0.57,
+      "Government": 0.39
+    },
+    {
+      "date": "2002-12-01",
+      "Consumption": 1.48,
+      "Investment": -0.04,
+      "Net exports": -1.5,
+      "Government": 0.56
+    },
+    {
+      "date": "2003-03-01",
+      "Consumption": 1.32,
+      "Investment": 0.59,
+      "Net exports": 0.15,
+      "Government": 0.07
+    },
+    {
+      "date": "2003-06-01",
+      "Consumption": 3.1,
+      "Investment": 0.49,
+      "Net exports": -0.71,
+      "Government": 0.72
+    },
+    {
+      "date": "2003-09-01",
+      "Consumption": 3.87,
+      "Investment": 2.6,
+      "Net exports": 0.16,
+      "Government": 0.19
+    },
+    {
+      "date": "2003-12-01",
+      "Consumption": 1.88,
+      "Investment": 2.46,
+      "Net exports": -0.09,
+      "Government": 0.47
+    },
+    {
+      "date": "2004-03-01",
+      "Consumption": 2.52,
+      "Investment": 0.15,
+      "Net exports": -0.73,
+      "Government": 0.35
+    },
+    {
+      "date": "2004-06-01",
+      "Consumption": 1.49,
+      "Investment": 2.9,
+      "Net exports": -1.46,
+      "Government": 0.21
+    },
+    {
+      "date": "2004-09-01",
+      "Consumption": 3.18,
+      "Investment": 1.21,
+      "Net exports": -0.69,
+      "Government": 0.15
+    },
+    {
+      "date": "2004-12-01",
+      "Consumption": 3.07,
+      "Investment": 1.58,
+      "Net exports": -0.48,
+      "Government": -0.03
+    },
+    {
+      "date": "2005-03-01",
+      "Consumption": 1.74,
+      "Investment": 2.16,
+      "Net exports": 0.22,
+      "Government": 0.4
+    },
+    {
+      "date": "2005-06-01",
+      "Consumption": 2.97,
+      "Investment": -1.01,
+      "Net exports": 0.07,
+      "Government": -0.04
+    },
+    {
+      "date": "2005-09-01",
+      "Consumption": 2.23,
+      "Investment": 1.03,
+      "Net exports": -0.34,
+      "Government": 0.25
+    },
+    {
+      "date": "2005-12-01",
+      "Consumption": 0.48,
+      "Investment": 2.49,
+      "Net exports": -0.78,
+      "Government": 0.05
+    },
+    {
+      "date": "2006-03-01",
+      "Consumption": 2.92,
+      "Investment": 1.25,
+      "Net exports": 0.36,
+      "Government": 0.96
+    },
+    {
+      "date": "2006-06-01",
+      "Consumption": 1.38,
+      "Investment": -0.46,
+      "Net exports": 0.15,
+      "Government": -0.03
+    },
+    {
+      "date": "2006-09-01",
+      "Consumption": 1.73,
+      "Investment": -0.34,
+      "Net exports": -0.69,
+      "Government": -0.11
+    },
+    {
+      "date": "2006-12-01",
+      "Consumption": 2.61,
+      "Investment": -1.51,
+      "Net exports": 1.74,
+      "Government": 0.65
+    },
+    {
+      "date": "2007-03-01",
+      "Consumption": 1.72,
+      "Investment": -0.59,
+      "Net exports": -0.05,
+      "Government": 0.13
+    },
+    {
+      "date": "2007-06-01",
+      "Consumption": 0.74,
+      "Investment": 0.68,
+      "Net exports": 0.34,
+      "Government": 0.71
+    },
+    {
+      "date": "2007-09-01",
+      "Consumption": 1.8,
+      "Investment": -0.87,
+      "Net exports": 1.04,
+      "Government": 0.36
+    },
+    {
+      "date": "2007-12-01",
+      "Consumption": 1.05,
+      "Investment": -0.82,
+      "Net exports": 1.69,
+      "Government": 0.62
+    },
+    {
+      "date": "2008-03-01",
+      "Consumption": -0.41,
+      "Investment": -1.92,
+      "Net exports": 0.47,
+      "Government": 0.17
+    },
+    {
+      "date": "2008-06-01",
+      "Consumption": 0.75,
+      "Investment": -1.14,
+      "Net exports": 2.11,
+      "Government": 0.68
+    },
+    {
+      "date": "2008-09-01",
+      "Consumption": -2.06,
+      "Investment": -1.34,
+      "Net exports": 0.67,
+      "Government": 0.65
+    },
+    {
+      "date": "2008-12-01",
+      "Consumption": -2.31,
+      "Investment": -6.38,
+      "Net exports": -0.37,
+      "Government": 0.58
+    },
+    {
+      "date": "2009-03-01",
+      "Consumption": -0.6,
+      "Investment": -7.06,
+      "Net exports": 2.25,
+      "Government": 0.94
+    },
+    {
+      "date": "2009-06-01",
+      "Consumption": -1.27,
+      "Investment": -3.17,
+      "Net exports": 2.5,
+      "Government": 1.23
+    },
+    {
+      "date": "2009-09-01",
+      "Consumption": 1.88,
+      "Investment": -0.11,
+      "Net exports": -0.59,
+      "Government": 0.23
+    },
+    {
+      "date": "2009-12-01",
+      "Consumption": -0.28,
+      "Investment": 4.8,
+      "Net exports": -0.29,
+      "Government": 0.16
+    },
+    {
+      "date": "2010-03-01",
+      "Consumption": 1.55,
+      "Investment": 1.23,
+      "Net exports": -0.45,
+      "Government": -0.37
+    },
+    {
+      "date": "2010-06-01",
+      "Consumption": 2.45,
+      "Investment": 2.95,
+      "Net exports": -1.73,
+      "Government": 0.26
+    },
+    {
+      "date": "2010-09-01",
+      "Consumption": 1.95,
+      "Investment": 2.58,
+      "Net exports": -0.81,
+      "Government": -0.59
+    },
+    {
+      "date": "2010-12-01",
+      "Consumption": 1.68,
+      "Investment": -0.16,
+      "Net exports": 1.12,
+      "Government": -0.52
+    },
+    {
+      "date": "2011-03-01",
+      "Consumption": 1.07,
+      "Investment": -1.12,
+      "Net exports": 0.11,
+      "Government": -1
+    },
+    {
+      "date": "2011-06-01",
+      "Consumption": 0.3,
+      "Investment": 2.33,
+      "Net exports": 0.65,
+      "Government": -0.55
+    },
+    {
+      "date": "2011-09-01",
+      "Consumption": 0.84,
+      "Investment": 0.24,
+      "Net exports": -0.01,
+      "Government": -1.15
+    },
+    {
+      "date": "2011-12-01",
+      "Consumption": 0.48,
+      "Investment": 4.59,
+      "Net exports": -0.46,
+      "Government": -0.05
+    },
+    {
+      "date": "2012-03-01",
+      "Consumption": 1.96,
+      "Investment": 1.41,
+      "Net exports": 0.36,
+      "Government": -0.34
+    },
+    {
+      "date": "2012-06-01",
+      "Consumption": 0.47,
+      "Investment": 1.44,
+      "Net exports": 0.3,
+      "Government": -0.41
+    },
+    {
+      "date": "2012-09-01",
+      "Consumption": 0.55,
+      "Investment": 0.17,
+      "Net exports": -0.03,
+      "Government": -0.12
+    },
+    {
+      "date": "2012-12-01",
+      "Consumption": 1.09,
+      "Investment": -0.55,
+      "Net exports": 0.68,
+      "Government": -0.75
+    },
+    {
+      "date": "2013-03-01",
+      "Consumption": 1.81,
+      "Investment": 2.56,
+      "Net exports": 0.33,
+      "Government": -0.7
+    },
+    {
+      "date": "2013-06-01",
+      "Consumption": 0.79,
+      "Investment": 0.86,
+      "Net exports": -0.48,
+      "Government": -0.09
+    },
+    {
+      "date": "2013-09-01",
+      "Consumption": 1.11,
+      "Investment": 2.72,
+      "Net exports": -0.01,
+      "Government": -0.36
+    },
+    {
+      "date": "2013-12-01",
+      "Consumption": 2.36,
+      "Investment": 0.7,
+      "Net exports": 1.04,
+      "Government": -0.57
+    },
+    {
+      "date": "2014-03-01",
+      "Consumption": 0.93,
+      "Investment": -0.63,
+      "Net exports": -1.36,
+      "Government": -0.32
+    },
+    {
+      "date": "2014-06-01",
+      "Consumption": 2.6,
+      "Investment": 2.87,
+      "Net exports": -0.3,
+      "Government": 0.1
+    },
+    {
+      "date": "2014-09-01",
+      "Consumption": 2.67,
+      "Investment": 1.66,
+      "Net exports": 0.12,
+      "Government": 0.49
+    },
+    {
+      "date": "2014-12-01",
+      "Consumption": 3.09,
+      "Investment": 0.23,
+      "Net exports": -1.23,
+      "Government": -0.06
+    },
+    {
+      "date": "2015-03-01",
+      "Consumption": 2.09,
+      "Investment": 2.47,
+      "Net exports": -1.34,
+      "Government": 0.43
+    },
+    {
+      "date": "2015-06-01",
+      "Consumption": 1.86,
+      "Investment": 0.29,
+      "Net exports": -0.34,
+      "Government": 0.69
+    },
+    {
+      "date": "2015-09-01",
+      "Consumption": 1.9,
+      "Investment": 0.15,
+      "Net exports": -0.82,
+      "Government": 0.38
+    },
+    {
+      "date": "2015-12-01",
+      "Consumption": 1.1,
+      "Investment": -0.43,
+      "Net exports": -0.24,
+      "Government": 0.31
+    },
+    {
+      "date": "2016-03-01",
+      "Consumption": 2.04,
+      "Investment": -0.29,
+      "Net exports": -0.06,
+      "Government": 0.65
+    },
+    {
+      "date": "2016-06-01",
+      "Consumption": 1.34,
+      "Investment": -0.3,
+      "Net exports": 0.3,
+      "Government": -0.05
+    },
+    {
+      "date": "2016-09-01",
+      "Consumption": 1.89,
+      "Investment": 0.3,
+      "Net exports": 0.37,
+      "Government": 0.31
+    },
+    {
+      "date": "2016-12-01",
+      "Consumption": 1.4,
+      "Investment": 1.88,
+      "Net exports": -1.17,
+      "Government": 0.13
+    },
+    {
+      "date": "2017-03-01",
+      "Consumption": 2.08,
+      "Investment": -0.21,
+      "Net exports": 0.28,
+      "Government": -0.19
+    },
+    {
+      "date": "2017-06-01",
+      "Consumption": 1.35,
+      "Investment": 1.09,
+      "Net exports": -0.38,
+      "Government": 0.2
+    },
+    {
+      "date": "2017-09-01",
+      "Consumption": 1.85,
+      "Investment": 1.17,
+      "Net exports": 0.08,
+      "Government": 0.09
+    },
+    {
+      "date": "2017-12-01",
+      "Consumption": 2.99,
+      "Investment": 1.35,
+      "Net exports": -0.38,
+      "Government": 0.63
+    },
+    {
+      "date": "2018-03-01",
+      "Consumption": 1.98,
+      "Investment": 1.09,
+      "Net exports": 0.07,
+      "Government": 0.15
+    },
+    {
+      "date": "2018-06-01",
+      "Consumption": 1.45,
+      "Investment": 0,
+      "Net exports": 0.19,
+      "Government": 0.5
+    },
+    {
+      "date": "2018-09-01",
+      "Consumption": 1.25,
+      "Investment": 2.19,
+      "Net exports": -1.47,
+      "Government": 0.55
+    },
+    {
+      "date": "2018-12-01",
+      "Consumption": 0.84,
+      "Investment": 0.08,
+      "Net exports": -0.43,
+      "Government": 0.09
+    },
+    {
+      "date": "2019-03-01",
+      "Consumption": 0.42,
+      "Investment": 0.67,
+      "Net exports": 0.49,
+      "Government": 0.96
+    },
+    {
+      "date": "2019-06-01",
+      "Consumption": 2.29,
+      "Investment": 0.7,
+      "Net exports": -0.56,
+      "Government": 0.95
+    },
+    {
+      "date": "2019-09-01",
+      "Consumption": 3.06,
+      "Investment": 0.59,
+      "Net exports": 0.3,
+      "Government": 0.81
+    },
+    {
+      "date": "2019-12-01",
+      "Consumption": 1.76,
+      "Investment": -0.97,
+      "Net exports": 1.4,
+      "Government": 0.57
+    },
+    {
+      "date": "2020-03-01",
+      "Consumption": -4.48,
+      "Investment": -1.8,
+      "Net exports": 0.34,
+      "Government": 0.77
+    },
+    {
+      "date": "2020-06-01",
+      "Consumption": -21.62,
+      "Investment": -8.92,
+      "Net exports": 0.74,
+      "Government": 1.82
+    },
+    {
+      "date": "2020-09-01",
+      "Consumption": 24.95,
+      "Investment": 13.54,
+      "Net exports": -2.5,
+      "Government": -1.14
+    },
+    {
+      "date": "2020-12-01",
+      "Consumption": 3.6,
+      "Investment": 2.46,
+      "Net exports": -1.53,
+      "Government": 0.08
+    },
+    {
+      "date": "2021-03-01",
+      "Consumption": 6.14,
+      "Investment": -0.33,
+      "Net exports": -0.73,
+      "Government": 1.12
+    },
+    {
+      "date": "2021-06-01",
+      "Consumption": 9.48,
+      "Investment": -0.76,
+      "Net exports": -0.92,
+      "Government": -0.65
+    },
+    {
+      "date": "2021-09-01",
+      "Consumption": 2.24,
+      "Investment": 2.54,
+      "Net exports": -1,
+      "Government": -0.62
+    },
+    {
+      "date": "2021-12-01",
+      "Consumption": 2.57,
+      "Investment": 4.76,
+      "Net exports": -0.4,
+      "Government": -0.11
+    },
+    {
+      "date": "2022-03-01",
+      "Consumption": 0.24,
+      "Investment": 1.14,
+      "Net exports": -1.69,
+      "Government": -0.69
+    },
+    {
+      "date": "2022-06-01",
+      "Consumption": 2.21,
+      "Investment": -1.66,
+      "Net exports": 0.24,
+      "Government": -0.23
+    },
+    {
+      "date": "2022-09-01",
+      "Consumption": 0.76,
+      "Investment": -0.83,
+      "Net exports": 2.5,
+      "Government": 0.3
+    },
+    {
+      "date": "2022-12-01",
+      "Consumption": 0.51,
+      "Investment": 1.39,
+      "Net exports": 0.03,
+      "Government": 0.77
+    },
     {
       "date": "2023-03-01",
       "Consumption": 2.92,

@@ -79,7 +79,7 @@ test_that("reasons: helper average year (2024) and caller display start (2023) a
 
 test_that("reasons: economic invariants (units, denominator, component reconciliation)", {
   ids <- ids_of("jobs-unemployment-reasons"); w <- to_wide_calendar(long_all, ids)
-  expect_true(all(w$LNS11000000[!is.na(w$LNS11000000)] > 1e5))   # labor force in thousands, not a rate
+  expect_true(all(w$LNS11000000[!is.na(w$LNS11000000)] > 5e4))   # labor force in thousands, not a rate (~60M in 1948)
   d <- unemployment_reasons$reasons_calc(w)$data
   expect_true(all(unlist(d[-1]) >= 0, na.rm = TRUE))
   # Each category is a part of total unemployment, so no category share can exceed the total rate (small SA slack).
@@ -87,9 +87,10 @@ test_that("reasons: economic invariants (units, denominator, component reconcili
   for (k in names(d)[-1]) expect_true(all(d[[k]] <= tot_share + 0.0015, na.rm = TRUE), info = k)
   expect_true(all(tot_share[!is.na(tot_share)] < 0.2))                                  # a rate, not a level (pandemic peak ~14.8%)
   gap <- unemployment_reasons$reasons_component_gap_pp(w)
-  # SA components are adjusted individually and need not sum to the SA total. Observed max 0.076 pp at the
-  # 2026-11-05 pull; 0.15 pp is a deliberately loose guard against a wrong series/denominator, not a precision claim.
-  expect_lt(max(abs(gap), na.rm = TRUE), 0.15)
+  # SA components are adjusted individually and need not sum to the SA total: max 0.076 pp since 2019
+  # (2026-11 pull) and up to 0.284 pp earlier in 1967-2026 history.
+  expect_lt(max(abs(gap[w$date >= as.Date("2019-01-01")]), na.rm = TRUE), 0.15)
+  expect_lt(max(abs(gap), na.rm = TRUE), 0.35)
   # and the rate itself: total unemployment level / labor force matches BLS' published unemployment rate to rounding
   rate <- w$LNS13000000 / w$LNS11000000 * 100
   pub <- long_all[long_all$series_id == "LNS14000000", ]
@@ -168,7 +169,7 @@ test_that("wage: labelled nominal, never real", {
   expect_true(grepl("nominal", txt)); expect_false(grepl("real wage|purchasing power|inflation-adjusted growth", txt))
   expect_true(grepl("not adjusted for inflation", tolower(out$caption)))
   w <- to_wide_calendar(long_all, "CES0500000003")$CES0500000003
-  expect_true(all(w > 20 & w < 80, na.rm = TRUE))                               # dollars per hour
+  expect_true(all(w > 10 & w < 80, na.rm = TRUE))                               # dollars per hour ($20.05 at 2006 start)
 })
 
 # ---------------------------------------------------------------------------------------------------------
@@ -202,11 +203,11 @@ test_that("duration: adapted calculation equals the ORIGINAL statements of scrip
   expect_equal(j$pre_value.l, unname(j$pre_value.m), tolerance = 1e-12)
 })
 
-test_that("duration: uses script 11's 2024 average and 2022 display (not draw_u_duration's 2019/2017) and keeps series mapping", {
+test_that("duration: uses 2024 average and 1980 default display and keeps series mapping", {
   ch <- reg[["jobs-unemployment-duration"]]
-  expect_equal(ch$params$benchmark_year, 2024); expect_equal(ch$params$display_start, "2022-01-01")
+  expect_equal(ch$params$benchmark_year, 2024); expect_equal(ch$params$display_start, "1980-01-01")
   s <- unemployment_duration$build_chart(long_all, ch, cfg, NULL)$spec
-  expect_equal(s$default_window, "2022")
+  expect_equal(s$default_window, "1980")
   lab <- setNames(vapply(s$series, \(x) x$label, ""), vapply(s$series, \(x) x$key, ""))
   expect_equal(unname(lab["median_weeks"]), "Median Weeks Unemployed")
   d <- unemployment_duration$duration_calc(to_wide_calendar(long_all, ids_of("jobs-unemployment-duration")))$data

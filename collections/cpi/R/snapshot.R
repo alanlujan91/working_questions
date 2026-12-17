@@ -48,8 +48,9 @@ WEIGHTED_FILE <- "cpi_weighted.csv.gz"
 WAGE_SERIES <- c(all = "CES0500000003", production = "CES0500000008")   # all employees; production and nonsupervisory (FRED AHETPI)
 WAGES_FILE <- "wages.csv"
 WAGES_RAW_FILE <- "bls_api_wages.json"
-wages_from_raw <- function(txt) {
-  df <- normalize_bls(list(jsonlite::fromJSON(txt, simplifyVector = FALSE)))
+wages_from_raw <- function(txts) {
+  parsed <- lapply(txts, \(t) jsonlite::fromJSON(t, simplifyVector = FALSE))
+  df <- normalize_bls(parsed)
   df[df$series_id %in% WAGE_SERIES & !is.na(df$value), c("series_id", "date", "value")]
 }
 write_weighted <- function(df, path) { readr::write_csv(df, path, na = ""); invisible(path) }

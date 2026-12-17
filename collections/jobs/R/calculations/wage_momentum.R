@@ -21,8 +21,13 @@ wage_calc <- function(wide, series = "CES0500000003") {
 
 build_chart <- function(long, chart, cfg, run) {
   ids <- vapply(chart$series, \(s) s$id, character(1))
-  d <- wage_calc(to_wide_calendar(long, ids), ids[1])
+  d <- trim_leading_all_na(wage_calc(to_wide_calendar(long, ids), ids[1]), c("one_month", "three_month", "six_month"))
   last <- max(d$date[!is.na(d$value)]); lr <- d[d$date == last, ]
+  min_yr <- as.integer(format(min(d$date), "%Y"))
+  wins <- append_history_windows(list(list(id = "1y", label = "1 Year", months = 12),
+                                      list(id = "2025", label = "Since Jan 2025", start = "2025-01-01"),
+                                      list(id = "2024", label = "Since Jan 2024", start = chart$params$display_start)),
+                                 min_yr, c(2015L, 2000L, 1980L))
   spec <- list(
     schema = 1L, id = chart$id, type = "line",
     title = chart$title_neutral,
@@ -34,10 +39,7 @@ build_chart <- function(long, chart, cfg, run) {
       list(key = "one_month", label = "1-Month Change (bars)", color = "#595959", mark = "bar")),
     y = list(suffix = "%", decimals = 1, zero = TRUE),
     ref_lines = list(), show_latest = TRUE,
-    windows = list(list(id = "1y", label = "1 Year", months = 12),
-                   list(id = "2025", label = "Since Jan 2025", start = "2025-01-01"),
-                   list(id = "2024", label = "Since Jan 2024", start = chart$params$display_start),
-                   list(id = "max", label = "Max (2019)", start = NULL)),
+    windows = wins,
     default_window = "2024",
     data = lapply(seq_len(nrow(d)), function(i) {
       row <- list(date = format(d$date[i]))

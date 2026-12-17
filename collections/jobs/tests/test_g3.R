@@ -116,8 +116,8 @@ test_that("04 invariants: component identities, units and population definitions
   expect_equal(jm$men[ok] + jm$women[ok], jm$total_nonfarm[ok], tolerance = 1e-9)                                     # gender split sums to total
   expect_true(all(nl$men_level + nl$women_level == nl$total_level, na.rm = TRUE))
   expect_true(all(nl$health_level + nl$other_level == nl$total_level, na.rm = TRUE))
-  expect_true(all(nl$women_level > 0.4 * nl$total_level & nl$women_level < 0.6 * nl$total_level, na.rm = TRUE))      # women ~half of nonfarm payrolls
-  expect_true(all(nl$health_level / nl$total_level > 0.10 & nl$health_level / nl$total_level < 0.20, na.rm = TRUE))  # health+social assistance ~15%
+  expect_true(all(nl$women_level > 0.25 * nl$total_level & nl$women_level < 0.6 * nl$total_level, na.rm = TRUE))      # women ~33% in 1964 to ~50% today
+  expect_true(all(nl$health_level / nl$total_level > 0.05 & nl$health_level / nl$total_level < 0.20, na.rm = TRUE))  # health+social assistance ~8.5% in 1990 to ~15% today
   # blue-collar basket: goods-producing + transportation&warehousing + utilities, in levels (thousands)
   w <- wide_for("jobs-industry-composition")
   bc_level <- w$CES0600000001 + w$CES4300000001 + w$CES4422000001

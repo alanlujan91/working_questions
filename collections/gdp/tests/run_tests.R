@@ -75,11 +75,13 @@ test_that("charts: shape, text and generated quarter wording", {
   for (id in c("gdp-growth-overview", "gdp-yoy-growth", "gdp-contributions", "gdp-investment-components")) { ch <- reg[[id]]; out <- BUILDERS[[ch$calc]](ctx0, ch)
     expect_equal(out$summary$latest_quarter, "2026 Q3", info = id); expect_equal(out$summary$estimate, "advance", info = id); expect_length(check_chart_text(out$spec, cfg$display$byline, caption_lines = ch$caption_lines %||% 1), 0)
     expect_match(out$spec$caption, "Quarterly through 2026 Q3; latest is the advance estimate.", fixed = TRUE, info = id)
-    expect_false(grepl("[0-9]{4}|January|September", out$spec$subtitle), info = id); expect_match(out$spec$windows[[1]]$label, "Quarters"); expect_match(out$spec$windows[[3]]$label, "Max \\(20[0-9]{2} Q[1-4]\\)") }
+    expect_false(grepl("[0-9]{4}|January|September", out$spec$subtitle), info = id); expect_match(out$spec$windows[[1]]$label, "Quarters")
+    expect_match(tail(out$spec$windows, 1)[[1]]$label, "Max \\((19|20)[0-9]{2} Q[1-4]\\)"); expect_true(out$spec$default_window %in% vapply(out$spec$windows, \(w) w$id, "")) }
   c2 <- make_context(tabs0, cfg, root, as.Date("2026-06-01"), "second"); out <- BUILDERS$growth_overview(c2, reg[["gdp-growth-overview"]])
   expect_match(out$spec$caption, "through 2026 Q2; latest is the second estimate", fixed = TRUE)
   ov <- BUILDERS$growth_overview(ctx0, reg[["gdp-growth-overview"]]); expect_length(ov$spec$facets[[1]]$ref_lines, 2); expect_equal(vapply(ov$spec$facets[[1]]$ref_lines, \(r) r$label, ""), c("Avg 2023-24", "Avg 2025"))
-  expect_equal(ov$spec$data[[1]]$date, "2023-03-01")                                                                    # display from 2023 Q1, the source's year(date) >= 2023
+  expect_equal(ov$spec$default_window, "2023")
+  expect_equal(ov$spec$windows[[3]]$start, "2023-01-01")                                                                # default window opens at 2023 Q1, while spec data carries full history
   ct <- BUILDERS$contributions(ctx0, reg[["gdp-contributions"]]); expect_equal(vapply(ct$spec$facets, \(f) f$label, ""), c("Consumption", "Investment", "Net exports", "Government"))
   expect_match(ct$spec$caption, "Components may not sum to total growth because of rounding.", fixed = TRUE)                    # the rounding caveat is on the contributions chart
   expect_gt(nchar(ct$spec$caption), 120); expect_gt(length(check_chart_text(ct$spec, cfg$display$byline)), 0)                    # ...which needs the second caption line the YAML allows
@@ -151,7 +153,8 @@ test_that("FIXTURES: every number quoted in INVENTORY.md is reproduced on the vi
   # growth overview: 15 quarters from 2023Q1, both series
   q <- as.Date(c("2023-03-01", "2023-06-01", "2023-09-01", "2023-12-01", "2024-03-01", "2024-06-01", "2024-09-01", "2024-12-01", "2025-03-01", "2025-06-01", "2025-09-01", "2025-12-01", "2026-03-01", "2026-06-01", "2026-09-01"))
   gdp <- c(3.4, 2.2, 4.5, 3.6, 1.4, 3.6, 3.2, 2.4, 0.1, 4.0, 3.9, 0.2, 2.5, 2.2, 3.4); fs <- c(4.7, 2.5, 3.0, 3.5, 2.3, 3.4, 3.7, 3.4, 2.1, 2.7, 3.2, 1.8, 1.8, 4.6, 4.9)
-  ov <- BUILDERS$growth_overview(ctx, reg[["gdp-growth-overview"]])$csv
+  ov_all <- BUILDERS$growth_overview(ctx, reg[["gdp-growth-overview"]])$csv
+  ov <- ov_all[ov_all$date >= as.Date("2023-01-01"), ]
   expect_equal(ov$date, q); expect_equal(ov[["Real GDP"]], gdp); expect_equal(ov[["Final sales to private domestic purchasers"]], fs)
   b1 <- 100 * c(baseline_cagr(ctx$growth$gdp, 2023:2024, "x"), baseline_cagr(ctx$growth$final_sales, 2023:2024, "x"), baseline_cagr(ctx$growth$gdp, 2025, "x"), baseline_cagr(ctx$growth$final_sales, 2025, "x"))
   expect_equal(b1, c(3.03342, 3.31014, 2.03230, 2.44857), tolerance = 5e-6, scale = 1)
@@ -162,7 +165,7 @@ test_that("FIXTURES: every number quoted in INVENTORY.md is reproduced on the vi
   expect_equal(g[d %in% as.Date(c("2023-12-01", "2024-12-01", "2025-12-01"))], c(3.41543, 2.64187, 2.04604), tolerance = 5e-6, scale = 1)
   expect_equal(f[d %in% as.Date(c("2023-12-01", "2024-12-01", "2025-12-01"))], c(3.43381, 3.17821, 2.43793), tolerance = 5e-6, scale = 1)
   expect_equal(g[d == as.Date("2026-09-01")], 2.0657392375537764, tolerance = 1e-12)                                        # 8_gdp_release.r:56, script_metrics.csv
-  expect_equal(d[1], as.Date("2022-03-01"))
+  expect_lte(d[1], as.Date("2022-03-01"))
   # contributions (pp) and their sum against published growth
   ct <- BUILDERS$contributions(ctx, reg[["gdp-contributions"]])$csv; k <- ct[ct$date >= as.Date("2025-03-01"), ]
   expect_equal(k$Consumption, c(0.44, 1.43, 2.45, 1.28, 0.49, 2.51, 2.52)); expect_equal(k$Investment, c(3.86, -2.30, 0.15, 0.19, 1.25, 0.82, 3.27))
@@ -192,17 +195,20 @@ test_that("ORIGINAL CODE: the verbatim source assignments, run on getNIPAFiles()
   # 01_real_gdp.R: real_gdp, pfdd, plot_df, cagr_23_24, cagr_2025, yoy_both
   e <- legacy("01_real_gdp.R", c("real_gdp", "pfdd", "plot_df", "cagr_23_24", "cagr_2025", "yoy_both"))
   ov <- BUILDERS$growth_overview(ctx, reg[["gdp-growth-overview"]])
+  ov_csv <- ov$csv[ov$csv$date >= as.Date("2023-01-01"), ]
   th <- e$plot_df |> select(date, series, value) |> mutate(series = as.character(series)) |> pivot_wider(names_from = series, values_from = value) |> arrange(date)
-  expect_equal(th$date, ov$csv$date); expect_equal(th[["Real Gross Domestic Product"]], ov$csv[["Real GDP"]]); expect_equal(th[["Final Sales to Private Domestic Purchasers"]], ov$csv[["Final sales to private domestic purchasers"]])
+  expect_equal(th$date, ov_csv$date); expect_equal(th[["Real Gross Domestic Product"]], ov_csv[["Real GDP"]]); expect_equal(th[["Final Sales to Private Domestic Purchasers"]], ov_csv[["Final sales to private domestic purchasers"]])
   expect_equal(100 * c(e$cagr_23_24(e$real_gdp), e$cagr_23_24(e$pfdd), e$cagr_2025(e$real_gdp), e$cagr_2025(e$pfdd)),
                c(ov$spec$facets[[1]]$ref_lines[[1]]$value, ov$spec$facets[[2]]$ref_lines[[1]]$value, ov$spec$facets[[1]]$ref_lines[[2]]$value, ov$spec$facets[[2]]$ref_lines[[2]]$value), tolerance = 1e-4)   # the spec rounds to four decimals
   yy <- BUILDERS$growth_yoy(ctx, reg[["gdp-yoy-growth"]])$csv
+  yy <- yy[yy$date >= as.Date("2022-01-01"), ]
   th <- e$yoy_both |> mutate(series = as.character(series)) |> select(date, series, yoy) |> pivot_wider(names_from = series, values_from = yoy) |> arrange(date)
   expect_equal(th$date, yy$date); expect_equal(100 * th[["Real Gross Domestic Product"]], yy[["Real GDP"]], tolerance = 1e-10); expect_equal(100 * th[["Final Sales to Private Domestic Purchasers"]], yy[["Final sales to private domestic purchasers"]], tolerance = 1e-10)
   # 02_contribute_rgdp.R and 03_contribute_investment.R: contr_gdp (value / 100, proportions)
   for (spec in list(list(file = "02_contribute_rgdp.R", id = "gdp-contributions", map = c(`Consumption` = "Consumption", `Investment` = "Investment", `Net exports` = "Net exports", `Government` = "Government")),
                     list(file = "03_contribute_investment.R", id = "gdp-investment-components", map = c(`Non-residential` = "Nonresidential", `Residential` = "Residential", `Inventories` = "Inventories")))) {
     e <- legacy(spec$file, c("big_cut", "contr_gdp")); ours <- BUILDERS$contributions(ctx, reg[[spec$id]])$csv
+    ours <- ours[ours$date >= as.Date("2023-01-01"), ]
     th <- e$contr_gdp |> filter(year(date) >= 2023) |> mutate(series_label = as.character(series_label)) |> select(date, series_label, value) |> pivot_wider(names_from = series_label, values_from = value) |> arrange(date)
     expect_equal(th$date, ours$date, info = spec$id); for (k in names(spec$map)) expect_equal(100 * th[[k]], ours[[spec$map[[k]]]], tolerance = 1e-10, info = paste(spec$id, k)) }
 })

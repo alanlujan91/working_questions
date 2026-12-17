@@ -91,15 +91,15 @@ test_that("X-13 dating guard: the first observation must be a first-quarter valu
 test_that("charts: shape, text, generated quarter wording, windows count quarters, panels in the source's order", {
   for (id in names(reg)[vapply(reg, \(x) x$status == "migrated", TRUE)]) { ch <- reg[[id]]; out <- BUILDERS[[ch$calc]](ctx0, ch)
     expect_equal(out$summary$latest_quarter, "2026 Q3", info = id); expect_length(check_chart_text(out$spec, cfg$display$byline), 0); expect_match(out$spec$caption, "Quarterly through 2026 Q3.", fixed = TRUE, info = id)
-    expect_false(grepl("[0-9]{4}|January|September", out$spec$subtitle), info = id); expect_true(all(grepl("Quarters|Since 2018 Q1|^Max \\(", vapply(out$spec$windows, \(w) w$label, "")))) }
-  fm <- BUILDERS$four_measures(ctx0, reg[["eci-four-measures"]]); expect_length(fm$spec$facets, 4); expect_equal(fm$spec$data[[1]]$date, "2019-03-01")
+    expect_false(grepl("[0-9]{4}|January|September", out$spec$subtitle), info = id); expect_true(all(grepl("Quarters|Since [0-9]{4} Q1|^Max \\(", vapply(out$spec$windows, \(w) w$label, "")))) }
+  fm <- BUILDERS$four_measures(ctx0, reg[["eci-four-measures"]]); expect_length(fm$spec$facets, 4); expect_equal(fm$spec$default_window, "2019")
   un <- BUILDERS$union(ctx0, reg[["eci-union-yoy"]]); expect_equal(vapply(un$spec$facets, \(f) f$label, ""), c("Nonunion", "Union"))
   lh <- BUILDERS$long_history(ctx0, reg[["eci-long-history"]]); expect_equal(lh$summary$overlap_quarters, 19); expect_equal(lh$spec$data[[1]]$date, "1980-03-01")
   expect_match(lh$spec$caption, "SIC through 2005 Q3; NAICS from 2001 Q1.", fixed = TRUE); expect_match(lh$spec$caption, "NAICS seasonally adjusted.", fixed = TRUE)
   expect_false(grepl("SIC to |NAICS after|BLS, ECI, seasonally adjusted", lh$spec$caption))                                    # SIC adjustment is not claimed (DECISIONS.md)
-  q <- BUILDERS$wages_vs_cpi(ctx0, reg[["eci-wages-vs-cpi-quarterly"]]); expect_equal(q$spec$data[[1]]$date, "2018-03-01"); y <- BUILDERS$wages_vs_cpi(ctx0, reg[["eci-wages-vs-cpi-yoy"]]); expect_equal(y$spec$data[[1]]$date, "2002-03-01")
+  q <- BUILDERS$wages_vs_cpi(ctx0, reg[["eci-wages-vs-cpi-quarterly"]]); expect_equal(q$spec$default_window, "2018"); y <- BUILDERS$wages_vs_cpi(ctx0, reg[["eci-wages-vs-cpi-yoy"]]); expect_equal(y$spec$data[[1]]$date, "2002-03-01")
   hv <- BUILDERS$health_vs_wages(ctx0, reg[["eci-health-vs-wages"]]); expect_equal(hv$spec$data[[1]]$date, "2002-03-01"); expect_length(hv$spec$vlines, 2)
-  sa <- BUILDERS$incentive_sa(ctx0, reg[["eci-incentive-sa"]]); expect_equal(sa$spec$data[[1]]$date, "2018-03-01"); expect_equal(sa$summary$first_observation, "2006-03")
+  sa <- BUILDERS$incentive_sa(ctx0, reg[["eci-incentive-sa"]]); expect_equal(sa$spec$default_window, "2018"); expect_equal(sa$summary$first_observation, "2006-03")
   expect_equal(sum(!is.na(sa$csv$sa)), nrow(sa$csv))
 })
 
@@ -175,6 +175,7 @@ test_that("ORIGINAL CODE: the verbatim functions of 02_ECI_analysis.R, run on th
   pd <- function(p) as.data.frame(p$data)
   # four measures
   th <- pd(suppressWarnings(env$draw_toplines_graphic_quick(eci, "t"))); ours <- BUILDERS$four_measures(ctx, reg[["eci-four-measures"]])$csv
+  ours <- ours[ours$date >= as.Date("2019-01-01"), ]
   for (k in c("wages_private_sa", "wages_civilian_sa", "comp_private_sa", "comp_civilian_sa")) { a <- th[th$series_id == id_of(k), ] |> arrange(date); col <- names(ours)[-1][match(k, c("wages_private_sa", "wages_civilian_sa", "comp_private_sa", "comp_civilian_sa"))]
     expect_equal(a$date, ours$date, info = k); expect_equal(100 * a$value, ours[[col]], tolerance = 1e-10, info = k) }
   # long history: SIC (frozen file through the source's own loader) and NAICS
@@ -184,10 +185,11 @@ test_that("ORIGINAL CODE: the verbatim functions of 02_ECI_analysis.R, run on th
   sa_src <- env$seasonal_adjustment(eci); sa_ours <- seasonal_adjust_incentive(run$long[run$long$date <= r, ], id_of("wages_excl_incentive_nsa"))
   expect_equal(sa_src$date, sa_ours$date); expect_equal(sa_src$value, sa_ours$value, tolerance = 1e-12)
   p <- suppressWarnings(env$draw_eci_SA_series(eci, "t")); o <- BUILDERS$incentive_sa(ctx, reg[["eci-incentive-sa"]])
-  g <- pd(p) |> arrange(date); expect_equal(g$date, o$csv$date); expect_equal(100 * g$value, o$csv$sa, tolerance = 1e-10)
+  g <- pd(p) |> arrange(date); oc <- o$csv[o$csv$date > as.Date("2018-01-01"), ]; expect_equal(g$date, oc$date); expect_equal(100 * g$value, oc$sa, tolerance = 1e-10)
   expect_equal(100 * ggplot_build(p)$data[[2]]$yintercept, o$spec$ref_lines[[1]]$value, tolerance = 1e-4)           # the spec rounds the line to four decimals
   # wages against CPI, quarterly and year over year (the ribbon function's plot data)
   th <- pd(suppressWarnings(env$eci_versus_inflation_graph(eci, "t", 4))) |> arrange(date); o <- BUILDERS$wages_vs_cpi(ctx, reg[["eci-wages-vs-cpi-quarterly"]])$csv
+  o <- o[o$date >= as.Date("2018-01-01"), ]
   expect_equal(th$date, o$date); expect_equal(100 * th$wages, o$wages, tolerance = 1e-10); expect_equal(100 * th$cpi, o$cpi, tolerance = 1e-10)
   th <- pd(suppressWarnings(env$compare_cpi_eci(eci, "t"))) |> arrange(date); o <- BUILDERS$wages_vs_cpi(ctx, reg[["eci-wages-vs-cpi-yoy"]])$csv
   expect_equal(th$date, o$date); expect_equal(100 * th$wages, o$wages, tolerance = 1e-10); expect_equal(100 * th$cpi, o$cpi, tolerance = 1e-10)

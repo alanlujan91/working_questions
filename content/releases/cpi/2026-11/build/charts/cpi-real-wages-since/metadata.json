@@ -2,7 +2,6 @@
   "id": "cpi-real-wages-since",
   "calc": "real_wages",
   "params": {
-    "input": "real_wages_2026-12-10.csv",
     "mode": "since",
     "base_month": "2024-12-01",
     "display_start": "2024-12-01"
@@ -15,19 +14,17 @@
   "source": {
     "script": "0_run_analysis.R (Real Wages block)",
     "outputs": "graphics/real_wages_Trump.png",
-    "note": "Both worker groups deflated by CUSR0000SA0, as in source. Earnings are FRED CES0500000003 and AHETPI. Frozen dated wage export; builder fails if its month or deflator differs from the CPI run. Mike requested December 2024 baseline and display start, replacing source January 2025 baseline and pre-baseline history."
+    "note": "Both worker groups deflated by CUSR0000SA0, as in source. Earnings are BLS CES0500000003 and CES0500000008 (FRED AHETPI), pulled through the BLS API into each CPI run; builder fails if they do not reach the CPI month. Mike requested December 2024 baseline and display start, replacing source January 2025 baseline and pre-baseline history."
   },
-  "series": ["CUSR0000SA0", "CES0500000003", "AHETPI"],
+  "series": ["CUSR0000SA0", "CES0500000003", "CES0500000008"],
   "items_unmatched": [],
-  "run_id": "run-20261210T133621Z-6f0e",
+  "run_id": "run-20261216T235806Z-ef9d",
   "summary": {
     "latest_observation": "2026-11",
     "all_pct": 0.549977325071449,
     "production_pct": 0.948287951546223,
     "baseline": "2024-12-01",
-    "supplemental_input": "real_wages_2026-12-10.csv",
-    "input_sha256": "9f46af12aa2c0b85101e41569675a10f75a40cc6b1fc77a1b987c9580b008076",
     "deflator": "CUSR0000SA0",
-    "earnings_series": ["CES0500000003", "AHETPI"]
+    "earnings_series": ["CES0500000003", "CES0500000008"]
   }
 }

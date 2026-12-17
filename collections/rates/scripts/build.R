@@ -292,7 +292,7 @@ tryCatch({
     tidyr::drop_na()
   line_chart("rstar", rstar_rows,
              c("5y5y forward real yield", "Fed SEP longer-run real dot"),
-             "Implied 5y5y real Treasury yield and FOMC longer-run real median, percent.", "%",
+             "Long-run real interest rate, percent.", "%",
              "Federal Reserve Board H.15 and FOMC SEP via FRED. Mike Konczal.",
              list(windows = list(
                list(id = "2018", label = "Since 2018", start = "2018-01-01"),

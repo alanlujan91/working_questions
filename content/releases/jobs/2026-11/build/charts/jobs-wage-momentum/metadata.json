@@ -7,7 +7,7 @@
   "seasonal": "SA",
   "units": "annualized percent change in NOMINAL average hourly earnings (not inflation-adjusted)",
   "population": "All employees, total private nonfarm payrolls (CES)",
-  "run_id": "run-20261204T204109Z-cebd",
+  "run_id": "run-20261216T235500Z-075e",
   "aux_run_id": null,
   "summary": {
     "latest_observation": "2026-11",

@@ -100,7 +100,8 @@ test_that("baselines are inclusive-window means computed from the run; an incomp
   b <- BUILDERS$three_measures(ctx, reg[["jolts-three-measures"]])
   expect_equal(vapply(b$spec$facets, \(f) f$label, ""), c("Hires", "Quits", "Job openings"))                           # panel order of the source
   expect_equal(b$spec$facets[[1]]$ref_lines[[1]]$value, round(mean(h$value[format(h$date, "%Y") == "2019"]), 4))
-  expect_equal(b$spec$data[[1]]$date, "2021-01-01"); expect_equal(b$spec$data[[1]]$Hires, h$value[h$date == as.Date("2021-01-01")])   # published rate, untransformed
+  expect_equal(b$spec$default_window, "2021")
+  expect_equal(b$spec$data[[1]]$date, "2000-12-01"); expect_equal(b$spec$data[[1]]$Hires, h$value[h$date == as.Date("2000-12-01")])   # published rate, untransformed
 })
 
 test_that("industry chart: twelve pinned panels in alphabetical order of the renamed labels, each with its own 2019 mean", {
@@ -116,7 +117,7 @@ test_that("openings against unemployed: millions, full join, CPS at most one mon
   expect_equal(d$openings[d$date == ref], o$value[o$date == ref] / 1000); expect_equal(d$unemployed[d$date == ref], u$value[u$date == ref] / 1000)
   expect_equal(max(d$date), as.Date("2026-10-01")); expect_true(is.na(d$openings[d$date == as.Date("2026-10-01")]))    # the unemployed line runs one month past openings
   later <- bind_rows(long0, mk(cfg$series$cps$unemployed$id, as.Date("2026-11-01"), 7000)); expect_equal(max(openings_vs_unemployed(make_context(later, cfg, root, ref))$date), as.Date("2026-10-01"))
-  out <- BUILDERS$openings_vs_unemployed(ctx, reg[["jolts-openings-vs-unemployed"]]); expect_equal(out$spec$data[[1]]$date, "2023-01-01")
+  out <- BUILDERS$openings_vs_unemployed(ctx, reg[["jolts-openings-vs-unemployed"]]); expect_equal(out$spec$default_window, "2023"); expect_equal(out$spec$data[[1]]$date, "2000-12-01")
 })
 
 test_that("a reference month the data do not reach is PENDING for every figure; an earlier month builds through that month only", {

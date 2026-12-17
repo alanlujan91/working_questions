@@ -46,13 +46,20 @@ cpi <- interpolate_index(cpi)
 # BLS release Tables 6 and 7: saved with the run so the reconciliation check can run offline. Missing tables do not invalidate the data.
 tables <- fetch_release_tables(raw_dir, email)
 
-# Average hourly earnings from 2019 (the year-over-year chart starts in 2024 and needs the prior year). Saved verbatim; a failed pull
+# Average hourly earnings (default from 1964 for full production-worker history; all-employees starts 2006). Saved verbatim; a failed pull
 # saves nothing, like the CPI download.
-wage_start <- as.integer(cfg$wages$start_year %||% 2019L)
-wres <- bls_post(unname(WAGE_SERIES), wage_start, as.integer(format(ref, "%Y")))
-if (!isTRUE(wres$ok)) stop("Average hourly earnings pull failed (", wres$error, "); nothing saved.")
-writeLines(wres$raw, file.path(raw_dir, WAGES_RAW_FILE), useBytes = TRUE)
-wages <- wages_from_raw(wres$raw)
+wage_start <- as.integer(cfg$wages$start_year %||% 1964L)
+wage_plan <- plan_bls_queries(unname(WAGE_SERIES), wage_start, as.integer(format(ref, "%Y")))
+wage_raws <- character(length(wage_plan)); wage_files <- character(length(wage_plan))
+for (i in seq_along(wage_plan)) {
+  q <- wage_plan[[i]]
+  wres <- bls_post(q$series, q$start, q$end)
+  if (!isTRUE(wres$ok)) stop("Average hourly earnings pull failed (", wres$error, "); nothing saved.")
+  fn <- if (length(wage_plan) == 1L) WAGES_RAW_FILE else sprintf("bls_api_wages_q%02d_%d-%d.json", i, q$start, q$end)
+  writeLines(wres$raw, file.path(raw_dir, fn), useBytes = TRUE)
+  wage_raws[i] <- wres$raw; wage_files[i] <- fn
+}
+wages <- wages_from_raw(wage_raws)
 if (!setequal(unique(wages$series_id), WAGE_SERIES)) stop("Average hourly earnings response is missing a series; nothing saved.")
 readr::write_csv(wages, file.path(stage, WAGES_FILE))
 wages_through <- vapply(WAGE_SERIES, \(s) format(max(wages$date[wages$series_id == s]), "%Y-%m"), "")
@@ -67,7 +74,7 @@ cmp <- function(x, y) { x <- x |> arrange(series_id, date); y <- y |> arrange(se
   nrow(x) == nrow(y) && identical(x$series_id, y$series_id) && identical(x$date, y$date) &&
     all(vapply(c("value", "value_interp", "weight", "weight_12mo", "effect_1m", "effect_12m"), \(k) isTRUE(all.equal(x[[k]], y[[k]], tolerance = 1e-9)), logical(1))) }
 wages_saved <- readr::read_csv(file.path(stage, WAGES_FILE), col_types = readr::cols(series_id = "c", date = "D", value = "d"))
-wages_replay <- wages_from_raw(paste(readLines(file.path(raw_dir, WAGES_RAW_FILE), warn = FALSE), collapse = "\n"))
+wages_replay <- wages_from_raw(vapply(wage_files, \(fn) paste(readLines(file.path(raw_dir, fn), warn = FALSE), collapse = "\n"), character(1)))
 wages_ok <- isTRUE(all.equal(as.data.frame(wages), as.data.frame(wages_saved), check.attributes = FALSE)) &&
   isTRUE(all.equal(as.data.frame(wages), as.data.frame(wages_replay), check.attributes = FALSE))
 replay_ok <- cmp(cpi, replay) && wages_ok; reload_ok <- cmp(cpi, saved) && wages_ok

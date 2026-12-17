@@ -4,6 +4,7 @@
   "type": "line",
   "title": "Cumulative change in nonfarm employment since December 2024: health care vs all other jobs",
   "subtitle": "Health care and social assistance: 62% of the net change in total nonfarm employment over the 12 months to November 2026, and 125% since January 2025 (baseline month December 2024). Cumulative change since the baseline month, in thousands of jobs; a share of a net change exceeds 100% when the other group loses jobs.",
+  "subset_subtitle": "Cumulative change since December 2024, thousands of jobs.",
   "caption": "CES, seasonally adjusted, total nonfarm employment. Health care and social assistance versus all other jobs. Mike Konczal.",
   "series": [
     {

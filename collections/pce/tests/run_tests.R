@@ -232,6 +232,7 @@ test_that("ORIGINAL CODE: the verbatim source scripts, run on getPCEInflation ou
   e <- legacy("1_three_dashboard_graphics.R", i0:i1)
   theirs <- e$core_analysis |> filter(year(date) >= 2023) |> mutate(a = 100 * ((WDataValue_P1 + 1)^12 - 1)) |> select(date, item_nameF, a) |> pivot_wider(names_from = item_nameF, values_from = a) |> arrange(date)
   ours <- BUILDERS$three_categories(ctx, load_registry(root, "pce")[["pce-three-categories"]])$csv
+  ours <- ours[ours$date >= as.Date("2023-01-01"), ]
   expect_equal(theirs$date, ours$date); expect_equal(theirs[["Core Goods"]], ours[["Core goods"]], tolerance = 1e-10)
   expect_equal(theirs$Housing, ours$Housing, tolerance = 1e-10); expect_equal(theirs[["Core Services excluding Housing"]], ours[["Core services excluding housing"]], tolerance = 1e-10)
   # 4_inflation_chart.R: every function and constant defined before the gt rendering code, then assemble_table() for both windows

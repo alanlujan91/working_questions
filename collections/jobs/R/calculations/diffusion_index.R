@@ -24,13 +24,19 @@ diffusion_calc <- function(wide, display_start = DIFFUSION_DISPLAY_START) {
 
 build_chart <- function(long, chart, cfg, run) {
   wide <- to_wide_calendar(long, "CES0500000021")
-  d <- diffusion_calc(wide)
+  d <- trim_leading_all_na(diffusion_calc(wide, display_start = min(wide$date)), c("diffusion", "diffusion_3m"))
   ok <- d[!is.na(d$diffusion), ]
-  if (!nrow(ok)) stop("No diffusion observations on or after ", format(DIFFUSION_DISPLAY_START))
+  if (!nrow(ok)) stop("No diffusion observations available.")
   latest <- ok[nrow(ok), ]
   ok3 <- d[!is.na(d$diffusion_3m), ]; latest3 <- ok3[nrow(ok3), ]
   pal <- cfg$display$palette
-  miss <- d$date[is.na(d$diffusion)]
+  miss <- internal_missing_months(d, "diffusion")
+  min_yr <- as.integer(format(min(ok$date), "%Y"))
+  wins <- append_history_windows(list(list(id = "1y", label = "1 Year", months = 12),
+                                      list(id = "2025", label = "Since Jan 2025", start = "2025-01-01"),
+                                      list(id = "2024", label = "Since Jan 2024", start = "2024-01-01"),
+                                      list(id = "2018", label = "Since Jan 2018", start = "2018-01-01")),
+                                 min_yr, c(2015L, 2000L, 1980L))
   caption <- paste0("BLS, CES, 1-month diffusion index, total private, seasonally adjusted. ",
     "The 3-month average is the mean of the latest three months.",
     if (length(miss)) paste0(" No observation for ", paste(format(miss, "%B %Y"), collapse = ", "), "."),
@@ -46,11 +52,8 @@ build_chart <- function(long, chart, cfg, run) {
     # 50 line is unlabeled, as in the legacy chart; the subtitle explains it.
     ref_lines = list(list(value = 50, color = pal$coral)),
     show_latest = TRUE,
-    windows = list(list(id = "1y", label = "1 Year", months = 12),
-                   list(id = "2025", label = "Since Jan 2025", start = "2025-01-01"),
-                   list(id = "2024", label = "Since Jan 2024", start = "2024-01-01"),
-                   list(id = "max", label = "Max (2018)", start = NULL)),
-    default_window = "max",
+    windows = wins,
+    default_window = "2018",
     data = lapply(seq_len(nrow(d)), function(i) list(date = format(d$date[i]),
       diffusion = if (is.na(d$diffusion[i])) NULL else round(d$diffusion[i] * 100, 4),
       diffusion_3m = if (is.na(d$diffusion_3m[i])) NULL else round(d$diffusion_3m[i] * 100, 4))))

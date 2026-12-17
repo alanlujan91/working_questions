@@ -16,6 +16,14 @@ ym <- function(d) format(d, "%Y-%m")
 credit <- function(ctx, source = "BLS, ECI, seasonally adjusted.", notes = "") paste0(source, " Quarterly through ", quarter_label(ctx$ref), ".", notes, " ", ctx$cfg$display$byline, ".")
 win_list <- function(first, quarters = c(4, 8)) c(lapply(quarters, \(q) list(id = paste0(q, "q"), label = paste(q, "Quarters"), months = 3L * as.integer(q))),
   list(list(id = "max", label = paste0("Max (", quarter_label(first), ")"), start = NULL)))
+eci_history_windows <- function(first, quarters, disp_start) {
+  min_yr <- as.integer(format(first, "%Y"))
+  disp_yr <- format(as.Date(disp_start), "%Y")
+  wins <- c(lapply(quarters, \(q) list(id = paste0(q, "q"), label = paste(q, "Quarters"), months = 3L * as.integer(q))),
+            list(list(id = disp_yr, label = paste("Since", disp_yr, "Q1"), start = format(as.Date(disp_start)))))
+  if (min_yr <= 2010L && disp_yr != "2010") wins <- c(wins, list(list(id = "2010", label = "Since 2010 Q1", start = "2010-01-01")))
+  c(wins, list(list(id = "max", label = paste0("Max (", quarter_label(first), ")"), start = NULL)))
+}
 shared_domain <- function(values, extra = numeric()) { rng <- range(values, extra, 0, na.rm = TRUE); pad <- 0.08 * diff(rng); c(round(rng[1] - if (rng[1] < 0) pad else 0, 2), round(rng[2] + pad, 2)) }
 
 # ---- four measures (02_ECI_analysis.R::draw_toplines_graphic_quick, 296-331) ---------------------------------------------------------------------------
@@ -28,15 +36,16 @@ build_four_measures <- function(ctx, ch) {
                 `Total compensation, private industry workers` = "comp_private_sa", `Total compensation, all civilian workers` = "comp_civilian_sa")
   x <- lapply(parts, \(k) get_eci(ctx, k)); for (k in names(parts)) { stop_if_stale(x[[k]]$date, ctx$ref, k); if (!identical(x[[k]]$date, x[[1]]$date)) stop("The four series do not cover the same quarters.", call. = FALSE) }
   d <- data.frame(date = x[[1]]$date, check.names = FALSE); for (k in names(parts)) d[[k]] <- annualize_q(x[[k]]$value)
-  d <- d[d$date >= as.Date(p$display_start), ]; keys <- names(parts); last <- d[d$date == ctx$ref, ]
+  d <- d[apply(!is.na(d[, names(parts), drop = FALSE]), 1, all), ]
+  keys <- names(parts); last <- d[d$date == ctx$ref, ]
   if (nrow(last) != 1 || anyNA(last[keys])) stop("Growth is unavailable for the reference quarter (", quarter_label(ctx$ref), ").", call. = FALSE)
-  colors <- c(cl$navy, cl$blue, cl$coral, cl$green)
+  colors <- c(cl$navy, cl$blue, cl$coral, cl$green); def_yr <- format(as.Date(p$display_start), "%Y")
   spec <- list(schema = 1L, id = ch$id, type = "column", facet_type = "column", title = ch$title_neutral,
     subtitle = "Three-month percent change, annualized.", caption = credit(ctx),
     series = lapply(seq_along(keys), \(i) list(key = keys[i], label = keys[i], color = colors[i])),
     facets = lapply(seq_along(keys), \(i) list(id = keys[i], label = keys[i], title_lines = as.list(strwrap(keys[i], 32)), series = list(list(key = keys[i], label = keys[i], color = colors[i])))),
-    facet_columns = 2L, y = list(suffix = "%", decimals = 1, domain = shared_domain(unlist(d[keys]))),
-    windows = win_list(d$date[1]), default_window = "max", data = rows_of(d, keys))
+    facet_columns = 2L, y = list(suffix = "%", decimals = 1, shared = TRUE),
+    windows = eci_history_windows(d$date[1], c(4, 8), p$display_start), default_window = def_yr, data = rows_of(d, keys))
   list(spec = spec, csv = d, summary = c(list(latest_observation = ym(ctx$ref), latest_quarter = quarter_label(ctx$ref)),
     setNames(lapply(keys, \(k) round(last[[k]], 5)), c("wages_private_pct", "wages_civilian_pct", "comp_private_pct", "comp_civilian_pct"))))
 }
@@ -67,14 +76,14 @@ build_incentive_sa <- function(ctx, ch) {
   p <- ch$params; cfg <- ctx$cfg; cl <- pal(cfg); id <- cfg$series$eci$wages_excl_incentive_nsa$id
   stop_if_stale(get_eci(ctx, "wages_excl_incentive_nsa")$date, ctx$ref, "Wages excluding incentive paid occupations")
   sa <- seasonal_adjust_incentive(ctx$long, id); base <- incentive_baseline(sa)
-  d <- data.frame(date = sa$date, sa = annualize_q(sa$value)); d <- d[d$date > as.Date(p$display_start), ]
+  d <- data.frame(date = sa$date, sa = annualize_q(sa$value)); d <- d[!is.na(d$sa), ]
   last <- d[d$date == ctx$ref, ]; if (nrow(last) != 1) stop("The adjusted value is unavailable for the reference quarter (", quarter_label(ctx$ref), ").", call. = FALSE)
   spec <- list(schema = 1L, id = ch$id, type = "column", title = ch$title_neutral,
     subtitle = "Private industry wages and salaries excluding incentive paid occupations, annualized three-month change.",
     caption = credit(ctx, source = "BLS, ECI; seasonally adjusted by the author (X-13)."),
     series = list(list(key = "sa", label = "Seasonally adjusted, annualized", color = cl$blue)), y = list(suffix = "%", decimals = 1),
     ref_lines = list(list(value = round(100 * base, 4), label = "2018-19 avg", color = cl$coral)),
-    windows = win_list(d$date[1]), default_window = "max", data = rows_of(d, "sa"))
+    windows = eci_history_windows(d$date[1], c(4, 8), "2018-01-01"), default_window = "2018", data = rows_of(d, "sa"))
   list(spec = spec, csv = d, summary = list(latest_observation = ym(ctx$ref), latest_quarter = quarter_label(ctx$ref), sa_annualized_pct = round(last$sa, 5), baseline_2018_19_pct = round(100 * base, 5),
     first_observation = ym(min(sa$date)), seasonal_version = attr(sa, "versions")$seasonal, x13binary_version = attr(sa, "versions")$x13binary, adjustment = "seasonal::seas(ts(values, start = c(min(year), 2), frequency = 4)), defaults"))
 }
@@ -86,20 +95,21 @@ build_incentive_sa <- function(ctx, ch) {
 # Every ECI date must find a CPI value (a date-by-month join silently yields NA otherwise). The source's shaded gap is not drawn.
 build_wages_vs_cpi <- function(ctx, ch) {
   p <- ch$params; cfg <- ctx$cfg; cl <- pal(cfg)
-  if (identical(p$mode, "quarterly")) { w <- get_eci(ctx, "wages_private_sa"); wd <- data.frame(date = w$date, wages = annualize_q(w$value)); cp <- cpi_change(ctx$cpi, 3)
-    wd <- wd[as.integer(format(wd$date, "%Y")) > as.integer(p$display_after_year), ] }
+  if (identical(p$mode, "quarterly")) { w <- get_eci(ctx, "wages_private_sa"); wd <- data.frame(date = w$date, wages = annualize_q(w$value)); cp <- cpi_change(ctx$cpi, 3); wd <- wd[!is.na(wd$wages), ] }
   else { w <- get_eci(ctx, "wages_private_index"); wd <- data.frame(date = w$date, wages = 100 * (w$value / lag_k(w$value, 4) - 1)); cp <- cpi_change(ctx$cpi, 12); wd <- wd[!is.na(wd$wages), ] }
   stop_if_stale(w$date, ctx$ref, "Private wages")
   cp$cpi <- 100 * cp$cpi; d <- merge(wd, cp, by = "date", all.x = TRUE); d <- d[order(d$date), ]
   if (anyNA(d$cpi)) stop("CPI-U has no value at ECI quarter-end month(s): ", paste(ym(d$date[is.na(d$cpi)]), collapse = ", "), ".", call. = FALSE)
   last <- d[d$date == ctx$ref, ]; if (nrow(last) != 1) stop("Wages and CPI are unavailable for the reference quarter (", quarter_label(ctx$ref), ").", call. = FALSE)
   quarterly <- identical(p$mode, "quarterly")
+  disp_yr <- if (quarterly) as.character(as.integer(p$display_after_year) + 1L) else NULL
   spec <- list(schema = 1L, id = ch$id, type = "line", title = ch$title_neutral,
     subtitle = if (quarterly) "Quarterly percent change, annualized." else "Percent change from a year earlier.",
     caption = credit(ctx, source = "BLS, ECI and CPI-U, seasonally adjusted.", notes = " Headline CPI-U."),
     series = list(list(key = "wages", label = "ECI, private wages", color = cl$green), list(key = "cpi", label = "CPI-U, headline", color = cl$coral)),
     y = list(suffix = "%", decimals = 1), show_latest = TRUE,
-    windows = win_list(d$date[1], if (quarterly) c(8, 16) else c(40, 80)), default_window = "max", data = rows_of(d, c("wages", "cpi")))
+    windows = if (quarterly) eci_history_windows(d$date[1], c(8, 16), paste0(disp_yr, "-01-01")) else win_list(d$date[1], c(40, 80)),
+    default_window = if (quarterly) disp_yr else "max", data = rows_of(d, c("wages", "cpi")))
   list(spec = spec, csv = d, summary = list(latest_observation = ym(ctx$ref), latest_quarter = quarter_label(ctx$ref), wages_pct = round(last$wages, 5), cpi_pct = round(last$cpi, 5), wages_minus_cpi_pp = round(last$wages - last$cpi, 5)))
 }
 

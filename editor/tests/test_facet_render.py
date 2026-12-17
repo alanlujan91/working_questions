@@ -71,6 +71,56 @@ class FacetLayoutTests(unittest.TestCase):
         r = run([{"name": "default", "width": 720, "spec": bar_spec()}, {"name": "tall", "width": 720, "spec": bar_spec(row_height=66, bar_padding=0.2, font_size="14px", panel_columns=1)}])
         self.assertEqual(r["default"]["outerH"], 44 + 5 * 30); self.assertEqual(r["tall"]["outerH"], 44 + 5 * 66)
 
+    def test_shared_facet_y_axis_matches_across_panels_and_rescales_with_window(self):
+        chrome = thumbs.chrome_path()
+        if not chrome:
+            raise unittest.SkipTest("NO CHROME FOUND: the shared y-axis check did not run.")
+        spec = {
+            "schema": 1, "id": "fx-shared-y", "type": "column", "facet_type": "column", "title": "T", "subtitle": "S", "caption": "C. Mike Konczal.",
+            "series": [{"key": "A", "label": "A", "color": "#2c3254"}, {"key": "B", "label": "B", "color": "#70ad8f"}],
+            "facets": [
+                {"id": "A", "label": "A", "series": [{"key": "A", "label": "A", "color": "#2c3254"}], "ref_lines": [{"value": 2.0, "label": "avg", "color": "#ff8361"}]},
+                {"id": "B", "label": "B", "series": [{"key": "B", "label": "B", "color": "#70ad8f"}], "ref_lines": [{"value": 1.5, "label": "avg", "color": "#ff8361"}]},
+            ],
+            "legend": [], "y": {"decimals": 1, "suffix": "%", "shared": True},
+            "windows": [{"id": "2023", "label": "Since 2023", "start": "2023-01-01"}, {"id": "max", "label": "Max", "start": None}],
+            "default_window": "2023",
+            "data": [
+                {"date": "2020-06-01", "A": -28.0, "B": 1.0},
+                {"date": "2023-03-01", "A": 2.5, "B": 1.2},
+                {"date": "2024-03-01", "A": 3.0, "B": 0.8},
+            ],
+        }
+        page = """<!doctype html><html><head><meta charset="utf-8"></head><body>
+<div id="mount" style="width:720px"></div><pre id="out"></pre>
+<script src="%(site)s/vendor/d3-7.9.0.min.js"></script><script src="%(site)s/vendor/plot-0.6.16.umd.min.js"></script>
+<script src="%(site)s/png-export.js"></script><script src="%(site)s/renderer.js"></script>
+<script>
+var m = document.getElementById("mount");
+JobsChart.render(m, %(spec)s);
+function yTicks() {
+  return [].slice.call(m.querySelectorAll('svg svg')).map(function (p) {
+    return [].slice.call(p.querySelectorAll('g[aria-label="y-axis tick label"] text')).map(function (t) { return t.textContent; });
+  });
+}
+var narrow = yTicks();
+var maxBtn = [].slice.call(m.querySelectorAll('.chart-controls button')).filter(function (b) { return b.getAttribute('data-w') === 'max'; })[0];
+maxBtn.click();
+var wide = yTicks();
+setTimeout(function () { document.getElementById("out").textContent = JSON.stringify({narrow: narrow, wide: wide}); }, 200);
+</script></body></html>""" % {"site": SITE, "spec": json.dumps(spec).replace("</", "<\\/")}
+        with tempfile.TemporaryDirectory() as t:
+            f = Path(t) / "p.html"; f.write_text(page)
+            out = subprocess.run([chrome, "--headless", "--disable-gpu", "--no-sandbox", "--window-size=1000,1000", "--virtual-time-budget=4000", "--dump-dom", f.as_uri()], capture_output=True, text=True, timeout=60).stdout
+        i = out.find('<pre id="out">'); assert i >= 0, out[:300]
+        r = json.loads(out[i + 14: out.find("</pre>", i)].replace("&quot;", '"'))
+        self.assertEqual(len(r["narrow"]), 2)
+        self.assertEqual(r["narrow"][0], r["narrow"][1])                 # both panels share identical y-axis ticks in default 2023 window
+        self.assertEqual(r["wide"][0], r["wide"][1])                     # both panels share identical y-axis ticks in max window
+        self.assertNotEqual(r["narrow"][0], r["wide"][0])                # switching to max rescales axis to include 2020 -28%
+        self.assertTrue(any("-20" in t.replace("\u2212", "-") or "-30" in t.replace("\u2212", "-") for t in r["wide"][0]), r["wide"])
+        self.assertFalse(any("-20" in t.replace("\u2212", "-") or "-30" in t.replace("\u2212", "-") for t in r["narrow"][0]), r["narrow"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -48,7 +48,12 @@ build_chart <- function(long, chart, cfg, run) {
   # reported as "missing" here (the four category series start in 2019).
   first_ok <- min(d$date[stats::complete.cases(d[, c("job_leavers", "entrants", "on_temporary_layoff", "not_on_temporary_layoff")])])
   d <- d[d$date >= first_ok, ]
-  miss <- d$date[is.na(d$job_leavers) | is.na(d$entrants) | is.na(d$on_temporary_layoff) | is.na(d$not_on_temporary_layoff)]
+  miss <- internal_missing_months(d, c("job_leavers", "entrants", "on_temporary_layoff", "not_on_temporary_layoff"))
+  min_yr <- as.integer(format(min(d$date), "%Y"))
+  wins <- append_history_windows(list(list(id = "1y", label = "1 Year", months = 12),
+                                      list(id = "2025", label = "Since Jan 2025", start = "2025-01-01"),
+                                      list(id = "2023", label = "Since Jan 2023", start = chart$params$display_start)),
+                                 min_yr, c(2015L, 2000L, 1980L))
   caption <- paste0("BLS, CPS, seasonally adjusted. Each category is its SA unemployment level divided by the SA civilian labor force level. ",
     "Dashed lines are each category's ", res$benchmark_year, " average.",
     if (length(miss)) paste0(" No observation for ", paste(format(miss, "%B %Y"), collapse = ", "), "."),
@@ -64,10 +69,7 @@ build_chart <- function(long, chart, cfg, run) {
     y = list(suffix = "%", decimals = 2),
     ref_lines = lapply(defs, \(s) list(value = round(unname(res$benchmarks[s$key]) * 100, 4), label = NULL, color = s$color)),
     show_latest = TRUE,
-    windows = list(list(id = "1y", label = "1 Year", months = 12),
-                   list(id = "2025", label = "Since Jan 2025", start = "2025-01-01"),
-                   list(id = "2023", label = "Since Jan 2023", start = chart$params$display_start),
-                   list(id = "max", label = "Max (2019)", start = NULL)),
+    windows = wins,
     default_window = "2023",
     data = lapply(seq_len(nrow(d)), function(i) {
       row <- list(date = format(d$date[i]))

@@ -15,3 +15,4 @@ Project skills live in `.agents/skills/<name>/SKILL.md` (identical copies in `.c
 - `monthly-data-writeup`: write the release briefing text from Mike's notes and publish it.
 - `chart-text`: titles, subtitles and captions for any chart.
 - `add-question`: add a Working Questions editorial question.
+- `local-data`: query, inspect, and extract local economic series already saved on disk before downloading from FRED, BLS, or BEA.

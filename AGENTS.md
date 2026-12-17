@@ -21,5 +21,6 @@ Project skills live in `.agents/skills/<name>/SKILL.md`, with identical copies i
 - `chart-text`: titles, subtitles and captions for any chart.
 - `add-question`: add a Working Questions editorial question.
 - `add-data`: add a new recurring data release (collection, briefing page, release-day pipeline, calendar link), and the map of how releases are wired.
+- `local-data`: query, inspect, and extract local economic series already saved on disk before downloading from FRED, BLS, or BEA.
 
 Gemini also reads `GEMINI.md` (which adds the local preview policy).

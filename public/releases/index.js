@@ -3,7 +3,7 @@ window.RELEASES_INDEX = {
     "cpi": {
       "title": "CPI Briefing",
       "latest": "2026-11",
-      "last_published_at": "2026-12-10T13:38:13Z",
+      "last_published_at": "2026-12-16T23:58:58Z",
       "months": [
         "2026-11"
       ],
@@ -12,7 +12,7 @@ window.RELEASES_INDEX = {
     "eci": {
       "title": "ECI Briefing",
       "latest": "2026-09",
-      "last_published_at": "2026-12-15T02:18:01Z",
+      "last_published_at": "2026-12-16T23:59:05Z",
       "months": [
         "2026-09"
       ],
@@ -21,7 +21,7 @@ window.RELEASES_INDEX = {
     "gdp": {
       "title": "GDP Briefing",
       "latest": "2026-09",
-      "last_published_at": "2026-11-25T14:49:05Z",
+      "last_published_at": "2026-12-16T23:59:02Z",
       "months": [
         "2026-09"
       ],
@@ -39,7 +39,7 @@ window.RELEASES_INDEX = {
     "jobs": {
       "title": "Job Reports Briefing",
       "latest": "2026-11",
-      "last_published_at": "2026-12-11T00:47:49Z",
+      "last_published_at": "2026-12-16T23:58:56Z",
       "months": [
         "2026-11"
       ],
@@ -48,7 +48,7 @@ window.RELEASES_INDEX = {
     "jolts": {
       "title": "JOLTS Briefing",
       "latest": "2026-10",
-      "last_published_at": "2026-12-15T02:27:37Z",
+      "last_published_at": "2026-12-16T23:59:03Z",
       "months": [
         "2026-10"
       ],
@@ -57,7 +57,7 @@ window.RELEASES_INDEX = {
     "pce": {
       "title": "PCE Briefing",
       "latest": "2026-10",
-      "last_published_at": "2026-11-25T19:56:15Z",
+      "last_published_at": "2026-12-16T23:59:00Z",
       "months": [
         "2026-10"
       ],

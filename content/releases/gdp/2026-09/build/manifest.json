@@ -1,8 +1,8 @@
 {
-  "build_id": "build-20261125T144752Z-8593",
+  "build_id": "build-20261216T235555Z-6dfe",
   "run_id": "run-20261125T135021Z-3ead",
   "reference_month": "2026-09",
-  "built_at": "2026-11-25T14:48:04Z",
+  "built_at": "2026-12-16T23:56:06Z",
   "run_status": "complete",
   "rehearsal": false,
   "run_note": null,
@@ -17,7 +17,7 @@
   },
   "code_sha256": {
     "collections/gdp/R/calc.R": "ed2461ae246bbe35b894be18c92d580015f42bf35b8e7a79cda84d03fd6d0972",
-    "collections/gdp/R/charts.R": "99b0a32530517befc21199a955e82b5534c140b7ca6d0c5d975f9d2d5ac0c09b",
+    "collections/gdp/R/charts.R": "7969a0888ea570038ee9b8df91dad65195939d52175c8a6a0c6aafcd0d976e63",
     "collections/gdp/R/checks.R": "219fb00617364cbc6555ab36d585d33b36990bcdc63dcec5932b8d532668ca51",
     "collections/gdp/R/snapshot.R": "5ff3029ebd0b86294e96181d98a93168f24158ff8ee4880ad641c0f8b5a79755",
     "collections/gdp/charts/gdp-ai-net-contribution.yml": "b604378a314b3f2311dad700f4a4ef83939af2f00cbae8f6478833b8c8dffc4c",
@@ -34,7 +34,7 @@
     "collections/gdp/charts/gdp-revisions-price-nominal.yml": "ffc5469c1526ae09fa333ee35c92ad72ef82c70b78ce80a1437475e66dfdb742",
     "collections/gdp/charts/gdp-yoy-growth.yml": "04a0669527a367208f3888003f4c807b40825187b4878ff9ee34141bba15f5ed",
     "collections/gdp/config.yml": "896ff8447605472298e9689982dc3ce694699de56f72ae34ebdcdc67fa70e6c4",
-    "public/site/renderer.js": "d3e91a972fd213dff9c55d156dbe6bb758bd5367d9d47872fcb943e23b52bd3f"
+    "public/site/renderer.js": "ca28d8326314f68f7319442d35ef0b396af878859d867629f576c72c82bc04bf"
   },
   "reference_quarter": "2026 Q3",
   "estimate": "second",
@@ -217,5 +217,5 @@
       }
     }
   },
-  "build_seconds": 11.5
+  "build_seconds": 11
 }

@@ -23,7 +23,7 @@
   "seasonal": "SA",
   "units": "percentage points (latest rate minus December 2024 rate)",
   "population": "Civilian noninstitutional population; each group's own unemployment rate (age and education groups per BLS series definitions)",
-  "run_id": "run-20261204T204109Z-cebd",
+  "run_id": "run-20261216T235500Z-075e",
   "aux_run_id": null,
   "summary": {
     "latest_observation": "2026-11",

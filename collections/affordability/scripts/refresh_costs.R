@@ -20,7 +20,7 @@ fetch_fred <- function(id) {
   if (status != 0 || file.size(tmp) == 0) stop("download failed (curl exit ", status, "): ", id)
   d <- read_csv(tmp, col_types = cols(observation_date = col_date(), .default = col_double()))
   stopifnot(identical(names(d), c("observation_date", id)))
-  d |> transmute(date = observation_date, value = .data[[id]]) |> filter(date >= as.Date("2000-01-01"), !is.na(value))
+  d |> transmute(date = observation_date, value = .data[[id]]) |> filter(!is.na(value))
 }
 series <- list(list(file = "electricity.csv", id = "APU000072610", max_age = 120),
                list(file = "median_home_price.csv", id = "MSPUS", max_age = 300))

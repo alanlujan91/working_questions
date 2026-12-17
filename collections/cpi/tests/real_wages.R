@@ -23,13 +23,14 @@ for (k in names(WAGE_SERIES)) {
   x <- real |> filter(series_id == WAGE_SERIES[[k]]) |> arrange(date)
   lag <- x |> mutate(date = seq_months(date, 12)) |> select(date, lag_real = real)
   want <- x |> inner_join(lag, by = "date") |> transmute(date, v = 100 * (real / lag_real - 1))
-  got <- yoy$csv |> select(date, v = all_of(k)) |> inner_join(want, by = "date", suffix = c(".got", ".want"))
-  stopifnot(nrow(got) == nrow(yoy$csv), max(abs(got$v.got - got$v.want)) < 1e-10)
+  got <- yoy$csv |> select(date, v = all_of(k)) |> filter(!is.na(v)) |> inner_join(want, by = "date", suffix = c(".got", ".want"))
+  stopifnot(nrow(got) == nrow(want), max(abs(got$v.got - got$v.want)) < 1e-10)
   b <- x$real[x$date == as.Date("2024-12-01")]
   stopifnot(abs(tail(since$csv[[k]], 1) - 100 * (tail(x$real, 1) / b - 1)) < 1e-10)
 }
 stopifnot(all(unlist(since$csv[since$csv$date == as.Date("2024-12-01"), c("all", "production")]) == 0))
-stopifnot(since$summary$baseline == "2024-12-01", min(yoy$csv$date) == as.Date("2024-01-01"), max(yoy$csv$date) == ref)
+stopifnot(since$summary$baseline == "2024-12-01", min(yoy$csv$date) <= as.Date("2024-01-01"), max(yoy$csv$date) == ref,
+          identical(yoy$spec$default_window, "2024"))
 stopifnot(length(check_chart_text(since$spec, cfg$display$byline)) == 0,
           length(check_chart_text(yoy$spec, cfg$display$byline)) == 0)
 

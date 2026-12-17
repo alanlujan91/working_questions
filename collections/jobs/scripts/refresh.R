@@ -33,6 +33,10 @@ if (!is.null(args[["charts"]])) {   # restrict the pull to named charts (comma-s
   if (length(miss)) stop("Not an active chart: ", paste(miss, collapse = ", "))
   reg <- reg[want] }
 series_start <- required_series(reg)
+if (!is.null(cfg$bls$start_year)) {
+  floor_yr <- as.integer(cfg$bls$start_year)
+  series_start[] <- pmin(series_start, floor_yr)
+}
 end_year <- as.integer(format(ref, "%Y"))   # explicit reference year, not a hardcoded constant
 plan <- plan_bls_queries(series_start, end_year)
 

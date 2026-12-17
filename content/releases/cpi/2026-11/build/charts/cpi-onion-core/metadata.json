@@ -16,7 +16,7 @@
   },
   "series": ["CUSR0000SACL1E", "CUSR0000SAH1", "CUSR0000SASLE", "CUSR0000SA0L1E"],
   "items_unmatched": [],
-  "run_id": "run-20261210T133621Z-6f0e",
+  "run_id": "run-20261216T235806Z-ef9d",
   "summary": {
     "latest_observation": "2026-11",
     "denominator": "all items; core = 78.9% of basket",

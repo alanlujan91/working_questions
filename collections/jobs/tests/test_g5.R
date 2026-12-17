@@ -90,6 +90,7 @@ test_that("four-flow chart data equals the ORIGINAL 10_flows_4_types.R statement
   # unemployed -> NLF standalone
   leg2 <- env$u_to_nlf |> arrange(date)
   mine2 <- FL$build_chart(load_long(), yaml::read_yaml(file.path(ROOT, "collections/jobs/charts/jobs-u-to-nlf.yml")), cfg, list(reference_month = "2026-09"))$csv
+  mine2 <- mine2[mine2$date >= as.Date("2022-01-01"), ]
   expect_equal(mine2$date, leg2$date); expect_equal(mine2$unemployed_to_not_in_lf_pct_lf / 100, leg2$value, tolerance = 1e-12)
 })
 

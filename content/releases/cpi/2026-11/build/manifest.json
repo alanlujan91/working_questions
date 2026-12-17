@@ -1,12 +1,12 @@
 {
-  "build_id": "build-20261210T133723Z-90b7",
-  "run_id": "run-20261210T133621Z-6f0e",
+  "build_id": "build-20261216T235837Z-a3eb",
+  "run_id": "run-20261216T235806Z-ef9d",
   "reference_month": "2026-11",
-  "built_at": "2026-12-10T13:38:10Z",
+  "built_at": "2026-12-16T23:58:46Z",
   "run_status": "complete",
   "rehearsal": false,
   "run_note": null,
-  "retrieved_utc": "2026-12-10T13:36:21Z",
+  "retrieved_utc": "2026-12-16T23:58:06Z",
   "r_version": "R version 4.4.2 (2024-10-31)",
   "packages": {
     "dplyr": "1.2.1",
@@ -16,13 +16,14 @@
     "tidyusmacro": "0.3.0"
   },
   "code_sha256": {
+    "collections/cpi/R/bls_api.R": "3e47283b026ab541e6903a3f8580266c941c88d192bf629a550b426f01b1cd85",
     "collections/cpi/R/calc.R": "b8fd19f0477308c344e157c50e85337a37309b2dc37cfaf50142e10eaaf1b1de",
-    "collections/cpi/R/charts.R": "77ba8869af2e2cd9c45336ff94ca961f3dfd2addc88cc7f2bace3f485507095d",
+    "collections/cpi/R/charts.R": "eb4a656b35077684f715f3caad761c6612a3c7374812ce059bdc4d613fd390d4",
     "collections/cpi/R/checks.R": "09f22968059af7dc3d055904f89725d07578fec3dbe823d88e0db42e592f74a2",
-    "collections/cpi/R/real_wages.R": "3dd6b01aa0172eb4725531bd7522fd53880eef1e0d91a87012f77cf0bac9609c",
-    "collections/cpi/R/review.R": "ab858bc5bd24d6bbbdd995df5c84d73c7b56ab115ddbce5322cbd5c2e0c7e314",
+    "collections/cpi/R/real_wages.R": "07f0e317c1b0fec24fafbd17f19124df18c392de734dc14b3894e4cb8f19f14b",
     "collections/cpi/R/review_html.R": "ae53ecfca9bb423002c3c88056dce138a694ca0afac8700e62576e436f056edb",
-    "collections/cpi/R/snapshot.R": "94a0e757220c3222d5e4419d1e0d73ec26e4d1e095a5e2574f38b422fe70f0b3",
+    "collections/cpi/R/review.R": "ab858bc5bd24d6bbbdd995df5c84d73c7b56ab115ddbce5322cbd5c2e0c7e314",
+    "collections/cpi/R/snapshot.R": "0065aeb0eded1e5762162636aa6565c77dc3beb04c27ee6ea3dc333ed6f3088b",
     "collections/cpi/charts/cpi-breadth-all.yml": "27b4a8d5601ab4fbeb948e0a2336097e4533328df01738f30af58362f980e4ca",
     "collections/cpi/charts/cpi-breadth-core.yml": "2c28b97be01d1ff7d51394cc40aec6165330b7a7f1fe64ba5e8c4d8cba1a5e56",
     "collections/cpi/charts/cpi-breadth-weighted.yml": "802c1f574a56b29dadfcb2de33ba59811a4564e8fb562cf01c0878733f96fade",
@@ -36,21 +37,17 @@
     "collections/cpi/charts/cpi-negative-share.yml": "e7e1866d2ec875ea859b6934bfee6557056fa8d117269d3bfa3861d4109d04fe",
     "collections/cpi/charts/cpi-onion-core.yml": "b02c2732751016ffb9f9c3f6299ba7947b2fa78c3b00a3468dd343fbc3848b2b",
     "collections/cpi/charts/cpi-onion-headline.yml": "3380e994e005498f04e63634ab1a279520dcaf47d405431dde958390bae4d3c6",
-    "collections/cpi/charts/cpi-real-wages-since.yml": "c766b06b96574769cf1d639c5abe2c9bc393ab5d047d21c42ff2b227caa37387",
-    "collections/cpi/charts/cpi-real-wages-yoy.yml": "0e1c4c1f62079ac0ae846cfca17eee25869ab69b6e7bdbcb692d4477d5d856a4",
+    "collections/cpi/charts/cpi-real-wages-since.yml": "6c780d21b3592cf6ed5be2631791a90e4985b1a4cd7193cd2f717a07d441d10e",
+    "collections/cpi/charts/cpi-real-wages-yoy.yml": "8ffc693e475602d9e7e631373baf8aff86f13ddd82c1306e1a2cc0d14ddb37b2",
     "collections/cpi/charts/cpi-ridgeline.yml": "0572cbcb7daad330137b77e16d60e60f706fc9e8fbf95c681329fef38ab8fc1c",
     "collections/cpi/charts/cpi-supercore-momentum.yml": "510e62e5c335e229db43507d195281637c41533368b10378fc4342c66ae6f38e",
     "collections/cpi/charts/cpi-transportation-services-breakdown.yml": "b0c49a0386821dba837682cc0c63b4e6086c2114808121b33237dd5842188084",
     "collections/cpi/charts/cpi-transportation-services-momentum.yml": "1d020163c2aa6342aa132e697f8b9085bcedcace064002383e67037bc96c1358",
     "collections/cpi/support/mediancpi_component_table.csv": "6220055d44bc81e2410c3b899ea583341ac559b1791d3b0ac1f6a0a5bb8950b4",
     "collections/cpi/support/most_prices.csv": "21b8cbce87107a4dd0273da3e20c50bda2c244f2c3c63b53a9b632ecf35823b4",
-    "collections/cpi/support/real_wages_2026-11-10.csv": "3a1875254c400dc0f39c7d9267ab983385f0e8c53f50fee21345bb4d2aa285c1",
-    "collections/cpi/support/real_wages_2026-11-10.json": "312b9e166d888e773d8731533e7dfd30082949513e7208c662a4db3665ada356",
-    "collections/cpi/support/real_wages_2026-12-10.csv": "9f46af12aa2c0b85101e41569675a10f75a40cc6b1fc77a1b987c9580b008076",
-    "collections/cpi/support/real_wages_2026-12-10.json": "2f76c5068d935b2f3843beeeeca9832c02579d4a885e13dfd568599d7c910850",
     "collections/cpi/briefing_default.yml": "43a255ed7ba8ccabef6148dd0760738267791285481b1c3e0d40033ba95e0bb3",
-    "collections/cpi/config.yml": "24723f0424623432dc3509cd48dbe9020a219b5d48173f284f2145ebcf9d62de",
-    "public/site/renderer.js": "8b11b1f13d2285f6a14c3e883d73a902792b4d31c03fae14199ffeb270e3df52"
+    "collections/cpi/config.yml": "e286d5ff4b8e1f90c38ff077c0d3076712ab4d1939248eb9131be5e219533bf5",
+    "public/site/renderer.js": "ca28d8326314f68f7319442d35ef0b396af878859d867629f576c72c82bc04bf"
   },
   "results": {
     "cpi-breadth-all": {
@@ -177,10 +174,8 @@
         "all_pct": 0.549977325071449,
         "production_pct": 0.948287951546223,
         "baseline": "2024-12-01",
-        "supplemental_input": "real_wages_2026-12-10.csv",
-        "input_sha256": "9f46af12aa2c0b85101e41569675a10f75a40cc6b1fc77a1b987c9580b008076",
         "deflator": "CUSR0000SA0",
-        "earnings_series": ["CES0500000003", "AHETPI"]
+        "earnings_series": ["CES0500000003", "CES0500000008"]
       }
     },
     "cpi-real-wages-yoy": {
@@ -190,10 +185,8 @@
         "all_pct": -0.732204671723535,
         "production_pct": -0.353475427221217,
         "baseline": null,
-        "supplemental_input": "real_wages_2026-12-10.csv",
-        "input_sha256": "9f46af12aa2c0b85101e41569675a10f75a40cc6b1fc77a1b987c9580b008076",
         "deflator": "CUSR0000SA0",
-        "earnings_series": ["CES0500000003", "AHETPI"]
+        "earnings_series": ["CES0500000003", "CES0500000008"]
       }
     },
     "cpi-ridgeline": {
@@ -230,5 +223,5 @@
       }
     }
   },
-  "build_seconds": 71.6
+  "build_seconds": 13.8
 }

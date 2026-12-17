@@ -7,6 +7,8 @@ bls:
   base_url: https://download.bls.gov/pub/time.series/cu/
   files: [cu.data.0.Current, cu.series, cu.item, cu.area, cu.aspect]   # documented for the manifest; the package decides what it reads
   package: tidyusmacro
+wages:
+  start_year: 1964        # pull full AHE history (production starts 1964, all-employees 2006) via BLS API
 display:
   palette: {navy: "#2c3254", green: "#70ad8f", coral: "#ff8361", cream: "#f4f2e4", gold: "#ebc382", pink: "#ffbfa7", grey: "#caccd4"}
   byline: "Mike Konczal"

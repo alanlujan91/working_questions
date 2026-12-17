@@ -93,7 +93,7 @@
   "y": {
     "suffix": "%",
     "decimals": 1,
-    "domain": [0, 6.26]
+    "shared": true
   },
   "windows": [
     {
@@ -107,13 +107,1543 @@
       "months": 24
     },
     {
+      "id": "2023",
+      "label": "Since 2023 Q1",
+      "start": "2023-01-01"
+    },
+    {
+      "id": "2000",
+      "label": "Since 2000 Q1",
+      "start": "2000-01-01"
+    },
+    {
+      "id": "1980",
+      "label": "Since 1980 Q1",
+      "start": "1980-01-01"
+    },
+    {
       "id": "max",
-      "label": "Max (2023 Q1)",
+      "label": "Max (1947 Q2)",
       "start": null
     }
   ],
-  "default_window": "max",
+  "default_window": "2023",
   "data": [
+    {
+      "date": "1947-06-01",
+      "Real GDP": -1,
+      "Final sales to private domestic purchasers": 3.5
+    },
+    {
+      "date": "1947-09-01",
+      "Real GDP": -0.8,
+      "Final sales to private domestic purchasers": 3.5
+    },
+    {
+      "date": "1947-12-01",
+      "Real GDP": 6.4,
+      "Final sales to private domestic purchasers": 6.4
+    },
+    {
+      "date": "1948-03-01",
+      "Real GDP": 6.2,
+      "Final sales to private domestic purchasers": 4.2
+    },
+    {
+      "date": "1948-06-01",
+      "Real GDP": 6.8,
+      "Final sales to private domestic purchasers": 3.6
+    },
+    {
+      "date": "1948-09-01",
+      "Real GDP": 2.3,
+      "Final sales to private domestic purchasers": -0.4
+    },
+    {
+      "date": "1948-12-01",
+      "Real GDP": 0.5,
+      "Final sales to private domestic purchasers": 1.7
+    },
+    {
+      "date": "1949-03-01",
+      "Real GDP": -5.4,
+      "Final sales to private domestic purchasers": -3.9
+    },
+    {
+      "date": "1949-06-01",
+      "Real GDP": -1.4,
+      "Final sales to private domestic purchasers": 2.6
+    },
+    {
+      "date": "1949-09-01",
+      "Real GDP": 4.2,
+      "Final sales to private domestic purchasers": 0.6
+    },
+    {
+      "date": "1949-12-01",
+      "Real GDP": -3.3,
+      "Final sales to private domestic purchasers": 7.7
+    },
+    {
+      "date": "1950-03-01",
+      "Real GDP": 16.7,
+      "Final sales to private domestic purchasers": 10.4
+    },
+    {
+      "date": "1950-06-01",
+      "Real GDP": 12.7,
+      "Final sales to private domestic purchasers": 12.9
+    },
+    {
+      "date": "1950-09-01",
+      "Real GDP": 16.4,
+      "Final sales to private domestic purchasers": 24.1
+    },
+    {
+      "date": "1950-12-01",
+      "Real GDP": 7.9,
+      "Final sales to private domestic purchasers": -10.7
+    },
+    {
+      "date": "1951-03-01",
+      "Real GDP": 5.5,
+      "Final sales to private domestic purchasers": 4.5
+    },
+    {
+      "date": "1951-06-01",
+      "Real GDP": 7.1,
+      "Final sales to private domestic purchasers": -12
+    },
+    {
+      "date": "1951-09-01",
+      "Real GDP": 8.5,
+      "Final sales to private domestic purchasers": 2.6
+    },
+    {
+      "date": "1951-12-01",
+      "Real GDP": 0.9,
+      "Final sales to private domestic purchasers": 1.2
+    },
+    {
+      "date": "1952-03-01",
+      "Real GDP": 4.3,
+      "Final sales to private domestic purchasers": 2
+    },
+    {
+      "date": "1952-06-01",
+      "Real GDP": 0.8,
+      "Final sales to private domestic purchasers": 7.8
+    },
+    {
+      "date": "1952-09-01",
+      "Real GDP": 2.9,
+      "Final sales to private domestic purchasers": -2.8
+    },
+    {
+      "date": "1952-12-01",
+      "Real GDP": 13.8,
+      "Final sales to private domestic purchasers": 18.4
+    },
+    {
+      "date": "1953-03-01",
+      "Real GDP": 7.7,
+      "Final sales to private domestic purchasers": 7.1
+    },
+    {
+      "date": "1953-06-01",
+      "Real GDP": 3.1,
+      "Final sales to private domestic purchasers": 2.6
+    },
+    {
+      "date": "1953-09-01",
+      "Real GDP": -2.2,
+      "Final sales to private domestic purchasers": -0.6
+    },
+    {
+      "date": "1953-12-01",
+      "Real GDP": -5.9,
+      "Final sales to private domestic purchasers": -2.8
+    },
+    {
+      "date": "1954-03-01",
+      "Real GDP": -1.9,
+      "Final sales to private domestic purchasers": 0.1
+    },
+    {
+      "date": "1954-06-01",
+      "Real GDP": 0.4,
+      "Final sales to private domestic purchasers": 5.5
+    },
+    {
+      "date": "1954-09-01",
+      "Real GDP": 4.6,
+      "Final sales to private domestic purchasers": 7.5
+    },
+    {
+      "date": "1954-12-01",
+      "Real GDP": 8.1,
+      "Final sales to private domestic purchasers": 8.7
+    },
+    {
+      "date": "1955-03-01",
+      "Real GDP": 11.9,
+      "Final sales to private domestic purchasers": 10.7
+    },
+    {
+      "date": "1955-06-01",
+      "Real GDP": 6.7,
+      "Final sales to private domestic purchasers": 9.9
+    },
+    {
+      "date": "1955-09-01",
+      "Real GDP": 5.5,
+      "Final sales to private domestic purchasers": 6
+    },
+    {
+      "date": "1955-12-01",
+      "Real GDP": 2.4,
+      "Final sales to private domestic purchasers": 4.3
+    },
+    {
+      "date": "1956-03-01",
+      "Real GDP": -1.5,
+      "Final sales to private domestic purchasers": -0.9
+    },
+    {
+      "date": "1956-06-01",
+      "Real GDP": 3.3,
+      "Final sales to private domestic purchasers": 2
+    },
+    {
+      "date": "1956-09-01",
+      "Real GDP": -0.3,
+      "Final sales to private domestic purchasers": 0.8
+    },
+    {
+      "date": "1956-12-01",
+      "Real GDP": 6.8,
+      "Final sales to private domestic purchasers": 4
+    },
+    {
+      "date": "1957-03-01",
+      "Real GDP": 2.6,
+      "Final sales to private domestic purchasers": 2.2
+    },
+    {
+      "date": "1957-06-01",
+      "Real GDP": -0.9,
+      "Final sales to private domestic purchasers": -0.2
+    },
+    {
+      "date": "1957-09-01",
+      "Real GDP": 4,
+      "Final sales to private domestic purchasers": 3.4
+    },
+    {
+      "date": "1957-12-01",
+      "Real GDP": -4.1,
+      "Final sales to private domestic purchasers": -1.3
+    },
+    {
+      "date": "1958-03-01",
+      "Real GDP": -10,
+      "Final sales to private domestic purchasers": -8.7
+    },
+    {
+      "date": "1958-06-01",
+      "Real GDP": 2.7,
+      "Final sales to private domestic purchasers": 0.7
+    },
+    {
+      "date": "1958-09-01",
+      "Real GDP": 9.6,
+      "Final sales to private domestic purchasers": 6.7
+    },
+    {
+      "date": "1958-12-01",
+      "Real GDP": 9.7,
+      "Final sales to private domestic purchasers": 9.3
+    },
+    {
+      "date": "1959-03-01",
+      "Real GDP": 7.9,
+      "Final sales to private domestic purchasers": 10.9
+    },
+    {
+      "date": "1959-06-01",
+      "Real GDP": 9.3,
+      "Final sales to private domestic purchasers": 7.6
+    },
+    {
+      "date": "1959-09-01",
+      "Real GDP": 0.3,
+      "Final sales to private domestic purchasers": 4.3
+    },
+    {
+      "date": "1959-12-01",
+      "Real GDP": 1.1,
+      "Final sales to private domestic purchasers": -0.6
+    },
+    {
+      "date": "1960-03-01",
+      "Real GDP": 9.3,
+      "Final sales to private domestic purchasers": 5.9
+    },
+    {
+      "date": "1960-06-01",
+      "Real GDP": -2.1,
+      "Final sales to private domestic purchasers": 2.5
+    },
+    {
+      "date": "1960-09-01",
+      "Real GDP": 2,
+      "Final sales to private domestic purchasers": -3
+    },
+    {
+      "date": "1960-12-01",
+      "Real GDP": -5,
+      "Final sales to private domestic purchasers": 0.3
+    },
+    {
+      "date": "1961-03-01",
+      "Real GDP": 2.7,
+      "Final sales to private domestic purchasers": -0.8
+    },
+    {
+      "date": "1961-06-01",
+      "Real GDP": 7,
+      "Final sales to private domestic purchasers": 6.2
+    },
+    {
+      "date": "1961-09-01",
+      "Real GDP": 7.9,
+      "Final sales to private domestic purchasers": 3.5
+    },
+    {
+      "date": "1961-12-01",
+      "Real GDP": 8.1,
+      "Final sales to private domestic purchasers": 9.2
+    },
+    {
+      "date": "1962-03-01",
+      "Real GDP": 7.3,
+      "Final sales to private domestic purchasers": 5
+    },
+    {
+      "date": "1962-06-01",
+      "Real GDP": 3.7,
+      "Final sales to private domestic purchasers": 6.3
+    },
+    {
+      "date": "1962-09-01",
+      "Real GDP": 5,
+      "Final sales to private domestic purchasers": 3.3
+    },
+    {
+      "date": "1962-12-01",
+      "Real GDP": 1.3,
+      "Final sales to private domestic purchasers": 4.4
+    },
+    {
+      "date": "1963-03-01",
+      "Real GDP": 4.4,
+      "Final sales to private domestic purchasers": 3.3
+    },
+    {
+      "date": "1963-06-01",
+      "Real GDP": 4.6,
+      "Final sales to private domestic purchasers": 6.7
+    },
+    {
+      "date": "1963-09-01",
+      "Real GDP": 9.1,
+      "Final sales to private domestic purchasers": 6.5
+    },
+    {
+      "date": "1963-12-01",
+      "Real GDP": 2.6,
+      "Final sales to private domestic purchasers": 5.2
+    },
+    {
+      "date": "1964-03-01",
+      "Real GDP": 8.7,
+      "Final sales to private domestic purchasers": 9.4
+    },
+    {
+      "date": "1964-06-01",
+      "Real GDP": 4.4,
+      "Final sales to private domestic purchasers": 5.6
+    },
+    {
+      "date": "1964-09-01",
+      "Real GDP": 6.4,
+      "Final sales to private domestic purchasers": 7.4
+    },
+    {
+      "date": "1964-12-01",
+      "Real GDP": 1.2,
+      "Final sales to private domestic purchasers": 1.6
+    },
+    {
+      "date": "1965-03-01",
+      "Real GDP": 10,
+      "Final sales to private domestic purchasers": 11.3
+    },
+    {
+      "date": "1965-06-01",
+      "Real GDP": 5.2,
+      "Final sales to private domestic purchasers": 6
+    },
+    {
+      "date": "1965-09-01",
+      "Real GDP": 9.2,
+      "Final sales to private domestic purchasers": 7.9
+    },
+    {
+      "date": "1965-12-01",
+      "Real GDP": 9.5,
+      "Final sales to private domestic purchasers": 11.3
+    },
+    {
+      "date": "1966-03-01",
+      "Real GDP": 10.1,
+      "Final sales to private domestic purchasers": 8.1
+    },
+    {
+      "date": "1966-06-01",
+      "Real GDP": 1.4,
+      "Final sales to private domestic purchasers": 0
+    },
+    {
+      "date": "1966-09-01",
+      "Real GDP": 3.4,
+      "Final sales to private domestic purchasers": 3.7
+    },
+    {
+      "date": "1966-12-01",
+      "Real GDP": 3.3,
+      "Final sales to private domestic purchasers": -0.9
+    },
+    {
+      "date": "1967-03-01",
+      "Real GDP": 3.6,
+      "Final sales to private domestic purchasers": 0.2
+    },
+    {
+      "date": "1967-06-01",
+      "Real GDP": 0.2,
+      "Final sales to private domestic purchasers": 6.5
+    },
+    {
+      "date": "1967-09-01",
+      "Real GDP": 3.8,
+      "Final sales to private domestic purchasers": 2.6
+    },
+    {
+      "date": "1967-12-01",
+      "Real GDP": 3.1,
+      "Final sales to private domestic purchasers": 4.5
+    },
+    {
+      "date": "1968-03-01",
+      "Real GDP": 8.4,
+      "Final sales to private domestic purchasers": 9.8
+    },
+    {
+      "date": "1968-06-01",
+      "Real GDP": 6.9,
+      "Final sales to private domestic purchasers": 4.7
+    },
+    {
+      "date": "1968-09-01",
+      "Real GDP": 3.1,
+      "Final sales to private domestic purchasers": 7.4
+    },
+    {
+      "date": "1968-12-01",
+      "Real GDP": 1.6,
+      "Final sales to private domestic purchasers": 3.4
+    },
+    {
+      "date": "1969-03-01",
+      "Real GDP": 6.4,
+      "Final sales to private domestic purchasers": 6
+    },
+    {
+      "date": "1969-06-01",
+      "Real GDP": 1.2,
+      "Final sales to private domestic purchasers": 2.5
+    },
+    {
+      "date": "1969-09-01",
+      "Real GDP": 2.7,
+      "Final sales to private domestic purchasers": 2.8
+    },
+    {
+      "date": "1969-12-01",
+      "Real GDP": -1.9,
+      "Final sales to private domestic purchasers": 0.6
+    },
+    {
+      "date": "1970-03-01",
+      "Real GDP": -0.6,
+      "Final sales to private domestic purchasers": 1.5
+    },
+    {
+      "date": "1970-06-01",
+      "Real GDP": 0.6,
+      "Final sales to private domestic purchasers": -0.3
+    },
+    {
+      "date": "1970-09-01",
+      "Real GDP": 3.7,
+      "Final sales to private domestic purchasers": 4.3
+    },
+    {
+      "date": "1970-12-01",
+      "Real GDP": -4.2,
+      "Final sales to private domestic purchasers": -0.9
+    },
+    {
+      "date": "1971-03-01",
+      "Real GDP": 11.3,
+      "Final sales to private domestic purchasers": 8
+    },
+    {
+      "date": "1971-06-01",
+      "Real GDP": 2.2,
+      "Final sales to private domestic purchasers": 6.2
+    },
+    {
+      "date": "1971-09-01",
+      "Real GDP": 3.3,
+      "Final sales to private domestic purchasers": 4
+    },
+    {
+      "date": "1971-12-01",
+      "Real GDP": 0.9,
+      "Final sales to private domestic purchasers": 7.7
+    },
+    {
+      "date": "1972-03-01",
+      "Real GDP": 7.6,
+      "Final sales to private domestic purchasers": 8.1
+    },
+    {
+      "date": "1972-06-01",
+      "Real GDP": 9.4,
+      "Final sales to private domestic purchasers": 7.7
+    },
+    {
+      "date": "1972-09-01",
+      "Real GDP": 3.8,
+      "Final sales to private domestic purchasers": 5.9
+    },
+    {
+      "date": "1972-12-01",
+      "Real GDP": 6.9,
+      "Final sales to private domestic purchasers": 11.7
+    },
+    {
+      "date": "1973-03-01",
+      "Real GDP": 10.3,
+      "Final sales to private domestic purchasers": 9.5
+    },
+    {
+      "date": "1973-06-01",
+      "Real GDP": 4.4,
+      "Final sales to private domestic purchasers": 0.6
+    },
+    {
+      "date": "1973-09-01",
+      "Real GDP": -2.1,
+      "Final sales to private domestic purchasers": 0.8
+    },
+    {
+      "date": "1973-12-01",
+      "Real GDP": 3.9,
+      "Final sales to private domestic purchasers": -1.7
+    },
+    {
+      "date": "1974-03-01",
+      "Real GDP": -3.4,
+      "Final sales to private domestic purchasers": -4.5
+    },
+    {
+      "date": "1974-06-01",
+      "Real GDP": 1,
+      "Final sales to private domestic purchasers": 0
+    },
+    {
+      "date": "1974-09-01",
+      "Real GDP": -3.7,
+      "Final sales to private domestic purchasers": -0.1
+    },
+    {
+      "date": "1974-12-01",
+      "Real GDP": -1.5,
+      "Final sales to private domestic purchasers": -9
+    },
+    {
+      "date": "1975-03-01",
+      "Real GDP": -4.8,
+      "Final sales to private domestic purchasers": -2.2
+    },
+    {
+      "date": "1975-06-01",
+      "Real GDP": 2.9,
+      "Final sales to private domestic purchasers": 4.4
+    },
+    {
+      "date": "1975-09-01",
+      "Real GDP": 7,
+      "Final sales to private domestic purchasers": 6.7
+    },
+    {
+      "date": "1975-12-01",
+      "Real GDP": 5.5,
+      "Final sales to private domestic purchasers": 5.1
+    },
+    {
+      "date": "1976-03-01",
+      "Real GDP": 9.3,
+      "Final sales to private domestic purchasers": 10.1
+    },
+    {
+      "date": "1976-06-01",
+      "Real GDP": 3,
+      "Final sales to private domestic purchasers": 4.3
+    },
+    {
+      "date": "1976-09-01",
+      "Real GDP": 2.2,
+      "Final sales to private domestic purchasers": 4.4
+    },
+    {
+      "date": "1976-12-01",
+      "Real GDP": 2.9,
+      "Final sales to private domestic purchasers": 8.3
+    },
+    {
+      "date": "1977-03-01",
+      "Real GDP": 4.8,
+      "Final sales to private domestic purchasers": 6.8
+    },
+    {
+      "date": "1977-06-01",
+      "Real GDP": 8,
+      "Final sales to private domestic purchasers": 6.4
+    },
+    {
+      "date": "1977-09-01",
+      "Real GDP": 7.4,
+      "Final sales to private domestic purchasers": 4.1
+    },
+    {
+      "date": "1977-12-01",
+      "Real GDP": 0,
+      "Final sales to private domestic purchasers": 6.4
+    },
+    {
+      "date": "1978-03-01",
+      "Real GDP": 1.3,
+      "Final sales to private domestic purchasers": 2.6
+    },
+    {
+      "date": "1978-06-01",
+      "Real GDP": 16.4,
+      "Final sales to private domestic purchasers": 13.5
+    },
+    {
+      "date": "1978-09-01",
+      "Real GDP": 4.1,
+      "Final sales to private domestic purchasers": 3.9
+    },
+    {
+      "date": "1978-12-01",
+      "Real GDP": 5.5,
+      "Final sales to private domestic purchasers": 4.7
+    },
+    {
+      "date": "1979-03-01",
+      "Real GDP": 0.7,
+      "Final sales to private domestic purchasers": 2.4
+    },
+    {
+      "date": "1979-06-01",
+      "Real GDP": 0.4,
+      "Final sales to private domestic purchasers": -0.8
+    },
+    {
+      "date": "1979-09-01",
+      "Real GDP": 3,
+      "Final sales to private domestic purchasers": 4.7
+    },
+    {
+      "date": "1979-12-01",
+      "Real GDP": 1,
+      "Final sales to private domestic purchasers": -0.2
+    },
+    {
+      "date": "1980-03-01",
+      "Real GDP": 1.3,
+      "Final sales to private domestic purchasers": -1.7
+    },
+    {
+      "date": "1980-06-01",
+      "Real GDP": -8,
+      "Final sales to private domestic purchasers": -14
+    },
+    {
+      "date": "1980-09-01",
+      "Real GDP": -0.5,
+      "Final sales to private domestic purchasers": 4.6
+    },
+    {
+      "date": "1980-12-01",
+      "Real GDP": 7.7,
+      "Final sales to private domestic purchasers": 7.9
+    },
+    {
+      "date": "1981-03-01",
+      "Real GDP": 8.1,
+      "Final sales to private domestic purchasers": 1.9
+    },
+    {
+      "date": "1981-06-01",
+      "Real GDP": -2.9,
+      "Final sales to private domestic purchasers": 0.8
+    },
+    {
+      "date": "1981-09-01",
+      "Real GDP": 4.9,
+      "Final sales to private domestic purchasers": 1.5
+    },
+    {
+      "date": "1981-12-01",
+      "Real GDP": -4.3,
+      "Final sales to private domestic purchasers": -2.4
+    },
+    {
+      "date": "1982-03-01",
+      "Real GDP": -6.1,
+      "Final sales to private domestic purchasers": -0.4
+    },
+    {
+      "date": "1982-06-01",
+      "Real GDP": 1.8,
+      "Final sales to private domestic purchasers": -2
+    },
+    {
+      "date": "1982-09-01",
+      "Real GDP": -1.5,
+      "Final sales to private domestic purchasers": 0
+    },
+    {
+      "date": "1982-12-01",
+      "Real GDP": 0.2,
+      "Final sales to private domestic purchasers": 5.7
+    },
+    {
+      "date": "1983-03-01",
+      "Real GDP": 5.4,
+      "Final sales to private domestic purchasers": 5.2
+    },
+    {
+      "date": "1983-06-01",
+      "Real GDP": 9.4,
+      "Final sales to private domestic purchasers": 10
+    },
+    {
+      "date": "1983-09-01",
+      "Real GDP": 8.2,
+      "Final sales to private domestic purchasers": 10.9
+    },
+    {
+      "date": "1983-12-01",
+      "Real GDP": 8.6,
+      "Final sales to private domestic purchasers": 10.3
+    },
+    {
+      "date": "1984-03-01",
+      "Real GDP": 8.1,
+      "Final sales to private domestic purchasers": 5.5
+    },
+    {
+      "date": "1984-06-01",
+      "Real GDP": 7.1,
+      "Final sales to private domestic purchasers": 8.1
+    },
+    {
+      "date": "1984-09-01",
+      "Real GDP": 3.9,
+      "Final sales to private domestic purchasers": 4.2
+    },
+    {
+      "date": "1984-12-01",
+      "Real GDP": 3.3,
+      "Final sales to private domestic purchasers": 5.8
+    },
+    {
+      "date": "1985-03-01",
+      "Real GDP": 3.9,
+      "Final sales to private domestic purchasers": 6.2
+    },
+    {
+      "date": "1985-06-01",
+      "Real GDP": 3.6,
+      "Final sales to private domestic purchasers": 4.1
+    },
+    {
+      "date": "1985-09-01",
+      "Real GDP": 6.3,
+      "Final sales to private domestic purchasers": 5.6
+    },
+    {
+      "date": "1985-12-01",
+      "Real GDP": 3,
+      "Final sales to private domestic purchasers": 2.4
+    },
+    {
+      "date": "1986-03-01",
+      "Real GDP": 3.8,
+      "Final sales to private domestic purchasers": 3
+    },
+    {
+      "date": "1986-06-01",
+      "Real GDP": 1.8,
+      "Final sales to private domestic purchasers": 3.4
+    },
+    {
+      "date": "1986-09-01",
+      "Real GDP": 3.9,
+      "Final sales to private domestic purchasers": 5.2
+    },
+    {
+      "date": "1986-12-01",
+      "Real GDP": 2.2,
+      "Final sales to private domestic purchasers": 2.6
+    },
+    {
+      "date": "1987-03-01",
+      "Real GDP": 3,
+      "Final sales to private domestic purchasers": -1.2
+    },
+    {
+      "date": "1987-06-01",
+      "Real GDP": 4.4,
+      "Final sales to private domestic purchasers": 5.7
+    },
+    {
+      "date": "1987-09-01",
+      "Real GDP": 3.5,
+      "Final sales to private domestic purchasers": 5.2
+    },
+    {
+      "date": "1987-12-01",
+      "Real GDP": 7,
+      "Final sales to private domestic purchasers": 0.6
+    },
+    {
+      "date": "1988-03-01",
+      "Real GDP": 2.1,
+      "Final sales to private domestic purchasers": 5.7
+    },
+    {
+      "date": "1988-06-01",
+      "Real GDP": 5.4,
+      "Final sales to private domestic purchasers": 4.1
+    },
+    {
+      "date": "1988-09-01",
+      "Real GDP": 2.4,
+      "Final sales to private domestic purchasers": 3.2
+    },
+    {
+      "date": "1988-12-01",
+      "Real GDP": 5.4,
+      "Final sales to private domestic purchasers": 4.7
+    },
+    {
+      "date": "1989-03-01",
+      "Real GDP": 4.1,
+      "Final sales to private domestic purchasers": 2.2
+    },
+    {
+      "date": "1989-06-01",
+      "Real GDP": 3.1,
+      "Final sales to private domestic purchasers": 1.6
+    },
+    {
+      "date": "1989-09-01",
+      "Real GDP": 3,
+      "Final sales to private domestic purchasers": 4.6
+    },
+    {
+      "date": "1989-12-01",
+      "Real GDP": 0.8,
+      "Final sales to private domestic purchasers": 0.2
+    },
+    {
+      "date": "1990-03-01",
+      "Real GDP": 4.4,
+      "Final sales to private domestic purchasers": 3.7
+    },
+    {
+      "date": "1990-06-01",
+      "Real GDP": 1.5,
+      "Final sales to private domestic purchasers": -0.7
+    },
+    {
+      "date": "1990-09-01",
+      "Real GDP": 0.3,
+      "Final sales to private domestic purchasers": 0.6
+    },
+    {
+      "date": "1990-12-01",
+      "Real GDP": -3.6,
+      "Final sales to private domestic purchasers": -4.4
+    },
+    {
+      "date": "1991-03-01",
+      "Real GDP": -1.9,
+      "Final sales to private domestic purchasers": -3.4
+    },
+    {
+      "date": "1991-06-01",
+      "Real GDP": 3.2,
+      "Final sales to private domestic purchasers": 2.9
+    },
+    {
+      "date": "1991-09-01",
+      "Real GDP": 2,
+      "Final sales to private domestic purchasers": 1.7
+    },
+    {
+      "date": "1991-12-01",
+      "Real GDP": 1.4,
+      "Final sales to private domestic purchasers": 0.2
+    },
+    {
+      "date": "1992-03-01",
+      "Real GDP": 4.9,
+      "Final sales to private domestic purchasers": 7.1
+    },
+    {
+      "date": "1992-06-01",
+      "Real GDP": 4.4,
+      "Final sales to private domestic purchasers": 4.8
+    },
+    {
+      "date": "1992-09-01",
+      "Real GDP": 4,
+      "Final sales to private domestic purchasers": 4.4
+    },
+    {
+      "date": "1992-12-01",
+      "Real GDP": 4.2,
+      "Final sales to private domestic purchasers": 6.2
+    },
+    {
+      "date": "1993-03-01",
+      "Real GDP": 0.7,
+      "Final sales to private domestic purchasers": 1.8
+    },
+    {
+      "date": "1993-06-01",
+      "Real GDP": 2.3,
+      "Final sales to private domestic purchasers": 4.4
+    },
+    {
+      "date": "1993-09-01",
+      "Real GDP": 1.9,
+      "Final sales to private domestic purchasers": 4.9
+    },
+    {
+      "date": "1993-12-01",
+      "Real GDP": 5.6,
+      "Final sales to private domestic purchasers": 6.1
+    },
+    {
+      "date": "1994-03-01",
+      "Real GDP": 3.9,
+      "Final sales to private domestic purchasers": 4.7
+    },
+    {
+      "date": "1994-06-01",
+      "Real GDP": 5.5,
+      "Final sales to private domestic purchasers": 4.2
+    },
+    {
+      "date": "1994-09-01",
+      "Real GDP": 2.4,
+      "Final sales to private domestic purchasers": 3.1
+    },
+    {
+      "date": "1994-12-01",
+      "Real GDP": 4.7,
+      "Final sales to private domestic purchasers": 5.5
+    },
+    {
+      "date": "1995-03-01",
+      "Real GDP": 1.4,
+      "Final sales to private domestic purchasers": 2.5
+    },
+    {
+      "date": "1995-06-01",
+      "Real GDP": 1.2,
+      "Final sales to private domestic purchasers": 2.7
+    },
+    {
+      "date": "1995-09-01",
+      "Real GDP": 3.5,
+      "Final sales to private domestic purchasers": 4.1
+    },
+    {
+      "date": "1995-12-01",
+      "Real GDP": 2.7,
+      "Final sales to private domestic purchasers": 3.9
+    },
+    {
+      "date": "1996-03-01",
+      "Real GDP": 3,
+      "Final sales to private domestic purchasers": 5.1
+    },
+    {
+      "date": "1996-06-01",
+      "Real GDP": 6.8,
+      "Final sales to private domestic purchasers": 6.1
+    },
+    {
+      "date": "1996-09-01",
+      "Real GDP": 3.6,
+      "Final sales to private domestic purchasers": 3.9
+    },
+    {
+      "date": "1996-12-01",
+      "Real GDP": 4.2,
+      "Final sales to private domestic purchasers": 3.9
+    },
+    {
+      "date": "1997-03-01",
+      "Real GDP": 2.6,
+      "Final sales to private domestic purchasers": 5
+    },
+    {
+      "date": "1997-06-01",
+      "Real GDP": 6.8,
+      "Final sales to private domestic purchasers": 3.1
+    },
+    {
+      "date": "1997-09-01",
+      "Real GDP": 5.1,
+      "Final sales to private domestic purchasers": 8.7
+    },
+    {
+      "date": "1997-12-01",
+      "Real GDP": 3.5,
+      "Final sales to private domestic purchasers": 4.5
+    },
+    {
+      "date": "1998-03-01",
+      "Real GDP": 4.1,
+      "Final sales to private domestic purchasers": 5.9
+    },
+    {
+      "date": "1998-06-01",
+      "Real GDP": 3.8,
+      "Final sales to private domestic purchasers": 8.8
+    },
+    {
+      "date": "1998-09-01",
+      "Real GDP": 5.1,
+      "Final sales to private domestic purchasers": 5.9
+    },
+    {
+      "date": "1998-12-01",
+      "Real GDP": 6.6,
+      "Final sales to private domestic purchasers": 7.1
+    },
+    {
+      "date": "1999-03-01",
+      "Real GDP": 3.8,
+      "Final sales to private domestic purchasers": 4.8
+    },
+    {
+      "date": "1999-06-01",
+      "Real GDP": 3.4,
+      "Final sales to private domestic purchasers": 7.1
+    },
+    {
+      "date": "1999-09-01",
+      "Real GDP": 5.4,
+      "Final sales to private domestic purchasers": 5.7
+    },
+    {
+      "date": "1999-12-01",
+      "Real GDP": 6.7,
+      "Final sales to private domestic purchasers": 5.1
+    },
+    {
+      "date": "2000-03-01",
+      "Real GDP": 1.5,
+      "Final sales to private domestic purchasers": 7.5
+    },
+    {
+      "date": "2000-06-01",
+      "Real GDP": 7.5,
+      "Final sales to private domestic purchasers": 5
+    },
+    {
+      "date": "2000-09-01",
+      "Real GDP": 0.4,
+      "Final sales to private domestic purchasers": 3.4
+    },
+    {
+      "date": "2000-12-01",
+      "Real GDP": 2.4,
+      "Final sales to private domestic purchasers": 3
+    },
+    {
+      "date": "2001-03-01",
+      "Real GDP": -1.3,
+      "Final sales to private domestic purchasers": 0.6
+    },
+    {
+      "date": "2001-06-01",
+      "Real GDP": 2.5,
+      "Final sales to private domestic purchasers": -0.4
+    },
+    {
+      "date": "2001-09-01",
+      "Real GDP": -1.6,
+      "Final sales to private domestic purchasers": 0.5
+    },
+    {
+      "date": "2001-12-01",
+      "Real GDP": 1.1,
+      "Final sales to private domestic purchasers": 3.1
+    },
+    {
+      "date": "2002-03-01",
+      "Real GDP": 3.4,
+      "Final sales to private domestic purchasers": 0
+    },
+    {
+      "date": "2002-06-01",
+      "Real GDP": 2.5,
+      "Final sales to private domestic purchasers": 1.5
+    },
+    {
+      "date": "2002-09-01",
+      "Real GDP": 1.6,
+      "Final sales to private domestic purchasers": 2.1
+    },
+    {
+      "date": "2002-12-01",
+      "Real GDP": 0.5,
+      "Final sales to private domestic purchasers": 1.4
+    },
+    {
+      "date": "2003-03-01",
+      "Real GDP": 2.1,
+      "Final sales to private domestic purchasers": 2.3
+    },
+    {
+      "date": "2003-06-01",
+      "Real GDP": 3.6,
+      "Final sales to private domestic purchasers": 5.7
+    },
+    {
+      "date": "2003-09-01",
+      "Real GDP": 6.8,
+      "Final sales to private domestic purchasers": 7.4
+    },
+    {
+      "date": "2003-12-01",
+      "Real GDP": 4.7,
+      "Final sales to private domestic purchasers": 3.7
+    },
+    {
+      "date": "2004-03-01",
+      "Real GDP": 2.3,
+      "Final sales to private domestic purchasers": 2.7
+    },
+    {
+      "date": "2004-06-01",
+      "Real GDP": 3.1,
+      "Final sales to private domestic purchasers": 4.1
+    },
+    {
+      "date": "2004-09-01",
+      "Real GDP": 3.8,
+      "Final sales to private domestic purchasers": 5.6
+    },
+    {
+      "date": "2004-12-01",
+      "Real GDP": 4.1,
+      "Final sales to private domestic purchasers": 5.2
+    },
+    {
+      "date": "2005-03-01",
+      "Real GDP": 4.5,
+      "Final sales to private domestic purchasers": 3.6
+    },
+    {
+      "date": "2005-06-01",
+      "Real GDP": 2,
+      "Final sales to private domestic purchasers": 5
+    },
+    {
+      "date": "2005-09-01",
+      "Real GDP": 3.2,
+      "Final sales to private domestic purchasers": 4.2
+    },
+    {
+      "date": "2005-12-01",
+      "Real GDP": 2.2,
+      "Final sales to private domestic purchasers": 1
+    },
+    {
+      "date": "2006-03-01",
+      "Real GDP": 5.5,
+      "Final sales to private domestic purchasers": 5.2
+    },
+    {
+      "date": "2006-06-01",
+      "Real GDP": 1,
+      "Final sales to private domestic purchasers": 1.1
+    },
+    {
+      "date": "2006-09-01",
+      "Real GDP": 0.6,
+      "Final sales to private domestic purchasers": 1.4
+    },
+    {
+      "date": "2006-12-01",
+      "Real GDP": 3.5,
+      "Final sales to private domestic purchasers": 2.4
+    },
+    {
+      "date": "2007-03-01",
+      "Real GDP": 1.2,
+      "Final sales to private domestic purchasers": 1.9
+    },
+    {
+      "date": "2007-06-01",
+      "Real GDP": 2.5,
+      "Final sales to private domestic purchasers": 1.2
+    },
+    {
+      "date": "2007-09-01",
+      "Real GDP": 2.3,
+      "Final sales to private domestic purchasers": 1.6
+    },
+    {
+      "date": "2007-12-01",
+      "Real GDP": 2.5,
+      "Final sales to private domestic purchasers": 0.4
+    },
+    {
+      "date": "2008-03-01",
+      "Real GDP": -1.7,
+      "Final sales to private domestic purchasers": -1.7
+    },
+    {
+      "date": "2008-06-01",
+      "Real GDP": 2.4,
+      "Final sales to private domestic purchasers": 0.2
+    },
+    {
+      "date": "2008-09-01",
+      "Real GDP": -2.1,
+      "Final sales to private domestic purchasers": -4.4
+    },
+    {
+      "date": "2008-12-01",
+      "Real GDP": -8.5,
+      "Final sales to private domestic purchasers": -7.9
+    },
+    {
+      "date": "2009-03-01",
+      "Real GDP": -4.5,
+      "Final sales to private domestic purchasers": -6.7
+    },
+    {
+      "date": "2009-06-01",
+      "Real GDP": -0.7,
+      "Final sales to private domestic purchasers": -4.1
+    },
+    {
+      "date": "2009-09-01",
+      "Real GDP": 1.4,
+      "Final sales to private domestic purchasers": 2.5
+    },
+    {
+      "date": "2009-12-01",
+      "Real GDP": 4.4,
+      "Final sales to private domestic purchasers": 0
+    },
+    {
+      "date": "2010-03-01",
+      "Real GDP": 1.9,
+      "Final sales to private domestic purchasers": 1.9
+    },
+    {
+      "date": "2010-06-01",
+      "Real GDP": 3.9,
+      "Final sales to private domestic purchasers": 5.5
+    },
+    {
+      "date": "2010-09-01",
+      "Real GDP": 3.1,
+      "Final sales to private domestic purchasers": 2.8
+    },
+    {
+      "date": "2010-12-01",
+      "Real GDP": 2.1,
+      "Final sales to private domestic purchasers": 3.4
+    },
+    {
+      "date": "2011-03-01",
+      "Real GDP": -0.9,
+      "Final sales to private domestic purchasers": 1.2
+    },
+    {
+      "date": "2011-06-01",
+      "Real GDP": 2.7,
+      "Final sales to private domestic purchasers": 2
+    },
+    {
+      "date": "2011-09-01",
+      "Real GDP": -0.1,
+      "Final sales to private domestic purchasers": 4
+    },
+    {
+      "date": "2011-12-01",
+      "Real GDP": 4.6,
+      "Final sales to private domestic purchasers": 2.4
+    },
+    {
+      "date": "2012-03-01",
+      "Real GDP": 3.4,
+      "Final sales to private domestic purchasers": 4.7
+    },
+    {
+      "date": "2012-06-01",
+      "Real GDP": 1.8,
+      "Final sales to private domestic purchasers": 2.1
+    },
+    {
+      "date": "2012-09-01",
+      "Real GDP": 0.6,
+      "Final sales to private domestic purchasers": 0.8
+    },
+    {
+      "date": "2012-12-01",
+      "Real GDP": 0.5,
+      "Final sales to private domestic purchasers": 2.7
+    },
+    {
+      "date": "2013-03-01",
+      "Real GDP": 4,
+      "Final sales to private domestic purchasers": 3.6
+    },
+    {
+      "date": "2013-06-01",
+      "Real GDP": 1.1,
+      "Final sales to private domestic purchasers": 1.7
+    },
+    {
+      "date": "2013-09-01",
+      "Real GDP": 3.5,
+      "Final sales to private domestic purchasers": 2.8
+    },
+    {
+      "date": "2013-12-01",
+      "Real GDP": 3.5,
+      "Final sales to private domestic purchasers": 4.2
+    },
+    {
+      "date": "2014-03-01",
+      "Real GDP": -1.4,
+      "Final sales to private domestic purchasers": 2.1
+    },
+    {
+      "date": "2014-06-01",
+      "Real GDP": 5.3,
+      "Final sales to private domestic purchasers": 5.5
+    },
+    {
+      "date": "2014-09-01",
+      "Real GDP": 5,
+      "Final sales to private domestic purchasers": 4.9
+    },
+    {
+      "date": "2014-12-01",
+      "Real GDP": 2,
+      "Final sales to private domestic purchasers": 4.9
+    },
+    {
+      "date": "2015-03-01",
+      "Real GDP": 3.6,
+      "Final sales to private domestic purchasers": 2.8
+    },
+    {
+      "date": "2015-06-01",
+      "Real GDP": 2.5,
+      "Final sales to private domestic purchasers": 3.1
+    },
+    {
+      "date": "2015-09-01",
+      "Real GDP": 1.6,
+      "Final sales to private domestic purchasers": 3.2
+    },
+    {
+      "date": "2015-12-01",
+      "Real GDP": 0.7,
+      "Final sales to private domestic purchasers": 1.3
+    },
+    {
+      "date": "2016-03-01",
+      "Real GDP": 2.3,
+      "Final sales to private domestic purchasers": 3
+    },
+    {
+      "date": "2016-06-01",
+      "Real GDP": 1.3,
+      "Final sales to private domestic purchasers": 2.2
+    },
+    {
+      "date": "2016-09-01",
+      "Real GDP": 2.9,
+      "Final sales to private domestic purchasers": 3.2
+    },
+    {
+      "date": "2016-12-01",
+      "Real GDP": 2.2,
+      "Final sales to private domestic purchasers": 2.4
+    },
+    {
+      "date": "2017-03-01",
+      "Real GDP": 2,
+      "Final sales to private domestic purchasers": 3.5
+    },
+    {
+      "date": "2017-06-01",
+      "Real GDP": 2.3,
+      "Final sales to private domestic purchasers": 2.4
+    },
+    {
+      "date": "2017-09-01",
+      "Real GDP": 3.2,
+      "Final sales to private domestic purchasers": 2.8
+    },
+    {
+      "date": "2017-12-01",
+      "Real GDP": 4.6,
+      "Final sales to private domestic purchasers": 5.5
+    },
+    {
+      "date": "2018-03-01",
+      "Real GDP": 3.3,
+      "Final sales to private domestic purchasers": 3.8
+    },
+    {
+      "date": "2018-06-01",
+      "Real GDP": 2.1,
+      "Final sales to private domestic purchasers": 2.6
+    },
+    {
+      "date": "2018-09-01",
+      "Real GDP": 2.5,
+      "Final sales to private domestic purchasers": 1.7
+    },
+    {
+      "date": "2018-12-01",
+      "Real GDP": 0.6,
+      "Final sales to private domestic purchasers": 1.2
+    },
+    {
+      "date": "2019-03-01",
+      "Real GDP": 2.5,
+      "Final sales to private domestic purchasers": 0.7
+    },
+    {
+      "date": "2019-06-01",
+      "Real GDP": 3.4,
+      "Final sales to private domestic purchasers": 4.3
+    },
+    {
+      "date": "2019-09-01",
+      "Real GDP": 4.8,
+      "Final sales to private domestic purchasers": 4.6
+    },
+    {
+      "date": "2019-12-01",
+      "Real GDP": 2.8,
+      "Final sales to private domestic purchasers": 1.9
+    },
+    {
+      "date": "2020-03-01",
+      "Real GDP": -5.2,
+      "Final sales to private domestic purchasers": -5.8
+    },
+    {
+      "date": "2020-06-01",
+      "Real GDP": -28,
+      "Final sales to private domestic purchasers": -29.9
+    },
+    {
+      "date": "2020-09-01",
+      "Real GDP": 34.9,
+      "Final sales to private domestic purchasers": 38
+    },
+    {
+      "date": "2020-12-01",
+      "Real GDP": 4.6,
+      "Final sales to private domestic purchasers": 7.8
+    },
+    {
+      "date": "2021-03-01",
+      "Real GDP": 6.2,
+      "Final sales to private domestic purchasers": 9.4
+    },
+    {
+      "date": "2021-06-01",
+      "Real GDP": 7.1,
+      "Final sales to private domestic purchasers": 12.9
+    },
+    {
+      "date": "2021-09-01",
+      "Real GDP": 3.2,
+      "Final sales to private domestic purchasers": 2.3
+    },
+    {
+      "date": "2021-12-01",
+      "Real GDP": 6.8,
+      "Final sales to private domestic purchasers": 3.7
+    },
+    {
+      "date": "2022-03-01",
+      "Real GDP": -1,
+      "Final sales to private domestic purchasers": 1.7
+    },
+    {
+      "date": "2022-06-01",
+      "Real GDP": 0.6,
+      "Final sales to private domestic purchasers": 3
+    },
+    {
+      "date": "2022-09-01",
+      "Real GDP": 2.7,
+      "Final sales to private domestic purchasers": 0.5
+    },
+    {
+      "date": "2022-12-01",
+      "Real GDP": 2.7,
+      "Final sales to private domestic purchasers": 0.6
+    },
     {
       "date": "2023-03-01",
       "Real GDP": 3.4,

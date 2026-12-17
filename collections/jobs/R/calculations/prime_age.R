@@ -26,7 +26,7 @@ build_chart <- function(long, chart, cfg, run) {
   ids <- vapply(chart$series, \(s) s$id, character(1))
   wide <- to_wide_calendar(long, ids)
   res <- prime_age_calc(wide)
-  d <- res$data; b <- res$benchmarks
+  d <- trim_leading_all_na(res$data, c("lfpr", "epop")); b <- res$benchmarks
   describe <- function(measure, label) {
     s <- d[!is.na(d[[measure]]), c("date", measure)]
     latest <- s[nrow(s), ]; prior <- s[nrow(s) - 1, ]
@@ -37,7 +37,13 @@ build_chart <- function(long, chart, cfg, run) {
             format(prior$date, "%B %Y"), abs(gap), if (gap >= 0) "above" else "below", res$benchmark_year)
   }
   latest_date <- max(d$date[!is.na(d$lfpr) & !is.na(d$epop)])
-  miss <- res$missing_months
+  miss <- internal_missing_months(d, c("lfpr", "epop"))
+  min_yr <- as.integer(format(min(d$date[!is.na(d$lfpr) | !is.na(d$epop)]), "%Y"))
+  wins <- append_history_windows(list(list(id = "1y", label = "1 Year", months = 12),
+                                      list(id = "2025", label = "Since Jan 2025", start = "2025-01-01"),
+                                      list(id = "2023", label = "Since Jan 2023", start = "2023-01-01"),
+                                      list(id = "2022", label = "Since Jan 2022", start = "2022-01-01")),
+                                 min_yr, c(2015L, 2000L, 1980L))
   caption <- paste0("BLS, CPS, ages 25-54, seasonally adjusted. Dotted lines are each series' ",
     res$benchmark_year, " average.",
     if (length(miss)) paste0(" No observation for ", paste(format(miss, "%B %Y"), collapse = ", "), "."),
@@ -54,11 +60,7 @@ build_chart <- function(long, chart, cfg, run) {
     ref_lines = list(list(value = round(b$lfpr * 100, 4), label = paste(res$benchmark_year, "avg"), color = pal$green),
                      list(value = round(b$epop * 100, 4), label = paste(res$benchmark_year, "avg"), color = pal$navy)),
     show_latest = TRUE,
-    windows = list(list(id = "1y", label = "1 Year", months = 12),
-                   list(id = "2025", label = "Since Jan 2025", start = "2025-01-01"),
-                   list(id = "2023", label = "Since Jan 2023", start = "2023-01-01"),
-                   list(id = "2022", label = "Since Jan 2022", start = "2022-01-01"),
-                   list(id = "max", label = "Max (2019)", start = NULL)),
+    windows = wins,
     default_window = "2022",
     data = lapply(seq_len(nrow(d)), \(i) list(date = format(d$date[i]),
                                               lfpr = if (is.na(d$lfpr[i])) NULL else round(d$lfpr[i] * 100, 4),

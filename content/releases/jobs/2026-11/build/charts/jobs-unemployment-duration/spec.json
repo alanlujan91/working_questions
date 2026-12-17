@@ -3,8 +3,8 @@
   "id": "jobs-unemployment-duration",
   "type": "line",
   "title": "Duration of unemployment: average and median weeks",
-  "subtitle": "Average and median weeks of unemployment duration, with each series' 2024 average dashed.",
-  "caption": "BLS, CPS, seasonally adjusted. No observation for January 1967, February 1967, March 1967, April 1967, May 1967, June 1967, October 2025. The line is drawn straight across the missing month for display only. Mike Konczal.",
+  "subtitle": "Weeks of unemployment duration; 2024 average dashed.",
+  "caption": "BLS, CPS, seasonally adjusted. No observation for October 2025. The line is drawn straight across the missing month for display only. Mike Konczal.",
   "series": [
     {
       "key": "average_weeks",
@@ -61,13 +61,930 @@
       "start": "2000-01-01"
     },
     {
+      "id": "1980",
+      "label": "Since Jan 1980",
+      "start": "1980-01-01"
+    },
+    {
       "id": "max",
-      "label": "Max (1967)",
+      "label": "Max (1948)",
       "start": null
     }
   ],
-  "default_window": "2022",
+  "default_window": "1980",
   "data": [
+    {
+      "date": "1948-01-01",
+      "average_weeks": 8.9
+    },
+    {
+      "date": "1948-02-01",
+      "average_weeks": 8.4
+    },
+    {
+      "date": "1948-03-01",
+      "average_weeks": 8.7
+    },
+    {
+      "date": "1948-04-01",
+      "average_weeks": 8.5
+    },
+    {
+      "date": "1948-05-01",
+      "average_weeks": 9.1
+    },
+    {
+      "date": "1948-06-01",
+      "average_weeks": 8.8
+    },
+    {
+      "date": "1948-07-01",
+      "average_weeks": 8.6
+    },
+    {
+      "date": "1948-08-01",
+      "average_weeks": 8.8
+    },
+    {
+      "date": "1948-09-01",
+      "average_weeks": 8.5
+    },
+    {
+      "date": "1948-10-01",
+      "average_weeks": 9.5
+    },
+    {
+      "date": "1948-11-01",
+      "average_weeks": 7.8
+    },
+    {
+      "date": "1948-12-01",
+      "average_weeks": 8.1
+    },
+    {
+      "date": "1949-01-01",
+      "average_weeks": 8.2
+    },
+    {
+      "date": "1949-02-01",
+      "average_weeks": 8.3
+    },
+    {
+      "date": "1949-03-01",
+      "average_weeks": 8.3
+    },
+    {
+      "date": "1949-04-01",
+      "average_weeks": 8.8
+    },
+    {
+      "date": "1949-05-01",
+      "average_weeks": 9.1
+    },
+    {
+      "date": "1949-06-01",
+      "average_weeks": 10
+    },
+    {
+      "date": "1949-07-01",
+      "average_weeks": 10.8
+    },
+    {
+      "date": "1949-08-01",
+      "average_weeks": 11
+    },
+    {
+      "date": "1949-09-01",
+      "average_weeks": 11.7
+    },
+    {
+      "date": "1949-10-01",
+      "average_weeks": 10.9
+    },
+    {
+      "date": "1949-11-01",
+      "average_weeks": 11.6
+    },
+    {
+      "date": "1949-12-01",
+      "average_weeks": 11.8
+    },
+    {
+      "date": "1950-01-01",
+      "average_weeks": 11.3
+    },
+    {
+      "date": "1950-02-01",
+      "average_weeks": 11.8
+    },
+    {
+      "date": "1950-03-01",
+      "average_weeks": 12.4
+    },
+    {
+      "date": "1950-04-01",
+      "average_weeks": 12.6
+    },
+    {
+      "date": "1950-05-01",
+      "average_weeks": 12.7
+    },
+    {
+      "date": "1950-06-01",
+      "average_weeks": 13.1
+    },
+    {
+      "date": "1950-07-01",
+      "average_weeks": 12.5
+    },
+    {
+      "date": "1950-08-01",
+      "average_weeks": 12.2
+    },
+    {
+      "date": "1950-09-01",
+      "average_weeks": 12.2
+    },
+    {
+      "date": "1950-10-01",
+      "average_weeks": 12.3
+    },
+    {
+      "date": "1950-11-01",
+      "average_weeks": 10.7
+    },
+    {
+      "date": "1950-12-01",
+      "average_weeks": 10.7
+    },
+    {
+      "date": "1951-01-01",
+      "average_weeks": 10.6
+    },
+    {
+      "date": "1951-02-01",
+      "average_weeks": 10.8
+    },
+    {
+      "date": "1951-03-01",
+      "average_weeks": 10.1
+    },
+    {
+      "date": "1951-04-01",
+      "average_weeks": 10.6
+    },
+    {
+      "date": "1951-05-01",
+      "average_weeks": 9.9
+    },
+    {
+      "date": "1951-06-01",
+      "average_weeks": 8.7
+    },
+    {
+      "date": "1951-07-01",
+      "average_weeks": 9.2
+    },
+    {
+      "date": "1951-08-01",
+      "average_weeks": 9.1
+    },
+    {
+      "date": "1951-09-01",
+      "average_weeks": 9.1
+    },
+    {
+      "date": "1951-10-01",
+      "average_weeks": 8.9
+    },
+    {
+      "date": "1951-11-01",
+      "average_weeks": 9.7
+    },
+    {
+      "date": "1951-12-01",
+      "average_weeks": 9.3
+    },
+    {
+      "date": "1952-01-01",
+      "average_weeks": 9.3
+    },
+    {
+      "date": "1952-02-01",
+      "average_weeks": 8.8
+    },
+    {
+      "date": "1952-03-01",
+      "average_weeks": 8.4
+    },
+    {
+      "date": "1952-04-01",
+      "average_weeks": 9
+    },
+    {
+      "date": "1952-05-01",
+      "average_weeks": 7.8
+    },
+    {
+      "date": "1952-06-01",
+      "average_weeks": 7.3
+    },
+    {
+      "date": "1952-07-01",
+      "average_weeks": 7.5
+    },
+    {
+      "date": "1952-08-01",
+      "average_weeks": 7.6
+    },
+    {
+      "date": "1952-09-01",
+      "average_weeks": 8.1
+    },
+    {
+      "date": "1952-10-01",
+      "average_weeks": 9.1
+    },
+    {
+      "date": "1952-11-01",
+      "average_weeks": 9.5
+    },
+    {
+      "date": "1952-12-01",
+      "average_weeks": 8.8
+    },
+    {
+      "date": "1953-01-01",
+      "average_weeks": 9.3
+    },
+    {
+      "date": "1953-02-01",
+      "average_weeks": 8.4
+    },
+    {
+      "date": "1953-03-01",
+      "average_weeks": 8.5
+    },
+    {
+      "date": "1953-04-01",
+      "average_weeks": 7.8
+    },
+    {
+      "date": "1953-05-01",
+      "average_weeks": 7.9
+    },
+    {
+      "date": "1953-06-01",
+      "average_weeks": 8.2
+    },
+    {
+      "date": "1953-07-01",
+      "average_weeks": 7.9
+    },
+    {
+      "date": "1953-08-01",
+      "average_weeks": 8
+    },
+    {
+      "date": "1953-09-01",
+      "average_weeks": 7.1
+    },
+    {
+      "date": "1953-10-01",
+      "average_weeks": 7.2
+    },
+    {
+      "date": "1953-11-01",
+      "average_weeks": 7.9
+    },
+    {
+      "date": "1953-12-01",
+      "average_weeks": 8
+    },
+    {
+      "date": "1954-01-01",
+      "average_weeks": 8.7
+    },
+    {
+      "date": "1954-02-01",
+      "average_weeks": 9.5
+    },
+    {
+      "date": "1954-03-01",
+      "average_weeks": 10.6
+    },
+    {
+      "date": "1954-04-01",
+      "average_weeks": 10.9
+    },
+    {
+      "date": "1954-05-01",
+      "average_weeks": 11.6
+    },
+    {
+      "date": "1954-06-01",
+      "average_weeks": 12.3
+    },
+    {
+      "date": "1954-07-01",
+      "average_weeks": 12.5
+    },
+    {
+      "date": "1954-08-01",
+      "average_weeks": 12.8
+    },
+    {
+      "date": "1954-09-01",
+      "average_weeks": 12.9
+    },
+    {
+      "date": "1954-10-01",
+      "average_weeks": 13.3
+    },
+    {
+      "date": "1954-11-01",
+      "average_weeks": 13.2
+    },
+    {
+      "date": "1954-12-01",
+      "average_weeks": 13.4
+    },
+    {
+      "date": "1955-01-01",
+      "average_weeks": 13.4
+    },
+    {
+      "date": "1955-02-01",
+      "average_weeks": 14.2
+    },
+    {
+      "date": "1955-03-01",
+      "average_weeks": 13.4
+    },
+    {
+      "date": "1955-04-01",
+      "average_weeks": 14.3
+    },
+    {
+      "date": "1955-05-01",
+      "average_weeks": 14.4
+    },
+    {
+      "date": "1955-06-01",
+      "average_weeks": 13.4
+    },
+    {
+      "date": "1955-07-01",
+      "average_weeks": 13.8
+    },
+    {
+      "date": "1955-08-01",
+      "average_weeks": 12.3
+    },
+    {
+      "date": "1955-09-01",
+      "average_weeks": 11.7
+    },
+    {
+      "date": "1955-10-01",
+      "average_weeks": 11.5
+    },
+    {
+      "date": "1955-11-01",
+      "average_weeks": 11.3
+    },
+    {
+      "date": "1955-12-01",
+      "average_weeks": 12
+    },
+    {
+      "date": "1956-01-01",
+      "average_weeks": 11.7
+    },
+    {
+      "date": "1956-02-01",
+      "average_weeks": 12.5
+    },
+    {
+      "date": "1956-03-01",
+      "average_weeks": 11.6
+    },
+    {
+      "date": "1956-04-01",
+      "average_weeks": 11
+    },
+    {
+      "date": "1956-05-01",
+      "average_weeks": 10.4
+    },
+    {
+      "date": "1956-06-01",
+      "average_weeks": 10.1
+    },
+    {
+      "date": "1956-07-01",
+      "average_weeks": 10.5
+    },
+    {
+      "date": "1956-08-01",
+      "average_weeks": 12
+    },
+    {
+      "date": "1956-09-01",
+      "average_weeks": 11.8
+    },
+    {
+      "date": "1956-10-01",
+      "average_weeks": 11.6
+    },
+    {
+      "date": "1956-11-01",
+      "average_weeks": 10.9
+    },
+    {
+      "date": "1956-12-01",
+      "average_weeks": 11.4
+    },
+    {
+      "date": "1957-01-01",
+      "average_weeks": 10.4
+    },
+    {
+      "date": "1957-02-01",
+      "average_weeks": 10.7
+    },
+    {
+      "date": "1957-03-01",
+      "average_weeks": 10.8
+    },
+    {
+      "date": "1957-04-01",
+      "average_weeks": 10.6
+    },
+    {
+      "date": "1957-05-01",
+      "average_weeks": 10.4
+    },
+    {
+      "date": "1957-06-01",
+      "average_weeks": 10.2
+    },
+    {
+      "date": "1957-07-01",
+      "average_weeks": 10.1
+    },
+    {
+      "date": "1957-08-01",
+      "average_weeks": 10.5
+    },
+    {
+      "date": "1957-09-01",
+      "average_weeks": 9.8
+    },
+    {
+      "date": "1957-10-01",
+      "average_weeks": 11.1
+    },
+    {
+      "date": "1957-11-01",
+      "average_weeks": 10.4
+    },
+    {
+      "date": "1957-12-01",
+      "average_weeks": 10.4
+    },
+    {
+      "date": "1958-01-01",
+      "average_weeks": 10.5
+    },
+    {
+      "date": "1958-02-01",
+      "average_weeks": 11
+    },
+    {
+      "date": "1958-03-01",
+      "average_weeks": 11.2
+    },
+    {
+      "date": "1958-04-01",
+      "average_weeks": 12.1
+    },
+    {
+      "date": "1958-05-01",
+      "average_weeks": 13.1
+    },
+    {
+      "date": "1958-06-01",
+      "average_weeks": 14.4
+    },
+    {
+      "date": "1958-07-01",
+      "average_weeks": 14.6
+    },
+    {
+      "date": "1958-08-01",
+      "average_weeks": 15.7
+    },
+    {
+      "date": "1958-09-01",
+      "average_weeks": 16.5
+    },
+    {
+      "date": "1958-10-01",
+      "average_weeks": 16.5
+    },
+    {
+      "date": "1958-11-01",
+      "average_weeks": 16.4
+    },
+    {
+      "date": "1958-12-01",
+      "average_weeks": 15.7
+    },
+    {
+      "date": "1959-01-01",
+      "average_weeks": 16.3
+    },
+    {
+      "date": "1959-02-01",
+      "average_weeks": 15.5
+    },
+    {
+      "date": "1959-03-01",
+      "average_weeks": 15.3
+    },
+    {
+      "date": "1959-04-01",
+      "average_weeks": 14.9
+    },
+    {
+      "date": "1959-05-01",
+      "average_weeks": 14.7
+    },
+    {
+      "date": "1959-06-01",
+      "average_weeks": 14.9
+    },
+    {
+      "date": "1959-07-01",
+      "average_weeks": 14.3
+    },
+    {
+      "date": "1959-08-01",
+      "average_weeks": 13.7
+    },
+    {
+      "date": "1959-09-01",
+      "average_weeks": 13.7
+    },
+    {
+      "date": "1959-10-01",
+      "average_weeks": 12.9
+    },
+    {
+      "date": "1959-11-01",
+      "average_weeks": 13.1
+    },
+    {
+      "date": "1959-12-01",
+      "average_weeks": 13.1
+    },
+    {
+      "date": "1960-01-01",
+      "average_weeks": 13.5
+    },
+    {
+      "date": "1960-02-01",
+      "average_weeks": 13.1
+    },
+    {
+      "date": "1960-03-01",
+      "average_weeks": 13
+    },
+    {
+      "date": "1960-04-01",
+      "average_weeks": 12.6
+    },
+    {
+      "date": "1960-05-01",
+      "average_weeks": 11.9
+    },
+    {
+      "date": "1960-06-01",
+      "average_weeks": 11.9
+    },
+    {
+      "date": "1960-07-01",
+      "average_weeks": 12.6
+    },
+    {
+      "date": "1960-08-01",
+      "average_weeks": 12.2
+    },
+    {
+      "date": "1960-09-01",
+      "average_weeks": 12.9
+    },
+    {
+      "date": "1960-10-01",
+      "average_weeks": 13.5
+    },
+    {
+      "date": "1960-11-01",
+      "average_weeks": 13.9
+    },
+    {
+      "date": "1960-12-01",
+      "average_weeks": 12.4
+    },
+    {
+      "date": "1961-01-01",
+      "average_weeks": 13.7
+    },
+    {
+      "date": "1961-02-01",
+      "average_weeks": 13.6
+    },
+    {
+      "date": "1961-03-01",
+      "average_weeks": 14.1
+    },
+    {
+      "date": "1961-04-01",
+      "average_weeks": 15.5
+    },
+    {
+      "date": "1961-05-01",
+      "average_weeks": 15.6
+    },
+    {
+      "date": "1961-06-01",
+      "average_weeks": 16.2
+    },
+    {
+      "date": "1961-07-01",
+      "average_weeks": 17.3
+    },
+    {
+      "date": "1961-08-01",
+      "average_weeks": 17
+    },
+    {
+      "date": "1961-09-01",
+      "average_weeks": 16.1
+    },
+    {
+      "date": "1961-10-01",
+      "average_weeks": 15.9
+    },
+    {
+      "date": "1961-11-01",
+      "average_weeks": 17
+    },
+    {
+      "date": "1961-12-01",
+      "average_weeks": 15.8
+    },
+    {
+      "date": "1962-01-01",
+      "average_weeks": 15.3
+    },
+    {
+      "date": "1962-02-01",
+      "average_weeks": 16
+    },
+    {
+      "date": "1962-03-01",
+      "average_weeks": 15
+    },
+    {
+      "date": "1962-04-01",
+      "average_weeks": 14.9
+    },
+    {
+      "date": "1962-05-01",
+      "average_weeks": 15.5
+    },
+    {
+      "date": "1962-06-01",
+      "average_weeks": 15.1
+    },
+    {
+      "date": "1962-07-01",
+      "average_weeks": 14.6
+    },
+    {
+      "date": "1962-08-01",
+      "average_weeks": 14.5
+    },
+    {
+      "date": "1962-09-01",
+      "average_weeks": 14.1
+    },
+    {
+      "date": "1962-10-01",
+      "average_weeks": 14.1
+    },
+    {
+      "date": "1962-11-01",
+      "average_weeks": 13.3
+    },
+    {
+      "date": "1962-12-01",
+      "average_weeks": 13.6
+    },
+    {
+      "date": "1963-01-01",
+      "average_weeks": 13.8
+    },
+    {
+      "date": "1963-02-01",
+      "average_weeks": 14.1
+    },
+    {
+      "date": "1963-03-01",
+      "average_weeks": 14.5
+    },
+    {
+      "date": "1963-04-01",
+      "average_weeks": 14.5
+    },
+    {
+      "date": "1963-05-01",
+      "average_weeks": 14.5
+    },
+    {
+      "date": "1963-06-01",
+      "average_weeks": 14
+    },
+    {
+      "date": "1963-07-01",
+      "average_weeks": 14
+    },
+    {
+      "date": "1963-08-01",
+      "average_weeks": 13.9
+    },
+    {
+      "date": "1963-09-01",
+      "average_weeks": 14.2
+    },
+    {
+      "date": "1963-10-01",
+      "average_weeks": 13.9
+    },
+    {
+      "date": "1963-11-01",
+      "average_weeks": 13.3
+    },
+    {
+      "date": "1963-12-01",
+      "average_weeks": 13.3
+    },
+    {
+      "date": "1964-01-01",
+      "average_weeks": 13.5
+    },
+    {
+      "date": "1964-02-01",
+      "average_weeks": 13.2
+    },
+    {
+      "date": "1964-03-01",
+      "average_weeks": 13.5
+    },
+    {
+      "date": "1964-04-01",
+      "average_weeks": 12.4
+    },
+    {
+      "date": "1964-05-01",
+      "average_weeks": 13.6
+    },
+    {
+      "date": "1964-06-01",
+      "average_weeks": 13.6
+    },
+    {
+      "date": "1964-07-01",
+      "average_weeks": 14.7
+    },
+    {
+      "date": "1964-08-01",
+      "average_weeks": 13
+    },
+    {
+      "date": "1964-09-01",
+      "average_weeks": 12.7
+    },
+    {
+      "date": "1964-10-01",
+      "average_weeks": 12.6
+    },
+    {
+      "date": "1964-11-01",
+      "average_weeks": 14
+    },
+    {
+      "date": "1964-12-01",
+      "average_weeks": 12.7
+    },
+    {
+      "date": "1965-01-01",
+      "average_weeks": 12.2
+    },
+    {
+      "date": "1965-02-01",
+      "average_weeks": 12.6
+    },
+    {
+      "date": "1965-03-01",
+      "average_weeks": 12
+    },
+    {
+      "date": "1965-04-01",
+      "average_weeks": 11.4
+    },
+    {
+      "date": "1965-05-01",
+      "average_weeks": 11.1
+    },
+    {
+      "date": "1965-06-01",
+      "average_weeks": 11.6
+    },
+    {
+      "date": "1965-07-01",
+      "average_weeks": 11.6
+    },
+    {
+      "date": "1965-08-01",
+      "average_weeks": 11.9
+    },
+    {
+      "date": "1965-09-01",
+      "average_weeks": 11.9
+    },
+    {
+      "date": "1965-10-01",
+      "average_weeks": 12.1
+    },
+    {
+      "date": "1965-11-01",
+      "average_weeks": 11.7
+    },
+    {
+      "date": "1965-12-01",
+      "average_weeks": 11.4
+    },
+    {
+      "date": "1966-01-01",
+      "average_weeks": 11.9
+    },
+    {
+      "date": "1966-02-01",
+      "average_weeks": 11.2
+    },
+    {
+      "date": "1966-03-01",
+      "average_weeks": 11.1
+    },
+    {
+      "date": "1966-04-01",
+      "average_weeks": 10.8
+    },
+    {
+      "date": "1966-05-01",
+      "average_weeks": 10.2
+    },
+    {
+      "date": "1966-06-01",
+      "average_weeks": 9.7
+    },
+    {
+      "date": "1966-07-01",
+      "average_weeks": 9.7
+    },
+    {
+      "date": "1966-08-01",
+      "average_weeks": 9.8
+    },
+    {
+      "date": "1966-09-01",
+      "average_weeks": 10.1
+    },
+    {
+      "date": "1966-10-01",
+      "average_weeks": 10.3
+    },
+    {
+      "date": "1966-11-01",
+      "average_weeks": 9.7
+    },
+    {
+      "date": "1966-12-01",
+      "average_weeks": 9.5
+    },
     {
       "date": "1967-01-01",
       "average_weeks": 9.3

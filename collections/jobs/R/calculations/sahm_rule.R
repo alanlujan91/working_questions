@@ -64,7 +64,11 @@ build_chart <- function(long, chart, cfg, run) {
       format(latest_input, "%Y-%m"), if (nrow(valid)) format(max(valid$date), "%Y-%m") else "none"))
   d <- d[d$date >= min(valid$date), ]
   latest <- valid[nrow(valid), ]; pal <- cfg$display$palette
-  miss <- wide$date[is.na(wide$LNS13000000) | is.na(wide$LNS11000000)]
+  miss <- internal_missing_months(wide[wide$date >= min(valid$date), ], c("LNS13000000", "LNS11000000"))
+  min_yr <- as.integer(format(min(valid$date), "%Y"))
+  wins <- append_history_windows(list(list(id = "1y", label = "1 Year", months = 12),
+                                      list(id = "2023", label = "Since Jan 2023", start = "2023-01-01")),
+                                 min_yr, c(2015L, 2000L, 1980L))
   caption <- paste0("BLS, CPS, seasonally adjusted. Unemployment rate computed from unrounded unemployed and labor force levels.",
     if (length(miss)) paste0(" No observation for ", paste(format(miss, "%B %Y"), collapse = ", "),
       "; averages and prior-year lows use the available months in each calendar window."),
@@ -78,8 +82,7 @@ build_chart <- function(long, chart, cfg, run) {
     y = list(suffix = " pp", decimals = 2),
     ref_lines = list(list(value = SAHM_THRESHOLD * 100, label = "0.5 pp signal", color = pal$coral)),
     show_latest = TRUE,
-    windows = list(list(id = "1y", label = "1 Year", months = 12), list(id = "2023", label = "Since Jan 2023", start = "2023-01-01"),
-                   list(id = "max", label = "Max", start = NULL)),
+    windows = wins,
     default_window = "2023",
     data = lapply(seq_len(nrow(d)), function(i) list(date = format(d$date[i]),
       sahm = if (is.na(d$diff[i])) NULL else round(d$diff[i] * 100, 4))))

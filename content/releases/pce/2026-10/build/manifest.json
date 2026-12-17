@@ -1,8 +1,8 @@
 {
-  "build_id": "build-20261125T191632Z-c5a8",
+  "build_id": "build-20261216T235554Z-4710",
   "run_id": "run-20261125T134949Z-219e",
   "reference_month": "2026-10",
-  "built_at": "2026-11-25T19:16:34Z",
+  "built_at": "2026-12-16T23:55:54Z",
   "run_status": "complete",
   "rehearsal": false,
   "run_note": null,
@@ -17,7 +17,7 @@
   },
   "code_sha256": {
     "collections/pce/R/calc.R": "591d95663c51578b4e68ff0fb980c947eff3308ec63c54d80f887f25962e879e",
-    "collections/pce/R/charts.R": "526ff5bc0faaf59eac5d684077ea684142ec711ae7abac5ec3f797a1dd0dc1ee",
+    "collections/pce/R/charts.R": "d8982baba56027aea7ea78053157b250dbe991cb467f4e38abca16dffa42e3d2",
     "collections/pce/R/checks.R": "e86fe5528c668f56f8b13acab79019d95194c92264e566c8d0a86ecffb2f7624",
     "collections/pce/R/snapshot.R": "a48c24e60a06f3b1edf247b55b97d2f3cc678b6ea29bc2783e8e383e2897a203",
     "collections/pce/charts/pce-contribution-table-12m.yml": "a8fd90a16e4df0d05ef81ca852ce6beead09600809ba827604ef1d65b2cafc91",
@@ -32,7 +32,7 @@
     "collections/pce/charts/pce-real-spending.yml": "5c9ac5a39902e9450c0eed5078ff0900344eea15545fa152f3fdc185c0cfc8b0",
     "collections/pce/charts/pce-three-categories.yml": "c153ae2ba07dafe7324b7110e52d271654a76da716f097b29f56db7f9e002235",
     "collections/pce/config.yml": "1ec38cf966c6f0b90e6ecc085b0154b631deab54868d6f22477269976b6edf62",
-    "public/site/renderer.js": "54b767706d8190f6833da1716e6ec172d1441585fe04aa17c1db312e8f3ec0bd"
+    "public/site/renderer.js": "ca28d8326314f68f7319442d35ef0b396af878859d867629f576c72c82bc04bf"
   },
   "contribution_table": "written (latest month 2026-10)",
   "results": {
@@ -80,6 +80,7 @@
         "m3_pct": 3.62575,
         "m6_pct": 2.98497,
         "months_dropped_by_filter": [
+          "2001-09",
           "2020-04"
         ],
         "bar_floor": -0.02
@@ -90,7 +91,9 @@
       "summary": {
         "latest_observation": "2026-10",
         "m1_pct": 3.56733,
-        "months_dropped_by_filter": [],
+        "months_dropped_by_filter": [
+          "2001-09"
+        ],
         "bar_floor": -0.04
       }
     },
@@ -109,7 +112,11 @@
         "m1_pct": 3.293,
         "m3_pct": 4.2729,
         "m6_pct": 3.55078,
-        "months_dropped_by_filter": [],
+        "months_dropped_by_filter": [
+          "2001-09",
+          "2008-10",
+          "2020-04"
+        ],
         "bar_floor": -0.03
       }
     },
@@ -152,10 +159,14 @@
         "core_goods_pp": 0.91612,
         "housing_pp": 0.53757,
         "core_services_ex_housing_pp": 1.67598,
-        "values_dropped_by_filter": [],
+        "values_dropped_by_filter": {
+          "Core services excluding housing": [
+            "2001-09"
+          ]
+        },
         "bar_floor": -0.02
       }
     }
   },
-  "build_seconds": 9.8
+  "build_seconds": 1.5
 }

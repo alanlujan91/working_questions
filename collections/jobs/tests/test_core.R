@@ -52,7 +52,7 @@ test_that("economic invariants: units, benchmark window, population definition",
   run <- load_run_long(latest_run())
   res <- prime_age_calc(to_wide_calendar(run, c("LNS11300060", "LNS12300060")))
   d <- res$data
-  expect_true(all(d$lfpr[!is.na(d$lfpr)] > 0.7 & d$lfpr[!is.na(d$lfpr)] < 0.95))   # fraction, prime-age plausible
+  expect_true(all(d$lfpr[!is.na(d$lfpr)] > 0.5 & d$lfpr[!is.na(d$lfpr)] < 0.95))   # fraction, prime-age plausible (1948+ starts ~0.65)
   expect_true(all(d$epop <= d$lfpr, na.rm = TRUE))                                   # employed share cannot exceed participation
   b2019 <- d |> filter(year(date) == 2019)
   expect_equal(res$benchmarks$lfpr, mean(b2019$lfpr), tolerance = 1e-12)

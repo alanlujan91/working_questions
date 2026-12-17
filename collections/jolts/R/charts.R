@@ -11,6 +11,13 @@ rows_of <- function(df, keys) {   # df has date + keys; NA values are omitted so
 ym <- function(d) format(d, "%Y-%m")
 credit <- function(cfg, source, notes = "") paste0(source, notes, " ", cfg$display$byline, ".")
 max_label <- function(start) paste0("Max (", format(as.Date(start), "%Y"), ")")
+jolts_history_windows <- function(min_date, disp_start, base_wins) {
+  min_yr <- as.integer(format(min_date, "%Y"))
+  disp_yr <- format(as.Date(disp_start), "%Y")
+  wins <- c(base_wins, list(list(id = disp_yr, label = paste("Since", disp_yr), start = format(as.Date(disp_start)))))
+  if (min_yr <= 2015L) wins <- c(wins, list(list(id = "2015", label = "Since 2015", start = "2015-01-01")))
+  c(wins, list(list(id = "max", label = max_label(min_date), start = NULL)))
+}
 # Months inside the plotted range where a plotted series has no value (the October 2025 household survey). Named in the caption.
 gap_months <- function(d, keys) { g <- as.Date(character()); for (k in keys) { v <- d$date[!is.na(d[[k]])]; if (length(v)) g <- c(g, d$date[d$date > min(v) & d$date < max(v) & is.na(d[[k]])]) }; sort(unique(g)) }
 
@@ -27,9 +34,9 @@ build_three_measures <- function(ctx, ch) {
   ur_mean <- if (!is.null(p$unrate_target)) check_unrate_window(ctx, p$baseline_start, p$baseline_end, p$unrate_target) else NULL
   base <- vapply(names(parts), \(k) baseline_mean(x[[k]], p$baseline_start, p$baseline_end, paste(k, "rate")), 0)
   d <- data.frame(date = x[[1]]$date, check.names = FALSE); for (k in names(parts)) d[[k]] <- x[[k]]$value
-  d <- d[d$date >= as.Date(p$display_start), ]
   last <- d[d$date == ctx$ref, ]
   if (nrow(last) != 1 || anyNA(last[names(parts)])) stop("Rates are unavailable for the reference month (", ym(ctx$ref), ").", call. = FALSE)
+  def_yr <- format(as.Date(p$display_start), "%Y")
   spec <- list(schema = 1L, id = ch$id, type = "line", title = ch$title_neutral,
     subtitle = "Total nonfarm. Hires and quits as a percent of employment; openings as a percent of employment plus openings.",
     caption = credit(cfg, "BLS, JOLTS, seasonally adjusted.", paste0(p$caption_note %||% "", preliminary_note(ctx, vapply(parts, \(s) s$id, "")))),
@@ -39,8 +46,8 @@ build_three_measures <- function(ctx, ch) {
       ref_lines = list(list(value = round(base[[k]], 4), label = p$baseline_label, color = measure_color[[k]], label_at = "start")))),
     legend = list(list(label = "Monthly rate", color = cl$grey), list(label = paste(p$baseline_legend, "average"), color = cl$grey, dash = "2,4")),
     y = list(suffix = "%", decimals = 1),
-    windows = list(list(id = "1y", label = "1 Year", months = 12), list(id = "3y", label = "3 Years", months = 36), list(id = "max", label = max_label(p$display_start), start = NULL)),
-    default_window = "max", data = rows_of(d, names(parts)))
+    windows = jolts_history_windows(d$date[1], p$display_start, list(list(id = "1y", label = "1 Year", months = 12), list(id = "3y", label = "3 Years", months = 36))),
+    default_window = def_yr, data = rows_of(d, names(parts)))
   list(spec = spec, csv = d, summary = c(list(latest_observation = ym(ctx$ref), baseline_window = paste(p$baseline_start, "to", p$baseline_end, "(inclusive)")),
     setNames(lapply(names(parts), \(k) last[[k]]), c("hires_rate_pct", "quits_rate_pct", "openings_rate_pct")),
     setNames(lapply(names(parts), \(k) round(base[[k]], 5)), c("hires_baseline_pct", "quits_baseline_pct", "openings_baseline_pct")),
@@ -62,9 +69,9 @@ build_openings_by_industry <- function(ctx, ch) {
   yr <- as.integer(p$baseline_year); bs <- sprintf("%d-01-01", yr); be <- sprintf("%d-12-01", yr)
   base <- vapply(labels, \(k) baseline_mean(x[[k]], bs, be, k), 0)
   d <- data.frame(date = x[[1]]$date, check.names = FALSE); for (k in labels) d[[k]] <- x[[k]]$value
-  d <- d[d$date >= as.Date(p$display_start), ]
   last <- d[d$date == ctx$ref, ]
   if (nrow(last) != 1 || anyNA(last[labels])) stop("Industry rates are unavailable for the reference month (", ym(ctx$ref), ").", call. = FALSE)
+  def_yr <- format(as.Date(p$display_start), "%Y")
   spec <- list(schema = 1L, id = ch$id, type = "line", title = ch$title_neutral,
     subtitle = switch(measure, JOR = "Job openings as a percent of employment plus job openings.", HIR = "Hires as a percent of employment.", QUR = "Quits as a percent of employment."),
     caption = credit(cfg, "BLS, JOLTS, seasonally adjusted.", preliminary_note(ctx, ids)),
@@ -73,8 +80,8 @@ build_openings_by_industry <- function(ctx, ch) {
       ref_lines = list(list(value = round(base[[k]], 4), label = paste(yr, "avg"), color = cl$coral, label_at = "start")))),
     legend = list(list(label = "Monthly rate", color = cl$navy), list(label = paste(yr, "average"), color = cl$coral, dash = "2,4")),
     facet_columns = 3L, png_layout = "natural", y = list(suffix = "%", decimals = 1),
-    windows = list(list(id = "1y", label = "1 Year", months = 12), list(id = "3y", label = "3 Years", months = 36), list(id = "max", label = max_label(p$display_start), start = NULL)),
-    default_window = "max", data = rows_of(d, labels))
+    windows = jolts_history_windows(d$date[1], p$display_start, list(list(id = "1y", label = "1 Year", months = 12), list(id = "3y", label = "3 Years", months = 36))),
+    default_window = def_yr, data = rows_of(d, labels))
   list(spec = spec, csv = d, summary = list(latest_observation = ym(ctx$ref), panels = length(labels), baseline_year = yr,
     latest_pct = as.list(setNames(unlist(last[labels]), labels)), baseline_pct = as.list(round(base, 5))))
 }
@@ -113,22 +120,27 @@ build_matching_efficiency <- function(ctx, ch) {
 build_openings_vs_unemployed <- function(ctx, ch) {
   p <- ch$params; cfg <- ctx$cfg; cl <- pal(cfg)
   stop_if_stale(get_series(ctx, cfg$series$jolts$openings_level$id), ctx$ref, "Job openings"); stop_if_stale(get_series(ctx, cfg$series$cps$unemployed$id), ctx$ref, "Unemployed")
-  d <- openings_vs_unemployed(ctx); d <- d[d$date >= as.Date(p$display_start), ]
+  d <- openings_vs_unemployed(ctx)
+  d <- d[!is.na(d$openings) | !is.na(d$unemployed), ]
   last <- d[d$date == ctx$ref, ]
   if (nrow(last) != 1 || anyNA(last[c("openings", "unemployed")])) stop("Openings or unemployed is unavailable for the reference month (", ym(ctx$ref), ").", call. = FALSE)
   gaps <- gap_months(d, c("unemployed", "openings"))
+  def_yr <- format(as.Date(p$display_start), "%Y")
   spec <- list(schema = 1L, id = ch$id, type = "line", title = ch$title_neutral,
-    subtitle = "Total nonfarm job openings and unemployed workers. Millions. Shading shows which is higher.",
+    subtitle = "Total nonfarm job openings and unemployed workers, millions. Shading shows which is higher.",
     caption = credit(cfg, "BLS, JOLTS and CPS, seasonally adjusted.", paste0(
       " Openings through ", format(max(d$date[!is.na(d$openings)]), "%B %Y"), if (nzchar(preliminary_note(ctx, cfg$series$jolts$openings_level$id))) " (preliminary)" else "",
       "; unemployed through ", format(max(d$date[!is.na(d$unemployed)]), "%B %Y"), ".",
       if (length(gaps)) paste0(" No ", paste(format(gaps, "%B %Y"), collapse = ", "), " household survey.") else "")),
-    series = list(list(key = "unemployed", label = "Unemployed workers", color = cl$coral), list(key = "openings", label = "Job openings", color = cl$navy)),
+    series = list(
+      list(key = "unemployed", label = "Unemployed workers", color = cl$coral, subtitle = "Unemployed workers, millions."),
+      list(key = "openings", label = "Job openings", color = cl$navy, subtitle = "Total nonfarm job openings, millions.")
+    ),
     difference_fill = list(opacity = 0.14),
     bridge_dates = as.list(unlist(cfg$display$bridge_dates)),   # display only, as on the jobs page
     y = list(decimals = 1), show_latest = TRUE,
-    windows = list(list(id = "1y", label = "1 Year", months = 12), list(id = "2y", label = "2 Years", months = 24), list(id = "max", label = max_label(p$display_start), start = NULL)),
-    default_window = "max", data = rows_of(d, c("unemployed", "openings")))
+    windows = jolts_history_windows(d$date[1], p$display_start, list(list(id = "1y", label = "1 Year", months = 12), list(id = "2y", label = "2 Years", months = 24))),
+    default_window = def_yr, data = rows_of(d, c("unemployed", "openings")))
   list(spec = spec, csv = d, summary = list(latest_observation = ym(ctx$ref), openings_millions = round(last$openings, 4), unemployed_millions = round(last$unemployed, 4),
     openings_per_unemployed = round(last$openings / last$unemployed, 4), unemployed_through = ym(max(d$date[!is.na(d$unemployed)])), months_without_unemployed = as.list(ym(gaps))))
 }

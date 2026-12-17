@@ -111,13 +111,438 @@
       "months": 36
     },
     {
+      "id": "2015",
+      "label": "Since 2015",
+      "start": "2015-01-01"
+    },
+    {
       "id": "max",
-      "label": "Max (2018)",
+      "label": "Max (2012)",
       "start": null
     }
   ],
   "default_window": "3y",
   "data": [
+    {
+      "date": "2012-03-01",
+      "Core goods": 0.2002,
+      "Shelter": 0.776,
+      "Rest of core services": 0.828
+    },
+    {
+      "date": "2012-04-01",
+      "Core goods": 0.1128,
+      "Shelter": 0.8579,
+      "Rest of core services": 0.7028
+    },
+    {
+      "date": "2012-05-01",
+      "Core goods": 0.2111,
+      "Shelter": 0.5794,
+      "Rest of core services": 0.4087
+    },
+    {
+      "date": "2012-06-01",
+      "Core goods": 0.1546,
+      "Shelter": 0.5315,
+      "Rest of core services": 0.9539
+    },
+    {
+      "date": "2012-07-01",
+      "Core goods": -0.0402,
+      "Shelter": 0.5002,
+      "Rest of core services": 0.8706
+    },
+    {
+      "date": "2012-08-01",
+      "Core goods": -0.3923,
+      "Shelter": 0.729,
+      "Rest of core services": 0.7751
+    },
+    {
+      "date": "2012-09-01",
+      "Core goods": 0.0879,
+      "Shelter": 0.8603,
+      "Rest of core services": 0.7319
+    },
+    {
+      "date": "2012-10-01",
+      "Core goods": 0.1534,
+      "Shelter": 0.8515,
+      "Rest of core services": 0.4288
+    },
+    {
+      "date": "2012-11-01",
+      "Core goods": 0.1489,
+      "Shelter": 0.5837,
+      "Rest of core services": 0.4419
+    },
+    {
+      "date": "2012-12-01",
+      "Core goods": -0.1455,
+      "Shelter": 0.6271,
+      "Rest of core services": 1.0727
+    },
+    {
+      "date": "2013-01-01",
+      "Core goods": 0.34,
+      "Shelter": 0.7316,
+      "Rest of core services": 1.0023
+    },
+    {
+      "date": "2013-02-01",
+      "Core goods": -0.146,
+      "Shelter": 0.8464,
+      "Rest of core services": 0.6745
+    },
+    {
+      "date": "2013-03-01",
+      "Core goods": -0.4595,
+      "Shelter": 0.6647,
+      "Rest of core services": 0.6336
+    },
+    {
+      "date": "2013-04-01",
+      "Core goods": -0.1032,
+      "Shelter": 0.7303,
+      "Rest of core services": -0.519
+    },
+    {
+      "date": "2013-05-01",
+      "Core goods": -0.0876,
+      "Shelter": 0.8486,
+      "Rest of core services": -0.1103
+    },
+    {
+      "date": "2013-06-01",
+      "Core goods": 0.0969,
+      "Shelter": 0.7745,
+      "Rest of core services": 0.5664
+    },
+    {
+      "date": "2013-07-01",
+      "Core goods": 0.1312,
+      "Shelter": 0.6393,
+      "Rest of core services": 1.2745
+    },
+    {
+      "date": "2013-08-01",
+      "Core goods": -0.0299,
+      "Shelter": 0.8993,
+      "Rest of core services": 0.9354
+    },
+    {
+      "date": "2013-09-01",
+      "Core goods": -0.0094,
+      "Shelter": 0.666,
+      "Rest of core services": 0.7634
+    },
+    {
+      "date": "2013-10-01",
+      "Core goods": -0.03,
+      "Shelter": 0.5232,
+      "Rest of core services": 0.3945
+    },
+    {
+      "date": "2013-11-01",
+      "Core goods": 0.1395,
+      "Shelter": 1.1769,
+      "Rest of core services": 0.3288
+    },
+    {
+      "date": "2013-12-01",
+      "Core goods": 0.2024,
+      "Shelter": 1.0616,
+      "Rest of core services": 0.358
+    },
+    {
+      "date": "2014-01-01",
+      "Core goods": -0.5505,
+      "Shelter": 0.9628,
+      "Rest of core services": 0.408
+    },
+    {
+      "date": "2014-02-01",
+      "Core goods": -0.3545,
+      "Shelter": 0.8511,
+      "Rest of core services": 0.4052
+    },
+    {
+      "date": "2014-03-01",
+      "Core goods": -0.168,
+      "Shelter": 1.1624,
+      "Rest of core services": 0.6876
+    },
+    {
+      "date": "2014-04-01",
+      "Core goods": 0.0544,
+      "Shelter": 0.911,
+      "Rest of core services": 0.7369
+    },
+    {
+      "date": "2014-05-01",
+      "Core goods": 0.0352,
+      "Shelter": 1.1312,
+      "Rest of core services": 0.6257
+    },
+    {
+      "date": "2014-06-01",
+      "Core goods": 0.1385,
+      "Shelter": 0.6164,
+      "Rest of core services": 0.4752
+    },
+    {
+      "date": "2014-07-01",
+      "Core goods": -0.1345,
+      "Shelter": 1.0545,
+      "Rest of core services": 0.4693
+    },
+    {
+      "date": "2014-08-01",
+      "Core goods": -0.1876,
+      "Shelter": 0.8553,
+      "Rest of core services": 0.1515
+    },
+    {
+      "date": "2014-09-01",
+      "Core goods": 0.2741,
+      "Shelter": 0.8894,
+      "Rest of core services": 0.2903
+    },
+    {
+      "date": "2014-10-01",
+      "Core goods": 0.1064,
+      "Shelter": 0.8698,
+      "Rest of core services": 0.5987
+    },
+    {
+      "date": "2014-11-01",
+      "Core goods": -0.531,
+      "Shelter": 1.0066,
+      "Rest of core services": 0.5184
+    },
+    {
+      "date": "2014-12-01",
+      "Core goods": -0.447,
+      "Shelter": 0.8026,
+      "Rest of core services": 0.2071
+    },
+    {
+      "date": "2015-01-01",
+      "Core goods": -0.7566,
+      "Shelter": 1.1015,
+      "Rest of core services": 0.5985
+    },
+    {
+      "date": "2015-02-01",
+      "Core goods": 0.361,
+      "Shelter": 1.0247,
+      "Rest of core services": 0.005
+    },
+    {
+      "date": "2015-03-01",
+      "Core goods": 0.4688,
+      "Shelter": 1.1365,
+      "Rest of core services": 0.6852
+    },
+    {
+      "date": "2015-04-01",
+      "Core goods": 0.2148,
+      "Shelter": 1.0685,
+      "Rest of core services": 1.023
+    },
+    {
+      "date": "2015-05-01",
+      "Core goods": 0.0192,
+      "Shelter": 0.7443,
+      "Rest of core services": 0.5852
+    },
+    {
+      "date": "2015-06-01",
+      "Core goods": -0.2589,
+      "Shelter": 1.0822,
+      "Rest of core services": 0.6892
+    },
+    {
+      "date": "2015-07-01",
+      "Core goods": -0.2037,
+      "Shelter": 1.4862,
+      "Rest of core services": 0.6084
+    },
+    {
+      "date": "2015-08-01",
+      "Core goods": -0.2609,
+      "Shelter": 0.8396,
+      "Rest of core services": 0.3322
+    },
+    {
+      "date": "2015-09-01",
+      "Core goods": 0.1548,
+      "Shelter": 1.1603,
+      "Rest of core services": 0.6234
+    },
+    {
+      "date": "2015-10-01",
+      "Core goods": -0.4025,
+      "Shelter": 0.9844,
+      "Rest of core services": 1.1911
+    },
+    {
+      "date": "2015-11-01",
+      "Core goods": -0.2622,
+      "Shelter": 0.9963,
+      "Rest of core services": 1.0311
+    },
+    {
+      "date": "2015-12-01",
+      "Core goods": -0.157,
+      "Shelter": 0.9259,
+      "Rest of core services": 0.5328
+    },
+    {
+      "date": "2016-01-01",
+      "Core goods": -0.4001,
+      "Shelter": 1.3233,
+      "Rest of core services": 0.7163
+    },
+    {
+      "date": "2016-02-01",
+      "Core goods": 0.4834,
+      "Shelter": 1.113,
+      "Rest of core services": 0.6249
+    },
+    {
+      "date": "2016-03-01",
+      "Core goods": -0.1236,
+      "Shelter": 0.8745,
+      "Rest of core services": 0.8214
+    },
+    {
+      "date": "2016-04-01",
+      "Core goods": 0.3078,
+      "Shelter": 1.0279,
+      "Rest of core services": 1.1211
+    },
+    {
+      "date": "2016-05-01",
+      "Core goods": 0.0437,
+      "Shelter": 1.4042,
+      "Rest of core services": 0.8694
+    },
+    {
+      "date": "2016-06-01",
+      "Core goods": -0.5806,
+      "Shelter": 1.3456,
+      "Rest of core services": 0.8329
+    },
+    {
+      "date": "2016-07-01",
+      "Core goods": -0.4421,
+      "Shelter": 0.9797,
+      "Rest of core services": 0.4955
+    },
+    {
+      "date": "2016-08-01",
+      "Core goods": 0.1935,
+      "Shelter": 1.1745,
+      "Rest of core services": 0.7657
+    },
+    {
+      "date": "2016-09-01",
+      "Core goods": 0.4226,
+      "Shelter": 1.3962,
+      "Rest of core services": -0.1828
+    },
+    {
+      "date": "2016-10-01",
+      "Core goods": -0.2295,
+      "Shelter": 1.4018,
+      "Rest of core services": 0.0595
+    },
+    {
+      "date": "2016-11-01",
+      "Core goods": -0.8509,
+      "Shelter": 1.1766,
+      "Rest of core services": 0.8333
+    },
+    {
+      "date": "2016-12-01",
+      "Core goods": -0.2466,
+      "Shelter": 1.1633,
+      "Rest of core services": 0.8142
+    },
+    {
+      "date": "2017-01-01",
+      "Core goods": 0.3315,
+      "Shelter": 0.973,
+      "Rest of core services": 1.0085
+    },
+    {
+      "date": "2017-02-01",
+      "Core goods": 0.0854,
+      "Shelter": 1.0664,
+      "Rest of core services": 0.8702
+    },
+    {
+      "date": "2017-03-01",
+      "Core goods": 0.0095,
+      "Shelter": 0.6432,
+      "Rest of core services": -0.8707
+    },
+    {
+      "date": "2017-04-01",
+      "Core goods": -0.1157,
+      "Shelter": 1.001,
+      "Rest of core services": 0.1572
+    },
+    {
+      "date": "2017-05-01",
+      "Core goods": -0.5134,
+      "Shelter": 0.9854,
+      "Rest of core services": 0.3277
+    },
+    {
+      "date": "2017-06-01",
+      "Core goods": -0.2635,
+      "Shelter": 1.0315,
+      "Rest of core services": 0.4924
+    },
+    {
+      "date": "2017-07-01",
+      "Core goods": -0.3677,
+      "Shelter": 0.6294,
+      "Rest of core services": 0.5902
+    },
+    {
+      "date": "2017-08-01",
+      "Core goods": -0.345,
+      "Shelter": 1.6858,
+      "Rest of core services": 0.635
+    },
+    {
+      "date": "2017-09-01",
+      "Core goods": -0.5724,
+      "Shelter": 1.1016,
+      "Rest of core services": 0.551
+    },
+    {
+      "date": "2017-10-01",
+      "Core goods": 0.4865,
+      "Shelter": 1.4999,
+      "Rest of core services": 0.7336
+    },
+    {
+      "date": "2017-11-01",
+      "Core goods": -0.2908,
+      "Shelter": 0.8354,
+      "Rest of core services": 0.3926
+    },
+    {
+      "date": "2017-12-01",
+      "Core goods": 0.0125,
+      "Shelter": 1.3553,
+      "Rest of core services": 0.7325
+    },
     {
       "date": "2018-01-01",
       "Core goods": 0.8333,

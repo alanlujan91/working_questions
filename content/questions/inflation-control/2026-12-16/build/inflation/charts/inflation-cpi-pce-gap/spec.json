@@ -1,0 +1,6612 @@
+{
+  "schema": 1,
+  "id": "inflation-cpi-pce-gap",
+  "type": "line",
+  "title": "Core CPI vs. core PCE: a rare inversion",
+  "subtitle": "Twelve-month percent change in core consumer prices.",
+  "caption": "BEA (U20404) and BLS (CPI-U), seasonally adjusted. October 2025 CPI omitted. Mike Konczal.",
+  "data": [
+    {
+      "date": "1960-01-01",
+      "core_pce": 2.07,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.01,
+      "spread": -0.06
+    },
+    {
+      "date": "1960-02-01",
+      "core_pce": 2.19,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.34,
+      "spread": 0.15
+    },
+    {
+      "date": "1960-03-01",
+      "core_pce": 2.07,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2,
+      "spread": -0.07
+    },
+    {
+      "date": "1960-04-01",
+      "core_pce": 2,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2,
+      "spread": 0
+    },
+    {
+      "date": "1960-05-01",
+      "core_pce": 2.05,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.66,
+      "spread": -0.39
+    },
+    {
+      "date": "1960-06-01",
+      "core_pce": 1.8,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.66,
+      "spread": -0.14
+    },
+    {
+      "date": "1960-07-01",
+      "core_pce": 1.74,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.32,
+      "spread": -0.42
+    },
+    {
+      "date": "1960-08-01",
+      "core_pce": 1.73,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.32,
+      "spread": -0.41
+    },
+    {
+      "date": "1960-09-01",
+      "core_pce": 1.54,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 0.99,
+      "spread": -0.55
+    },
+    {
+      "date": "1960-10-01",
+      "core_pce": 1.43,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.32,
+      "spread": -0.11
+    },
+    {
+      "date": "1960-11-01",
+      "core_pce": 1.51,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.32,
+      "spread": -0.19
+    },
+    {
+      "date": "1960-12-01",
+      "core_pce": 1.33,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 0.66,
+      "spread": -0.67
+    },
+    {
+      "date": "1961-01-01",
+      "core_pce": 1.33,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 0.98,
+      "spread": -0.35
+    },
+    {
+      "date": "1961-02-01",
+      "core_pce": 1.24,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 0.65,
+      "spread": -0.59
+    },
+    {
+      "date": "1961-03-01",
+      "core_pce": 1.26,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 0.98,
+      "spread": -0.28
+    },
+    {
+      "date": "1961-04-01",
+      "core_pce": 1.22,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 0.98,
+      "spread": -0.24
+    },
+    {
+      "date": "1961-05-01",
+      "core_pce": 1.18,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 0.98,
+      "spread": -0.2
+    },
+    {
+      "date": "1961-06-01",
+      "core_pce": 1.28,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 0.98,
+      "spread": -0.3
+    },
+    {
+      "date": "1961-07-01",
+      "core_pce": 1.25,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.31,
+      "spread": 0.06
+    },
+    {
+      "date": "1961-08-01",
+      "core_pce": 1.21,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.63,
+      "spread": 0.42
+    },
+    {
+      "date": "1961-09-01",
+      "core_pce": 1.33,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.63,
+      "spread": 0.3
+    },
+    {
+      "date": "1961-10-01",
+      "core_pce": 1.31,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 0.97,
+      "spread": -0.34
+    },
+    {
+      "date": "1961-11-01",
+      "core_pce": 1.05,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.3,
+      "spread": 0.25
+    },
+    {
+      "date": "1961-12-01",
+      "core_pce": 1.17,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.63,
+      "spread": 0.46
+    },
+    {
+      "date": "1962-01-01",
+      "core_pce": 1.27,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.3,
+      "spread": 0.03
+    },
+    {
+      "date": "1962-02-01",
+      "core_pce": 1.33,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.3,
+      "spread": -0.03
+    },
+    {
+      "date": "1962-03-01",
+      "core_pce": 1.54,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.29,
+      "spread": -0.25
+    },
+    {
+      "date": "1962-04-01",
+      "core_pce": 1.42,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.29,
+      "spread": -0.13
+    },
+    {
+      "date": "1962-05-01",
+      "core_pce": 1.43,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.62,
+      "spread": 0.19
+    },
+    {
+      "date": "1962-06-01",
+      "core_pce": 1.46,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.29,
+      "spread": -0.17
+    },
+    {
+      "date": "1962-07-01",
+      "core_pce": 1.39,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.29,
+      "spread": -0.1
+    },
+    {
+      "date": "1962-08-01",
+      "core_pce": 1.3,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.29,
+      "spread": -0.01
+    },
+    {
+      "date": "1962-09-01",
+      "core_pce": 1.3,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.29,
+      "spread": -0.01
+    },
+    {
+      "date": "1962-10-01",
+      "core_pce": 1.26,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.29,
+      "spread": 0.03
+    },
+    {
+      "date": "1962-11-01",
+      "core_pce": 1.31,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 0.96,
+      "spread": -0.35
+    },
+    {
+      "date": "1962-12-01",
+      "core_pce": 1.26,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.28,
+      "spread": 0.02
+    },
+    {
+      "date": "1963-01-01",
+      "core_pce": 1.33,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 0.96,
+      "spread": -0.37
+    },
+    {
+      "date": "1963-02-01",
+      "core_pce": 1.28,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.28,
+      "spread": 0
+    },
+    {
+      "date": "1963-03-01",
+      "core_pce": 1.1,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.28,
+      "spread": 0.18
+    },
+    {
+      "date": "1963-04-01",
+      "core_pce": 1.21,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.28,
+      "spread": 0.07
+    },
+    {
+      "date": "1963-05-01",
+      "core_pce": 1.25,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 0.96,
+      "spread": -0.29
+    },
+    {
+      "date": "1963-06-01",
+      "core_pce": 1.24,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.27,
+      "spread": 0.03
+    },
+    {
+      "date": "1963-07-01",
+      "core_pce": 1.24,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.27,
+      "spread": 0.03
+    },
+    {
+      "date": "1963-08-01",
+      "core_pce": 1.32,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.27,
+      "spread": -0.05
+    },
+    {
+      "date": "1963-09-01",
+      "core_pce": 1.3,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.27,
+      "spread": -0.03
+    },
+    {
+      "date": "1963-10-01",
+      "core_pce": 1.54,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.59,
+      "spread": 0.05
+    },
+    {
+      "date": "1963-11-01",
+      "core_pce": 1.55,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.59,
+      "spread": 0.04
+    },
+    {
+      "date": "1963-12-01",
+      "core_pce": 1.67,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.58,
+      "spread": -0.09
+    },
+    {
+      "date": "1964-01-01",
+      "core_pce": 1.62,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.22,
+      "spread": 0.6
+    },
+    {
+      "date": "1964-02-01",
+      "core_pce": 1.69,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.9,
+      "spread": 0.21
+    },
+    {
+      "date": "1964-03-01",
+      "core_pce": 1.73,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.58,
+      "spread": -0.15
+    },
+    {
+      "date": "1964-04-01",
+      "core_pce": 1.7,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.58,
+      "spread": -0.12
+    },
+    {
+      "date": "1964-05-01",
+      "core_pce": 1.6,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.58,
+      "spread": -0.02
+    },
+    {
+      "date": "1964-06-01",
+      "core_pce": 1.5,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.57,
+      "spread": 0.07
+    },
+    {
+      "date": "1964-07-01",
+      "core_pce": 1.51,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.57,
+      "spread": 0.06
+    },
+    {
+      "date": "1964-08-01",
+      "core_pce": 1.55,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.25,
+      "spread": -0.3
+    },
+    {
+      "date": "1964-09-01",
+      "core_pce": 1.41,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.25,
+      "spread": -0.16
+    },
+    {
+      "date": "1964-10-01",
+      "core_pce": 1.22,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.25,
+      "spread": 0.03
+    },
+    {
+      "date": "1964-11-01",
+      "core_pce": 1.28,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.56,
+      "spread": 0.28
+    },
+    {
+      "date": "1964-12-01",
+      "core_pce": 1.28,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.25,
+      "spread": -0.03
+    },
+    {
+      "date": "1965-01-01",
+      "core_pce": 1.27,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.24,
+      "spread": -0.03
+    },
+    {
+      "date": "1965-02-01",
+      "core_pce": 1.2,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.24,
+      "spread": 0.04
+    },
+    {
+      "date": "1965-03-01",
+      "core_pce": 1.16,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.24,
+      "spread": 0.08
+    },
+    {
+      "date": "1965-04-01",
+      "core_pce": 1.19,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.55,
+      "spread": 0.36
+    },
+    {
+      "date": "1965-05-01",
+      "core_pce": 1.29,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.55,
+      "spread": 0.26
+    },
+    {
+      "date": "1965-06-01",
+      "core_pce": 1.2,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.24,
+      "spread": 0.04
+    },
+    {
+      "date": "1965-07-01",
+      "core_pce": 1.19,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.24,
+      "spread": 0.05
+    },
+    {
+      "date": "1965-08-01",
+      "core_pce": 1.25,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.24,
+      "spread": -0.01
+    },
+    {
+      "date": "1965-09-01",
+      "core_pce": 1.33,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.55,
+      "spread": 0.22
+    },
+    {
+      "date": "1965-10-01",
+      "core_pce": 1.25,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.23,
+      "spread": -0.02
+    },
+    {
+      "date": "1965-11-01",
+      "core_pce": 1.3,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.23,
+      "spread": -0.07
+    },
+    {
+      "date": "1965-12-01",
+      "core_pce": 1.46,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.54,
+      "spread": 0.08
+    },
+    {
+      "date": "1966-01-01",
+      "core_pce": 1.35,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.23,
+      "spread": -0.12
+    },
+    {
+      "date": "1966-02-01",
+      "core_pce": 1.48,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.53,
+      "spread": 0.05
+    },
+    {
+      "date": "1966-03-01",
+      "core_pce": 1.55,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.53,
+      "spread": -0.02
+    },
+    {
+      "date": "1966-04-01",
+      "core_pce": 1.8,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 1.83,
+      "spread": 0.03
+    },
+    {
+      "date": "1966-05-01",
+      "core_pce": 1.88,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.14,
+      "spread": 0.26
+    },
+    {
+      "date": "1966-06-01",
+      "core_pce": 2.23,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.45,
+      "spread": 0.22
+    },
+    {
+      "date": "1966-07-01",
+      "core_pce": 2.43,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.75,
+      "spread": 0.32
+    },
+    {
+      "date": "1966-08-01",
+      "core_pce": 2.43,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.06,
+      "spread": 0.63
+    },
+    {
+      "date": "1966-09-01",
+      "core_pce": 2.62,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.05,
+      "spread": 0.43
+    },
+    {
+      "date": "1966-10-01",
+      "core_pce": 2.99,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.66,
+      "spread": 0.67
+    },
+    {
+      "date": "1966-11-01",
+      "core_pce": 3.06,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.34,
+      "spread": 0.28
+    },
+    {
+      "date": "1966-12-01",
+      "core_pce": 3.06,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.33,
+      "spread": 0.27
+    },
+    {
+      "date": "1967-01-01",
+      "core_pce": 3.12,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.64,
+      "spread": 0.52
+    },
+    {
+      "date": "1967-02-01",
+      "core_pce": 3.06,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.32,
+      "spread": 0.26
+    },
+    {
+      "date": "1967-03-01",
+      "core_pce": 3.08,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.63,
+      "spread": 0.55
+    },
+    {
+      "date": "1967-04-01",
+      "core_pce": 3,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.3,
+      "spread": 0.3
+    },
+    {
+      "date": "1967-05-01",
+      "core_pce": 2.95,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.29,
+      "spread": 0.34
+    },
+    {
+      "date": "1967-06-01",
+      "core_pce": 2.88,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.28,
+      "spread": 0.4
+    },
+    {
+      "date": "1967-07-01",
+      "core_pce": 2.92,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.27,
+      "spread": 0.35
+    },
+    {
+      "date": "1967-08-01",
+      "core_pce": 3.05,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.56,
+      "spread": 0.51
+    },
+    {
+      "date": "1967-09-01",
+      "core_pce": 3.1,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.55,
+      "spread": 0.45
+    },
+    {
+      "date": "1967-10-01",
+      "core_pce": 3.15,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.24,
+      "spread": 0.09
+    },
+    {
+      "date": "1967-11-01",
+      "core_pce": 3.22,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.53,
+      "spread": 0.31
+    },
+    {
+      "date": "1967-12-01",
+      "core_pce": 3.16,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.81,
+      "spread": 0.65
+    },
+    {
+      "date": "1968-01-01",
+      "core_pce": 3.52,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.8,
+      "spread": 0.28
+    },
+    {
+      "date": "1968-02-01",
+      "core_pce": 3.78,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.39,
+      "spread": 0.61
+    },
+    {
+      "date": "1968-03-01",
+      "core_pce": 4.03,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.37,
+      "spread": 0.34
+    },
+    {
+      "date": "1968-04-01",
+      "core_pce": 4.13,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.36,
+      "spread": 0.23
+    },
+    {
+      "date": "1968-05-01",
+      "core_pce": 4.29,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.35,
+      "spread": 0.06
+    },
+    {
+      "date": "1968-06-01",
+      "core_pce": 4.44,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.62,
+      "spread": 0.18
+    },
+    {
+      "date": "1968-07-01",
+      "core_pce": 4.43,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.9,
+      "spread": 0.47
+    },
+    {
+      "date": "1968-08-01",
+      "core_pce": 4.52,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.58,
+      "spread": 0.06
+    },
+    {
+      "date": "1968-09-01",
+      "core_pce": 4.57,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.86,
+      "spread": 0.29
+    },
+    {
+      "date": "1968-10-01",
+      "core_pce": 4.6,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.13,
+      "spread": 0.53
+    },
+    {
+      "date": "1968-11-01",
+      "core_pce": 4.67,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.4,
+      "spread": 0.73
+    },
+    {
+      "date": "1968-12-01",
+      "core_pce": 4.72,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.08,
+      "spread": 0.36
+    },
+    {
+      "date": "1969-01-01",
+      "core_pce": 4.65,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.07,
+      "spread": 0.42
+    },
+    {
+      "date": "1969-02-01",
+      "core_pce": 4.56,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.32,
+      "spread": 0.76
+    },
+    {
+      "date": "1969-03-01",
+      "core_pce": 4.63,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.59,
+      "spread": 0.96
+    },
+    {
+      "date": "1969-04-01",
+      "core_pce": 4.65,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.13,
+      "spread": 1.48
+    },
+    {
+      "date": "1969-05-01",
+      "core_pce": 4.68,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.83,
+      "spread": 1.15
+    },
+    {
+      "date": "1969-06-01",
+      "core_pce": 4.63,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.8,
+      "spread": 1.17
+    },
+    {
+      "date": "1969-07-01",
+      "core_pce": 4.76,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.77,
+      "spread": 1.01
+    },
+    {
+      "date": "1969-08-01",
+      "core_pce": 4.65,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.03,
+      "spread": 1.38
+    },
+    {
+      "date": "1969-09-01",
+      "core_pce": 4.65,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.99,
+      "spread": 1.34
+    },
+    {
+      "date": "1969-10-01",
+      "core_pce": 4.67,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.96,
+      "spread": 1.29
+    },
+    {
+      "date": "1969-11-01",
+      "core_pce": 4.67,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.66,
+      "spread": 0.99
+    },
+    {
+      "date": "1969-12-01",
+      "core_pce": 4.75,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.91,
+      "spread": 1.16
+    },
+    {
+      "date": "1970-01-01",
+      "core_pce": 4.7,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.17,
+      "spread": 1.47
+    },
+    {
+      "date": "1970-02-01",
+      "core_pce": 4.74,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.85,
+      "spread": 1.11
+    },
+    {
+      "date": "1970-03-01",
+      "core_pce": 4.64,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.08,
+      "spread": 1.44
+    },
+    {
+      "date": "1970-04-01",
+      "core_pce": 4.65,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.04,
+      "spread": 1.39
+    },
+    {
+      "date": "1970-05-01",
+      "core_pce": 4.61,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.3,
+      "spread": 1.69
+    },
+    {
+      "date": "1970-06-01",
+      "core_pce": 4.62,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.53,
+      "spread": 1.91
+    },
+    {
+      "date": "1970-07-01",
+      "core_pce": 4.53,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.23,
+      "spread": 1.7
+    },
+    {
+      "date": "1970-08-01",
+      "core_pce": 4.6,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.2,
+      "spread": 1.6
+    },
+    {
+      "date": "1970-09-01",
+      "core_pce": 4.62,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.17,
+      "spread": 1.55
+    },
+    {
+      "date": "1970-10-01",
+      "core_pce": 4.68,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.14,
+      "spread": 1.46
+    },
+    {
+      "date": "1970-11-01",
+      "core_pce": 4.82,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.63,
+      "spread": 1.81
+    },
+    {
+      "date": "1970-12-01",
+      "core_pce": 4.96,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.6,
+      "spread": 1.64
+    },
+    {
+      "date": "1971-01-01",
+      "core_pce": 5.03,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.31,
+      "spread": 1.28
+    },
+    {
+      "date": "1971-02-01",
+      "core_pce": 5.02,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.03,
+      "spread": 1.01
+    },
+    {
+      "date": "1971-03-01",
+      "core_pce": 4.97,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.24,
+      "spread": 0.27
+    },
+    {
+      "date": "1971-04-01",
+      "core_pce": 4.95,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.95,
+      "spread": 0
+    },
+    {
+      "date": "1971-05-01",
+      "core_pce": 5.03,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.19,
+      "spread": 0.16
+    },
+    {
+      "date": "1971-06-01",
+      "core_pce": 5.07,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.9,
+      "spread": -0.17
+    },
+    {
+      "date": "1971-07-01",
+      "core_pce": 5.07,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.89,
+      "spread": -0.18
+    },
+    {
+      "date": "1971-08-01",
+      "core_pce": 4.86,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.62,
+      "spread": -0.24
+    },
+    {
+      "date": "1971-09-01",
+      "core_pce": 4.59,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.12,
+      "spread": -0.47
+    },
+    {
+      "date": "1971-10-01",
+      "core_pce": 4.24,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.86,
+      "spread": -0.38
+    },
+    {
+      "date": "1971-11-01",
+      "core_pce": 3.94,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.35,
+      "spread": -0.59
+    },
+    {
+      "date": "1971-12-01",
+      "core_pce": 3.75,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.1,
+      "spread": -0.65
+    },
+    {
+      "date": "1972-01-01",
+      "core_pce": 3.78,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.33,
+      "spread": -0.45
+    },
+    {
+      "date": "1972-02-01",
+      "core_pce": 3.67,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.32,
+      "spread": -0.35
+    },
+    {
+      "date": "1972-03-01",
+      "core_pce": 3.54,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.32,
+      "spread": -0.22
+    },
+    {
+      "date": "1972-04-01",
+      "core_pce": 3.39,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.3,
+      "spread": -0.09
+    },
+    {
+      "date": "1972-05-01",
+      "core_pce": 3.18,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.05,
+      "spread": -0.13
+    },
+    {
+      "date": "1972-06-01",
+      "core_pce": 2.98,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.8,
+      "spread": -0.18
+    },
+    {
+      "date": "1972-07-01",
+      "core_pce": 2.88,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.8,
+      "spread": -0.08
+    },
+    {
+      "date": "1972-08-01",
+      "core_pce": 2.96,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.02,
+      "spread": 0.06
+    },
+    {
+      "date": "1972-09-01",
+      "core_pce": 3.13,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.02,
+      "spread": -0.11
+    },
+    {
+      "date": "1972-10-01",
+      "core_pce": 3.03,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.02,
+      "spread": -0.01
+    },
+    {
+      "date": "1972-11-01",
+      "core_pce": 3.07,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.78,
+      "spread": -0.29
+    },
+    {
+      "date": "1972-12-01",
+      "core_pce": 3.05,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3,
+      "spread": -0.05
+    },
+    {
+      "date": "1973-01-01",
+      "core_pce": 2.68,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.53,
+      "spread": -0.15
+    },
+    {
+      "date": "1973-02-01",
+      "core_pce": 2.73,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.75,
+      "spread": 0.02
+    },
+    {
+      "date": "1973-03-01",
+      "core_pce": 2.94,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.21,
+      "spread": 0.27
+    },
+    {
+      "date": "1973-04-01",
+      "core_pce": 3.3,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.97,
+      "spread": -0.33
+    },
+    {
+      "date": "1973-05-01",
+      "core_pce": 3.46,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.19,
+      "spread": -0.27
+    },
+    {
+      "date": "1973-06-01",
+      "core_pce": 3.69,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.18,
+      "spread": -0.51
+    },
+    {
+      "date": "1973-07-01",
+      "core_pce": 3.84,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.17,
+      "spread": -0.67
+    },
+    {
+      "date": "1973-08-01",
+      "core_pce": 4.1,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.16,
+      "spread": -0.94
+    },
+    {
+      "date": "1973-09-01",
+      "core_pce": 4.28,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 3.84,
+      "spread": -0.44
+    },
+    {
+      "date": "1973-10-01",
+      "core_pce": 4.62,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.28,
+      "spread": -0.34
+    },
+    {
+      "date": "1973-11-01",
+      "core_pce": 4.85,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.73,
+      "spread": -0.12
+    },
+    {
+      "date": "1973-12-01",
+      "core_pce": 5.12,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 4.71,
+      "spread": -0.41
+    },
+    {
+      "date": "1974-01-01",
+      "core_pce": 5.57,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.16,
+      "spread": -0.41
+    },
+    {
+      "date": "1974-02-01",
+      "core_pce": 5.91,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.36,
+      "spread": -0.55
+    },
+    {
+      "date": "1974-03-01",
+      "core_pce": 6.3,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.78,
+      "spread": -0.52
+    },
+    {
+      "date": "1974-04-01",
+      "core_pce": 6.48,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.21,
+      "spread": -0.27
+    },
+    {
+      "date": "1974-05-01",
+      "core_pce": 7.09,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 7.06,
+      "spread": -0.03
+    },
+    {
+      "date": "1974-06-01",
+      "core_pce": 7.72,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 7.93,
+      "spread": 0.21
+    },
+    {
+      "date": "1974-07-01",
+      "core_pce": 8.22,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 8.79,
+      "spread": 0.57
+    },
+    {
+      "date": "1974-08-01",
+      "core_pce": 8.75,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 9.85,
+      "spread": 1.1
+    },
+    {
+      "date": "1974-09-01",
+      "core_pce": 9.18,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 10.22,
+      "spread": 1.04
+    },
+    {
+      "date": "1974-10-01",
+      "core_pce": 9.61,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 10.58,
+      "spread": 0.97
+    },
+    {
+      "date": "1974-11-01",
+      "core_pce": 9.88,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 10.97,
+      "spread": 1.09
+    },
+    {
+      "date": "1974-12-01",
+      "core_pce": 10.04,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 11.35,
+      "spread": 1.31
+    },
+    {
+      "date": "1975-01-01",
+      "core_pce": 10.14,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 11.51,
+      "spread": 1.37
+    },
+    {
+      "date": "1975-02-01",
+      "core_pce": 10.22,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 11.86,
+      "spread": 1.64
+    },
+    {
+      "date": "1975-03-01",
+      "core_pce": 9.94,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 11.34,
+      "spread": 1.4
+    },
+    {
+      "date": "1975-04-01",
+      "core_pce": 9.65,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 11.27,
+      "spread": 1.62
+    },
+    {
+      "date": "1975-05-01",
+      "core_pce": 9.07,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 10.31,
+      "spread": 1.24
+    },
+    {
+      "date": "1975-06-01",
+      "core_pce": 8.49,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 9.8,
+      "spread": 1.31
+    },
+    {
+      "date": "1975-07-01",
+      "core_pce": 8.2,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 9.09,
+      "spread": 0.89
+    },
+    {
+      "date": "1975-08-01",
+      "core_pce": 7.54,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 7.97,
+      "spread": 0.43
+    },
+    {
+      "date": "1975-09-01",
+      "core_pce": 7.16,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 7.5,
+      "spread": 0.34
+    },
+    {
+      "date": "1975-10-01",
+      "core_pce": 6.86,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 7.03,
+      "spread": 0.17
+    },
+    {
+      "date": "1975-11-01",
+      "core_pce": 6.78,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.98,
+      "spread": 0.2
+    },
+    {
+      "date": "1975-12-01",
+      "core_pce": 6.68,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.73,
+      "spread": 0.05
+    },
+    {
+      "date": "1976-01-01",
+      "core_pce": 6.6,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.88,
+      "spread": 0.28
+    },
+    {
+      "date": "1976-02-01",
+      "core_pce": 6.28,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.44,
+      "spread": 0.16
+    },
+    {
+      "date": "1976-03-01",
+      "core_pce": 6.07,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.6,
+      "spread": 0.53
+    },
+    {
+      "date": "1976-04-01",
+      "core_pce": 5.97,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.38,
+      "spread": 0.41
+    },
+    {
+      "date": "1976-05-01",
+      "core_pce": 6.02,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.54,
+      "spread": 0.52
+    },
+    {
+      "date": "1976-06-01",
+      "core_pce": 5.94,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.32,
+      "spread": 0.38
+    },
+    {
+      "date": "1976-07-01",
+      "core_pce": 5.87,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.67,
+      "spread": 0.8
+    },
+    {
+      "date": "1976-08-01",
+      "core_pce": 6.11,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.83,
+      "spread": 0.72
+    },
+    {
+      "date": "1976-09-01",
+      "core_pce": 6.16,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.79,
+      "spread": 0.63
+    },
+    {
+      "date": "1976-10-01",
+      "core_pce": 6.15,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.75,
+      "spread": 0.6
+    },
+    {
+      "date": "1976-11-01",
+      "core_pce": 5.93,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.34,
+      "spread": 0.41
+    },
+    {
+      "date": "1976-12-01",
+      "core_pce": 5.86,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.13,
+      "spread": 0.27
+    },
+    {
+      "date": "1977-01-01",
+      "core_pce": 5.97,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.08,
+      "spread": 0.11
+    },
+    {
+      "date": "1977-02-01",
+      "core_pce": 6.19,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.23,
+      "spread": 0.04
+    },
+    {
+      "date": "1977-03-01",
+      "core_pce": 6.29,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.19,
+      "spread": -0.1
+    },
+    {
+      "date": "1977-04-01",
+      "core_pce": 6.4,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.35,
+      "spread": -0.05
+    },
+    {
+      "date": "1977-05-01",
+      "core_pce": 6.44,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.32,
+      "spread": -0.12
+    },
+    {
+      "date": "1977-06-01",
+      "core_pce": 6.64,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.64,
+      "spread": 0
+    },
+    {
+      "date": "1977-07-01",
+      "core_pce": 6.72,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.25,
+      "spread": -0.47
+    },
+    {
+      "date": "1977-08-01",
+      "core_pce": 6.62,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.22,
+      "spread": -0.4
+    },
+    {
+      "date": "1977-09-01",
+      "core_pce": 6.45,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.19,
+      "spread": -0.26
+    },
+    {
+      "date": "1977-10-01",
+      "core_pce": 6.44,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 5.98,
+      "spread": -0.46
+    },
+    {
+      "date": "1977-11-01",
+      "core_pce": 6.51,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.13,
+      "spread": -0.38
+    },
+    {
+      "date": "1977-12-01",
+      "core_pce": 6.48,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 6.45,
+      "spread": -0.03
+    },
+    {
+      "date": "1978-01-01",
+      "core_pce": 6.47,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 6.41,
+      "spread": -0.06
+    },
+    {
+      "date": "1978-02-01",
+      "core_pce": 6.23,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 6.2,
+      "spread": -0.03
+    },
+    {
+      "date": "1978-03-01",
+      "core_pce": 6.35,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 6.33,
+      "spread": -0.02
+    },
+    {
+      "date": "1978-04-01",
+      "core_pce": 6.52,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 6.63,
+      "spread": 0.11
+    },
+    {
+      "date": "1978-05-01",
+      "core_pce": 6.6,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 6.77,
+      "spread": 0.17
+    },
+    {
+      "date": "1978-06-01",
+      "core_pce": 6.56,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 6.89,
+      "spread": 0.33
+    },
+    {
+      "date": "1978-07-01",
+      "core_pce": 6.53,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 7.19,
+      "spread": 0.66
+    },
+    {
+      "date": "1978-08-01",
+      "core_pce": 6.57,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 7.48,
+      "spread": 0.91
+    },
+    {
+      "date": "1978-09-01",
+      "core_pce": 6.74,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 7.93,
+      "spread": 1.19
+    },
+    {
+      "date": "1978-10-01",
+      "core_pce": 7,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 8.39,
+      "spread": 1.39
+    },
+    {
+      "date": "1978-11-01",
+      "core_pce": 7.02,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 8.51,
+      "spread": 1.49
+    },
+    {
+      "date": "1978-12-01",
+      "core_pce": 6.89,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 8.45,
+      "spread": 1.56
+    },
+    {
+      "date": "1979-01-01",
+      "core_pce": 6.8,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 8.56,
+      "spread": 1.76
+    },
+    {
+      "date": "1979-02-01",
+      "core_pce": 6.74,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 9.15,
+      "spread": 2.41
+    },
+    {
+      "date": "1979-03-01",
+      "core_pce": 6.77,
+      "mkt_core_pce": null,
+      "software_pce": 9.09,
+      "core_cpi": 9.4,
+      "spread": 2.63
+    },
+    {
+      "date": "1979-04-01",
+      "core_pce": 7.06,
+      "mkt_core_pce": null,
+      "software_pce": 0,
+      "core_cpi": 9.33,
+      "spread": 2.27
+    },
+    {
+      "date": "1979-05-01",
+      "core_pce": 7.36,
+      "mkt_core_pce": null,
+      "software_pce": 3.9,
+      "core_cpi": 9.43,
+      "spread": 2.07
+    },
+    {
+      "date": "1979-06-01",
+      "core_pce": 7.36,
+      "mkt_core_pce": null,
+      "software_pce": 2.67,
+      "core_cpi": 9.36,
+      "spread": 2
+    },
+    {
+      "date": "1979-07-01",
+      "core_pce": 7.27,
+      "mkt_core_pce": null,
+      "software_pce": -0.91,
+      "core_cpi": 9.6,
+      "spread": 2.33
+    },
+    {
+      "date": "1979-08-01",
+      "core_pce": 7.41,
+      "mkt_core_pce": null,
+      "software_pce": -1.98,
+      "core_cpi": 9.98,
+      "spread": 2.57
+    },
+    {
+      "date": "1979-09-01",
+      "core_pce": 7.52,
+      "mkt_core_pce": null,
+      "software_pce": -4.2,
+      "core_cpi": 9.9,
+      "spread": 2.38
+    },
+    {
+      "date": "1979-10-01",
+      "core_pce": 7.52,
+      "mkt_core_pce": null,
+      "software_pce": -4.55,
+      "core_cpi": 10.12,
+      "spread": 2.6
+    },
+    {
+      "date": "1979-11-01",
+      "core_pce": 7.62,
+      "mkt_core_pce": null,
+      "software_pce": -9.09,
+      "core_cpi": 10.65,
+      "spread": 3.03
+    },
+    {
+      "date": "1979-12-01",
+      "core_pce": 7.98,
+      "mkt_core_pce": null,
+      "software_pce": -11.93,
+      "core_cpi": 11.32,
+      "spread": 3.34
+    },
+    {
+      "date": "1980-01-01",
+      "core_pce": 8.24,
+      "mkt_core_pce": null,
+      "software_pce": -14.81,
+      "core_cpi": 11.97,
+      "spread": 3.73
+    },
+    {
+      "date": "1980-02-01",
+      "core_pce": 8.97,
+      "mkt_core_pce": null,
+      "software_pce": -19.41,
+      "core_cpi": 11.99,
+      "spread": 3.02
+    },
+    {
+      "date": "1980-03-01",
+      "core_pce": 9.35,
+      "mkt_core_pce": null,
+      "software_pce": -29.39,
+      "core_cpi": 12.61,
+      "spread": 3.26
+    },
+    {
+      "date": "1980-04-01",
+      "core_pce": 8.9,
+      "mkt_core_pce": null,
+      "software_pce": -25.94,
+      "core_cpi": 13.09,
+      "spread": 4.19
+    },
+    {
+      "date": "1980-05-01",
+      "core_pce": 8.84,
+      "mkt_core_pce": null,
+      "software_pce": -31.19,
+      "core_cpi": 13.14,
+      "spread": 4.3
+    },
+    {
+      "date": "1980-06-01",
+      "core_pce": 8.95,
+      "mkt_core_pce": null,
+      "software_pce": -34.83,
+      "core_cpi": 13.6,
+      "spread": 4.65
+    },
+    {
+      "date": "1980-07-01",
+      "core_pce": 9.16,
+      "mkt_core_pce": null,
+      "software_pce": -34.42,
+      "core_cpi": 12.38,
+      "spread": 3.22
+    },
+    {
+      "date": "1980-08-01",
+      "core_pce": 9.23,
+      "mkt_core_pce": null,
+      "software_pce": -35.39,
+      "core_cpi": 11.83,
+      "spread": 2.6
+    },
+    {
+      "date": "1980-09-01",
+      "core_pce": 9.51,
+      "mkt_core_pce": null,
+      "software_pce": -36.83,
+      "core_cpi": 12.01,
+      "spread": 2.5
+    },
+    {
+      "date": "1980-10-01",
+      "core_pce": 9.61,
+      "mkt_core_pce": null,
+      "software_pce": -37.64,
+      "core_cpi": 12.16,
+      "spread": 2.55
+    },
+    {
+      "date": "1980-11-01",
+      "core_pce": 9.78,
+      "mkt_core_pce": null,
+      "software_pce": -35.38,
+      "core_cpi": 12.17,
+      "spread": 2.39
+    },
+    {
+      "date": "1980-12-01",
+      "core_pce": 9.65,
+      "mkt_core_pce": null,
+      "software_pce": -34.94,
+      "core_cpi": 12.15,
+      "spread": 2.5
+    },
+    {
+      "date": "1981-01-01",
+      "core_pce": 9.76,
+      "mkt_core_pce": null,
+      "software_pce": -32.29,
+      "core_cpi": 11.34,
+      "spread": 1.58
+    },
+    {
+      "date": "1981-02-01",
+      "core_pce": 9.47,
+      "mkt_core_pce": null,
+      "software_pce": -28.56,
+      "core_cpi": 10.84,
+      "spread": 1.37
+    },
+    {
+      "date": "1981-03-01",
+      "core_pce": 9.07,
+      "mkt_core_pce": null,
+      "software_pce": -25.56,
+      "core_cpi": 9.92,
+      "spread": 0.85
+    },
+    {
+      "date": "1981-04-01",
+      "core_pce": 9.21,
+      "mkt_core_pce": null,
+      "software_pce": -22.31,
+      "core_cpi": 9.43,
+      "spread": 0.22
+    },
+    {
+      "date": "1981-05-01",
+      "core_pce": 9.08,
+      "mkt_core_pce": null,
+      "software_pce": -19.76,
+      "core_cpi": 9.61,
+      "spread": 0.53
+    },
+    {
+      "date": "1981-06-01",
+      "core_pce": 8.9,
+      "mkt_core_pce": null,
+      "software_pce": -15.65,
+      "core_cpi": 9.38,
+      "spread": 0.48
+    },
+    {
+      "date": "1981-07-01",
+      "core_pce": 8.8,
+      "mkt_core_pce": null,
+      "software_pce": -13.81,
+      "core_cpi": 11.14,
+      "spread": 2.34
+    },
+    {
+      "date": "1981-08-01",
+      "core_pce": 8.74,
+      "mkt_core_pce": null,
+      "software_pce": -11.99,
+      "core_cpi": 11.56,
+      "spread": 2.82
+    },
+    {
+      "date": "1981-09-01",
+      "core_pce": 8.43,
+      "mkt_core_pce": null,
+      "software_pce": -8.77,
+      "core_cpi": 11.81,
+      "spread": 3.38
+    },
+    {
+      "date": "1981-10-01",
+      "core_pce": 8.18,
+      "mkt_core_pce": null,
+      "software_pce": -7.89,
+      "core_cpi": 10.96,
+      "spread": 2.78
+    },
+    {
+      "date": "1981-11-01",
+      "core_pce": 7.97,
+      "mkt_core_pce": null,
+      "software_pce": -7.7,
+      "core_cpi": 10.25,
+      "spread": 2.28
+    },
+    {
+      "date": "1981-12-01",
+      "core_pce": 7.72,
+      "mkt_core_pce": null,
+      "software_pce": -6.57,
+      "core_cpi": 9.54,
+      "spread": 1.82
+    },
+    {
+      "date": "1982-01-01",
+      "core_pce": 7.45,
+      "mkt_core_pce": null,
+      "software_pce": -8.12,
+      "core_cpi": 9.25,
+      "spread": 1.8
+    },
+    {
+      "date": "1982-02-01",
+      "core_pce": 7.08,
+      "mkt_core_pce": null,
+      "software_pce": -9.76,
+      "core_cpi": 9.2,
+      "spread": 2.12
+    },
+    {
+      "date": "1982-03-01",
+      "core_pce": 6.95,
+      "mkt_core_pce": null,
+      "software_pce": -11.43,
+      "core_cpi": 8.68,
+      "spread": 1.73
+    },
+    {
+      "date": "1982-04-01",
+      "core_pce": 6.69,
+      "mkt_core_pce": null,
+      "software_pce": -14.17,
+      "core_cpi": 8.85,
+      "spread": 2.16
+    },
+    {
+      "date": "1982-05-01",
+      "core_pce": 6.54,
+      "mkt_core_pce": null,
+      "software_pce": -16.37,
+      "core_cpi": 8.66,
+      "spread": 2.12
+    },
+    {
+      "date": "1982-06-01",
+      "core_pce": 6.54,
+      "mkt_core_pce": null,
+      "software_pce": -17.25,
+      "core_cpi": 8.47,
+      "spread": 1.93
+    },
+    {
+      "date": "1982-07-01",
+      "core_pce": 6.59,
+      "mkt_core_pce": null,
+      "software_pce": -18.83,
+      "core_cpi": 7.68,
+      "spread": 1.09
+    },
+    {
+      "date": "1982-08-01",
+      "core_pce": 6.37,
+      "mkt_core_pce": null,
+      "software_pce": -20.52,
+      "core_cpi": 7.06,
+      "spread": 0.69
+    },
+    {
+      "date": "1982-09-01",
+      "core_pce": 6.07,
+      "mkt_core_pce": null,
+      "software_pce": -21.86,
+      "core_cpi": 5.88,
+      "spread": -0.19
+    },
+    {
+      "date": "1982-10-01",
+      "core_pce": 6.11,
+      "mkt_core_pce": null,
+      "software_pce": -22.61,
+      "core_cpi": 5.86,
+      "spread": -0.25
+    },
+    {
+      "date": "1982-11-01",
+      "core_pce": 5.88,
+      "mkt_core_pce": null,
+      "software_pce": -24.5,
+      "core_cpi": 5.19,
+      "spread": -0.69
+    },
+    {
+      "date": "1982-12-01",
+      "core_pce": 5.83,
+      "mkt_core_pce": null,
+      "software_pce": -26.09,
+      "core_cpi": 4.52,
+      "spread": -1.31
+    },
+    {
+      "date": "1983-01-01",
+      "core_pce": 5.9,
+      "mkt_core_pce": null,
+      "software_pce": -28.85,
+      "core_cpi": 4.61,
+      "spread": -1.29
+    },
+    {
+      "date": "1983-02-01",
+      "core_pce": 5.89,
+      "mkt_core_pce": null,
+      "software_pce": -29.85,
+      "core_cpi": 4.48,
+      "spread": -1.41
+    },
+    {
+      "date": "1983-03-01",
+      "core_pce": 5.56,
+      "mkt_core_pce": null,
+      "software_pce": -30.54,
+      "core_cpi": 4.58,
+      "spread": -0.98
+    },
+    {
+      "date": "1983-04-01",
+      "core_pce": 5.46,
+      "mkt_core_pce": null,
+      "software_pce": -30.72,
+      "core_cpi": 4.12,
+      "spread": -1.34
+    },
+    {
+      "date": "1983-05-01",
+      "core_pce": 5.04,
+      "mkt_core_pce": null,
+      "software_pce": -30.73,
+      "core_cpi": 3.67,
+      "spread": -1.37
+    },
+    {
+      "date": "1983-06-01",
+      "core_pce": 5.01,
+      "mkt_core_pce": null,
+      "software_pce": -31.01,
+      "core_cpi": 3.23,
+      "spread": -1.78
+    },
+    {
+      "date": "1983-07-01",
+      "core_pce": 5.03,
+      "mkt_core_pce": null,
+      "software_pce": -30.92,
+      "core_cpi": 3.21,
+      "spread": -1.82
+    },
+    {
+      "date": "1983-08-01",
+      "core_pce": 5.09,
+      "mkt_core_pce": null,
+      "software_pce": -30.79,
+      "core_cpi": 3.09,
+      "spread": -2
+    },
+    {
+      "date": "1983-09-01",
+      "core_pce": 5.13,
+      "mkt_core_pce": null,
+      "software_pce": -30.34,
+      "core_cpi": 3.4,
+      "spread": -1.73
+    },
+    {
+      "date": "1983-10-01",
+      "core_pce": 4.65,
+      "mkt_core_pce": null,
+      "software_pce": -30.41,
+      "core_cpi": 3.59,
+      "spread": -1.06
+    },
+    {
+      "date": "1983-11-01",
+      "core_pce": 4.51,
+      "mkt_core_pce": null,
+      "software_pce": -28.61,
+      "core_cpi": 4.32,
+      "spread": -0.19
+    },
+    {
+      "date": "1983-12-01",
+      "core_pce": 4.25,
+      "mkt_core_pce": null,
+      "software_pce": -26.74,
+      "core_cpi": 4.73,
+      "spread": 0.48
+    },
+    {
+      "date": "1984-01-01",
+      "core_pce": 3.89,
+      "mkt_core_pce": null,
+      "software_pce": -23.85,
+      "core_cpi": 5.02,
+      "spread": 1.13
+    },
+    {
+      "date": "1984-02-01",
+      "core_pce": 4.16,
+      "mkt_core_pce": null,
+      "software_pce": -21.79,
+      "core_cpi": 4.9,
+      "spread": 0.74
+    },
+    {
+      "date": "1984-03-01",
+      "core_pce": 4.42,
+      "mkt_core_pce": null,
+      "software_pce": -20.12,
+      "core_cpi": 5.09,
+      "spread": 0.67
+    },
+    {
+      "date": "1984-04-01",
+      "core_pce": 4.6,
+      "mkt_core_pce": null,
+      "software_pce": -17.51,
+      "core_cpi": 5.17,
+      "spread": 0.57
+    },
+    {
+      "date": "1984-05-01",
+      "core_pce": 4.69,
+      "mkt_core_pce": null,
+      "software_pce": -15.48,
+      "core_cpi": 5.26,
+      "spread": 0.57
+    },
+    {
+      "date": "1984-06-01",
+      "core_pce": 4.45,
+      "mkt_core_pce": null,
+      "software_pce": -13.29,
+      "core_cpi": 5.34,
+      "spread": 0.89
+    },
+    {
+      "date": "1984-07-01",
+      "core_pce": 4.19,
+      "mkt_core_pce": null,
+      "software_pce": -11.53,
+      "core_cpi": 5.21,
+      "spread": 1.02
+    },
+    {
+      "date": "1984-08-01",
+      "core_pce": 4,
+      "mkt_core_pce": null,
+      "software_pce": -9.82,
+      "core_cpi": 5.29,
+      "spread": 1.29
+    },
+    {
+      "date": "1984-09-01",
+      "core_pce": 3.74,
+      "mkt_core_pce": null,
+      "software_pce": -8.23,
+      "core_cpi": 5.27,
+      "spread": 1.53
+    },
+    {
+      "date": "1984-10-01",
+      "core_pce": 3.79,
+      "mkt_core_pce": null,
+      "software_pce": -6.92,
+      "core_cpi": 5.15,
+      "spread": 1.36
+    },
+    {
+      "date": "1984-11-01",
+      "core_pce": 3.77,
+      "mkt_core_pce": null,
+      "software_pce": -6.02,
+      "core_cpi": 4.83,
+      "spread": 1.06
+    },
+    {
+      "date": "1984-12-01",
+      "core_pce": 4.1,
+      "mkt_core_pce": null,
+      "software_pce": -4.93,
+      "core_cpi": 4.91,
+      "spread": 0.81
+    },
+    {
+      "date": "1985-01-01",
+      "core_pce": 4.34,
+      "mkt_core_pce": null,
+      "software_pce": -2.85,
+      "core_cpi": 4.49,
+      "spread": 0.15
+    },
+    {
+      "date": "1985-02-01",
+      "core_pce": 4.22,
+      "mkt_core_pce": null,
+      "software_pce": -2.04,
+      "core_cpi": 4.77,
+      "spread": 0.55
+    },
+    {
+      "date": "1985-03-01",
+      "core_pce": 4.19,
+      "mkt_core_pce": null,
+      "software_pce": -1.41,
+      "core_cpi": 4.75,
+      "spread": 0.56
+    },
+    {
+      "date": "1985-04-01",
+      "core_pce": 3.83,
+      "mkt_core_pce": null,
+      "software_pce": -2.47,
+      "core_cpi": 4.53,
+      "spread": 0.7
+    },
+    {
+      "date": "1985-05-01",
+      "core_pce": 3.94,
+      "mkt_core_pce": null,
+      "software_pce": -2.9,
+      "core_cpi": 4.51,
+      "spread": 0.57
+    },
+    {
+      "date": "1985-06-01",
+      "core_pce": 4.04,
+      "mkt_core_pce": null,
+      "software_pce": -3.91,
+      "core_cpi": 4.4,
+      "spread": 0.36
+    },
+    {
+      "date": "1985-07-01",
+      "core_pce": 3.9,
+      "mkt_core_pce": null,
+      "software_pce": -4.93,
+      "core_cpi": 4.19,
+      "spread": 0.29
+    },
+    {
+      "date": "1985-08-01",
+      "core_pce": 4.07,
+      "mkt_core_pce": null,
+      "software_pce": -6.59,
+      "core_cpi": 4.17,
+      "spread": 0.1
+    },
+    {
+      "date": "1985-09-01",
+      "core_pce": 4.12,
+      "mkt_core_pce": null,
+      "software_pce": -9.3,
+      "core_cpi": 3.97,
+      "spread": -0.15
+    },
+    {
+      "date": "1985-10-01",
+      "core_pce": 4.05,
+      "mkt_core_pce": null,
+      "software_pce": -11.47,
+      "core_cpi": 4.05,
+      "spread": 0
+    },
+    {
+      "date": "1985-11-01",
+      "core_pce": 4.09,
+      "mkt_core_pce": null,
+      "software_pce": -14.44,
+      "core_cpi": 4.42,
+      "spread": 0.33
+    },
+    {
+      "date": "1985-12-01",
+      "core_pce": 3.96,
+      "mkt_core_pce": null,
+      "software_pce": -18.39,
+      "core_cpi": 4.31,
+      "spread": 0.35
+    },
+    {
+      "date": "1986-01-01",
+      "core_pce": 3.94,
+      "mkt_core_pce": null,
+      "software_pce": -22.08,
+      "core_cpi": 4.48,
+      "spread": 0.54
+    },
+    {
+      "date": "1986-02-01",
+      "core_pce": 3.67,
+      "mkt_core_pce": null,
+      "software_pce": -25.11,
+      "core_cpi": 4.18,
+      "spread": 0.51
+    },
+    {
+      "date": "1986-03-01",
+      "core_pce": 3.62,
+      "mkt_core_pce": null,
+      "software_pce": -27.22,
+      "core_cpi": 4.07,
+      "spread": 0.45
+    },
+    {
+      "date": "1986-04-01",
+      "core_pce": 3.69,
+      "mkt_core_pce": null,
+      "software_pce": -27.9,
+      "core_cpi": 4.15,
+      "spread": 0.46
+    },
+    {
+      "date": "1986-05-01",
+      "core_pce": 3.51,
+      "mkt_core_pce": null,
+      "software_pce": -28.52,
+      "core_cpi": 3.95,
+      "spread": 0.44
+    },
+    {
+      "date": "1986-06-01",
+      "core_pce": 3.47,
+      "mkt_core_pce": null,
+      "software_pce": -28.16,
+      "core_cpi": 3.94,
+      "spread": 0.47
+    },
+    {
+      "date": "1986-07-01",
+      "core_pce": 3.36,
+      "mkt_core_pce": null,
+      "software_pce": -27.3,
+      "core_cpi": 4.02,
+      "spread": 0.66
+    },
+    {
+      "date": "1986-08-01",
+      "core_pce": 3.07,
+      "mkt_core_pce": null,
+      "software_pce": -25.93,
+      "core_cpi": 4.01,
+      "spread": 0.94
+    },
+    {
+      "date": "1986-09-01",
+      "core_pce": 3.19,
+      "mkt_core_pce": null,
+      "software_pce": -23.78,
+      "core_cpi": 4.18,
+      "spread": 0.99
+    },
+    {
+      "date": "1986-10-01",
+      "core_pce": 3.38,
+      "mkt_core_pce": null,
+      "software_pce": -22.28,
+      "core_cpi": 4.07,
+      "spread": 0.69
+    },
+    {
+      "date": "1986-11-01",
+      "core_pce": 3.34,
+      "mkt_core_pce": null,
+      "software_pce": -20.11,
+      "core_cpi": 3.78,
+      "spread": 0.44
+    },
+    {
+      "date": "1986-12-01",
+      "core_pce": 3.2,
+      "mkt_core_pce": null,
+      "software_pce": -17.14,
+      "core_cpi": 3.77,
+      "spread": 0.57
+    },
+    {
+      "date": "1987-01-01",
+      "core_pce": 2.89,
+      "mkt_core_pce": null,
+      "software_pce": -15.4,
+      "core_cpi": 3.57,
+      "spread": 0.68
+    },
+    {
+      "date": "1987-02-01",
+      "core_pce": 2.83,
+      "mkt_core_pce": null,
+      "software_pce": -13.02,
+      "core_cpi": 3.57,
+      "spread": 0.74
+    },
+    {
+      "date": "1987-03-01",
+      "core_pce": 2.83,
+      "mkt_core_pce": null,
+      "software_pce": -10.86,
+      "core_cpi": 3.64,
+      "spread": 0.81
+    },
+    {
+      "date": "1987-04-01",
+      "core_pce": 3.07,
+      "mkt_core_pce": null,
+      "software_pce": -9.65,
+      "core_cpi": 3.9,
+      "spread": 0.83
+    },
+    {
+      "date": "1987-05-01",
+      "core_pce": 3.19,
+      "mkt_core_pce": null,
+      "software_pce": -8.6,
+      "core_cpi": 4.07,
+      "spread": 0.88
+    },
+    {
+      "date": "1987-06-01",
+      "core_pce": 3.16,
+      "mkt_core_pce": null,
+      "software_pce": -8.57,
+      "core_cpi": 3.97,
+      "spread": 0.81
+    },
+    {
+      "date": "1987-07-01",
+      "core_pce": 3.24,
+      "mkt_core_pce": null,
+      "software_pce": -9.61,
+      "core_cpi": 3.95,
+      "spread": 0.71
+    },
+    {
+      "date": "1987-08-01",
+      "core_pce": 3.38,
+      "mkt_core_pce": null,
+      "software_pce": -10.48,
+      "core_cpi": 3.94,
+      "spread": 0.56
+    },
+    {
+      "date": "1987-09-01",
+      "core_pce": 3.45,
+      "mkt_core_pce": null,
+      "software_pce": -10.57,
+      "core_cpi": 4.01,
+      "spread": 0.56
+    },
+    {
+      "date": "1987-10-01",
+      "core_pce": 3.54,
+      "mkt_core_pce": null,
+      "software_pce": -9.8,
+      "core_cpi": 4.17,
+      "spread": 0.63
+    },
+    {
+      "date": "1987-11-01",
+      "core_pce": 3.53,
+      "mkt_core_pce": null,
+      "software_pce": -9.04,
+      "core_cpi": 4.16,
+      "spread": 0.63
+    },
+    {
+      "date": "1987-12-01",
+      "core_pce": 3.62,
+      "mkt_core_pce": null,
+      "software_pce": -8.51,
+      "core_cpi": 4.15,
+      "spread": 0.53
+    },
+    {
+      "date": "1988-01-01",
+      "core_pce": 3.86,
+      "mkt_core_pce": 4.07,
+      "software_pce": -8.45,
+      "core_cpi": 4.31,
+      "spread": 0.45
+    },
+    {
+      "date": "1988-02-01",
+      "core_pce": 3.86,
+      "mkt_core_pce": 4.03,
+      "software_pce": -7.21,
+      "core_cpi": 4.3,
+      "spread": 0.44
+    },
+    {
+      "date": "1988-03-01",
+      "core_pce": 4,
+      "mkt_core_pce": 4.08,
+      "software_pce": -6.5,
+      "core_cpi": 4.37,
+      "spread": 0.37
+    },
+    {
+      "date": "1988-04-01",
+      "core_pce": 4.06,
+      "mkt_core_pce": 4.18,
+      "software_pce": -8.05,
+      "core_cpi": 4.26,
+      "spread": 0.2
+    },
+    {
+      "date": "1988-05-01",
+      "core_pce": 4.12,
+      "mkt_core_pce": 4.21,
+      "software_pce": -8.88,
+      "core_cpi": 4.25,
+      "spread": 0.13
+    },
+    {
+      "date": "1988-06-01",
+      "core_pce": 4.27,
+      "mkt_core_pce": 4.33,
+      "software_pce": -9.02,
+      "core_cpi": 4.5,
+      "spread": 0.23
+    },
+    {
+      "date": "1988-07-01",
+      "core_pce": 4.43,
+      "mkt_core_pce": 4.43,
+      "software_pce": -8.37,
+      "core_cpi": 4.48,
+      "spread": 0.05
+    },
+    {
+      "date": "1988-08-01",
+      "core_pce": 4.34,
+      "mkt_core_pce": 4.29,
+      "software_pce": -7.91,
+      "core_cpi": 4.47,
+      "spread": 0.13
+    },
+    {
+      "date": "1988-09-01",
+      "core_pce": 4.48,
+      "mkt_core_pce": 4.39,
+      "software_pce": -7.97,
+      "core_cpi": 4.61,
+      "spread": 0.13
+    },
+    {
+      "date": "1988-10-01",
+      "core_pce": 4.43,
+      "mkt_core_pce": 4.41,
+      "software_pce": -8.83,
+      "core_cpi": 4.51,
+      "spread": 0.08
+    },
+    {
+      "date": "1988-11-01",
+      "core_pce": 4.5,
+      "mkt_core_pce": 4.45,
+      "software_pce": -9.25,
+      "core_cpi": 4.58,
+      "spread": 0.08
+    },
+    {
+      "date": "1988-12-01",
+      "core_pce": 4.63,
+      "mkt_core_pce": 4.65,
+      "software_pce": -9.12,
+      "core_cpi": 4.65,
+      "spread": 0.02
+    },
+    {
+      "date": "1989-01-01",
+      "core_pce": 4.66,
+      "mkt_core_pce": 4.66,
+      "software_pce": -7.5,
+      "core_cpi": 4.63,
+      "spread": -0.03
+    },
+    {
+      "date": "1989-02-01",
+      "core_pce": 4.71,
+      "mkt_core_pce": 4.75,
+      "software_pce": -7.44,
+      "core_cpi": 4.7,
+      "spread": -0.01
+    },
+    {
+      "date": "1989-03-01",
+      "core_pce": 4.58,
+      "mkt_core_pce": 4.61,
+      "software_pce": -7.02,
+      "core_cpi": 4.68,
+      "spread": 0.1
+    },
+    {
+      "date": "1989-04-01",
+      "core_pce": 4.42,
+      "mkt_core_pce": 4.48,
+      "software_pce": -6.54,
+      "core_cpi": 4.5,
+      "spread": 0.08
+    },
+    {
+      "date": "1989-05-01",
+      "core_pce": 4.38,
+      "mkt_core_pce": 4.51,
+      "software_pce": -6.32,
+      "core_cpi": 4.56,
+      "spread": 0.18
+    },
+    {
+      "date": "1989-06-01",
+      "core_pce": 4.22,
+      "mkt_core_pce": 4.42,
+      "software_pce": -5.66,
+      "core_cpi": 4.55,
+      "spread": 0.33
+    },
+    {
+      "date": "1989-07-01",
+      "core_pce": 4.06,
+      "mkt_core_pce": 4.39,
+      "software_pce": -5.18,
+      "core_cpi": 4.53,
+      "spread": 0.47
+    },
+    {
+      "date": "1989-08-01",
+      "core_pce": 3.95,
+      "mkt_core_pce": 4.39,
+      "software_pce": -5.39,
+      "core_cpi": 4.44,
+      "spread": 0.49
+    },
+    {
+      "date": "1989-09-01",
+      "core_pce": 3.75,
+      "mkt_core_pce": 4.29,
+      "software_pce": -6.68,
+      "core_cpi": 4.17,
+      "spread": 0.42
+    },
+    {
+      "date": "1989-10-01",
+      "core_pce": 3.73,
+      "mkt_core_pce": 4.27,
+      "software_pce": -7.55,
+      "core_cpi": 4.31,
+      "spread": 0.58
+    },
+    {
+      "date": "1989-11-01",
+      "core_pce": 3.72,
+      "mkt_core_pce": 4.31,
+      "software_pce": -9.66,
+      "core_cpi": 4.38,
+      "spread": 0.66
+    },
+    {
+      "date": "1989-12-01",
+      "core_pce": 3.68,
+      "mkt_core_pce": 4.21,
+      "software_pce": -12.35,
+      "core_cpi": 4.44,
+      "spread": 0.76
+    },
+    {
+      "date": "1990-01-01",
+      "core_pce": 3.55,
+      "mkt_core_pce": 4.09,
+      "software_pce": -14.28,
+      "core_cpi": 4.43,
+      "spread": 0.88
+    },
+    {
+      "date": "1990-02-01",
+      "core_pce": 3.79,
+      "mkt_core_pce": 4.29,
+      "software_pce": -17.04,
+      "core_cpi": 4.57,
+      "spread": 0.78
+    },
+    {
+      "date": "1990-03-01",
+      "core_pce": 3.98,
+      "mkt_core_pce": 4.58,
+      "software_pce": -18.86,
+      "core_cpi": 4.79,
+      "spread": 0.81
+    },
+    {
+      "date": "1990-04-01",
+      "core_pce": 3.94,
+      "mkt_core_pce": 4.55,
+      "software_pce": -18.41,
+      "core_cpi": 4.85,
+      "spread": 0.91
+    },
+    {
+      "date": "1990-05-01",
+      "core_pce": 3.95,
+      "mkt_core_pce": 4.56,
+      "software_pce": -17.58,
+      "core_cpi": 4.75,
+      "spread": 0.8
+    },
+    {
+      "date": "1990-06-01",
+      "core_pce": 4.07,
+      "mkt_core_pce": 4.64,
+      "software_pce": -16.93,
+      "core_cpi": 4.89,
+      "spread": 0.82
+    },
+    {
+      "date": "1990-07-01",
+      "core_pce": 4.07,
+      "mkt_core_pce": 4.7,
+      "software_pce": -16.44,
+      "core_cpi": 5.11,
+      "spread": 1.04
+    },
+    {
+      "date": "1990-08-01",
+      "core_pce": 4.36,
+      "mkt_core_pce": 4.95,
+      "software_pce": -16.01,
+      "core_cpi": 5.48,
+      "spread": 1.12
+    },
+    {
+      "date": "1990-09-01",
+      "core_pce": 4.36,
+      "mkt_core_pce": 4.83,
+      "software_pce": -14.9,
+      "core_cpi": 5.54,
+      "spread": 1.18
+    },
+    {
+      "date": "1990-10-01",
+      "core_pce": 4.33,
+      "mkt_core_pce": 4.8,
+      "software_pce": -14.83,
+      "core_cpi": 5.36,
+      "spread": 1.03
+    },
+    {
+      "date": "1990-11-01",
+      "core_pce": 4.18,
+      "mkt_core_pce": 4.65,
+      "software_pce": -13.73,
+      "core_cpi": 5.26,
+      "spread": 1.08
+    },
+    {
+      "date": "1990-12-01",
+      "core_pce": 4.03,
+      "mkt_core_pce": 4.55,
+      "software_pce": -11.61,
+      "core_cpi": 5.32,
+      "spread": 1.29
+    },
+    {
+      "date": "1991-01-01",
+      "core_pce": 4.15,
+      "mkt_core_pce": 4.81,
+      "software_pce": -11.87,
+      "core_cpi": 5.6,
+      "spread": 1.45
+    },
+    {
+      "date": "1991-02-01",
+      "core_pce": 3.93,
+      "mkt_core_pce": 4.62,
+      "software_pce": -10.05,
+      "core_cpi": 5.65,
+      "spread": 1.72
+    },
+    {
+      "date": "1991-03-01",
+      "core_pce": 3.65,
+      "mkt_core_pce": 4.32,
+      "software_pce": -7.99,
+      "core_cpi": 5.24,
+      "spread": 1.59
+    },
+    {
+      "date": "1991-04-01",
+      "core_pce": 3.55,
+      "mkt_core_pce": 4.28,
+      "software_pce": -7.62,
+      "core_cpi": 5.15,
+      "spread": 1.6
+    },
+    {
+      "date": "1991-05-01",
+      "core_pce": 3.65,
+      "mkt_core_pce": 4.31,
+      "software_pce": -11.74,
+      "core_cpi": 5.13,
+      "spread": 1.48
+    },
+    {
+      "date": "1991-06-01",
+      "core_pce": 3.47,
+      "mkt_core_pce": 4.14,
+      "software_pce": -14.71,
+      "core_cpi": 4.96,
+      "spread": 1.49
+    },
+    {
+      "date": "1991-07-01",
+      "core_pce": 3.52,
+      "mkt_core_pce": 4.1,
+      "software_pce": -18.67,
+      "core_cpi": 4.79,
+      "spread": 1.27
+    },
+    {
+      "date": "1991-08-01",
+      "core_pce": 3.38,
+      "mkt_core_pce": 3.93,
+      "software_pce": -20.32,
+      "core_cpi": 4.61,
+      "spread": 1.23
+    },
+    {
+      "date": "1991-09-01",
+      "core_pce": 3.43,
+      "mkt_core_pce": 4.09,
+      "software_pce": -21.52,
+      "core_cpi": 4.6,
+      "spread": 1.17
+    },
+    {
+      "date": "1991-10-01",
+      "core_pce": 3.31,
+      "mkt_core_pce": 3.97,
+      "software_pce": -20.88,
+      "core_cpi": 4.43,
+      "spread": 1.12
+    },
+    {
+      "date": "1991-11-01",
+      "core_pce": 3.37,
+      "mkt_core_pce": 4,
+      "software_pce": -20.67,
+      "core_cpi": 4.49,
+      "spread": 1.12
+    },
+    {
+      "date": "1991-12-01",
+      "core_pce": 3.48,
+      "mkt_core_pce": 4.04,
+      "software_pce": -21.47,
+      "core_cpi": 4.4,
+      "spread": 0.92
+    },
+    {
+      "date": "1992-01-01",
+      "core_pce": 3.25,
+      "mkt_core_pce": 3.72,
+      "software_pce": -21.22,
+      "core_cpi": 4.01,
+      "spread": 0.76
+    },
+    {
+      "date": "1992-02-01",
+      "core_pce": 3.25,
+      "mkt_core_pce": 3.67,
+      "software_pce": -22.2,
+      "core_cpi": 3.71,
+      "spread": 0.46
+    },
+    {
+      "date": "1992-03-01",
+      "core_pce": 3.29,
+      "mkt_core_pce": 3.64,
+      "software_pce": -25.34,
+      "core_cpi": 3.84,
+      "spread": 0.55
+    },
+    {
+      "date": "1992-04-01",
+      "core_pce": 3.42,
+      "mkt_core_pce": 3.69,
+      "software_pce": -26.43,
+      "core_cpi": 3.83,
+      "spread": 0.41
+    },
+    {
+      "date": "1992-05-01",
+      "core_pce": 3.16,
+      "mkt_core_pce": 3.45,
+      "software_pce": -24.06,
+      "core_cpi": 3.89,
+      "spread": 0.73
+    },
+    {
+      "date": "1992-06-01",
+      "core_pce": 3.01,
+      "mkt_core_pce": 3.3,
+      "software_pce": -26.71,
+      "core_cpi": 3.74,
+      "spread": 0.73
+    },
+    {
+      "date": "1992-07-01",
+      "core_pce": 3.09,
+      "mkt_core_pce": 3.34,
+      "software_pce": -23.92,
+      "core_cpi": 3.72,
+      "spread": 0.63
+    },
+    {
+      "date": "1992-08-01",
+      "core_pce": 2.9,
+      "mkt_core_pce": 3.12,
+      "software_pce": -22.18,
+      "core_cpi": 3.5,
+      "spread": 0.6
+    },
+    {
+      "date": "1992-09-01",
+      "core_pce": 2.66,
+      "mkt_core_pce": 2.84,
+      "software_pce": -24.33,
+      "core_cpi": 3.28,
+      "spread": 0.62
+    },
+    {
+      "date": "1992-10-01",
+      "core_pce": 2.82,
+      "mkt_core_pce": 2.99,
+      "software_pce": -23.76,
+      "core_cpi": 3.55,
+      "spread": 0.73
+    },
+    {
+      "date": "1992-11-01",
+      "core_pce": 2.86,
+      "mkt_core_pce": 3.04,
+      "software_pce": -24.99,
+      "core_cpi": 3.47,
+      "spread": 0.61
+    },
+    {
+      "date": "1992-12-01",
+      "core_pce": 2.8,
+      "mkt_core_pce": 2.95,
+      "software_pce": -25.1,
+      "core_cpi": 3.39,
+      "spread": 0.59
+    },
+    {
+      "date": "1993-01-01",
+      "core_pce": 2.81,
+      "mkt_core_pce": 2.93,
+      "software_pce": -25.42,
+      "core_cpi": 3.45,
+      "spread": 0.64
+    },
+    {
+      "date": "1993-02-01",
+      "core_pce": 2.73,
+      "mkt_core_pce": 2.76,
+      "software_pce": -24.47,
+      "core_cpi": 3.58,
+      "spread": 0.85
+    },
+    {
+      "date": "1993-03-01",
+      "core_pce": 2.7,
+      "mkt_core_pce": 2.68,
+      "software_pce": -25.76,
+      "core_cpi": 3.36,
+      "spread": 0.66
+    },
+    {
+      "date": "1993-04-01",
+      "core_pce": 2.66,
+      "mkt_core_pce": 2.62,
+      "software_pce": -24.64,
+      "core_cpi": 3.49,
+      "spread": 0.83
+    },
+    {
+      "date": "1993-05-01",
+      "core_pce": 2.86,
+      "mkt_core_pce": 2.77,
+      "software_pce": -23.27,
+      "core_cpi": 3.41,
+      "spread": 0.55
+    },
+    {
+      "date": "1993-06-01",
+      "core_pce": 2.88,
+      "mkt_core_pce": 2.76,
+      "software_pce": -21.23,
+      "core_cpi": 3.4,
+      "spread": 0.52
+    },
+    {
+      "date": "1993-07-01",
+      "core_pce": 2.71,
+      "mkt_core_pce": 2.59,
+      "software_pce": -20.92,
+      "core_cpi": 3.18,
+      "spread": 0.47
+    },
+    {
+      "date": "1993-08-01",
+      "core_pce": 2.81,
+      "mkt_core_pce": 2.72,
+      "software_pce": -23.67,
+      "core_cpi": 3.31,
+      "spread": 0.5
+    },
+    {
+      "date": "1993-09-01",
+      "core_pce": 2.79,
+      "mkt_core_pce": 2.63,
+      "software_pce": -19.8,
+      "core_cpi": 3.24,
+      "spread": 0.45
+    },
+    {
+      "date": "1993-10-01",
+      "core_pce": 2.57,
+      "mkt_core_pce": 2.37,
+      "software_pce": -22.18,
+      "core_cpi": 3.09,
+      "spread": 0.52
+    },
+    {
+      "date": "1993-11-01",
+      "core_pce": 2.61,
+      "mkt_core_pce": 2.37,
+      "software_pce": -20.96,
+      "core_cpi": 3.15,
+      "spread": 0.54
+    },
+    {
+      "date": "1993-12-01",
+      "core_pce": 2.46,
+      "mkt_core_pce": 2.23,
+      "software_pce": -20.15,
+      "core_cpi": 3.14,
+      "spread": 0.68
+    },
+    {
+      "date": "1994-01-01",
+      "core_pce": 2.25,
+      "mkt_core_pce": 2,
+      "software_pce": -18.56,
+      "core_cpi": 2.93,
+      "spread": 0.68
+    },
+    {
+      "date": "1994-02-01",
+      "core_pce": 2.27,
+      "mkt_core_pce": 2.09,
+      "software_pce": -18.05,
+      "core_cpi": 2.79,
+      "spread": 0.52
+    },
+    {
+      "date": "1994-03-01",
+      "core_pce": 2.4,
+      "mkt_core_pce": 2.21,
+      "software_pce": -14.22,
+      "core_cpi": 2.98,
+      "spread": 0.58
+    },
+    {
+      "date": "1994-04-01",
+      "core_pce": 2.25,
+      "mkt_core_pce": 2.13,
+      "software_pce": -13.75,
+      "core_cpi": 2.71,
+      "spread": 0.46
+    },
+    {
+      "date": "1994-05-01",
+      "core_pce": 2.14,
+      "mkt_core_pce": 2.05,
+      "software_pce": -14.65,
+      "core_cpi": 2.7,
+      "spread": 0.56
+    },
+    {
+      "date": "1994-06-01",
+      "core_pce": 2.27,
+      "mkt_core_pce": 2.19,
+      "software_pce": -11.35,
+      "core_cpi": 2.83,
+      "spread": 0.56
+    },
+    {
+      "date": "1994-07-01",
+      "core_pce": 2.27,
+      "mkt_core_pce": 2.16,
+      "software_pce": -11.88,
+      "core_cpi": 2.89,
+      "spread": 0.62
+    },
+    {
+      "date": "1994-08-01",
+      "core_pce": 2.19,
+      "mkt_core_pce": 2.06,
+      "software_pce": -9.61,
+      "core_cpi": 2.81,
+      "spread": 0.62
+    },
+    {
+      "date": "1994-09-01",
+      "core_pce": 2.19,
+      "mkt_core_pce": 2.03,
+      "software_pce": -9.8,
+      "core_cpi": 3.01,
+      "spread": 0.82
+    },
+    {
+      "date": "1994-10-01",
+      "core_pce": 2.27,
+      "mkt_core_pce": 2.09,
+      "software_pce": -9.8,
+      "core_cpi": 2.87,
+      "spread": 0.6
+    },
+    {
+      "date": "1994-11-01",
+      "core_pce": 2.19,
+      "mkt_core_pce": 1.98,
+      "software_pce": -12.79,
+      "core_cpi": 2.79,
+      "spread": 0.6
+    },
+    {
+      "date": "1994-12-01",
+      "core_pce": 2.18,
+      "mkt_core_pce": 1.97,
+      "software_pce": -11.03,
+      "core_cpi": 2.59,
+      "spread": 0.41
+    },
+    {
+      "date": "1995-01-01",
+      "core_pce": 2.35,
+      "mkt_core_pce": 2.29,
+      "software_pce": -12.16,
+      "core_cpi": 2.91,
+      "spread": 0.56
+    },
+    {
+      "date": "1995-02-01",
+      "core_pce": 2.3,
+      "mkt_core_pce": 2.22,
+      "software_pce": -14.74,
+      "core_cpi": 2.97,
+      "spread": 0.67
+    },
+    {
+      "date": "1995-03-01",
+      "core_pce": 2.2,
+      "mkt_core_pce": 2.12,
+      "software_pce": -15.71,
+      "core_cpi": 2.96,
+      "spread": 0.76
+    },
+    {
+      "date": "1995-04-01",
+      "core_pce": 2.28,
+      "mkt_core_pce": 2.2,
+      "software_pce": -16.02,
+      "core_cpi": 3.15,
+      "spread": 0.87
+    },
+    {
+      "date": "1995-05-01",
+      "core_pce": 2.23,
+      "mkt_core_pce": 2.11,
+      "software_pce": -16.57,
+      "core_cpi": 3.08,
+      "spread": 0.85
+    },
+    {
+      "date": "1995-06-01",
+      "core_pce": 2.09,
+      "mkt_core_pce": 1.96,
+      "software_pce": -20,
+      "core_cpi": 3.01,
+      "spread": 0.92
+    },
+    {
+      "date": "1995-07-01",
+      "core_pce": 2.04,
+      "mkt_core_pce": 1.94,
+      "software_pce": -20.12,
+      "core_cpi": 3,
+      "spread": 0.96
+    },
+    {
+      "date": "1995-08-01",
+      "core_pce": 2.17,
+      "mkt_core_pce": 2.09,
+      "software_pce": -22.65,
+      "core_cpi": 2.99,
+      "spread": 0.82
+    },
+    {
+      "date": "1995-09-01",
+      "core_pce": 2.15,
+      "mkt_core_pce": 2.15,
+      "software_pce": -24.79,
+      "core_cpi": 2.98,
+      "spread": 0.83
+    },
+    {
+      "date": "1995-10-01",
+      "core_pce": 2.16,
+      "mkt_core_pce": 2.16,
+      "software_pce": -24.94,
+      "core_cpi": 3.11,
+      "spread": 0.95
+    },
+    {
+      "date": "1995-11-01",
+      "core_pce": 2.04,
+      "mkt_core_pce": 2.05,
+      "software_pce": -23.89,
+      "core_cpi": 3.03,
+      "spread": 0.99
+    },
+    {
+      "date": "1995-12-01",
+      "core_pce": 2.14,
+      "mkt_core_pce": 2.14,
+      "software_pce": -25.52,
+      "core_cpi": 3.03,
+      "spread": 0.89
+    },
+    {
+      "date": "1996-01-01",
+      "core_pce": 2.01,
+      "mkt_core_pce": 1.79,
+      "software_pce": -26.37,
+      "core_cpi": 2.96,
+      "spread": 0.95
+    },
+    {
+      "date": "1996-02-01",
+      "core_pce": 1.97,
+      "mkt_core_pce": 1.8,
+      "software_pce": -27.74,
+      "core_cpi": 2.89,
+      "spread": 0.92
+    },
+    {
+      "date": "1996-03-01",
+      "core_pce": 1.96,
+      "mkt_core_pce": 1.77,
+      "software_pce": -29.19,
+      "core_cpi": 2.81,
+      "spread": 0.85
+    },
+    {
+      "date": "1996-04-01",
+      "core_pce": 1.86,
+      "mkt_core_pce": 1.65,
+      "software_pce": -32.13,
+      "core_cpi": 2.62,
+      "spread": 0.76
+    },
+    {
+      "date": "1996-05-01",
+      "core_pce": 1.86,
+      "mkt_core_pce": 1.66,
+      "software_pce": -32.96,
+      "core_cpi": 2.68,
+      "spread": 0.82
+    },
+    {
+      "date": "1996-06-01",
+      "core_pce": 1.85,
+      "mkt_core_pce": 1.66,
+      "software_pce": -31.68,
+      "core_cpi": 2.67,
+      "spread": 0.82
+    },
+    {
+      "date": "1996-07-01",
+      "core_pce": 1.88,
+      "mkt_core_pce": 1.62,
+      "software_pce": -32.87,
+      "core_cpi": 2.66,
+      "spread": 0.78
+    },
+    {
+      "date": "1996-08-01",
+      "core_pce": 1.73,
+      "mkt_core_pce": 1.42,
+      "software_pce": -30.68,
+      "core_cpi": 2.6,
+      "spread": 0.87
+    },
+    {
+      "date": "1996-09-01",
+      "core_pce": 1.9,
+      "mkt_core_pce": 1.54,
+      "software_pce": -30.4,
+      "core_cpi": 2.65,
+      "spread": 0.75
+    },
+    {
+      "date": "1996-10-01",
+      "core_pce": 1.9,
+      "mkt_core_pce": 1.5,
+      "software_pce": -29.59,
+      "core_cpi": 2.52,
+      "spread": 0.62
+    },
+    {
+      "date": "1996-11-01",
+      "core_pce": 1.96,
+      "mkt_core_pce": 1.57,
+      "software_pce": -30.23,
+      "core_cpi": 2.58,
+      "spread": 0.62
+    },
+    {
+      "date": "1996-12-01",
+      "core_pce": 1.86,
+      "mkt_core_pce": 1.48,
+      "software_pce": -33.69,
+      "core_cpi": 2.64,
+      "spread": 0.78
+    },
+    {
+      "date": "1997-01-01",
+      "core_pce": 1.85,
+      "mkt_core_pce": 1.56,
+      "software_pce": -34.69,
+      "core_cpi": 2.5,
+      "spread": 0.65
+    },
+    {
+      "date": "1997-02-01",
+      "core_pce": 1.93,
+      "mkt_core_pce": 1.57,
+      "software_pce": -32.71,
+      "core_cpi": 2.5,
+      "spread": 0.57
+    },
+    {
+      "date": "1997-03-01",
+      "core_pce": 1.94,
+      "mkt_core_pce": 1.62,
+      "software_pce": -32.13,
+      "core_cpi": 2.43,
+      "spread": 0.49
+    },
+    {
+      "date": "1997-04-01",
+      "core_pce": 2,
+      "mkt_core_pce": 1.68,
+      "software_pce": -29.89,
+      "core_cpi": 2.61,
+      "spread": 0.61
+    },
+    {
+      "date": "1997-05-01",
+      "core_pce": 1.9,
+      "mkt_core_pce": 1.57,
+      "software_pce": -31.37,
+      "core_cpi": 2.55,
+      "spread": 0.65
+    },
+    {
+      "date": "1997-06-01",
+      "core_pce": 1.97,
+      "mkt_core_pce": 1.66,
+      "software_pce": -31.69,
+      "core_cpi": 2.42,
+      "spread": 0.45
+    },
+    {
+      "date": "1997-07-01",
+      "core_pce": 1.85,
+      "mkt_core_pce": 1.56,
+      "software_pce": -31.29,
+      "core_cpi": 2.41,
+      "spread": 0.56
+    },
+    {
+      "date": "1997-08-01",
+      "core_pce": 1.72,
+      "mkt_core_pce": 1.48,
+      "software_pce": -33.31,
+      "core_cpi": 2.29,
+      "spread": 0.57
+    },
+    {
+      "date": "1997-09-01",
+      "core_pce": 1.62,
+      "mkt_core_pce": 1.4,
+      "software_pce": -32.76,
+      "core_cpi": 2.22,
+      "spread": 0.6
+    },
+    {
+      "date": "1997-10-01",
+      "core_pce": 1.53,
+      "mkt_core_pce": 1.27,
+      "software_pce": -33.17,
+      "core_cpi": 2.28,
+      "spread": 0.75
+    },
+    {
+      "date": "1997-11-01",
+      "core_pce": 1.43,
+      "mkt_core_pce": 1.18,
+      "software_pce": -32.29,
+      "core_cpi": 2.15,
+      "spread": 0.72
+    },
+    {
+      "date": "1997-12-01",
+      "core_pce": 1.45,
+      "mkt_core_pce": 1.27,
+      "software_pce": -29.34,
+      "core_cpi": 2.27,
+      "spread": 0.82
+    },
+    {
+      "date": "1998-01-01",
+      "core_pce": 1.5,
+      "mkt_core_pce": 1.26,
+      "software_pce": -28.61,
+      "core_cpi": 2.26,
+      "spread": 0.76
+    },
+    {
+      "date": "1998-02-01",
+      "core_pce": 1.38,
+      "mkt_core_pce": 1.22,
+      "software_pce": -26.98,
+      "core_cpi": 2.26,
+      "spread": 0.88
+    },
+    {
+      "date": "1998-03-01",
+      "core_pce": 1.24,
+      "mkt_core_pce": 1.06,
+      "software_pce": -23.62,
+      "core_cpi": 2.26,
+      "spread": 1.02
+    },
+    {
+      "date": "1998-04-01",
+      "core_pce": 1.23,
+      "mkt_core_pce": 1.01,
+      "software_pce": -22.84,
+      "core_cpi": 2.13,
+      "spread": 0.9
+    },
+    {
+      "date": "1998-05-01",
+      "core_pce": 1.26,
+      "mkt_core_pce": 1.06,
+      "software_pce": -19.9,
+      "core_cpi": 2.19,
+      "spread": 0.93
+    },
+    {
+      "date": "1998-06-01",
+      "core_pce": 0.98,
+      "mkt_core_pce": 0.76,
+      "software_pce": -17.49,
+      "core_cpi": 2.24,
+      "spread": 1.26
+    },
+    {
+      "date": "1998-07-01",
+      "core_pce": 1.19,
+      "mkt_core_pce": 1.02,
+      "software_pce": -14.66,
+      "core_cpi": 2.24,
+      "spread": 1.05
+    },
+    {
+      "date": "1998-08-01",
+      "core_pce": 1.43,
+      "mkt_core_pce": 1.28,
+      "software_pce": -13.34,
+      "core_cpi": 2.47,
+      "spread": 1.04
+    },
+    {
+      "date": "1998-09-01",
+      "core_pce": 1.21,
+      "mkt_core_pce": 1.05,
+      "software_pce": -12.87,
+      "core_cpi": 2.35,
+      "spread": 1.14
+    },
+    {
+      "date": "1998-10-01",
+      "core_pce": 1.25,
+      "mkt_core_pce": 1.2,
+      "software_pce": -12.5,
+      "core_cpi": 2.23,
+      "spread": 0.98
+    },
+    {
+      "date": "1998-11-01",
+      "core_pce": 1.24,
+      "mkt_core_pce": 1.21,
+      "software_pce": -13.21,
+      "core_cpi": 2.34,
+      "spread": 1.1
+    },
+    {
+      "date": "1998-12-01",
+      "core_pce": 1.35,
+      "mkt_core_pce": 1.31,
+      "software_pce": -11.59,
+      "core_cpi": 2.45,
+      "spread": 1.1
+    },
+    {
+      "date": "1999-01-01",
+      "core_pce": 1.34,
+      "mkt_core_pce": 1.33,
+      "software_pce": -10.66,
+      "core_cpi": 2.33,
+      "spread": 0.99
+    },
+    {
+      "date": "1999-02-01",
+      "core_pce": 1.22,
+      "mkt_core_pce": 1.21,
+      "software_pce": -10.34,
+      "core_cpi": 2.15,
+      "spread": 0.93
+    },
+    {
+      "date": "1999-03-01",
+      "core_pce": 1.14,
+      "mkt_core_pce": 1.15,
+      "software_pce": -11.08,
+      "core_cpi": 2.03,
+      "spread": 0.89
+    },
+    {
+      "date": "1999-04-01",
+      "core_pce": 1.22,
+      "mkt_core_pce": 1.26,
+      "software_pce": -11.95,
+      "core_cpi": 2.2,
+      "spread": 0.98
+    },
+    {
+      "date": "1999-05-01",
+      "core_pce": 1.22,
+      "mkt_core_pce": 1.25,
+      "software_pce": -11.25,
+      "core_cpi": 2.08,
+      "spread": 0.86
+    },
+    {
+      "date": "1999-06-01",
+      "core_pce": 1.4,
+      "mkt_core_pce": 1.43,
+      "software_pce": -11.44,
+      "core_cpi": 1.96,
+      "spread": 0.56
+    },
+    {
+      "date": "1999-07-01",
+      "core_pce": 1.29,
+      "mkt_core_pce": 1.25,
+      "software_pce": -10.1,
+      "core_cpi": 2.07,
+      "spread": 0.78
+    },
+    {
+      "date": "1999-08-01",
+      "core_pce": 1.15,
+      "mkt_core_pce": 1.02,
+      "software_pce": -7.78,
+      "core_cpi": 1.9,
+      "spread": 0.75
+    },
+    {
+      "date": "1999-09-01",
+      "core_pce": 1.43,
+      "mkt_core_pce": 1.27,
+      "software_pce": -7.09,
+      "core_cpi": 2.07,
+      "spread": 0.64
+    },
+    {
+      "date": "1999-10-01",
+      "core_pce": 1.41,
+      "mkt_core_pce": 1.2,
+      "software_pce": -4.08,
+      "core_cpi": 2.12,
+      "spread": 0.71
+    },
+    {
+      "date": "1999-11-01",
+      "core_pce": 1.49,
+      "mkt_core_pce": 1.28,
+      "software_pce": -1.8,
+      "core_cpi": 2.06,
+      "spread": 0.57
+    },
+    {
+      "date": "1999-12-01",
+      "core_pce": 1.44,
+      "mkt_core_pce": 1.21,
+      "software_pce": -2,
+      "core_cpi": 1.88,
+      "spread": 0.44
+    },
+    {
+      "date": "2000-01-01",
+      "core_pce": 1.54,
+      "mkt_core_pce": 1.3,
+      "software_pce": -0.35,
+      "core_cpi": 2.11,
+      "spread": 0.57
+    },
+    {
+      "date": "2000-02-01",
+      "core_pce": 1.72,
+      "mkt_core_pce": 1.47,
+      "software_pce": -1.09,
+      "core_cpi": 2.16,
+      "spread": 0.44
+    },
+    {
+      "date": "2000-03-01",
+      "core_pce": 1.9,
+      "mkt_core_pce": 1.6,
+      "software_pce": -2.17,
+      "core_cpi": 2.45,
+      "spread": 0.55
+    },
+    {
+      "date": "2000-04-01",
+      "core_pce": 1.71,
+      "mkt_core_pce": 1.37,
+      "software_pce": -0.36,
+      "core_cpi": 2.27,
+      "spread": 0.56
+    },
+    {
+      "date": "2000-05-01",
+      "core_pce": 1.72,
+      "mkt_core_pce": 1.36,
+      "software_pce": -0.49,
+      "core_cpi": 2.38,
+      "spread": 0.66
+    },
+    {
+      "date": "2000-06-01",
+      "core_pce": 1.74,
+      "mkt_core_pce": 1.32,
+      "software_pce": -1.16,
+      "core_cpi": 2.55,
+      "spread": 0.81
+    },
+    {
+      "date": "2000-07-01",
+      "core_pce": 1.79,
+      "mkt_core_pce": 1.49,
+      "software_pce": -4.48,
+      "core_cpi": 2.48,
+      "spread": 0.69
+    },
+    {
+      "date": "2000-08-01",
+      "core_pce": 1.87,
+      "mkt_core_pce": 1.65,
+      "software_pce": -4.35,
+      "core_cpi": 2.59,
+      "spread": 0.72
+    },
+    {
+      "date": "2000-09-01",
+      "core_pce": 1.85,
+      "mkt_core_pce": 1.63,
+      "software_pce": -3.74,
+      "core_cpi": 2.53,
+      "spread": 0.68
+    },
+    {
+      "date": "2000-10-01",
+      "core_pce": 1.82,
+      "mkt_core_pce": 1.67,
+      "software_pce": -7.72,
+      "core_cpi": 2.53,
+      "spread": 0.71
+    },
+    {
+      "date": "2000-11-01",
+      "core_pce": 1.9,
+      "mkt_core_pce": 1.73,
+      "software_pce": -6.85,
+      "core_cpi": 2.63,
+      "spread": 0.73
+    },
+    {
+      "date": "2000-12-01",
+      "core_pce": 1.87,
+      "mkt_core_pce": 1.64,
+      "software_pce": -7.55,
+      "core_cpi": 2.57,
+      "spread": 0.7
+    },
+    {
+      "date": "2001-01-01",
+      "core_pce": 2.01,
+      "mkt_core_pce": 1.68,
+      "software_pce": -8.93,
+      "core_cpi": 2.57,
+      "spread": 0.56
+    },
+    {
+      "date": "2001-02-01",
+      "core_pce": 2.04,
+      "mkt_core_pce": 1.7,
+      "software_pce": -8.64,
+      "core_cpi": 2.79,
+      "spread": 0.75
+    },
+    {
+      "date": "2001-03-01",
+      "core_pce": 1.93,
+      "mkt_core_pce": 1.64,
+      "software_pce": -7.84,
+      "core_cpi": 2.61,
+      "spread": 0.68
+    },
+    {
+      "date": "2001-04-01",
+      "core_pce": 2.03,
+      "mkt_core_pce": 1.79,
+      "software_pce": -8.88,
+      "core_cpi": 2.66,
+      "spread": 0.63
+    },
+    {
+      "date": "2001-05-01",
+      "core_pce": 1.94,
+      "mkt_core_pce": 1.71,
+      "software_pce": -8.63,
+      "core_cpi": 2.55,
+      "spread": 0.61
+    },
+    {
+      "date": "2001-06-01",
+      "core_pce": 2.09,
+      "mkt_core_pce": 1.94,
+      "software_pce": -8.67,
+      "core_cpi": 2.71,
+      "spread": 0.62
+    },
+    {
+      "date": "2001-07-01",
+      "core_pce": 2.12,
+      "mkt_core_pce": 1.88,
+      "software_pce": -7.39,
+      "core_cpi": 2.7,
+      "spread": 0.58
+    },
+    {
+      "date": "2001-08-01",
+      "core_pce": 2.04,
+      "mkt_core_pce": 1.79,
+      "software_pce": -7.13,
+      "core_cpi": 2.64,
+      "spread": 0.6
+    },
+    {
+      "date": "2001-09-01",
+      "core_pce": 1.22,
+      "mkt_core_pce": 1.67,
+      "software_pce": -8.99,
+      "core_cpi": 2.63,
+      "spread": 1.41
+    },
+    {
+      "date": "2001-10-01",
+      "core_pce": 1.79,
+      "mkt_core_pce": 1.62,
+      "software_pce": -6.63,
+      "core_cpi": 2.63,
+      "spread": 0.84
+    },
+    {
+      "date": "2001-11-01",
+      "core_pce": 1.81,
+      "mkt_core_pce": 1.72,
+      "software_pce": -3.82,
+      "core_cpi": 2.73,
+      "spread": 0.92
+    },
+    {
+      "date": "2001-12-01",
+      "core_pce": 1.74,
+      "mkt_core_pce": 1.73,
+      "software_pce": -2.49,
+      "core_cpi": 2.78,
+      "spread": 1.04
+    },
+    {
+      "date": "2002-01-01",
+      "core_pce": 1.42,
+      "mkt_core_pce": 1.45,
+      "software_pce": -3.45,
+      "core_cpi": 2.61,
+      "spread": 1.19
+    },
+    {
+      "date": "2002-02-01",
+      "core_pce": 1.43,
+      "mkt_core_pce": 1.43,
+      "software_pce": -3.97,
+      "core_cpi": 2.55,
+      "spread": 1.12
+    },
+    {
+      "date": "2002-03-01",
+      "core_pce": 1.45,
+      "mkt_core_pce": 1.37,
+      "software_pce": -4.93,
+      "core_cpi": 2.44,
+      "spread": 0.99
+    },
+    {
+      "date": "2002-04-01",
+      "core_pce": 1.57,
+      "mkt_core_pce": 1.45,
+      "software_pce": -3.82,
+      "core_cpi": 2.49,
+      "spread": 0.92
+    },
+    {
+      "date": "2002-05-01",
+      "core_pce": 1.66,
+      "mkt_core_pce": 1.54,
+      "software_pce": -5.91,
+      "core_cpi": 2.54,
+      "spread": 0.88
+    },
+    {
+      "date": "2002-06-01",
+      "core_pce": 1.59,
+      "mkt_core_pce": 1.44,
+      "software_pce": -5.53,
+      "core_cpi": 2.26,
+      "spread": 0.67
+    },
+    {
+      "date": "2002-07-01",
+      "core_pce": 1.54,
+      "mkt_core_pce": 1.38,
+      "software_pce": -6.86,
+      "core_cpi": 2.2,
+      "spread": 0.66
+    },
+    {
+      "date": "2002-08-01",
+      "core_pce": 1.69,
+      "mkt_core_pce": 1.53,
+      "software_pce": -7.4,
+      "core_cpi": 2.36,
+      "spread": 0.67
+    },
+    {
+      "date": "2002-09-01",
+      "core_pce": 2.44,
+      "mkt_core_pce": 1.6,
+      "software_pce": -8.13,
+      "core_cpi": 2.24,
+      "spread": -0.2
+    },
+    {
+      "date": "2002-10-01",
+      "core_pce": 1.81,
+      "mkt_core_pce": 1.55,
+      "software_pce": -7.59,
+      "core_cpi": 2.19,
+      "spread": 0.38
+    },
+    {
+      "date": "2002-11-01",
+      "core_pce": 1.7,
+      "mkt_core_pce": 1.41,
+      "software_pce": -10.15,
+      "core_cpi": 2.02,
+      "spread": 0.32
+    },
+    {
+      "date": "2002-12-01",
+      "core_pce": 1.77,
+      "mkt_core_pce": 1.48,
+      "software_pce": -10.73,
+      "core_cpi": 1.96,
+      "spread": 0.19
+    },
+    {
+      "date": "2003-01-01",
+      "core_pce": 1.78,
+      "mkt_core_pce": 1.53,
+      "software_pce": -7.89,
+      "core_cpi": 1.96,
+      "spread": 0.18
+    },
+    {
+      "date": "2003-02-01",
+      "core_pce": 1.73,
+      "mkt_core_pce": 1.47,
+      "software_pce": -7.93,
+      "core_cpi": 1.8,
+      "spread": 0.07
+    },
+    {
+      "date": "2003-03-01",
+      "core_pce": 1.77,
+      "mkt_core_pce": 1.51,
+      "software_pce": -7.99,
+      "core_cpi": 1.74,
+      "spread": -0.03
+    },
+    {
+      "date": "2003-04-01",
+      "core_pce": 1.6,
+      "mkt_core_pce": 1.33,
+      "software_pce": -9.14,
+      "core_cpi": 1.48,
+      "spread": -0.12
+    },
+    {
+      "date": "2003-05-01",
+      "core_pce": 1.63,
+      "mkt_core_pce": 1.4,
+      "software_pce": -8.3,
+      "core_cpi": 1.53,
+      "spread": -0.1
+    },
+    {
+      "date": "2003-06-01",
+      "core_pce": 1.53,
+      "mkt_core_pce": 1.33,
+      "software_pce": -8.88,
+      "core_cpi": 1.47,
+      "spread": -0.06
+    },
+    {
+      "date": "2003-07-01",
+      "core_pce": 1.57,
+      "mkt_core_pce": 1.4,
+      "software_pce": -9.24,
+      "core_cpi": 1.52,
+      "spread": -0.05
+    },
+    {
+      "date": "2003-08-01",
+      "core_pce": 1.49,
+      "mkt_core_pce": 1.3,
+      "software_pce": -10.64,
+      "core_cpi": 1.31,
+      "spread": -0.18
+    },
+    {
+      "date": "2003-09-01",
+      "core_pce": 1.46,
+      "mkt_core_pce": 1.18,
+      "software_pce": -8.26,
+      "core_cpi": 1.25,
+      "spread": -0.21
+    },
+    {
+      "date": "2003-10-01",
+      "core_pce": 1.57,
+      "mkt_core_pce": 1.28,
+      "software_pce": -8.71,
+      "core_cpi": 1.31,
+      "spread": -0.26
+    },
+    {
+      "date": "2003-11-01",
+      "core_pce": 1.61,
+      "mkt_core_pce": 1.25,
+      "software_pce": -9.99,
+      "core_cpi": 1.09,
+      "spread": -0.52
+    },
+    {
+      "date": "2003-12-01",
+      "core_pce": 1.64,
+      "mkt_core_pce": 1.24,
+      "software_pce": -9.72,
+      "core_cpi": 1.09,
+      "spread": -0.55
+    },
+    {
+      "date": "2004-01-01",
+      "core_pce": 1.83,
+      "mkt_core_pce": 1.43,
+      "software_pce": -10.39,
+      "core_cpi": 1.14,
+      "spread": -0.69
+    },
+    {
+      "date": "2004-02-01",
+      "core_pce": 1.85,
+      "mkt_core_pce": 1.54,
+      "software_pce": -10.59,
+      "core_cpi": 1.25,
+      "spread": -0.6
+    },
+    {
+      "date": "2004-03-01",
+      "core_pce": 1.86,
+      "mkt_core_pce": 1.64,
+      "software_pce": -10.54,
+      "core_cpi": 1.56,
+      "spread": -0.3
+    },
+    {
+      "date": "2004-04-01",
+      "core_pce": 2.01,
+      "mkt_core_pce": 1.77,
+      "software_pce": -9.2,
+      "core_cpi": 1.77,
+      "spread": -0.24
+    },
+    {
+      "date": "2004-05-01",
+      "core_pce": 2.01,
+      "mkt_core_pce": 1.74,
+      "software_pce": -8.03,
+      "core_cpi": 1.71,
+      "spread": -0.3
+    },
+    {
+      "date": "2004-06-01",
+      "core_pce": 2.11,
+      "mkt_core_pce": 1.85,
+      "software_pce": -7.68,
+      "core_cpi": 1.87,
+      "spread": -0.24
+    },
+    {
+      "date": "2004-07-01",
+      "core_pce": 1.98,
+      "mkt_core_pce": 1.73,
+      "software_pce": -6.44,
+      "core_cpi": 1.76,
+      "spread": -0.22
+    },
+    {
+      "date": "2004-08-01",
+      "core_pce": 1.9,
+      "mkt_core_pce": 1.68,
+      "software_pce": -4.43,
+      "core_cpi": 1.7,
+      "spread": -0.2
+    },
+    {
+      "date": "2004-09-01",
+      "core_pce": 1.95,
+      "mkt_core_pce": 1.8,
+      "software_pce": -5.95,
+      "core_cpi": 1.96,
+      "spread": 0.01
+    },
+    {
+      "date": "2004-10-01",
+      "core_pce": 1.98,
+      "mkt_core_pce": 1.83,
+      "software_pce": -5.38,
+      "core_cpi": 2.01,
+      "spread": 0.03
+    },
+    {
+      "date": "2004-11-01",
+      "core_pce": 2.06,
+      "mkt_core_pce": 1.94,
+      "software_pce": -4.22,
+      "core_cpi": 2.22,
+      "spread": 0.16
+    },
+    {
+      "date": "2004-12-01",
+      "core_pce": 2.07,
+      "mkt_core_pce": 1.94,
+      "software_pce": -4.68,
+      "core_cpi": 2.27,
+      "spread": 0.2
+    },
+    {
+      "date": "2005-01-01",
+      "core_pce": 2.17,
+      "mkt_core_pce": 1.97,
+      "software_pce": -4.86,
+      "core_cpi": 2.26,
+      "spread": 0.09
+    },
+    {
+      "date": "2005-02-01",
+      "core_pce": 2.18,
+      "mkt_core_pce": 1.96,
+      "software_pce": -4.74,
+      "core_cpi": 2.31,
+      "spread": 0.13
+    },
+    {
+      "date": "2005-03-01",
+      "core_pce": 2.26,
+      "mkt_core_pce": 1.98,
+      "software_pce": -5.1,
+      "core_cpi": 2.35,
+      "spread": 0.09
+    },
+    {
+      "date": "2005-04-01",
+      "core_pce": 2.11,
+      "mkt_core_pce": 1.88,
+      "software_pce": -6.49,
+      "core_cpi": 2.19,
+      "spread": 0.08
+    },
+    {
+      "date": "2005-05-01",
+      "core_pce": 2.18,
+      "mkt_core_pce": 1.96,
+      "software_pce": -6.83,
+      "core_cpi": 2.19,
+      "spread": 0.01
+    },
+    {
+      "date": "2005-06-01",
+      "core_pce": 2.09,
+      "mkt_core_pce": 1.87,
+      "software_pce": -6.53,
+      "core_cpi": 2.03,
+      "spread": -0.06
+    },
+    {
+      "date": "2005-07-01",
+      "core_pce": 2.11,
+      "mkt_core_pce": 1.85,
+      "software_pce": -6.43,
+      "core_cpi": 2.08,
+      "spread": -0.03
+    },
+    {
+      "date": "2005-08-01",
+      "core_pce": 2.16,
+      "mkt_core_pce": 1.88,
+      "software_pce": -6.55,
+      "core_cpi": 2.13,
+      "spread": -0.03
+    },
+    {
+      "date": "2005-09-01",
+      "core_pce": 2.19,
+      "mkt_core_pce": 1.95,
+      "software_pce": -5.36,
+      "core_cpi": 1.92,
+      "spread": -0.27
+    },
+    {
+      "date": "2005-10-01",
+      "core_pce": 2.27,
+      "mkt_core_pce": 2,
+      "software_pce": -5.2,
+      "core_cpi": 2.07,
+      "spread": -0.2
+    },
+    {
+      "date": "2005-11-01",
+      "core_pce": 2.31,
+      "mkt_core_pce": 2.08,
+      "software_pce": -4.73,
+      "core_cpi": 2.12,
+      "spread": -0.19
+    },
+    {
+      "date": "2005-12-01",
+      "core_pce": 2.28,
+      "mkt_core_pce": 2.06,
+      "software_pce": -4.19,
+      "core_cpi": 2.11,
+      "spread": -0.17
+    },
+    {
+      "date": "2006-01-01",
+      "core_pce": 2.14,
+      "mkt_core_pce": 1.98,
+      "software_pce": -4.83,
+      "core_cpi": 2.11,
+      "spread": -0.03
+    },
+    {
+      "date": "2006-02-01",
+      "core_pce": 2.14,
+      "mkt_core_pce": 1.93,
+      "software_pce": -4.96,
+      "core_cpi": 2.11,
+      "spread": -0.03
+    },
+    {
+      "date": "2006-03-01",
+      "core_pce": 2.17,
+      "mkt_core_pce": 2,
+      "software_pce": -5,
+      "core_cpi": 2.1,
+      "spread": -0.07
+    },
+    {
+      "date": "2006-04-01",
+      "core_pce": 2.36,
+      "mkt_core_pce": 2.12,
+      "software_pce": -5.16,
+      "core_cpi": 2.3,
+      "spread": -0.06
+    },
+    {
+      "date": "2006-05-01",
+      "core_pce": 2.41,
+      "mkt_core_pce": 2.18,
+      "software_pce": -5.08,
+      "core_cpi": 2.44,
+      "spread": 0.03
+    },
+    {
+      "date": "2006-06-01",
+      "core_pce": 2.6,
+      "mkt_core_pce": 2.33,
+      "software_pce": -5.75,
+      "core_cpi": 2.64,
+      "spread": 0.04
+    },
+    {
+      "date": "2006-07-01",
+      "core_pce": 2.55,
+      "mkt_core_pce": 2.35,
+      "software_pce": -5.76,
+      "core_cpi": 2.69,
+      "spread": 0.14
+    },
+    {
+      "date": "2006-08-01",
+      "core_pce": 2.67,
+      "mkt_core_pce": 2.5,
+      "software_pce": -6.8,
+      "core_cpi": 2.83,
+      "spread": 0.16
+    },
+    {
+      "date": "2006-09-01",
+      "core_pce": 2.61,
+      "mkt_core_pce": 2.42,
+      "software_pce": -6.47,
+      "core_cpi": 2.93,
+      "spread": 0.32
+    },
+    {
+      "date": "2006-10-01",
+      "core_pce": 2.5,
+      "mkt_core_pce": 2.33,
+      "software_pce": -7.36,
+      "core_cpi": 2.77,
+      "spread": 0.27
+    },
+    {
+      "date": "2006-11-01",
+      "core_pce": 2.28,
+      "mkt_core_pce": 2.11,
+      "software_pce": -7.89,
+      "core_cpi": 2.62,
+      "spread": 0.34
+    },
+    {
+      "date": "2006-12-01",
+      "core_pce": 2.32,
+      "mkt_core_pce": 2.13,
+      "software_pce": -7.36,
+      "core_cpi": 2.61,
+      "spread": 0.29
+    },
+    {
+      "date": "2007-01-01",
+      "core_pce": 2.5,
+      "mkt_core_pce": 2.33,
+      "software_pce": -6.41,
+      "core_cpi": 2.66,
+      "spread": 0.16
+    },
+    {
+      "date": "2007-02-01",
+      "core_pce": 2.56,
+      "mkt_core_pce": 2.4,
+      "software_pce": -5.85,
+      "core_cpi": 2.72,
+      "spread": 0.16
+    },
+    {
+      "date": "2007-03-01",
+      "core_pce": 2.38,
+      "mkt_core_pce": 2.2,
+      "software_pce": -5.18,
+      "core_cpi": 2.51,
+      "spread": 0.13
+    },
+    {
+      "date": "2007-04-01",
+      "core_pce": 2.21,
+      "mkt_core_pce": 2.09,
+      "software_pce": -5.16,
+      "core_cpi": 2.42,
+      "spread": 0.21
+    },
+    {
+      "date": "2007-05-01",
+      "core_pce": 2.08,
+      "mkt_core_pce": 1.96,
+      "software_pce": -4.2,
+      "core_cpi": 2.27,
+      "spread": 0.19
+    },
+    {
+      "date": "2007-06-01",
+      "core_pce": 1.99,
+      "mkt_core_pce": 1.88,
+      "software_pce": -3.33,
+      "core_cpi": 2.18,
+      "spread": 0.19
+    },
+    {
+      "date": "2007-07-01",
+      "core_pce": 2.04,
+      "mkt_core_pce": 1.86,
+      "software_pce": -4.93,
+      "core_cpi": 2.17,
+      "spread": 0.13
+    },
+    {
+      "date": "2007-08-01",
+      "core_pce": 1.98,
+      "mkt_core_pce": 1.75,
+      "software_pce": -6.47,
+      "core_cpi": 2.09,
+      "spread": 0.11
+    },
+    {
+      "date": "2007-09-01",
+      "core_pce": 2.1,
+      "mkt_core_pce": 1.85,
+      "software_pce": -5.41,
+      "core_cpi": 2.1,
+      "spread": 0
+    },
+    {
+      "date": "2007-10-01",
+      "core_pce": 2.18,
+      "mkt_core_pce": 2.03,
+      "software_pce": -4.65,
+      "core_cpi": 2.16,
+      "spread": -0.02
+    },
+    {
+      "date": "2007-11-01",
+      "core_pce": 2.34,
+      "mkt_core_pce": 2.18,
+      "software_pce": -4.31,
+      "core_cpi": 2.34,
+      "spread": 0
+    },
+    {
+      "date": "2007-12-01",
+      "core_pce": 2.4,
+      "mkt_core_pce": 2.3,
+      "software_pce": -6.47,
+      "core_cpi": 2.44,
+      "spread": 0.04
+    },
+    {
+      "date": "2008-01-01",
+      "core_pce": 2.19,
+      "mkt_core_pce": 2.16,
+      "software_pce": -5.86,
+      "core_cpi": 2.48,
+      "spread": 0.29
+    },
+    {
+      "date": "2008-02-01",
+      "core_pce": 2.07,
+      "mkt_core_pce": 2.07,
+      "software_pce": -5.09,
+      "core_cpi": 2.3,
+      "spread": 0.23
+    },
+    {
+      "date": "2008-03-01",
+      "core_pce": 2.17,
+      "mkt_core_pce": 2.2,
+      "software_pce": -5.35,
+      "core_cpi": 2.39,
+      "spread": 0.22
+    },
+    {
+      "date": "2008-04-01",
+      "core_pce": 2.08,
+      "mkt_core_pce": 2.21,
+      "software_pce": -4.2,
+      "core_cpi": 2.29,
+      "spread": 0.21
+    },
+    {
+      "date": "2008-05-01",
+      "core_pce": 2.15,
+      "mkt_core_pce": 2.27,
+      "software_pce": -4.72,
+      "core_cpi": 2.32,
+      "spread": 0.17
+    },
+    {
+      "date": "2008-06-01",
+      "core_pce": 2.21,
+      "mkt_core_pce": 2.34,
+      "software_pce": -4.99,
+      "core_cpi": 2.39,
+      "spread": 0.18
+    },
+    {
+      "date": "2008-07-01",
+      "core_pce": 2.24,
+      "mkt_core_pce": 2.46,
+      "software_pce": -3.61,
+      "core_cpi": 2.46,
+      "spread": 0.22
+    },
+    {
+      "date": "2008-08-01",
+      "core_pce": 2.22,
+      "mkt_core_pce": 2.54,
+      "software_pce": -1.07,
+      "core_cpi": 2.5,
+      "spread": 0.28
+    },
+    {
+      "date": "2008-09-01",
+      "core_pce": 2.04,
+      "mkt_core_pce": 2.5,
+      "software_pce": -2.77,
+      "core_cpi": 2.44,
+      "spread": 0.4
+    },
+    {
+      "date": "2008-10-01",
+      "core_pce": 1.63,
+      "mkt_core_pce": 2.31,
+      "software_pce": -1.6,
+      "core_cpi": 2.22,
+      "spread": 0.59
+    },
+    {
+      "date": "2008-11-01",
+      "core_pce": 1.39,
+      "mkt_core_pce": 2.19,
+      "software_pce": -1.97,
+      "core_cpi": 2.02,
+      "spread": 0.63
+    },
+    {
+      "date": "2008-12-01",
+      "core_pce": 1.14,
+      "mkt_core_pce": 1.97,
+      "software_pce": -1.07,
+      "core_cpi": 1.76,
+      "spread": 0.62
+    },
+    {
+      "date": "2009-01-01",
+      "core_pce": 0.91,
+      "mkt_core_pce": 1.94,
+      "software_pce": -0.84,
+      "core_cpi": 1.67,
+      "spread": 0.76
+    },
+    {
+      "date": "2009-02-01",
+      "core_pce": 0.89,
+      "mkt_core_pce": 2.01,
+      "software_pce": -1.13,
+      "core_cpi": 1.8,
+      "spread": 0.91
+    },
+    {
+      "date": "2009-03-01",
+      "core_pce": 0.76,
+      "mkt_core_pce": 2.04,
+      "software_pce": -0.71,
+      "core_cpi": 1.79,
+      "spread": 1.03
+    },
+    {
+      "date": "2009-04-01",
+      "core_pce": 0.93,
+      "mkt_core_pce": 2.13,
+      "software_pce": -0.46,
+      "core_cpi": 1.93,
+      "spread": 1
+    },
+    {
+      "date": "2009-05-01",
+      "core_pce": 0.82,
+      "mkt_core_pce": 2.04,
+      "software_pce": -1.1,
+      "core_cpi": 1.85,
+      "spread": 1.03
+    },
+    {
+      "date": "2009-06-01",
+      "core_pce": 0.72,
+      "mkt_core_pce": 1.92,
+      "software_pce": -0.55,
+      "core_cpi": 1.71,
+      "spread": 0.99
+    },
+    {
+      "date": "2009-07-01",
+      "core_pce": 0.63,
+      "mkt_core_pce": 1.73,
+      "software_pce": -1.09,
+      "core_cpi": 1.53,
+      "spread": 0.9
+    },
+    {
+      "date": "2009-08-01",
+      "core_pce": 0.65,
+      "mkt_core_pce": 1.7,
+      "software_pce": -1.4,
+      "core_cpi": 1.43,
+      "spread": 0.78
+    },
+    {
+      "date": "2009-09-01",
+      "core_pce": 0.73,
+      "mkt_core_pce": 1.63,
+      "software_pce": -2.88,
+      "core_cpi": 1.48,
+      "spread": 0.75
+    },
+    {
+      "date": "2009-10-01",
+      "core_pce": 1.24,
+      "mkt_core_pce": 1.73,
+      "software_pce": -2.31,
+      "core_cpi": 1.71,
+      "spread": 0.47
+    },
+    {
+      "date": "2009-11-01",
+      "core_pce": 1.37,
+      "mkt_core_pce": 1.71,
+      "software_pce": -1.63,
+      "core_cpi": 1.71,
+      "spread": 0.34
+    },
+    {
+      "date": "2009-12-01",
+      "core_pce": 1.51,
+      "mkt_core_pce": 1.75,
+      "software_pce": -2.49,
+      "core_cpi": 1.82,
+      "spread": 0.31
+    },
+    {
+      "date": "2010-01-01",
+      "core_pce": 1.69,
+      "mkt_core_pce": 1.57,
+      "software_pce": -2.83,
+      "core_cpi": 1.51,
+      "spread": -0.18
+    },
+    {
+      "date": "2010-02-01",
+      "core_pce": 1.7,
+      "mkt_core_pce": 1.42,
+      "software_pce": -2.53,
+      "core_cpi": 1.35,
+      "spread": -0.35
+    },
+    {
+      "date": "2010-03-01",
+      "core_pce": 1.78,
+      "mkt_core_pce": 1.27,
+      "software_pce": -3.61,
+      "core_cpi": 1.16,
+      "spread": -0.62
+    },
+    {
+      "date": "2010-04-01",
+      "core_pce": 1.6,
+      "mkt_core_pce": 1.08,
+      "software_pce": -5.86,
+      "core_cpi": 0.97,
+      "spread": -0.63
+    },
+    {
+      "date": "2010-05-01",
+      "core_pce": 1.64,
+      "mkt_core_pce": 1.1,
+      "software_pce": -6.12,
+      "core_cpi": 0.94,
+      "spread": -0.7
+    },
+    {
+      "date": "2010-06-01",
+      "core_pce": 1.56,
+      "mkt_core_pce": 1.06,
+      "software_pce": -8.53,
+      "core_cpi": 0.95,
+      "spread": -0.61
+    },
+    {
+      "date": "2010-07-01",
+      "core_pce": 1.47,
+      "mkt_core_pce": 1.06,
+      "software_pce": -10.23,
+      "core_cpi": 0.96,
+      "spread": -0.51
+    },
+    {
+      "date": "2010-08-01",
+      "core_pce": 1.42,
+      "mkt_core_pce": 0.99,
+      "software_pce": -9.28,
+      "core_cpi": 0.92,
+      "spread": -0.5
+    },
+    {
+      "date": "2010-09-01",
+      "core_pce": 1.3,
+      "mkt_core_pce": 0.9,
+      "software_pce": -7.29,
+      "core_cpi": 0.81,
+      "spread": -0.49
+    },
+    {
+      "date": "2010-10-01",
+      "core_pce": 1.08,
+      "mkt_core_pce": 0.7,
+      "software_pce": -8.61,
+      "core_cpi": 0.6,
+      "spread": -0.48
+    },
+    {
+      "date": "2010-11-01",
+      "core_pce": 1.12,
+      "mkt_core_pce": 0.77,
+      "software_pce": -9.31,
+      "core_cpi": 0.67,
+      "spread": -0.45
+    },
+    {
+      "date": "2010-12-01",
+      "core_pce": 1.06,
+      "mkt_core_pce": 0.73,
+      "software_pce": -10.5,
+      "core_cpi": 0.66,
+      "spread": -0.4
+    },
+    {
+      "date": "2011-01-01",
+      "core_pce": 1.12,
+      "mkt_core_pce": 0.84,
+      "software_pce": -10.34,
+      "core_cpi": 0.98,
+      "spread": -0.14
+    },
+    {
+      "date": "2011-02-01",
+      "core_pce": 1.21,
+      "mkt_core_pce": 0.99,
+      "software_pce": -10.79,
+      "core_cpi": 1.12,
+      "spread": -0.09
+    },
+    {
+      "date": "2011-03-01",
+      "core_pce": 1.21,
+      "mkt_core_pce": 1.04,
+      "software_pce": -10.64,
+      "core_cpi": 1.21,
+      "spread": 0
+    },
+    {
+      "date": "2011-04-01",
+      "core_pce": 1.39,
+      "mkt_core_pce": 1.2,
+      "software_pce": -9.23,
+      "core_cpi": 1.32,
+      "spread": -0.07
+    },
+    {
+      "date": "2011-05-01",
+      "core_pce": 1.52,
+      "mkt_core_pce": 1.32,
+      "software_pce": -9.17,
+      "core_cpi": 1.45,
+      "spread": -0.07
+    },
+    {
+      "date": "2011-06-01",
+      "core_pce": 1.59,
+      "mkt_core_pce": 1.41,
+      "software_pce": -6.79,
+      "core_cpi": 1.58,
+      "spread": -0.01
+    },
+    {
+      "date": "2011-07-01",
+      "core_pce": 1.73,
+      "mkt_core_pce": 1.53,
+      "software_pce": -4.54,
+      "core_cpi": 1.74,
+      "spread": 0.01
+    },
+    {
+      "date": "2011-08-01",
+      "core_pce": 1.84,
+      "mkt_core_pce": 1.66,
+      "software_pce": -4.92,
+      "core_cpi": 1.97,
+      "spread": 0.13
+    },
+    {
+      "date": "2011-09-01",
+      "core_pce": 1.85,
+      "mkt_core_pce": 1.7,
+      "software_pce": -5.42,
+      "core_cpi": 1.99,
+      "spread": 0.14
+    },
+    {
+      "date": "2011-10-01",
+      "core_pce": 1.74,
+      "mkt_core_pce": 1.79,
+      "software_pce": -7.04,
+      "core_cpi": 2.11,
+      "spread": 0.37
+    },
+    {
+      "date": "2011-11-01",
+      "core_pce": 1.83,
+      "mkt_core_pce": 1.85,
+      "software_pce": -5.63,
+      "core_cpi": 2.14,
+      "spread": 0.31
+    },
+    {
+      "date": "2011-12-01",
+      "core_pce": 1.97,
+      "mkt_core_pce": 2.06,
+      "software_pce": -1.38,
+      "core_cpi": 2.28,
+      "spread": 0.31
+    },
+    {
+      "date": "2012-01-01",
+      "core_pce": 2.06,
+      "mkt_core_pce": 2.09,
+      "software_pce": -1.96,
+      "core_cpi": 2.28,
+      "spread": 0.22
+    },
+    {
+      "date": "2012-02-01",
+      "core_pce": 2.03,
+      "mkt_core_pce": 2.04,
+      "software_pce": -3.73,
+      "core_cpi": 2.16,
+      "spread": 0.13
+    },
+    {
+      "date": "2012-03-01",
+      "core_pce": 2.04,
+      "mkt_core_pce": 2.04,
+      "software_pce": -3.31,
+      "core_cpi": 2.25,
+      "spread": 0.21
+    },
+    {
+      "date": "2012-04-01",
+      "core_pce": 1.97,
+      "mkt_core_pce": 1.97,
+      "software_pce": -3.52,
+      "core_cpi": 2.31,
+      "spread": 0.34
+    },
+    {
+      "date": "2012-05-01",
+      "core_pce": 1.83,
+      "mkt_core_pce": 1.89,
+      "software_pce": -2.43,
+      "core_cpi": 2.25,
+      "spread": 0.42
+    },
+    {
+      "date": "2012-06-01",
+      "core_pce": 1.82,
+      "mkt_core_pce": 1.86,
+      "software_pce": -4.34,
+      "core_cpi": 2.19,
+      "spread": 0.37
+    },
+    {
+      "date": "2012-07-01",
+      "core_pce": 1.77,
+      "mkt_core_pce": 1.79,
+      "software_pce": -4.86,
+      "core_cpi": 2.11,
+      "spread": 0.34
+    },
+    {
+      "date": "2012-08-01",
+      "core_pce": 1.64,
+      "mkt_core_pce": 1.64,
+      "software_pce": -7.22,
+      "core_cpi": 1.94,
+      "spread": 0.3
+    },
+    {
+      "date": "2012-09-01",
+      "core_pce": 1.69,
+      "mkt_core_pce": 1.67,
+      "software_pce": -7.46,
+      "core_cpi": 2.01,
+      "spread": 0.32
+    },
+    {
+      "date": "2012-10-01",
+      "core_pce": 1.89,
+      "mkt_core_pce": 1.65,
+      "software_pce": -6.27,
+      "core_cpi": 1.99,
+      "spread": 0.1
+    },
+    {
+      "date": "2012-11-01",
+      "core_pce": 1.78,
+      "mkt_core_pce": 1.54,
+      "software_pce": -5.77,
+      "core_cpi": 1.95,
+      "spread": 0.17
+    },
+    {
+      "date": "2012-12-01",
+      "core_pce": 1.69,
+      "mkt_core_pce": 1.4,
+      "software_pce": -7.2,
+      "core_cpi": 1.9,
+      "spread": 0.21
+    },
+    {
+      "date": "2013-01-01",
+      "core_pce": 1.59,
+      "mkt_core_pce": 1.4,
+      "software_pce": -7.84,
+      "core_cpi": 1.91,
+      "spread": 0.32
+    },
+    {
+      "date": "2013-02-01",
+      "core_pce": 1.56,
+      "mkt_core_pce": 1.36,
+      "software_pce": -5.94,
+      "core_cpi": 1.99,
+      "spread": 0.43
+    },
+    {
+      "date": "2013-03-01",
+      "core_pce": 1.48,
+      "mkt_core_pce": 1.28,
+      "software_pce": -6.46,
+      "core_cpi": 1.89,
+      "spread": 0.41
+    },
+    {
+      "date": "2013-04-01",
+      "core_pce": 1.38,
+      "mkt_core_pce": 1.06,
+      "software_pce": -7.29,
+      "core_cpi": 1.72,
+      "spread": 0.34
+    },
+    {
+      "date": "2013-05-01",
+      "core_pce": 1.39,
+      "mkt_core_pce": 1.03,
+      "software_pce": -8.06,
+      "core_cpi": 1.65,
+      "spread": 0.26
+    },
+    {
+      "date": "2013-06-01",
+      "core_pce": 1.46,
+      "mkt_core_pce": 1.1,
+      "software_pce": -6.17,
+      "core_cpi": 1.62,
+      "spread": 0.16
+    },
+    {
+      "date": "2013-07-01",
+      "core_pce": 1.49,
+      "mkt_core_pce": 1.14,
+      "software_pce": -5.97,
+      "core_cpi": 1.7,
+      "spread": 0.21
+    },
+    {
+      "date": "2013-08-01",
+      "core_pce": 1.53,
+      "mkt_core_pce": 1.13,
+      "software_pce": -4.72,
+      "core_cpi": 1.78,
+      "spread": 0.25
+    },
+    {
+      "date": "2013-09-01",
+      "core_pce": 1.53,
+      "mkt_core_pce": 1.12,
+      "software_pce": -3.13,
+      "core_cpi": 1.75,
+      "spread": 0.22
+    },
+    {
+      "date": "2013-10-01",
+      "core_pce": 1.45,
+      "mkt_core_pce": 1.09,
+      "software_pce": -2.39,
+      "core_cpi": 1.69,
+      "spread": 0.24
+    },
+    {
+      "date": "2013-11-01",
+      "core_pce": 1.51,
+      "mkt_core_pce": 1.14,
+      "software_pce": -5.41,
+      "core_cpi": 1.74,
+      "spread": 0.23
+    },
+    {
+      "date": "2013-12-01",
+      "core_pce": 1.55,
+      "mkt_core_pce": 1.17,
+      "software_pce": -7.09,
+      "core_cpi": 1.74,
+      "spread": 0.19
+    },
+    {
+      "date": "2014-01-01",
+      "core_pce": 1.45,
+      "mkt_core_pce": 1.01,
+      "software_pce": -6.21,
+      "core_cpi": 1.61,
+      "spread": 0.16
+    },
+    {
+      "date": "2014-02-01",
+      "core_pce": 1.39,
+      "mkt_core_pce": 0.94,
+      "software_pce": -7.19,
+      "core_cpi": 1.55,
+      "spread": 0.16
+    },
+    {
+      "date": "2014-03-01",
+      "core_pce": 1.45,
+      "mkt_core_pce": 1.03,
+      "software_pce": -6.57,
+      "core_cpi": 1.65,
+      "spread": 0.2
+    },
+    {
+      "date": "2014-04-01",
+      "core_pce": 1.57,
+      "mkt_core_pce": 1.24,
+      "software_pce": -5.33,
+      "core_cpi": 1.82,
+      "spread": 0.25
+    },
+    {
+      "date": "2014-05-01",
+      "core_pce": 1.62,
+      "mkt_core_pce": 1.26,
+      "software_pce": -4.91,
+      "core_cpi": 1.95,
+      "spread": 0.33
+    },
+    {
+      "date": "2014-06-01",
+      "core_pce": 1.56,
+      "mkt_core_pce": 1.17,
+      "software_pce": -4.17,
+      "core_cpi": 1.92,
+      "spread": 0.36
+    },
+    {
+      "date": "2014-07-01",
+      "core_pce": 1.61,
+      "mkt_core_pce": 1.19,
+      "software_pce": -2.72,
+      "core_cpi": 1.84,
+      "spread": 0.23
+    },
+    {
+      "date": "2014-08-01",
+      "core_pce": 1.54,
+      "mkt_core_pce": 1.18,
+      "software_pce": -1.32,
+      "core_cpi": 1.74,
+      "spread": 0.2
+    },
+    {
+      "date": "2014-09-01",
+      "core_pce": 1.55,
+      "mkt_core_pce": 1.19,
+      "software_pce": -3.44,
+      "core_cpi": 1.74,
+      "spread": 0.19
+    },
+    {
+      "date": "2014-10-01",
+      "core_pce": 1.47,
+      "mkt_core_pce": 1.12,
+      "software_pce": -3.48,
+      "core_cpi": 1.82,
+      "spread": 0.35
+    },
+    {
+      "date": "2014-11-01",
+      "core_pce": 1.39,
+      "mkt_core_pce": 1.07,
+      "software_pce": -1.53,
+      "core_cpi": 1.74,
+      "spread": 0.35
+    },
+    {
+      "date": "2014-12-01",
+      "core_pce": 1.36,
+      "mkt_core_pce": 1.02,
+      "software_pce": -1.15,
+      "core_cpi": 1.62,
+      "spread": 0.26
+    },
+    {
+      "date": "2015-01-01",
+      "core_pce": 1.21,
+      "mkt_core_pce": 0.94,
+      "software_pce": -1.81,
+      "core_cpi": 1.63,
+      "spread": 0.42
+    },
+    {
+      "date": "2015-02-01",
+      "core_pce": 1.28,
+      "mkt_core_pce": 1.01,
+      "software_pce": -1.07,
+      "core_cpi": 1.69,
+      "spread": 0.41
+    },
+    {
+      "date": "2015-03-01",
+      "core_pce": 1.28,
+      "mkt_core_pce": 1.02,
+      "software_pce": 0.59,
+      "core_cpi": 1.75,
+      "spread": 0.47
+    },
+    {
+      "date": "2015-04-01",
+      "core_pce": 1.29,
+      "mkt_core_pce": 1.08,
+      "software_pce": 0.41,
+      "core_cpi": 1.8,
+      "spread": 0.51
+    },
+    {
+      "date": "2015-05-01",
+      "core_pce": 1.25,
+      "mkt_core_pce": 1.02,
+      "software_pce": 1.8,
+      "core_cpi": 1.75,
+      "spread": 0.5
+    },
+    {
+      "date": "2015-06-01",
+      "core_pce": 1.25,
+      "mkt_core_pce": 0.99,
+      "software_pce": 0.11,
+      "core_cpi": 1.78,
+      "spread": 0.53
+    },
+    {
+      "date": "2015-07-01",
+      "core_pce": 1.18,
+      "mkt_core_pce": 0.97,
+      "software_pce": -2.34,
+      "core_cpi": 1.83,
+      "spread": 0.65
+    },
+    {
+      "date": "2015-08-01",
+      "core_pce": 1.22,
+      "mkt_core_pce": 0.96,
+      "software_pce": -1.74,
+      "core_cpi": 1.85,
+      "spread": 0.63
+    },
+    {
+      "date": "2015-09-01",
+      "core_pce": 1.23,
+      "mkt_core_pce": 1.04,
+      "software_pce": -0.14,
+      "core_cpi": 1.9,
+      "spread": 0.67
+    },
+    {
+      "date": "2015-10-01",
+      "core_pce": 1.18,
+      "mkt_core_pce": 1.04,
+      "software_pce": -0.06,
+      "core_cpi": 1.91,
+      "spread": 0.73
+    },
+    {
+      "date": "2015-11-01",
+      "core_pce": 1.2,
+      "mkt_core_pce": 1.06,
+      "software_pce": -1.68,
+      "core_cpi": 2,
+      "spread": 0.8
+    },
+    {
+      "date": "2015-12-01",
+      "core_pce": 1.19,
+      "mkt_core_pce": 1.04,
+      "software_pce": -1.19,
+      "core_cpi": 2.07,
+      "spread": 0.88
+    },
+    {
+      "date": "2016-01-01",
+      "core_pce": 1.41,
+      "mkt_core_pce": 1.19,
+      "software_pce": -1.3,
+      "core_cpi": 2.15,
+      "spread": 0.74
+    },
+    {
+      "date": "2016-02-01",
+      "core_pce": 1.47,
+      "mkt_core_pce": 1.26,
+      "software_pce": -1.96,
+      "core_cpi": 2.22,
+      "spread": 0.75
+    },
+    {
+      "date": "2016-03-01",
+      "core_pce": 1.46,
+      "mkt_core_pce": 1.22,
+      "software_pce": -4.84,
+      "core_cpi": 2.14,
+      "spread": 0.68
+    },
+    {
+      "date": "2016-04-01",
+      "core_pce": 1.52,
+      "mkt_core_pce": 1.2,
+      "software_pce": -2.94,
+      "core_cpi": 2.16,
+      "spread": 0.64
+    },
+    {
+      "date": "2016-05-01",
+      "core_pce": 1.57,
+      "mkt_core_pce": 1.28,
+      "software_pce": -8.12,
+      "core_cpi": 2.25,
+      "spread": 0.68
+    },
+    {
+      "date": "2016-06-01",
+      "core_pce": 1.55,
+      "mkt_core_pce": 1.33,
+      "software_pce": -7.17,
+      "core_cpi": 2.26,
+      "spread": 0.71
+    },
+    {
+      "date": "2016-07-01",
+      "core_pce": 1.6,
+      "mkt_core_pce": 1.34,
+      "software_pce": -5.32,
+      "core_cpi": 2.17,
+      "spread": 0.57
+    },
+    {
+      "date": "2016-08-01",
+      "core_pce": 1.7,
+      "mkt_core_pce": 1.42,
+      "software_pce": -7.56,
+      "core_cpi": 2.31,
+      "spread": 0.61
+    },
+    {
+      "date": "2016-09-01",
+      "core_pce": 1.69,
+      "mkt_core_pce": 1.33,
+      "software_pce": -7.63,
+      "core_cpi": 2.27,
+      "spread": 0.58
+    },
+    {
+      "date": "2016-10-01",
+      "core_pce": 1.78,
+      "mkt_core_pce": 1.39,
+      "software_pce": -10.08,
+      "core_cpi": 2.2,
+      "spread": 0.42
+    },
+    {
+      "date": "2016-11-01",
+      "core_pce": 1.72,
+      "mkt_core_pce": 1.35,
+      "software_pce": -10.89,
+      "core_cpi": 2.15,
+      "spread": 0.43
+    },
+    {
+      "date": "2016-12-01",
+      "core_pce": 1.77,
+      "mkt_core_pce": 1.45,
+      "software_pce": -10.98,
+      "core_cpi": 2.2,
+      "spread": 0.43
+    },
+    {
+      "date": "2017-01-01",
+      "core_pce": 1.86,
+      "mkt_core_pce": 1.57,
+      "software_pce": -7.75,
+      "core_cpi": 2.25,
+      "spread": 0.39
+    },
+    {
+      "date": "2017-02-01",
+      "core_pce": 1.87,
+      "mkt_core_pce": 1.52,
+      "software_pce": -8.24,
+      "core_cpi": 2.24,
+      "spread": 0.37
+    },
+    {
+      "date": "2017-03-01",
+      "core_pce": 1.68,
+      "mkt_core_pce": 1.32,
+      "software_pce": -7.42,
+      "core_cpi": 2.05,
+      "spread": 0.37
+    },
+    {
+      "date": "2017-04-01",
+      "core_pce": 1.64,
+      "mkt_core_pce": 1.27,
+      "software_pce": -9.81,
+      "core_cpi": 1.9,
+      "spread": 0.26
+    },
+    {
+      "date": "2017-05-01",
+      "core_pce": 1.55,
+      "mkt_core_pce": 1.14,
+      "software_pce": -3.41,
+      "core_cpi": 1.74,
+      "spread": 0.19
+    },
+    {
+      "date": "2017-06-01",
+      "core_pce": 1.58,
+      "mkt_core_pce": 1.16,
+      "software_pce": -2.94,
+      "core_cpi": 1.7,
+      "spread": 0.12
+    },
+    {
+      "date": "2017-07-01",
+      "core_pce": 1.5,
+      "mkt_core_pce": 1.03,
+      "software_pce": -1.86,
+      "core_cpi": 1.68,
+      "spread": 0.18
+    },
+    {
+      "date": "2017-08-01",
+      "core_pce": 1.43,
+      "mkt_core_pce": 1.01,
+      "software_pce": -1.68,
+      "core_cpi": 1.66,
+      "spread": 0.23
+    },
+    {
+      "date": "2017-09-01",
+      "core_pce": 1.42,
+      "mkt_core_pce": 1.03,
+      "software_pce": -3.86,
+      "core_cpi": 1.6,
+      "spread": 0.18
+    },
+    {
+      "date": "2017-10-01",
+      "core_pce": 1.54,
+      "mkt_core_pce": 1.21,
+      "software_pce": 0.07,
+      "core_cpi": 1.76,
+      "spread": 0.22
+    },
+    {
+      "date": "2017-11-01",
+      "core_pce": 1.55,
+      "mkt_core_pce": 1.18,
+      "software_pce": 0.83,
+      "core_cpi": 1.74,
+      "spread": 0.19
+    },
+    {
+      "date": "2017-12-01",
+      "core_pce": 1.58,
+      "mkt_core_pce": 1.14,
+      "software_pce": 0.48,
+      "core_cpi": 1.77,
+      "spread": 0.19
+    },
+    {
+      "date": "2018-01-01",
+      "core_pce": 1.63,
+      "mkt_core_pce": 1.14,
+      "software_pce": 0.47,
+      "core_cpi": 1.89,
+      "spread": 0.26
+    },
+    {
+      "date": "2018-02-01",
+      "core_pce": 1.64,
+      "mkt_core_pce": 1.19,
+      "software_pce": -1.6,
+      "core_cpi": 1.88,
+      "spread": 0.24
+    },
+    {
+      "date": "2018-03-01",
+      "core_pce": 1.91,
+      "mkt_core_pce": 1.54,
+      "software_pce": -1.85,
+      "core_cpi": 2.12,
+      "spread": 0.21
+    },
+    {
+      "date": "2018-04-01",
+      "core_pce": 1.88,
+      "mkt_core_pce": 1.62,
+      "software_pce": -0.49,
+      "core_cpi": 2.15,
+      "spread": 0.27
+    },
+    {
+      "date": "2018-05-01",
+      "core_pce": 1.98,
+      "mkt_core_pce": 1.78,
+      "software_pce": -4.11,
+      "core_cpi": 2.27,
+      "spread": 0.29
+    },
+    {
+      "date": "2018-06-01",
+      "core_pce": 1.94,
+      "mkt_core_pce": 1.69,
+      "software_pce": -4.46,
+      "core_cpi": 2.25,
+      "spread": 0.31
+    },
+    {
+      "date": "2018-07-01",
+      "core_pce": 2,
+      "mkt_core_pce": 1.81,
+      "software_pce": -4.85,
+      "core_cpi": 2.27,
+      "spread": 0.27
+    },
+    {
+      "date": "2018-08-01",
+      "core_pce": 1.9,
+      "mkt_core_pce": 1.68,
+      "software_pce": -3.71,
+      "core_cpi": 2.12,
+      "spread": 0.22
+    },
+    {
+      "date": "2018-09-01",
+      "core_pce": 1.96,
+      "mkt_core_pce": 1.71,
+      "software_pce": -2.16,
+      "core_cpi": 2.2,
+      "spread": 0.24
+    },
+    {
+      "date": "2018-10-01",
+      "core_pce": 1.87,
+      "mkt_core_pce": 1.56,
+      "software_pce": -3.75,
+      "core_cpi": 2.13,
+      "spread": 0.26
+    },
+    {
+      "date": "2018-11-01",
+      "core_pce": 2.01,
+      "mkt_core_pce": 1.76,
+      "software_pce": -2.06,
+      "core_cpi": 2.22,
+      "spread": 0.21
+    },
+    {
+      "date": "2018-12-01",
+      "core_pce": 2.04,
+      "mkt_core_pce": 1.8,
+      "software_pce": -3.01,
+      "core_cpi": 2.25,
+      "spread": 0.21
+    },
+    {
+      "date": "2019-01-01",
+      "core_pce": 1.84,
+      "mkt_core_pce": 1.77,
+      "software_pce": -7.33,
+      "core_cpi": 2.18,
+      "spread": 0.34
+    },
+    {
+      "date": "2019-02-01",
+      "core_pce": 1.74,
+      "mkt_core_pce": 1.63,
+      "software_pce": -3.94,
+      "core_cpi": 2.14,
+      "spread": 0.4
+    },
+    {
+      "date": "2019-03-01",
+      "core_pce": 1.62,
+      "mkt_core_pce": 1.46,
+      "software_pce": -3.43,
+      "core_cpi": 2.07,
+      "spread": 0.45
+    },
+    {
+      "date": "2019-04-01",
+      "core_pce": 1.64,
+      "mkt_core_pce": 1.47,
+      "software_pce": -7.9,
+      "core_cpi": 2.09,
+      "spread": 0.45
+    },
+    {
+      "date": "2019-05-01",
+      "core_pce": 1.56,
+      "mkt_core_pce": 1.38,
+      "software_pce": -6.42,
+      "core_cpi": 1.97,
+      "spread": 0.41
+    },
+    {
+      "date": "2019-06-01",
+      "core_pce": 1.66,
+      "mkt_core_pce": 1.5,
+      "software_pce": -4.09,
+      "core_cpi": 2.07,
+      "spread": 0.41
+    },
+    {
+      "date": "2019-07-01",
+      "core_pce": 1.64,
+      "mkt_core_pce": 1.49,
+      "software_pce": -8.84,
+      "core_cpi": 2.17,
+      "spread": 0.53
+    },
+    {
+      "date": "2019-08-01",
+      "core_pce": 1.75,
+      "mkt_core_pce": 1.62,
+      "software_pce": -9.91,
+      "core_cpi": 2.32,
+      "spread": 0.57
+    },
+    {
+      "date": "2019-09-01",
+      "core_pce": 1.63,
+      "mkt_core_pce": 1.55,
+      "software_pce": -9.73,
+      "core_cpi": 2.33,
+      "spread": 0.7
+    },
+    {
+      "date": "2019-10-01",
+      "core_pce": 1.62,
+      "mkt_core_pce": 1.57,
+      "software_pce": -10.15,
+      "core_cpi": 2.34,
+      "spread": 0.72
+    },
+    {
+      "date": "2019-11-01",
+      "core_pce": 1.5,
+      "mkt_core_pce": 1.43,
+      "software_pce": -12.97,
+      "core_cpi": 2.35,
+      "spread": 0.85
+    },
+    {
+      "date": "2019-12-01",
+      "core_pce": 1.54,
+      "mkt_core_pce": 1.46,
+      "software_pce": -11.19,
+      "core_cpi": 2.29,
+      "spread": 0.75
+    },
+    {
+      "date": "2020-01-01",
+      "core_pce": 1.59,
+      "mkt_core_pce": 1.45,
+      "software_pce": -10.72,
+      "core_cpi": 2.28,
+      "spread": 0.69
+    },
+    {
+      "date": "2020-02-01",
+      "core_pce": 1.7,
+      "mkt_core_pce": 1.58,
+      "software_pce": -10.63,
+      "core_cpi": 2.37,
+      "spread": 0.67
+    },
+    {
+      "date": "2020-03-01",
+      "core_pce": 1.53,
+      "mkt_core_pce": 1.48,
+      "software_pce": -10.93,
+      "core_cpi": 2.1,
+      "spread": 0.57
+    },
+    {
+      "date": "2020-04-01",
+      "core_pce": 1,
+      "mkt_core_pce": 1.09,
+      "software_pce": -10.59,
+      "core_cpi": 1.43,
+      "spread": 0.43
+    },
+    {
+      "date": "2020-05-01",
+      "core_pce": 1,
+      "mkt_core_pce": 1.1,
+      "software_pce": -10.54,
+      "core_cpi": 1.22,
+      "spread": 0.22
+    },
+    {
+      "date": "2020-06-01",
+      "core_pce": 0.97,
+      "mkt_core_pce": 1.08,
+      "software_pce": -14.94,
+      "core_cpi": 1.18,
+      "spread": 0.21
+    },
+    {
+      "date": "2020-07-01",
+      "core_pce": 1.21,
+      "mkt_core_pce": 1.23,
+      "software_pce": -9.08,
+      "core_cpi": 1.56,
+      "spread": 0.35
+    },
+    {
+      "date": "2020-08-01",
+      "core_pce": 1.39,
+      "mkt_core_pce": 1.4,
+      "software_pce": -9.27,
+      "core_cpi": 1.72,
+      "spread": 0.33
+    },
+    {
+      "date": "2020-09-01",
+      "core_pce": 1.48,
+      "mkt_core_pce": 1.4,
+      "software_pce": -14.27,
+      "core_cpi": 1.72,
+      "spread": 0.24
+    },
+    {
+      "date": "2020-10-01",
+      "core_pce": 1.42,
+      "mkt_core_pce": 1.28,
+      "software_pce": -13.43,
+      "core_cpi": 1.64,
+      "spread": 0.22
+    },
+    {
+      "date": "2020-11-01",
+      "core_pce": 1.45,
+      "mkt_core_pce": 1.27,
+      "software_pce": -8.92,
+      "core_cpi": 1.67,
+      "spread": 0.22
+    },
+    {
+      "date": "2020-12-01",
+      "core_pce": 1.51,
+      "mkt_core_pce": 1.31,
+      "software_pce": -7.17,
+      "core_cpi": 1.62,
+      "spread": 0.11
+    },
+    {
+      "date": "2021-01-01",
+      "core_pce": 1.59,
+      "mkt_core_pce": 1.34,
+      "software_pce": -6.83,
+      "core_cpi": 1.38,
+      "spread": -0.21
+    },
+    {
+      "date": "2021-02-01",
+      "core_pce": 1.65,
+      "mkt_core_pce": 1.37,
+      "software_pce": -7.54,
+      "core_cpi": 1.28,
+      "spread": -0.37
+    },
+    {
+      "date": "2021-03-01",
+      "core_pce": 2.13,
+      "mkt_core_pce": 1.76,
+      "software_pce": -5.48,
+      "core_cpi": 1.65,
+      "spread": -0.48
+    },
+    {
+      "date": "2021-04-01",
+      "core_pce": 3.07,
+      "mkt_core_pce": 2.47,
+      "software_pce": -2.8,
+      "core_cpi": 2.98,
+      "spread": -0.09
+    },
+    {
+      "date": "2021-05-01",
+      "core_pce": 3.44,
+      "mkt_core_pce": 2.78,
+      "software_pce": -2.56,
+      "core_cpi": 3.79,
+      "spread": 0.35
+    },
+    {
+      "date": "2021-06-01",
+      "core_pce": 3.78,
+      "mkt_core_pce": 3.02,
+      "software_pce": -1.57,
+      "core_cpi": 4.44,
+      "spread": 0.66
+    },
+    {
+      "date": "2021-07-01",
+      "core_pce": 3.84,
+      "mkt_core_pce": 3.18,
+      "software_pce": -4.63,
+      "core_cpi": 4.21,
+      "spread": 0.37
+    },
+    {
+      "date": "2021-08-01",
+      "core_pce": 3.89,
+      "mkt_core_pce": 3.16,
+      "software_pce": -3.34,
+      "core_cpi": 3.94,
+      "spread": 0.05
+    },
+    {
+      "date": "2021-09-01",
+      "core_pce": 3.93,
+      "mkt_core_pce": 3.25,
+      "software_pce": -0.57,
+      "core_cpi": 4,
+      "spread": 0.07
+    },
+    {
+      "date": "2021-10-01",
+      "core_pce": 4.37,
+      "mkt_core_pce": 3.7,
+      "software_pce": 0.25,
+      "core_cpi": 4.59,
+      "spread": 0.22
+    },
+    {
+      "date": "2021-11-01",
+      "core_pce": 4.8,
+      "mkt_core_pce": 4.13,
+      "software_pce": -1.77,
+      "core_cpi": 4.97,
+      "spread": 0.17
+    },
+    {
+      "date": "2021-12-01",
+      "core_pce": 5.08,
+      "mkt_core_pce": 4.44,
+      "software_pce": -3.61,
+      "core_cpi": 5.49,
+      "spread": 0.41
+    },
+    {
+      "date": "2022-01-01",
+      "core_pce": 5.33,
+      "mkt_core_pce": 4.8,
+      "software_pce": 1,
+      "core_cpi": 6.05,
+      "spread": 0.72
+    },
+    {
+      "date": "2022-02-01",
+      "core_pce": 5.57,
+      "mkt_core_pce": 5.07,
+      "software_pce": 0.93,
+      "core_cpi": 6.46,
+      "spread": 0.89
+    },
+    {
+      "date": "2022-03-01",
+      "core_pce": 5.56,
+      "mkt_core_pce": 5.14,
+      "software_pce": -1.02,
+      "core_cpi": 6.48,
+      "spread": 0.92
+    },
+    {
+      "date": "2022-04-01",
+      "core_pce": 5.29,
+      "mkt_core_pce": 4.92,
+      "software_pce": -1.07,
+      "core_cpi": 6.16,
+      "spread": 0.87
+    },
+    {
+      "date": "2022-05-01",
+      "core_pce": 5.17,
+      "mkt_core_pce": 4.84,
+      "software_pce": -2.19,
+      "core_cpi": 6.03,
+      "spread": 0.86
+    },
+    {
+      "date": "2022-06-01",
+      "core_pce": 5.3,
+      "mkt_core_pce": 5.1,
+      "software_pce": 0.52,
+      "core_cpi": 5.91,
+      "spread": 0.61
+    },
+    {
+      "date": "2022-07-01",
+      "core_pce": 5.22,
+      "mkt_core_pce": 4.97,
+      "software_pce": 1.52,
+      "core_cpi": 5.9,
+      "spread": 0.68
+    },
+    {
+      "date": "2022-08-01",
+      "core_pce": 5.4,
+      "mkt_core_pce": 5.21,
+      "software_pce": 2.49,
+      "core_cpi": 6.29,
+      "spread": 0.89
+    },
+    {
+      "date": "2022-09-01",
+      "core_pce": 5.64,
+      "mkt_core_pce": 5.45,
+      "software_pce": 5.73,
+      "core_cpi": 6.62,
+      "spread": 0.98
+    },
+    {
+      "date": "2022-10-01",
+      "core_pce": 5.51,
+      "mkt_core_pce": 5.36,
+      "software_pce": 2.96,
+      "core_cpi": 6.29,
+      "spread": 0.78
+    },
+    {
+      "date": "2022-11-01",
+      "core_pce": 5.29,
+      "mkt_core_pce": 5.07,
+      "software_pce": 0.74,
+      "core_cpi": 5.97,
+      "spread": 0.68
+    },
+    {
+      "date": "2022-12-01",
+      "core_pce": 5.07,
+      "mkt_core_pce": 4.95,
+      "software_pce": 1.97,
+      "core_cpi": 5.69,
+      "spread": 0.62
+    },
+    {
+      "date": "2023-01-01",
+      "core_pce": 5,
+      "mkt_core_pce": 4.81,
+      "software_pce": -2.14,
+      "core_cpi": 5.54,
+      "spread": 0.54
+    },
+    {
+      "date": "2023-02-01",
+      "core_pce": 4.86,
+      "mkt_core_pce": 4.71,
+      "software_pce": -1.92,
+      "core_cpi": 5.5,
+      "spread": 0.64
+    },
+    {
+      "date": "2023-03-01",
+      "core_pce": 4.86,
+      "mkt_core_pce": 4.68,
+      "software_pce": -1.15,
+      "core_cpi": 5.57,
+      "spread": 0.71
+    },
+    {
+      "date": "2023-04-01",
+      "core_pce": 4.85,
+      "mkt_core_pce": 4.68,
+      "software_pce": -1.27,
+      "core_cpi": 5.51,
+      "spread": 0.66
+    },
+    {
+      "date": "2023-05-01",
+      "core_pce": 4.83,
+      "mkt_core_pce": 4.65,
+      "software_pce": -1.71,
+      "core_cpi": 5.34,
+      "spread": 0.51
+    },
+    {
+      "date": "2023-06-01",
+      "core_pce": 4.44,
+      "mkt_core_pce": 4.14,
+      "software_pce": -3.88,
+      "core_cpi": 4.85,
+      "spread": 0.41
+    },
+    {
+      "date": "2023-07-01",
+      "core_pce": 4.24,
+      "mkt_core_pce": 4.05,
+      "software_pce": -5.6,
+      "core_cpi": 4.7,
+      "spread": 0.46
+    },
+    {
+      "date": "2023-08-01",
+      "core_pce": 3.83,
+      "mkt_core_pce": 3.67,
+      "software_pce": -6.81,
+      "core_cpi": 4.4,
+      "spread": 0.57
+    },
+    {
+      "date": "2023-09-01",
+      "core_pce": 3.74,
+      "mkt_core_pce": 3.57,
+      "software_pce": -3.86,
+      "core_cpi": 4.13,
+      "spread": 0.39
+    },
+    {
+      "date": "2023-10-01",
+      "core_pce": 3.56,
+      "mkt_core_pce": 3.45,
+      "software_pce": -2.13,
+      "core_cpi": 4.03,
+      "spread": 0.47
+    },
+    {
+      "date": "2023-11-01",
+      "core_pce": 3.44,
+      "mkt_core_pce": 3.39,
+      "software_pce": -0.96,
+      "core_cpi": 4.02,
+      "spread": 0.58
+    },
+    {
+      "date": "2023-12-01",
+      "core_pce": 3.23,
+      "mkt_core_pce": 3.11,
+      "software_pce": -3.62,
+      "core_cpi": 3.92,
+      "spread": 0.69
+    },
+    {
+      "date": "2024-01-01",
+      "core_pce": 3.22,
+      "mkt_core_pce": 3.06,
+      "software_pce": -2.15,
+      "core_cpi": 3.86,
+      "spread": 0.64
+    },
+    {
+      "date": "2024-02-01",
+      "core_pce": 3.18,
+      "mkt_core_pce": 2.91,
+      "software_pce": -0.64,
+      "core_cpi": 3.76,
+      "spread": 0.58
+    },
+    {
+      "date": "2024-03-01",
+      "core_pce": 3.15,
+      "mkt_core_pce": 2.84,
+      "software_pce": -0.54,
+      "core_cpi": 3.82,
+      "spread": 0.67
+    },
+    {
+      "date": "2024-04-01",
+      "core_pce": 3.02,
+      "mkt_core_pce": 2.71,
+      "software_pce": 1.8,
+      "core_cpi": 3.63,
+      "spread": 0.61
+    },
+    {
+      "date": "2024-05-01",
+      "core_pce": 2.81,
+      "mkt_core_pce": 2.51,
+      "software_pce": -1.29,
+      "core_cpi": 3.39,
+      "spread": 0.58
+    },
+    {
+      "date": "2024-06-01",
+      "core_pce": 2.78,
+      "mkt_core_pce": 2.52,
+      "software_pce": -0.35,
+      "core_cpi": 3.27,
+      "spread": 0.49
+    },
+    {
+      "date": "2024-07-01",
+      "core_pce": 2.81,
+      "mkt_core_pce": 2.47,
+      "software_pce": 1.35,
+      "core_cpi": 3.23,
+      "spread": 0.42
+    },
+    {
+      "date": "2024-08-01",
+      "core_pce": 2.9,
+      "mkt_core_pce": 2.55,
+      "software_pce": 2.55,
+      "core_cpi": 3.29,
+      "spread": 0.39
+    },
+    {
+      "date": "2024-09-01",
+      "core_pce": 2.84,
+      "mkt_core_pce": 2.5,
+      "software_pce": -0.76,
+      "core_cpi": 3.28,
+      "spread": 0.44
+    },
+    {
+      "date": "2024-10-01",
+      "core_pce": 2.9,
+      "mkt_core_pce": 2.49,
+      "software_pce": -1.7,
+      "core_cpi": 3.3,
+      "spread": 0.4
+    },
+    {
+      "date": "2024-11-01",
+      "core_pce": 2.87,
+      "mkt_core_pce": 2.49,
+      "software_pce": -0.59,
+      "core_cpi": 3.29,
+      "spread": 0.42
+    },
+    {
+      "date": "2024-12-01",
+      "core_pce": 2.9,
+      "mkt_core_pce": 2.51,
+      "software_pce": -0.79,
+      "core_cpi": 3.21,
+      "spread": 0.31
+    },
+    {
+      "date": "2025-01-01",
+      "core_pce": 2.81,
+      "mkt_core_pce": 2.43,
+      "software_pce": -1.02,
+      "core_cpi": 3.28,
+      "spread": 0.47
+    },
+    {
+      "date": "2025-02-01",
+      "core_pce": 2.82,
+      "mkt_core_pce": 2.5,
+      "software_pce": -0.7,
+      "core_cpi": 3.14,
+      "spread": 0.32
+    },
+    {
+      "date": "2025-03-01",
+      "core_pce": 2.56,
+      "mkt_core_pce": 2.25,
+      "software_pce": -0.78,
+      "core_cpi": 2.81,
+      "spread": 0.25
+    },
+    {
+      "date": "2025-04-01",
+      "core_pce": 2.68,
+      "mkt_core_pce": 2.32,
+      "software_pce": -0.09,
+      "core_cpi": 2.78,
+      "spread": 0.1
+    },
+    {
+      "date": "2025-05-01",
+      "core_pce": 2.79,
+      "mkt_core_pce": 2.41,
+      "software_pce": 4.02,
+      "core_cpi": 2.77,
+      "spread": -0.02
+    },
+    {
+      "date": "2025-06-01",
+      "core_pce": 2.83,
+      "mkt_core_pce": 2.57,
+      "software_pce": 3.43,
+      "core_cpi": 2.91,
+      "spread": 0.08
+    },
+    {
+      "date": "2025-07-01",
+      "core_pce": 2.84,
+      "mkt_core_pce": 2.61,
+      "software_pce": 2.21,
+      "core_cpi": 3.05,
+      "spread": 0.21
+    },
+    {
+      "date": "2025-08-01",
+      "core_pce": 2.85,
+      "mkt_core_pce": 2.61,
+      "software_pce": -3.07,
+      "core_cpi": 3.11,
+      "spread": 0.26
+    },
+    {
+      "date": "2025-09-01",
+      "core_pce": 2.82,
+      "mkt_core_pce": 2.56,
+      "software_pce": -4.56,
+      "core_cpi": 3.02,
+      "spread": 0.2
+    },
+    {
+      "date": "2025-10-01",
+      "core_pce": 2.7,
+      "mkt_core_pce": 2.49,
+      "software_pce": -4,
+      "core_cpi": null,
+      "spread": null
+    },
+    {
+      "date": "2025-11-01",
+      "core_pce": 2.72,
+      "mkt_core_pce": 2.48,
+      "software_pce": -4.58,
+      "core_cpi": 2.6,
+      "spread": -0.12
+    },
+    {
+      "date": "2025-12-01",
+      "core_pce": 2.87,
+      "mkt_core_pce": 2.67,
+      "software_pce": 2.5,
+      "core_cpi": 2.65,
+      "spread": -0.22
+    },
+    {
+      "date": "2026-01-01",
+      "core_pce": 2.94,
+      "mkt_core_pce": 2.76,
+      "software_pce": 2.63,
+      "core_cpi": 2.51,
+      "spread": -0.43
+    },
+    {
+      "date": "2026-02-01",
+      "core_pce": 2.96,
+      "mkt_core_pce": 2.82,
+      "software_pce": 3.49,
+      "core_cpi": 2.47,
+      "spread": -0.49
+    },
+    {
+      "date": "2026-03-01",
+      "core_pce": 3.11,
+      "mkt_core_pce": 3.03,
+      "software_pce": 6.76,
+      "core_cpi": 2.6,
+      "spread": -0.51
+    },
+    {
+      "date": "2026-04-01",
+      "core_pce": 3.08,
+      "mkt_core_pce": 3.05,
+      "software_pce": 7.7,
+      "core_cpi": 2.74,
+      "spread": -0.34
+    },
+    {
+      "date": "2026-05-01",
+      "core_pce": 3.16,
+      "mkt_core_pce": 3.11,
+      "software_pce": 8.8,
+      "core_cpi": 2.82,
+      "spread": -0.34
+    },
+    {
+      "date": "2026-06-01",
+      "core_pce": 3.04,
+      "mkt_core_pce": 2.97,
+      "software_pce": 10.63,
+      "core_cpi": 2.57,
+      "spread": -0.47
+    },
+    {
+      "date": "2026-07-01",
+      "core_pce": 3,
+      "mkt_core_pce": 2.93,
+      "software_pce": 12.3,
+      "core_cpi": 2.47,
+      "spread": -0.53
+    },
+    {
+      "date": "2026-08-01",
+      "core_pce": 3.05,
+      "mkt_core_pce": 2.99,
+      "software_pce": 16.65,
+      "core_cpi": 2.45,
+      "spread": -0.6
+    },
+    {
+      "date": "2026-09-01",
+      "core_pce": 3.14,
+      "mkt_core_pce": 3.1,
+      "software_pce": 18.41,
+      "core_cpi": 2.57,
+      "spread": -0.57
+    },
+    {
+      "date": "2026-10-01",
+      "core_pce": 3.26,
+      "mkt_core_pce": 3.18,
+      "software_pce": 15.86,
+      "core_cpi": null,
+      "spread": null
+    },
+    {
+      "date": "2026-11-01",
+      "core_pce": null,
+      "mkt_core_pce": null,
+      "software_pce": null,
+      "core_cpi": 2.93,
+      "spread": null
+    }
+  ],
+  "show_latest": true,
+  "y": {
+    "suffix": "%",
+    "decimals": 1
+  },
+  "series": [
+    {
+      "key": "core_pce",
+      "label": "Core PCE",
+      "color": "#0f5c66"
+    },
+    {
+      "key": "core_cpi",
+      "label": "Core CPI",
+      "color": "#d55e00"
+    },
+    {
+      "key": "mkt_core_pce",
+      "label": "Market-based core PCE",
+      "color": "#e0a81e"
+    }
+  ],
+  "windows": [
+    {
+      "id": "2019",
+      "label": "Since 2019",
+      "start": "2019-01-01"
+    },
+    {
+      "id": "2010",
+      "label": "Since 2010",
+      "start": "2010-01-01"
+    },
+    {
+      "id": "1988",
+      "label": "Since 1988",
+      "start": "1988-01-01"
+    }
+  ],
+  "default_window": "2019",
+  "ref_lines": [
+    {
+      "value": 2,
+      "label": "2% Fed target",
+      "color": "#8b95a0"
+    }
+  ],
+  "views": [
+    {
+      "label": "Core CPI vs. PCE",
+      "subtitle": "Twelve-month percent change in core consumer prices.",
+      "y": {
+        "suffix": "%",
+        "decimals": 1
+      },
+      "windows": [
+        {
+          "id": "2019",
+          "label": "Since 2019",
+          "start": "2019-01-01"
+        },
+        {
+          "id": "2010",
+          "label": "Since 2010",
+          "start": "2010-01-01"
+        },
+        {
+          "id": "1988",
+          "label": "Since 1988",
+          "start": "1988-01-01"
+        }
+      ],
+      "default_window": "2019",
+      "ref_lines": [
+        {
+          "value": 2,
+          "label": "2% Fed target",
+          "color": "#8b95a0"
+        }
+      ],
+      "series": [
+        {
+          "key": "core_pce",
+          "label": "Core PCE",
+          "color": "#0f5c66"
+        },
+        {
+          "key": "core_cpi",
+          "label": "Core CPI",
+          "color": "#d55e00"
+        },
+        {
+          "key": "mkt_core_pce",
+          "label": "Market-based core PCE",
+          "color": "#e0a81e"
+        }
+      ]
+    },
+    {
+      "label": "CPI − PCE spread",
+      "subtitle": "Core CPI minus core PCE 12-month inflation rate, percentage points.",
+      "y": {
+        "suffix": " pp",
+        "decimals": 2,
+        "signed": true
+      },
+      "windows": [
+        {
+          "id": "2010",
+          "label": "Since 2010",
+          "start": "2010-01-01"
+        },
+        {
+          "id": "1960",
+          "label": "Since 1960",
+          "start": "1960-01-01"
+        }
+      ],
+      "default_window": "2010",
+      "ref_lines": [
+        {
+          "value": 0,
+          "label": "",
+          "color": "#16191d",
+          "solid": true
+        },
+        {
+          "value": 0.34,
+          "label": "2011–19 avg (+0.34 pp)",
+          "color": "#8b95a0"
+        }
+      ],
+      "series": [
+        {
+          "key": "spread",
+          "label": "Core CPI minus core PCE",
+          "color": "#0f5c66"
+        }
+      ]
+    },
+    {
+      "label": "Software & AI spike",
+      "subtitle": "Twelve-month percent change in PCE computer software and accessories prices.",
+      "y": {
+        "suffix": "%",
+        "decimals": 1,
+        "signed": true
+      },
+      "windows": [
+        {
+          "id": "2019",
+          "label": "Since 2019",
+          "start": "2019-01-01"
+        },
+        {
+          "id": "2010",
+          "label": "Since 2010",
+          "start": "2010-01-01"
+        }
+      ],
+      "default_window": "2019",
+      "ref_lines": [
+        {
+          "value": 0,
+          "label": "",
+          "color": "#16191d",
+          "solid": true
+        }
+      ],
+      "series": [
+        {
+          "key": "software_pce",
+          "label": "Computer software & accessories (PCE)",
+          "color": "#0f5c66"
+        }
+      ]
+    }
+  ]
+}

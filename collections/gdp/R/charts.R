@@ -15,8 +15,16 @@ rows_of <- function(df, keys) {   # df has date + keys; NA values are omitted so
 ym <- function(d) format(d, "%Y-%m")
 # "BEA, seasonally adjusted. Quarterly through 2026 Q3; latest is the advance estimate. Mike Konczal."
 credit <- function(ctx, source = "BEA, seasonally adjusted.", notes = "") paste0(source, " Quarterly through ", quarter_label(ctx$ref), "; latest is the ", estimate_label(ctx$estimate), ".", notes, " ", ctx$cfg$display$byline, ".")
-win_list <- function(first) list(list(id = "4q", label = "4 Quarters", months = 12), list(id = "8q", label = "8 Quarters", months = 24),
-  list(id = "max", label = paste0("Max (", quarter_label(first), ")"), start = NULL))
+win_list <- function(first, disp_start) {
+  min_yr <- as.integer(format(first, "%Y"))
+  disp_yr <- format(as.Date(disp_start), "%Y")
+  wins <- list(list(id = "4q", label = "4 Quarters", months = 12),
+               list(id = "8q", label = "8 Quarters", months = 24),
+               list(id = disp_yr, label = paste("Since", disp_yr, "Q1"), start = format(as.Date(disp_start))))
+  if (min_yr <= 2000L) wins <- c(wins, list(list(id = "2000", label = "Since 2000 Q1", start = "2000-01-01")))
+  if (min_yr <= 1980L) wins <- c(wins, list(list(id = "1980", label = "Since 1980 Q1", start = "1980-01-01")))
+  c(wins, list(list(id = "max", label = paste0("Max (", quarter_label(first), ")"), start = NULL)))
+}
 stop_if_stale <- function(dates, ref, what) {
   last <- max(dates)
   if (last < ref) stop(what, " ends ", quarter_label(last), ", before reference quarter ", quarter_label(ref), ".", call. = FALSE)
@@ -35,17 +43,17 @@ build_growth_overview <- function(ctx, ch) {
   if (!identical(parts[[1]]$date, parts[[2]]$date)) stop("The two growth series do not cover the same quarters.", call. = FALSE)
   base <- lapply(cfg$baselines, \(b) vapply(parts, \(d) 100 * baseline_cagr(d, unlist(b$years), paste(b$label, "")), 0))
   d <- data.frame(date = parts[[1]]$date, check.names = FALSE); for (k in names(parts)) d[[k]] <- parts[[k]]$value
-  d <- d[d$date >= as.Date(p$display_start), ]
+  d <- d[apply(!is.na(d[, names(parts), drop = FALSE]), 1, all), ]
   last <- d[d$date == ctx$ref, ]; if (nrow(last) != 1 || anyNA(last[names(parts)])) stop("Growth is unavailable for the reference quarter (", quarter_label(ctx$ref), ").", call. = FALSE)
-  keys <- names(parts); bl <- unlist(base)
+  keys <- names(parts); bl <- unlist(base); def_yr <- format(as.Date(p$display_start), "%Y")
   spec <- list(schema = 1L, id = ch$id, type = "column", facet_type = "column", title = ch$title_neutral,
     subtitle = "Quarterly percent change in real output, annual rate.", caption = credit(ctx),
     series = lapply(keys, \(k) list(key = k, label = k, color = cl$navy)),
     facets = lapply(keys, \(k) list(id = k, label = k, title_lines = as.list(strwrap(k, 28)), series = list(list(key = k, label = k, color = cl$navy)),
       ref_lines = lapply(seq_along(cfg$baselines), \(i) list(value = round(base[[i]][[k]], 4), label = cfg$baselines[[i]]$label, color = cl[[cfg$baselines[[i]]$color]])))),
     legend = c(list(list(label = "Quarterly growth", color = cl$navy)), lapply(cfg$baselines, \(b) list(label = paste(b$label, "(compound annual)"), color = cl[[b$color]], dash = "2,4"))),
-    facet_columns = 2L, y = list(suffix = "%", decimals = 1, domain = shared_domain(unlist(d[keys]), bl)),
-    windows = win_list(d$date[1]), default_window = "max", data = rows_of(d, keys))
+    facet_columns = 2L, y = list(suffix = "%", decimals = 1, shared = TRUE),
+    windows = win_list(d$date[1], p$display_start), default_window = def_yr, data = rows_of(d, keys))
   list(spec = spec, csv = d, summary = c(list(latest_observation = ym(ctx$ref), latest_quarter = quarter_label(ctx$ref), estimate = ctx$estimate,
     gdp_growth_pct = last[[keys[1]]], final_sales_growth_pct = last[[keys[2]]]),
     setNames(lapply(seq_along(cfg$baselines), \(i) as.list(round(base[[i]], 5))), vapply(cfg$baselines, \(b) b$id, ""))))
@@ -61,15 +69,15 @@ build_growth_yoy <- function(ctx, ch) {
   for (k in names(parts)) stop_if_stale(parts[[k]]$date, ctx$ref, k)
   y <- lapply(parts, yoy_change)
   d <- data.frame(date = y[[1]]$date, check.names = FALSE); for (k in names(parts)) d[[k]] <- 100 * y[[k]]$yoy[match(d$date, y[[k]]$date)]
-  d <- d[d$date >= as.Date(p$display_start), ]
-  last <- d[d$date == ctx$ref, ]; keys <- names(parts)
+  d <- d[apply(!is.na(d[, names(parts), drop = FALSE]), 1, all), ]
+  last <- d[d$date == ctx$ref, ]; keys <- names(parts); def_yr <- format(as.Date(p$display_start), "%Y")
   if (nrow(last) != 1 || anyNA(last[keys])) stop("Four-quarter growth is unavailable for the reference quarter (", quarter_label(ctx$ref), ").", call. = FALSE)
   spec <- list(schema = 1L, id = ch$id, type = "line", title = ch$title_neutral,
     subtitle = "Percent change from the same quarter one year earlier.", caption = credit(ctx),
     series = lapply(keys, \(k) list(key = k, label = k, color = cl$navy)),
     facets = lapply(keys, \(k) list(id = k, label = k, title_lines = as.list(strwrap(k, 28)), series = list(list(key = k, label = k, color = cl$navy)))),
-    legend = list(), facet_columns = 2L, y = list(suffix = "%", decimals = 1, domain = shared_domain(unlist(d[keys]))),
-    windows = win_list(d$date[1]), default_window = "max", data = rows_of(d, keys))
+    legend = list(), facet_columns = 2L, y = list(suffix = "%", decimals = 1, shared = TRUE),
+    windows = win_list(d$date[1], p$display_start), default_window = def_yr, data = rows_of(d, keys))
   list(spec = spec, csv = d, summary = list(latest_observation = ym(ctx$ref), latest_quarter = quarter_label(ctx$ref), estimate = ctx$estimate,
     gdp_yoy_pct = round(last[[keys[1]]], 5), final_sales_yoy_pct = round(last[[keys[2]]], 5)))
 }
@@ -84,8 +92,8 @@ build_contributions <- function(ctx, ch) {
   for (k in names(parts)) stop_if_stale(parts[[k]]$date, ctx$ref, k)
   for (k in names(parts)) if (!identical(parts[[k]]$date, parts[[1]]$date)) stop("Contribution series do not cover the same quarters.", call. = FALSE)
   d <- data.frame(date = parts[[1]]$date, check.names = FALSE); for (k in names(parts)) d[[k]] <- parts[[k]]$value
-  d <- d[d$date >= as.Date(p$display_start), ]
-  last <- d[d$date == ctx$ref, ]; lab <- names(parts)
+  d <- d[apply(!is.na(d[, names(parts), drop = FALSE]), 1, all), ]
+  last <- d[d$date == ctx$ref, ]; lab <- names(parts); def_yr <- format(as.Date(p$display_start), "%Y")
   if (nrow(last) != 1 || anyNA(last[lab])) stop("Contributions are unavailable for the reference quarter (", quarter_label(ctx$ref), ").", call. = FALSE)
   colors <- c(cl$navy, cl$coral, cl$green, cl$gold)[seq_along(lab)]
   spec <- list(schema = 1L, id = ch$id, type = "column", facet_type = "column", title = ch$title_neutral,
@@ -93,8 +101,8 @@ build_contributions <- function(ctx, ch) {
     series = lapply(seq_along(lab), \(i) list(key = lab[i], label = lab[i], color = colors[i])),
     facets = lapply(seq_along(lab), \(i) list(id = lab[i], label = lab[i], series = list(list(key = lab[i], label = lab[i], color = colors[i])))),
     facet_columns = if (length(lab) == 4) 2L else NULL,
-    y = list(suffix = " pp", decimals = 1, signed = TRUE, domain = shared_domain(unlist(d[lab]))),
-    windows = win_list(d$date[1]), default_window = "max", data = rows_of(d, lab))
+    y = list(suffix = " pp", decimals = 1, signed = TRUE, shared = TRUE),
+    windows = win_list(d$date[1], p$display_start), default_window = def_yr, data = rows_of(d, lab))
   list(spec = spec, csv = d, summary = c(list(latest_observation = ym(ctx$ref), latest_quarter = quarter_label(ctx$ref), estimate = ctx$estimate),
     setNames(lapply(lab, \(k) last[[k]]), paste0(gsub("[^a-z]+", "_", tolower(lab)), "_pp")), list(sum_of_panels_pp = round(sum(unlist(last[lab])), 4))))
 }
@@ -227,7 +235,10 @@ build_ai_net_series <- function(ctx, ch) {
   keys <- c("quarterly", "four_quarter")
   spec <- list(schema = 1L, id = ch$id, type = "grouped_column", title = ch$title_neutral, subtitle = p$subtitle, caption = credit(ctx),
     series = list(list(key = "quarterly", label = "Quarterly", color = cl$coral), list(key = "four_quarter", label = "Four-quarter", color = cl$navy)),
-    y = list(suffix = " pp", decimals = 2, signed = TRUE), windows = win_list(out$date[1]), default_window = "max", data = rows_of(out, keys))
+    y = list(suffix = " pp", decimals = 2, signed = TRUE),
+    windows = list(list(id = "4q", label = "4 Quarters", months = 12), list(id = "8q", label = "8 Quarters", months = 24),
+                   list(id = "max", label = paste0("Max (", quarter_label(out$date[1]), ")"), start = NULL)),
+    default_window = "max", data = rows_of(out, keys))
   list(spec = spec, csv = out, summary = list(latest_observation = ym(ctx$ref), latest_quarter = quarter_label(ctx$ref), estimate = ctx$estimate,
     quarterly_pp = round(last$quarterly, 4), four_quarter_pp = round(last$four_quarter, 4)))
 }

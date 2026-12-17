@@ -13,7 +13,7 @@
   "seasonal": "SA",
   "units": "percent of the civilian labor force (percentage-point contribution to the unemployment rate)",
   "population": "Civilian labor force, ages 16+ (SA unemployment levels in each category divided by the SA civilian labor force level)",
-  "run_id": "run-20261204T204109Z-cebd",
+  "run_id": "run-20261216T235500Z-075e",
   "aux_run_id": null,
   "summary": {
     "latest_observation": "2026-11",
@@ -21,6 +21,6 @@
     "entrants_pct": 1.71,
     "temp_layoff_pct": 0.43,
     "not_temp_layoff_pct": 1.38,
-    "max_abs_component_sum_gap_pp": 0.076
+    "max_abs_component_sum_gap_pp": 0.284
   }
 }

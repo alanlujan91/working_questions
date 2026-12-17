@@ -2,7 +2,6 @@
   "id": "cpi-real-wages-yoy",
   "calc": "real_wages",
   "params": {
-    "input": "real_wages_2026-12-10.csv",
     "mode": "yoy",
     "display_start": "2024-01-01"
   },
@@ -14,19 +13,17 @@
   "source": {
     "script": "9_real_wages_yoy.R",
     "outputs": "graphics/real_wages_yoy.png",
-    "note": "Both groups use CPI-U, including production workers; not the BLS CPI-W convention. October 2025 CPI is geometrically interpolated, making October 2026 year-over-year growth an estimate. Source-export 2024 YoY results retained; calendar ratios independently checked for 2025 onward."
+    "note": "Both groups use CPI-U, including production workers; not the BLS CPI-W convention. October 2025 CPI is geometrically interpolated, making October 2026 year-over-year growth an estimate. Earnings (CES0500000003, CES0500000008) are pulled through the BLS API into each CPI run from 2019, so every year-over-year value, 2024 included, is a calendar-matched ratio computed here."
   },
-  "series": ["CUSR0000SA0", "CES0500000003", "AHETPI"],
+  "series": ["CUSR0000SA0", "CES0500000003", "CES0500000008"],
   "items_unmatched": [],
-  "run_id": "run-20261210T133621Z-6f0e",
+  "run_id": "run-20261216T235806Z-ef9d",
   "summary": {
     "latest_observation": "2026-11",
     "all_pct": -0.732204671723535,
     "production_pct": -0.353475427221217,
     "baseline": null,
-    "supplemental_input": "real_wages_2026-12-10.csv",
-    "input_sha256": "9f46af12aa2c0b85101e41569675a10f75a40cc6b1fc77a1b987c9580b008076",
     "deflator": "CUSR0000SA0",
-    "earnings_series": ["CES0500000003", "AHETPI"]
+    "earnings_series": ["CES0500000003", "CES0500000008"]
   }
 }

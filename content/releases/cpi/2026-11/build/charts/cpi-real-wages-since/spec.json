@@ -4,7 +4,7 @@
   "type": "line",
   "title": "Cumulative real hourly earnings growth",
   "subtitle": "Cumulative percent change in CPI-adjusted average hourly earnings.",
-  "caption": "BLS/FRED, seasonally adjusted. October 2025 CPI interpolated. Mike Konczal.",
+  "caption": "BLS, seasonally adjusted. October 2025 CPI interpolated. Mike Konczal.",
   "series": [
     {
       "key": "all",

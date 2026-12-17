@@ -310,7 +310,8 @@ def run():
         page.locator("#btn-video").click()
         lsdlg = page.locator("dialog.video-dialog[open]")
         lsdlg.wait_for(state="visible", timeout=5000)
-        assert lsdlg.locator('input[type="text"]').input_value() == "Labor’s Share of Income"
+        assert lsdlg.locator('input[name="vd-title"]').input_value() == "Labor’s Share of Income"
+        assert lsdlg.locator('input[name="vd-subtitle"]').is_visible()
         lsdlg.locator('input[name="vd-draw"]').fill("1")
         lsdlg.locator('input[name="vd-draw"]').dispatch_event("change")
         lsdlg.locator('input[name="vd-hold"]').fill("0")

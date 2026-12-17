@@ -19,11 +19,16 @@ build_chart <- function(long, chart, cfg, run) {
   # Mike (2026-11-05): plot the full 2020-21 series. The legacy display exclusion is a switch: set hide_years: [2020, 2021] in the
   # registry fragment to bring it back. The raw values are never altered either way.
   hide <- as.integer(unlist(chart$hide_years))
-  y <- youth_calc(to_wide_calendar(long, ids), hide)
+  y <- trim_leading_all_na(youth_calc(to_wide_calendar(long, ids), hide), c("men", "women"))
   pal <- cfg$display$palette
   latest <- max(y$date[!is.na(y$men) & !is.na(y$women)])
   at <- function(d) y[y$date == d, ]
   l <- at(latest)
+  min_yr <- as.integer(format(min(y$date[!is.na(y$men) | !is.na(y$women)]), "%Y"))
+  wins <- append_history_windows(list(list(id = "1y", label = "1 Year", months = 12),
+                                      list(id = "2022", label = "Since Jan 2022", start = "2022-01-01"),
+                                      list(id = "2017", label = "Since Jan 2017", start = "2017-01-01")),
+                                 min_yr, c(2015L, 2000L, 1980L))
   # The end labels and the mark_dates dots already show both months' values; the subtitle only says what the dots are.
   sub <- trimws(sprintf("Seasonally adjusted. Dots mark %s. %s", format(YOUTH_MARK_DATE, "%B %Y"),
                         if (length(hide)) paste0(paste(range(hide), collapse = "-"), " omitted for visibility (pandemic months).") else ""))
@@ -33,9 +38,8 @@ build_chart <- function(long, chart, cfg, run) {
     series = list(list(key = "men", label = "Men, ages 20-24", color = pal$navy, tip_key = "men_raw"),
                   list(key = "women", label = "Women, ages 20-24", color = pal$coral, tip_key = "women_raw")),
     y = list(suffix = "%", decimals = 1), show_latest = TRUE, mark_dates = list(format(YOUTH_MARK_DATE)),
-    windows = list(list(id = "1y", label = "1 Year", months = 12), list(id = "2022", label = "Since Jan 2022", start = "2022-01-01"),
-                   list(id = "max", label = "Max (2017)", start = NULL)),
-    default_window = "max",
+    windows = wins,
+    default_window = "2017",
     # men/women = plotted values (2020-2021 blank); *_raw = unmasked, used ONLY for tooltips (series tip_key).
     data = lapply(seq_len(nrow(y)), \(i) list(date = format(y$date[i]), men = rd(y$men_shown[i]), women = rd(y$women_shown[i]),
                                               men_raw = rd(y$men[i]), women_raw = rd(y$women[i]))))

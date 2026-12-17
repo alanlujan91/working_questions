@@ -36,7 +36,7 @@
   "seasonal": "SA",
   "units": "thousands of jobs (employment change); percent (nominal average hourly earnings, year over year)",
   "population": "CES establishment survey, total nonfarm, supersectors and government levels",
-  "run_id": "run-20261204T204109Z-cebd",
+  "run_id": "run-20261216T235500Z-075e",
   "aux_run_id": null,
   "summary": {
     "latest_observation": "2026-11",

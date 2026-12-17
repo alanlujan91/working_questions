@@ -450,7 +450,7 @@ pred_rows <- lapply(seq_len(nrow(pred_plot)), function(i) {
 spec_pred <- list(
   schema = 1L, id = "aieffects-young-college-predicted", type = "line",
   title = reg[["aieffects-young-college-predicted"]]$title_neutral,
-  subtitle = "Trailing 12-month unemployment rate (%), actual vs. predicted from overall unemployment.",
+  subtitle = "Trailing 12-month unemployment rate, percent.",
   caption = "CPS microdata via IPUMS (ages 22–27, BA+, includes students). Log-log model trained 1992–2019. Mike Konczal.",
   series = list(
     list(key = "actual", label = "Actual", color = "#0f5c66"),

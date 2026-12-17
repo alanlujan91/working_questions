@@ -44,7 +44,7 @@ test_that("the exact case Mike asked for: October 2026 is the last label, counti
 test_that("axisTicks: latest month always a tick, none after it, none before the window, even spacing, label count fits the width", {
   res <- run_js('const out = [];
     for (const last of ["2026-09-01", "2026-10-01", "2026-11-01", "2027-02-01"])
-      for (const months of [8, 12, 13, 24, 40, 57, 93, 117])
+      for (const months of [8, 12, 13, 24, 40, 57, 93, 117, 948])
         for (const width of [320, 600, 954, 1000]) {
           const l = U(last), f = new Date(Date.UTC(l.getUTCFullYear(), l.getUTCMonth() - months + 1, 1));
           const t = J._axisTicks(f, l, width).map(iso);

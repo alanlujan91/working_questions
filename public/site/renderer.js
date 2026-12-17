@@ -186,9 +186,9 @@
     return out.reverse();
   }
   function chooseStep(nMonths, width) {
-    var maxLabels = Math.max(3, Math.floor(width / 64)), steps = [1, 2, 3, 6, 12, 24, 36, 60];
+    var maxLabels = Math.max(3, Math.floor(width / 64)), steps = [1, 2, 3, 6, 12, 24, 36, 60, 120, 240];
     for (var i = 0; i < steps.length; i++) if (Math.floor((nMonths - 1) / steps[i]) + 1 <= maxLabels) return steps[i];
-    return 60;
+    return 240;
   }
   function latestDataDate(view, series) {
     for (var i = view.length - 1; i >= 0; i--)
@@ -841,9 +841,35 @@
       var outer = document.createElementNS(NS, "svg");
       outer.setAttribute("xmlns", NS); outer.setAttribute("width", W); outer.setAttribute("height", nrows * (ph + head + 8));
       outer.style.overflow = "visible";
+      var facetY = spec.y;
+      if (spec.y && spec.y.shared && !spec.y.domain) {
+        var view = rows.filter(function (r) { return r.date >= start; });
+        var isCol = (spec.facet_type || "line") === "column";
+        var vals = [];
+        if (isCol || spec.y.zero) vals.push(0);
+        spec.facets.forEach(function (f) {
+          (f.series || []).forEach(function (s) {
+            view.forEach(function (r) {
+              var v = r[s.key];
+              if (v != null && isFinite(v)) vals.push(v);
+            });
+          });
+          (f.ref_lines || []).forEach(function (rl) {
+            if (rl && rl.value != null && isFinite(rl.value)) vals.push(rl.value);
+          });
+        });
+        if (vals.length) {
+          var lo = d3.min(vals), hi = d3.max(vals);
+          if (lo === hi) { lo -= 1; hi += 1; }
+          var pad = 0.08 * (hi - lo);
+          var domLo = (isCol || spec.y.zero) ? (lo < 0 ? lo - pad : 0) : (lo - pad);
+          var domHi = hi + pad;
+          facetY = Object.assign({}, spec.y, { domain: d3.scaleLinear().domain([domLo, domHi]).nice().domain() });
+        }
+      }
       spec.facets.forEach(function (f, i) {
         var cx = (i % cols) * (pw + gap), cy = Math.floor(i / cols) * (ph + head + 8);
-        var sub = { type: spec.facet_type || "line", series: f.series, y: spec.y, annual: spec.annual, bar_months: spec.bar_months, ref_lines: f.ref_lines, bridge_dates: spec.bridge_dates, show_latest: (spec.facet_type || "line") === "line", data: spec.data };   // only line panels carry an end label; columns get no dead right margin
+        var sub = { type: spec.facet_type || "line", series: f.series, y: facetY, annual: spec.annual, bar_months: spec.bar_months, ref_lines: f.ref_lines, bridge_dates: spec.bridge_dates, show_latest: (spec.facet_type || "line") === "line", data: spec.data };   // only line panels carry an end label; columns get no dead right margin
         var p = buildPlot(sub, rows, start, pw, { height: ph, panel: true, compact: wrapTitles });
         p.setAttribute("x", cx); p.setAttribute("y", cy + head);
         // Unpainted space in a nested SVG targets its parent rather than the panel's pointer handler.
@@ -874,7 +900,7 @@
       var nrows = Math.ceil(spec.facets.length / Math.max(1, cols));
       // Tall facet grids (>2 rows) or specs with png_layout: "natural" export at full 1200px width with natural panel heights instead of squashing into 16:9.
       var pngLayout = spec.png_layout || (nrows > 2 ? "natural" : undefined);
-      return toPng({ id: spec.id, title: exportSpec.title, subtitle: spec.subtitle, caption: spec.caption, series: facetLegend, png_layout: pngLayout, _action: exportSpec._action },
+      return toPng({ id: spec.id, title: exportSpec.title, subtitle: exportSpec._customSubtitle !== undefined ? exportSpec._customSubtitle : spec.subtitle, caption: spec.caption, series: facetLegend, png_layout: pngLayout, _action: exportSpec._action },
             outer, spec.id + "_" + current.id + ".png", container, container.closest(".briefing") ? panelPlot : null); });
     return responsiveChart(draw);
   }
@@ -2457,7 +2483,13 @@
       if (pngHandler) {
         var defaultTitle = (spec && spec.id && savedPngTitle(spec.id)) || (pngHandler.spec && (pngHandler.spec.title || pngHandler.spec.png_title)) || (spec && spec.title) || "";
         var customTitle = defaultTitle;
+        var customSubtitle = null;
         var armed = null;
+
+        function getDefaultSubtitle() {
+          if (pngBtn && typeof pngBtn._wqActiveSubtitle === "function") return pngBtn._wqActiveSubtitle() || "";
+          return (pngHandler.spec && pngHandler.spec.subtitle) || (spec && spec.subtitle) || "";
+        }
 
         var copyBtn = el("button", { type: "button", class: "fig-act-btn", "data-fig-action": "copy", "aria-expanded": "false", text: "Copy" });
         var pngActBtn = el("button", { type: "button", class: "fig-act-btn", "data-fig-action": "png", "aria-expanded": "false", text: "PNG" });
@@ -2469,7 +2501,7 @@
         actGroup.appendChild(pngActBtn);
         if (vidActBtn) actGroup.appendChild(vidActBtn);
 
-        var titlePop = el("div", { class: "fig-title-pop", role: "dialog", "aria-label": "Confirm or edit chart title" });
+        var titlePop = el("div", { class: "fig-title-pop", role: "dialog", "aria-label": "Confirm or edit chart title and subtitle" });
         titlePop.hidden = true;
         var popPrompt = el("p", { class: "fig-pop-prompt" });
         var titleInputId = "fig-title-" + Math.random().toString(36).slice(2, 9);
@@ -2478,11 +2510,19 @@
         titleReset.hidden = true;
         var titleInput = el("input", { id: titleInputId, type: "text", class: "fig-pop-input" });
         titleInput.value = customTitle;
+        var subInputId = "fig-sub-" + Math.random().toString(36).slice(2, 9);
+        var subLabel = el("label", { "for": subInputId, text: "Subtitle" });
+        var subReset = el("button", { type: "button", class: "fig-pop-reset", text: "Reset" });
+        subReset.hidden = true;
+        var subInput = el("input", { id: subInputId, type: "text", class: "fig-pop-input" });
+        subInput.value = getDefaultSubtitle();
         var popSubmit = el("button", { type: "submit", class: "fig-pop-submit" });
         var popForm = el("form", {}, [
           popPrompt,
           el("div", { class: "fig-pop-head" }, [titleLabel, titleReset]),
           titleInput,
+          el("div", { class: "fig-pop-head fig-pop-sub-head" }, [subLabel, subReset]),
+          subInput,
           el("div", { class: "fig-pop-actions" }, [
             el("span", { class: "fig-pop-hint", text: "Press Enter or click again" }),
             popSubmit
@@ -2493,6 +2533,10 @@
         function syncTitleReset() {
           var cur = titleInput.value.trim() || defaultTitle;
           titleReset.hidden = cur === defaultTitle;
+        }
+        function syncSubReset() {
+          var defSub = getDefaultSubtitle();
+          subReset.hidden = subInput.value.trim() === defSub.trim();
         }
         titleInput.addEventListener("input", function () {
           customTitle = titleInput.value;
@@ -2505,6 +2549,21 @@
           if (global.matchMedia && global.matchMedia("(pointer: fine)").matches) {
             titleInput.focus();
             titleInput.select();
+          }
+        });
+        subInput.addEventListener("input", function () {
+          var defSub = getDefaultSubtitle();
+          customSubtitle = subInput.value.trim() === defSub.trim() ? null : subInput.value;
+          syncSubReset();
+        });
+        subReset.addEventListener("click", function () {
+          var defSub = getDefaultSubtitle();
+          customSubtitle = null;
+          subInput.value = defSub;
+          syncSubReset();
+          if (global.matchMedia && global.matchMedia("(pointer: fine)").matches) {
+            subInput.focus();
+            subInput.select();
           }
         });
 
@@ -2522,11 +2581,14 @@
 
         function runExport(mode) {
           var chosen = titleInput.value.trim() || defaultTitle;
+          var defSub = getDefaultSubtitle();
+          var chosenSub = subInput.value.trim();
           customTitle = chosen;
+          customSubtitle = chosenSub === defSub.trim() ? null : chosenSub;
           closePop(false);
           var handler = (pngBtn && pngBtn._wqPngHandler) || pngHandler;
           try {
-            var res = handler.run(Object.assign({}, handler.spec, { title: chosen, _action: mode }));
+            var res = handler.run(Object.assign({}, handler.spec, { title: chosen, subtitle: chosenSub, _customSubtitle: chosenSub, _action: mode }));
             Promise.resolve(res).then(function () {
               setStatus(mode === "copy" ? "Copied PNG to clipboard" : "Downloaded PNG", mode === "copy" ? 2500 : 2000);
             }).catch(function (err) {
@@ -2551,11 +2613,14 @@
           armed = mode;
           var btn = mode === "copy" ? copyBtn : pngActBtn;
           popPrompt.textContent = mode === "copy"
-            ? "Click Copy again for current title, or edit below:"
-            : "Click PNG again for current title, or edit below:";
+            ? "Click Copy again for current text, or edit below:"
+            : "Click PNG again for current text, or edit below:";
           popSubmit.textContent = mode === "copy" ? "Copy PNG" : "Download PNG";
           titleInput.value = customTitle || defaultTitle;
+          var defSub = getDefaultSubtitle();
+          subInput.value = customSubtitle !== null ? customSubtitle : defSub;
           syncTitleReset();
+          syncSubReset();
           titlePop.hidden = false;
           btn.setAttribute("aria-expanded", "true");
           if (global.matchMedia && global.matchMedia("(pointer: fine)").matches) {
@@ -2571,13 +2636,21 @@
             ev.stopPropagation();
             closeAllFigPopovers(false);
             var vspec = pngBtn._wqVideoSpec();
+            var defSub = vspec.subtitle || "";
             global.MacroDeskVideo.openVideoDialog(vspec, {
               title: customTitle || defaultTitle,
+              subtitle: customSubtitle !== null ? customSubtitle : defSub,
               triggerBtn: vidActBtn,
               onTitleChange: function (t) {
                 customTitle = t;
                 titleInput.value = t;
                 syncTitleReset();
+              },
+              onSubtitleChange: function (s) {
+                var curDef = getDefaultSubtitle();
+                customSubtitle = s.trim() === curDef.trim() ? null : s;
+                subInput.value = s;
+                syncSubReset();
               }
             });
           });
@@ -2963,14 +3036,35 @@
     var legend = el("div", { class: "chart-legend" + (isInteractiveLegend ? " interactive" : "") }, legendChildren);
     container.replaceChildren(bar, legend, fig);
     var svg;
+    function resolveActiveSubtitle(filtered) {
+      if (!selectedKeys || !filtered || !filtered.length) return spec.subtitle || "";
+      if (filtered.length === 1 && filtered[0].subtitle != null) return filtered[0].subtitle;
+      if (spec.subset_subtitle != null) return spec.subset_subtitle;
+      var sub = spec.subtitle || "";
+      if (spec.difference_fill) {
+        var lineCount = filtered.filter(function (s) { return s.mark !== "bar"; }).length;
+        if (lineCount < 2) sub = sub.replace(/\s*Shading shows[^.]*\.?/, "").trim();
+      }
+      return sub;
+    }
     function activeSpec() {
       if (!selectedKeys) return spec;
       var filtered = spec.series.filter(function (s) { return selectedKeys.indexOf(s.key) >= 0; });
-      return filtered.length ? Object.assign({}, spec, { series: filtered }) : spec;
+      if (!filtered.length) return spec;
+      return Object.assign({}, spec, { series: filtered, subtitle: resolveActiveSubtitle(filtered) });
+    }
+    function syncFigureSubtitle(exp) {
+      var figEl = container.closest && container.closest("figure");
+      var subEl = figEl && figEl.querySelector("figcaption .sub");
+      if (subEl && exp && exp.subtitle != null && subEl.textContent !== exp.subtitle) {
+        subEl.textContent = exp.subtitle;
+      }
     }
     function draw() {
       var width = Math.max(320, Math.min(1000, fig.clientWidth || container.clientWidth || 900));
-      svg = buildPlot(activeSpec(), rows, windowStart(spec, rows, current), width, { height: container.closest(".briefing") ? 323 : undefined });
+      var exp = activeSpec();
+      syncFigureSubtitle(exp);
+      svg = buildPlot(exp, rows, windowStart(spec, rows, current), width, { height: container.closest(".briefing") ? 323 : undefined });
       fig.replaceChildren(svg);
       btns.forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-w") === current.id); b.setAttribute("aria-pressed", b.getAttribute("data-w") === current.id); });
       if (current.id.indexOf("y") === 0 && current.id.length === 5) sel.value = current.id.slice(1);
@@ -2978,10 +3072,14 @@
     choosePngTitle(dl, spec, function (exportSpec) {
       var exp = activeSpec();
       var pngName = [spec.id, current.id].concat(selectedKeys || []).join("_") + ".png";
-      return toPng(Object.assign({}, exportSpec, { series: exp.series }), svg, pngName, container,
+      var sub = exportSpec._customSubtitle !== undefined ? exportSpec._customSubtitle : exp.subtitle;
+      return toPng(Object.assign({}, exportSpec, { series: exp.series, subtitle: sub }), svg, pngName, container,
         container.closest(".briefing") ? function (width, height) {
           return buildPlot(exp, rows, windowStart(spec, rows, current), width, {height: height});
         } : null); });
+    dl._wqActiveSubtitle = function () {
+      return activeSpec().subtitle || "";
+    };
     dl._wqVideoSpec = function () {
       var exp = activeSpec();
       var s0 = windowStart(spec, rows, current);
@@ -2994,7 +3092,7 @@
         type: spec.type || "line",
         id: spec.id,
         title: spec.title,
-        subtitle: spec.subtitle,
+        subtitle: exp.subtitle,
         caption: spec.caption,
         series: exp.series,
         overlay_lines: spec.overlay_lines,

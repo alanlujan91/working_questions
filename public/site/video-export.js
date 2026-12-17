@@ -376,7 +376,7 @@
     });
     y += (fit.lines.length - 1) * fit.px * 1.14;
 
-    var subText = (spec.subtitle || "").trim();
+    var subText = (opts.subtitle !== undefined ? opts.subtitle : (spec.subtitle || "")).trim();
     if (subText) {
       ctx.font = "400 " + F.subPx + "px Jost, Arial, sans-serif";
       ctx.fillStyle = P.muted;
@@ -836,10 +836,12 @@
     var doc = global.document;
     var prep = prepareChart(spec);
     var defaultTitle = opts.title || spec.title || spec.png_title || "";
+    var defaultSubtitle = opts.subtitle !== undefined ? opts.subtitle : (spec.subtitle || "");
 
     var defaultTotal = DEFAULT_DRAW_SEC + DEFAULT_HOLD_SEC;
     var state = {
       title: defaultTitle,
+      subtitle: defaultSubtitle,
       bg: "#ffffff",
       format: "horizontal",
       drawDuration: DEFAULT_DRAW_SEC,
@@ -853,8 +855,10 @@
       rafId: 0
     };
 
-    var titleInput = el("input", { type: "text", maxlength: "90" });
+    var titleInput = el("input", { type: "text", name: "vd-title", maxlength: "90" });
     titleInput.value = state.title;
+    var subtitleInput = el("input", { type: "text", name: "vd-subtitle", maxlength: "240" });
+    subtitleInput.value = state.subtitle;
 
     var swWrap = el("div", { class: "vd-swatches" });
     var swRadios = [];
@@ -934,6 +938,7 @@
       el("div", { class: "vd-head" }, [el("h2", { text: "Export animated video" }), closeX]),
       el("p", { class: "vd-lede", text: "Creates a crisp MP4 in your browser matching your active window and series. Nothing is uploaded." }),
       el("div", { class: "vd-field" }, [el("label", { text: "Title" }), titleInput]),
+      el("div", { class: "vd-field" }, [el("label", { text: "Subtitle" }), subtitleInput]),
       el("fieldset", { class: "vd-fieldset" }, [
         el("legend", { text: "Format" })
       ].concat(fmtRadios.map(function (f) { return f.wrap; }))),
@@ -961,6 +966,7 @@
     function currentOptions(forExport) {
       return {
         title: state.title,
+        subtitle: state.subtitle,
         palette: paletteFor(state.bg),
         format: state.format,
         drawDuration: state.drawDuration,
@@ -1005,6 +1011,11 @@
     titleInput.addEventListener("input", function () {
       state.title = titleInput.value;
       if (typeof opts.onTitleChange === "function") opts.onTitleChange(state.title);
+      refresh();
+    });
+    subtitleInput.addEventListener("input", function () {
+      state.subtitle = subtitleInput.value;
+      if (typeof opts.onSubtitleChange === "function") opts.onSubtitleChange(state.subtitle);
       refresh();
     });
     swWrap.addEventListener("change", function (ev) {

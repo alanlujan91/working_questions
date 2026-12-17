@@ -1,0 +1,11 @@
+{
+  "id": "aieffects-model-releases",
+  "run_id": "run-20261216T215504Z-17ab",
+  "summary": {
+    "latest_observation": "2026-11",
+    "latest_epop_pct": 80.7,
+    "latest_lfpr_pct": 83.5,
+    "n_openai_releases": 9,
+    "n_anthropic_releases": 7
+  }
+}

@@ -32,7 +32,11 @@
     "m1_pct": 3.293,
     "m3_pct": 4.2729,
     "m6_pct": 3.55078,
-    "months_dropped_by_filter": [],
+    "months_dropped_by_filter": [
+      "2001-09",
+      "2008-10",
+      "2020-04"
+    ],
     "bar_floor": -0.03
   }
 }

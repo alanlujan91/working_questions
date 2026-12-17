@@ -34,8 +34,8 @@ check_series <- function(df, required, reference_month, allowed_gaps = NULL) {
           sprintf("Latest observation %s is after requested reference %s.",
                   format(latest, "%Y-%m"), format(reference_month, "%Y-%m")))
     }
-    # Calendar gaps: months absent from the response or present with no value.
-    cal <- seq(min(d$date), latest, by = "month")
+    # Calendar gaps: months absent from the response or present with no value, AFTER the series's first valid observation.
+    cal <- seq(min(valid$date), latest, by = "month")
     present <- d$date[!is.na(d$value)]
     gaps <- setdiff(cal, present); gaps <- as.Date(gaps, origin = "1970-01-01")
     known <- if (!is.null(allowed_gaps[[s]])) as.Date(allowed_gaps[[s]]) else as.Date(character())
@@ -51,10 +51,13 @@ series_coverage <- function(df) {
   df |>
     dplyr::group_by(series_id) |>
     dplyr::summarise(
-      first_obs = format(min(date[!is.na(value)])), last_obs = format(max(date[!is.na(value)])),
+      first_obs = if (any(!is.na(value))) format(min(date[!is.na(value)])) else NA_character_,
+      last_obs = if (any(!is.na(value))) format(max(date[!is.na(value)])) else NA_character_,
       n_rows = dplyr::n(), n_numeric = sum(!is.na(value)),
-      missing_months = paste(format(as.Date(setdiff(seq(min(date), max(date), by = "month"),
-                                                   date[!is.na(value)]), origin = "1970-01-01"), "%Y-%m"), collapse = ","),
+      missing_months = if (any(!is.na(value))) {
+        paste(format(as.Date(setdiff(seq(min(date[!is.na(value)]), max(date[!is.na(value)]), by = "month"),
+                                     date[!is.na(value)]), origin = "1970-01-01"), "%Y-%m"), collapse = ",")
+      } else "",
       .groups = "drop")
 }
 
@@ -65,4 +68,37 @@ to_wide_calendar <- function(df, series) {
   cal <- tibble::tibble(date = seq(min(d$date), max(d$date), by = "month"))
   w <- tidyr::pivot_wider(d, names_from = series_id, values_from = value)
   dplyr::left_join(cal, w, by = "date")
+}
+
+# Internal missing dates per column: months where a series is NA strictly between its own first and last valid observations.
+internal_missing_months <- function(df, cols) {
+  miss <- as.Date(character())
+  for (k in cols) {
+    ok <- which(!is.na(df[[k]]))
+    if (length(ok)) {
+      span <- seq(min(ok), max(ok))
+      miss <- c(miss, df$date[span[is.na(df[[k]][span])]])
+    }
+  }
+  sort(unique(miss))
+}
+
+# Drop only leading rows where EVERY named column is NA (keeps interior gaps and trailing rows intact).
+trim_leading_all_na <- function(df, cols) {
+  has_any <- apply(!is.na(df[, cols, drop = FALSE]), 1, any)
+  if (!any(has_any)) return(df[0, , drop = FALSE])
+  df[seq(which(has_any)[1], nrow(df)), , drop = FALSE]
+}
+
+# Append standard historical decade presets when the data covers them, followed by Max (<min_yr>).
+append_history_windows <- function(wins, min_yr, years = c(2015L, 2000L, 1980L)) {
+  have <- vapply(wins, \(w) w$id, character(1))
+  for (yr in years) {
+    id <- as.character(yr)
+    if (min_yr <= yr && !(id %in% have)) {
+      wins[[length(wins) + 1]] <- list(id = id, label = sprintf("Since Jan %d", yr), start = sprintf("%d-01-01", yr))
+    }
+  }
+  wins[[length(wins) + 1]] <- list(id = "max", label = sprintf("Max (%d)", min_yr), start = NULL)
+  wins
 }

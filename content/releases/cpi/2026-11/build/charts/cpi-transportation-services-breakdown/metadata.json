@@ -21,7 +21,7 @@
   },
   "series": ["CUSR0000SAS4", "CUSR0000SETA04", "CUSR0000SETE", "CUSR0000SETG", "CUSR0000SETD"],
   "items_unmatched": "Motor vehicle fees",
-  "run_id": "run-20261210T133621Z-6f0e",
+  "run_id": "run-20261216T235806Z-ef9d",
   "summary": {
     "latest_observation": "2026-11",
     "denominator": "all items",

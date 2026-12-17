@@ -425,7 +425,7 @@ avg_spread_11_19 <- round(mean(
   na.rm = TRUE
 ), 2)
 emit("cpi-pce-gap", "line",
-     "Twelve-month percent change in core CPI, core PCE, and market-based core PCE.",
+     "Twelve-month percent change in core consumer prices.",
      "BEA (U20404) and BLS (CPI-U), seasonally adjusted. October 2025 CPI omitted. Mike Konczal.",
      cpi_pce_gap, max(cpi_pce_gap$date[!is.na(cpi_pce_gap$core_pce) | !is.na(cpi_pce_gap$core_cpi)]),
      list(
@@ -447,7 +447,7 @@ emit("cpi-pce-gap", "line",
        views = list(
          list(
            label = "Core CPI vs. PCE",
-           subtitle = "Twelve-month percent change in core CPI, core PCE, and market-based core PCE.",
+           subtitle = "Twelve-month percent change in core consumer prices.",
            y = list(suffix = "%", decimals = 1L),
            windows = list(
              list(id = "2019", label = "Since 2019", start = "2019-01-01"),

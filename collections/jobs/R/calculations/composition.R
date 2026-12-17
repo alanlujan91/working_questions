@@ -133,29 +133,45 @@ build_chart <- function(long, chart, cfg, run) {
   # ---- two-line share charts ----
   sh <- composition_shares(nl, share_base_date)
   is_gender <- grepl("^gender", variant)
+  is_12m <- grepl("12m$", variant)
+  trend_from <- if (is_12m) min(nl$date) else COMP_TREND_START
   if (is_gender) {
-    fr <- composition_share_frames(nl, "men_level", "Men", "women_level", "Women", COMP_TREND_START, share_base_date, sh$base)
+    fr <- composition_share_frames(nl, "men_level", "Men", "women_level", "Women", trend_from, share_base_date, sh$base)
     colors <- c(Men = pal$navy, Women = pal$coral); part <- "women_level"; who <- "Women"
     cap_core <- "CES, seasonally adjusted, total nonfarm employment."
   } else {
-    fr <- composition_share_frames(nl, "other_level", "All Other Jobs", "health_level", "Health Care", COMP_TREND_START, share_base_date, sh$base)
+    fr <- composition_share_frames(nl, "other_level", "All Other Jobs", "health_level", "Health Care", trend_from, share_base_date, sh$base)
     colors <- c(`All Other Jobs` = pal$navy, `Health Care` = "#1B7F5A"); part <- "health_level"; who <- "Health care and social assistance"
     cap_core <- "CES, seasonally adjusted, total nonfarm employment. Health care and social assistance versus all other jobs."
   }
   s12 <- sh$of_12m(part); sch <- sh$of_change(part)
-  d <- if (grepl("12m$", variant)) fr$twelve else fr$cumulative
+  d <- if (is_12m) fr$twelve else fr$cumulative
   keys <- setdiff(names(d), "date")
+  if (is_12m) d <- trim_leading_all_na(d, keys)
   # Net-change shares can exceed 100% when the other category loses jobs (kept, not capped).
   subtitle <- sprintf("%s: %s of the net change in total nonfarm employment over the 12 months to %s, and %s since %s (baseline month %s). %s thousands of jobs; a share of a net change exceeds 100%% when the other group loses jobs.",
     who, .comp_pct(s12), format(sh$latest$date, "%B %Y"), .comp_pct(sch), term_label, format(share_base_date, "%B %Y"),
-    if (grepl("12m$", variant)) "Change over the prior 12 months, in" else "Cumulative change since the baseline month, in")
+    if (is_12m) "Change over the prior 12 months, in" else "Cumulative change since the baseline month, in")
+  subset_subtitle <- if (is_12m) {
+    "Change over the prior 12 months, thousands of jobs."
+  } else {
+    sprintf("Cumulative change since %s, thousands of jobs.", format(share_base_date, "%B %Y"))
+  }
+  wins <- if (is_12m) {
+    min_yr <- as.integer(format(min(d$date), "%Y"))
+    append_history_windows(list(list(id = "1y", label = "1 Year", months = 12),
+                                list(id = "2023", label = "Since Jan 2023", start = format(COMP_TREND_START))),
+                           min_yr, c(2015L, 2000L, 1980L))
+  } else {
+    list(list(id = "1y", label = "1 Year", months = 12), list(id = "all", label = "Since Dec 2024", start = NULL))
+  }
   spec <- list(schema = 1L, id = chart$id, type = "line", title = chart$title_neutral, subtitle = subtitle,
+               subset_subtitle = subset_subtitle,
                caption = paste0(cap_core, " ", byline, "."),
                series = lapply(keys, \(k) list(key = k, label = k, color = unname(colors[[k]]))),
-               y = c(K, list(signed = !grepl("12m$", variant))), show_latest = TRUE,
-               windows = list(list(id = "1y", label = "1 Year", months = 12),
-                              list(id = "all", label = if (grepl("12m$", variant)) "Since Jan 2023" else "Since Dec 2024", start = NULL)),
-               default_window = "all",
+               y = c(K, list(signed = !is_12m)), show_latest = TRUE,
+               windows = wins,
+               default_window = if (is_12m) "2023" else "all",
                data = .comp_rows(d, keys))
   # Series keys must be valid JSON-ish names; map "All Other Jobs" -> all_other, "Health Care" -> health_care.
   rename <- c(Men = "men", Women = "women", `All Other Jobs` = "all_other", `Health Care` = "health_care")

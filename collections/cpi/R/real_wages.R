@@ -14,6 +14,7 @@ real_wage_frame <- function(ctx) {
     if (!identical(x, seq(min(x), max(x), by = "month"))) stop("Average hourly earnings (", s, ") have missing calendar months.")
   }
   deflator <- ctx$sa[ctx$sa$series_id == "CUSR0000SA0", c("date", "value")]; names(deflator)[2] <- "cpi"
+  w <- w[w$date >= min(deflator$date), ]
   j <- merge(w, deflator, by = "date", all.x = TRUE)
   if (anyNA(j$cpi) || anyNA(j$value) || any(j$value <= 0 | j$cpi <= 0)) stop("Invalid or missing wage or CPI levels.")
   # Both groups use CPI-U, exactly as in the source, including production workers.
@@ -40,8 +41,32 @@ build_real_wages <- function(ctx, ch) {
     } else values <- 100 * x$yoy
     out[[k]] <- values[match(out$date, x$date)]
   }
-  out <- out[out$date >= as.Date(p$display_start), ]
-  if (anyNA(out[keys])) stop("Real-wage series has gaps in the displayed window (earnings must start 12 months before it).")
+  disp <- as.Date(p$display_start)
+  if (p$mode == "since") {
+    out <- out[out$date >= disp, ]
+    if (anyNA(out[keys])) stop("Real-wage series has gaps in the displayed window (earnings must start 12 months before it).")
+    wins <- std_windows(paste("Since", format(base, "%B %Y")))
+    def_win <- "max"
+  } else {
+    has_any <- apply(!is.na(out[keys]), 1, any)
+    if (!any(has_any)) stop("No 12-month real-wage observations available.")
+    out <- out[seq(which(has_any)[1], nrow(out)), , drop = FALSE]
+    if (min(out$date) > disp || anyNA(out[out$date >= disp, keys]))
+      stop("Real-wage series has gaps in the displayed window (earnings must start 12 months before it).")
+    for (k in keys) {
+      ok <- which(!is.na(out[[k]]))
+      if (!length(ok) || anyNA(out[[k]][seq(min(ok), nrow(out))]))
+        stop("Real-wage series (", k, ") has internal gaps.")
+    }
+    min_yr <- as.integer(format(min(out$date), "%Y"))
+    wins <- list(list(id = "1y", label = "1 Year", months = 12),
+                 list(id = "2y", label = "2 Years", months = 24),
+                 list(id = "2024", label = "Since 2024", start = format(disp)))
+    if (min_yr <= 2015L) wins <- c(wins, list(list(id = "2015", label = "Since 2015", start = "2015-01-01")))
+    if (min_yr <= 2000L) wins <- c(wins, list(list(id = "2000", label = "Since 2000", start = "2000-01-01")))
+    wins <- c(wins, list(list(id = "max", label = sprintf("Max (%d)", min_yr), start = NULL)))
+    def_win <- "2024"
+  }
   labels <- c("All Employees", "Production and Nonsupervisory Workers")
   subtitle <- if (p$mode == "since") "Cumulative percent change in CPI-adjusted average hourly earnings." else "Year-over-year percent change in CPI-adjusted average hourly earnings."
   spec <- list(schema = 1L, id = ch$id, type = "line", title = ch$title_neutral, subtitle = subtitle,
@@ -50,7 +75,7 @@ build_real_wages <- function(ctx, ch) {
                   list(key = "production", label = labels[2], color = pal(cfg)$coral)),
     y = list(suffix = "%", decimals = 1, signed = TRUE), show_latest = TRUE,
     ref_lines = list(list(value = 0, label = if (p$mode == "since") paste0(format(base, "%B %Y"), " = 0%") else "", color = pal(cfg)$navy)),
-    windows = std_windows(if (p$mode == "since") paste("Since", format(base, "%B %Y")) else "Since 2024"), default_window = "max",
+    windows = wins, default_window = def_win,
     data = rows_of(out, keys))
   list(spec = spec, csv = out, summary = list(latest_observation = format(ctx$ref, "%Y-%m"),
     all_pct = tail(out$all, 1), production_pct = tail(out$production, 1),

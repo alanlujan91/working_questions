@@ -116,9 +116,14 @@ build_chart <- function(long, chart, cfg, run, aux = NULL) {
   if (identical(chart$id, "jobs-unemployment-rate")) {
     u <- wide |> dplyr::mutate(LNS11000000 = as.numeric(LNS11000000), LNS13000000 = as.numeric(LNS13000000),
                                unrate = LNS13000000 / LNS11000000)   # same statements as the legacy loader
+    u <- trim_leading_all_na(u, "unrate")
     win <- unrate_panel_calc(u)
     latest <- win[nrow(win), ]
     focus_year <- lubridate::year(max(win$date))
+    min_yr <- as.integer(format(min(u$date[!is.na(u$unrate)]), "%Y"))
+    wins <- append_history_windows(list(list(id = "24m", label = "24 months", months = HL_UR_MONTHS_SHOWN),
+                                        list(id = "12m", label = "12 months", months = 12)),
+                                   min_yr, c(2015L, 2000L, 1980L))
     spec <- list(
       schema = 1L, id = chart$id, type = "line", title = chart$title_neutral,
       subtitle = "Calculated from seasonally adjusted CPS levels for extra digits.",   # window-independent: the displayed span is user-selectable
@@ -128,9 +133,7 @@ build_chart <- function(long, chart, cfg, run, aux = NULL) {
       y = list(suffix = "%", decimals = 2, tick_decimals = 1, ticks = 6),
       bands = list(list(start = paste0(focus_year, "-01-01"), label = as.character(focus_year))),
       point_labels = list(from = format(max(win$date) %m-% months(11)), series = "unrate", decimals = 2),   # automatic: label the last 12 months (was hard-coded 2025-11-01; Mike, 2026-11-05)
-      windows = list(list(id = "24m", label = "24 months", months = HL_UR_MONTHS_SHOWN),
-                     list(id = "12m", label = "12 months", months = 12),
-                     list(id = "max", label = "Max (2011)", start = NULL)),
+      windows = wins,
       default_window = "24m",
       data = lapply(seq_len(nrow(u)), \(i) list(date = format(u$date[i]),
         unrate = if (is.na(u$unrate[i])) NULL else round(u$unrate[i] * 100, 6))))

@@ -14,20 +14,20 @@ duration_calc <- function(wide, benchmark_year = 2024L) {
 build_chart <- function(long, chart, cfg, run) {
   ids <- vapply(chart$series, \(s) s$id, character(1))
   res <- duration_calc(to_wide_calendar(long, ids), chart$params$benchmark_year)
-  d <- res$data; b <- res$benchmarks
-  miss <- d$date[is.na(d$median_weeks) | is.na(d$average_weeks)]
+  d <- trim_leading_all_na(res$data, c("average_weeks", "median_weeks")); b <- res$benchmarks
+  miss <- internal_missing_months(d, c("average_weeks", "median_weeks"))
   last <- max(d$date[stats::complete.cases(d)]); lr <- d[d$date == last, ]
   min_yr <- as.integer(format(min(d$date[!is.na(d$average_weeks) | !is.na(d$median_weeks)]), "%Y"))
-  wins <- list(list(id = "1y", label = "1 Year", months = 12),
-               list(id = "2025", label = "Since Jan 2025", start = "2025-01-01"),
-               list(id = "2022", label = "Since Jan 2022", start = chart$params$display_start))
-  if (min_yr <= 2015L) wins <- c(wins, list(list(id = "2015", label = "Since Jan 2015", start = "2015-01-01")))
-  if (min_yr <= 2000L) wins <- c(wins, list(list(id = "2000", label = "Since Jan 2000", start = "2000-01-01")))
-  wins <- c(wins, list(list(id = "max", label = sprintf("Max (%d)", min_yr), start = NULL)))
+  wins <- append_history_windows(list(list(id = "1y", label = "1 Year", months = 12),
+                                      list(id = "2025", label = "Since Jan 2025", start = "2025-01-01"),
+                                      list(id = "2022", label = "Since Jan 2022", start = "2022-01-01")),
+                                 min_yr, c(2015L, 2000L, 1980L))
+  # Preserve exact start date from chart$params$display_start on the 1980 button if present
+  for (i in seq_along(wins)) if (identical(wins[[i]]$id, "1980")) wins[[i]]$start <- chart$params$display_start
   spec <- list(
     schema = 1L, id = chart$id, type = "line",
     title = chart$title_neutral,
-    subtitle = sprintf("Average and median weeks of unemployment duration, with each series' %d average dashed.", res$benchmark_year),
+    subtitle = sprintf("Weeks of unemployment duration; %d average dashed.", res$benchmark_year),
     caption = paste0("BLS, CPS, seasonally adjusted.", if (length(miss)) paste0(" No observation for ", paste(format(miss, "%B %Y"), collapse = ", "), "."), " ", cfg$display$byline, "."),
     series = list(list(key = "average_weeks", label = "Average Weeks Unemployed", color = "#2D779C"),
                   list(key = "median_weeks", label = "Median Weeks Unemployed", color = "#97BC56")),
@@ -37,7 +37,7 @@ build_chart <- function(long, chart, cfg, run) {
                      list(value = round(unname(b["median_weeks"]), 4), color = "#97BC56", series = "median_weeks")),
     show_latest = TRUE,
     windows = wins,
-    default_window = "2022",
+    default_window = "1980",
     data = lapply(seq_len(nrow(d)), function(i) {
       row <- list(date = format(d$date[i]))
       for (k in c("average_weeks", "median_weeks")) { v <- d[[k]][i]; row[[k]] <- if (is.na(v)) NULL else v }

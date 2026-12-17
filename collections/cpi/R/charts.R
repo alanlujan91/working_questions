@@ -33,6 +33,19 @@ rows_of <- function(df, keys) {   # df has date + keys; NA values are omitted so
 }
 std_windows <- function(max_label = "Max") list(list(id = "1y", label = "1 Year", months = 12), list(id = "2y", label = "2 Years", months = 24),
   list(id = "3y", label = "3 Years", months = 36), list(id = "max", label = max_label, start = NULL))
+cpi_history_windows <- function(min_date, extra = list()) {
+  min_yr <- as.integer(format(min_date, "%Y"))
+  wins <- c(list(list(id = "1y", label = "1 Year", months = 12),
+                 list(id = "2y", label = "2 Years", months = 24),
+                 list(id = "3y", label = "3 Years", months = 36)), extra)
+  have <- vapply(wins, \(w) w$id, character(1))
+  for (yr in c(2015L, 2000L)) {
+    if (min_yr <= yr && !(as.character(yr) %in% have)) {
+      wins <- c(wins, list(list(id = as.character(yr), label = paste("Since", yr), start = sprintf("%d-01-01", yr))))
+    }
+  }
+  c(wins, list(list(id = "max", label = sprintf("Max (%d)", min_yr), start = NULL)))
+}
 fmt_pct <- function(x, d = 1) sprintf(paste0("%.", d, "f%%"), x)
 month_name <- function(d) format(d, "%B %Y")
 # Caption = source + only the caveats a reader could not infer + byline (see .claude/skills/chart-text). One line.
@@ -57,19 +70,20 @@ build_momentum <- function(ctx, ch) {
   stop_if_stale(d, ref, p$item_name)
   d <- d[order(d$date), ]
   out <- data.frame(date = d$date, m1 = 100 * d$Pchange1a, m3 = 100 * d$Pchange3a, m6 = 100 * d$Pchange6a)
-  start <- as.Date(p$display_start %||% "2018-01-01"); out <- out[out$date >= start, ]
+  full_start <- as.Date("1997-07-01")
+  out <- out[out$date >= full_start, ]
   b <- NULL
   if (isTRUE(p$baseline)) { bl <- d[d$date >= as.Date(cfg$baseline$start) & d$date <= as.Date(cfg$baseline$end), ]; b <- mean(100 * bl$Pchange1a, na.rm = TRUE) }
   last <- out[out$date == max(out$date[!is.na(out$m1)]), ]
   cl <- pal(cfg)
   spec <- list(schema = 1L, id = ch$id, type = "line", title = ch$title_neutral,
     subtitle = sprintf("%s. Annualized percent change.", p$item_name),
-    caption = credit(cfg, paste0(gap_note(out, c("m1"), NULL), interp_note(ctx, p$item_name, p$display_start))),
+    caption = credit(cfg, paste0(gap_note(out, c("m1"), NULL), interp_note(ctx, p$item_name, full_start))),
     series = list(list(key = "m1", label = "1-month, annualized", color = cl$grey, mark = "bar"),
                   list(key = "m3", label = "3-month, annualized", color = cl$navy), list(key = "m6", label = "6-month, annualized", color = cl$green)),
     y = list(suffix = "%", decimals = 1), show_latest = TRUE,
     ref_lines = if (!is.null(b)) list(list(value = round(b, 4), label = "2017-19 avg", color = cl$coral)),
-    windows = std_windows("Max (2018)"), default_window = "3y", data = rows_of(out, c("m1", "m3", "m6")))
+    windows = cpi_history_windows(min(out$date)), default_window = "3y", data = rows_of(out, c("m1", "m3", "m6")))
   list(spec = spec, csv = out, summary = list(latest_observation = format(last$date, "%Y-%m"), m1_pct = round(last$m1, 3), m3_pct = round(last$m3, 3), m6_pct = round(last$m6, 3)))
 }
 
@@ -83,7 +97,8 @@ build_onion3 <- function(ctx, ch) {
   m <- Reduce(function(a, b) merge(a, b, by = "date"), list(setNames(goods, c("date", "goods")), setNames(sh, c("date", "shelter")), setNames(sv, c("date", "svc"))))
   m <- m[order(m$date), ]; m$rest <- m$svc - m$shelter
   out <- data.frame(date = m$date, `Core goods` = 100 * m$goods, Shelter = 100 * m$shelter, `Rest of core services` = 100 * m$rest, check.names = FALSE)
-  out <- out[out$date >= as.Date(ch$params$display_start %||% "2018-01-01"), ]
+  full_start <- as.Date("2012-03-01")
+  out <- out[out$date >= full_start, ]
   if (!(ctx$ref %in% out$date[!is.na(out$Shelter)])) stop("Weighted contribution is missing for the reference month (", format(ctx$ref, "%Y-%m"), ").")
   last <- out[out$date == ctx$ref, ]; core_w <- d$weight[d$item_name == "All items less food and energy" & d$date == ctx$ref]
   parts <- c("Core goods", "Shelter", "Rest of core services"); cols <- c(`Core goods` = cl$navy, Shelter = cl$coral, `Rest of core services` = cl$green)
@@ -92,13 +107,13 @@ build_onion3 <- function(ctx, ch) {
   gm <- vapply(parts, \(k) { x <- base[[k]] / 100; x <- x[!is.na(x)]; if (length(x)) 100 * (prod(1 + x)^(1 / length(x)) - 1) else NA_real_ }, 0)
   spec <- list(schema = 1L, id = ch$id, type = "column", facet_type = "column", title = ch$title_neutral,
     subtitle = "Contribution to all-items inflation, annualized percentage points.",
-    caption = credit(cfg, interp_note(ctx, c("Commodities less food and energy commodities", "Shelter", "Services less energy services"), "2018-01-01")),
+    caption = credit(cfg, interp_note(ctx, c("Commodities less food and energy commodities", "Shelter", "Services less energy services"), full_start)),
     series = lapply(parts, \(k) list(key = k, label = k, color = unname(cols[k]))),
     facets = lapply(parts, \(k) list(id = k, label = k, series = list(list(key = k, label = k, color = unname(cols[k]))),
       ref_lines = list(list(value = round(gm[[k]], 4), label = "2018-19 geo. mean", color = cl$gold)))),
     legend = list(list(label = "Monthly contribution", color = cl$grey), list(label = "2018-19 geometric mean", color = cl$gold)),
     y = list(suffix = " pp", decimals = 1, signed = TRUE),
-    windows = std_windows("Max (2018)"), default_window = "3y", data = rows_of(out, parts))
+    windows = cpi_history_windows(min(out$date)), default_window = "3y", data = rows_of(out, parts))
   list(spec = spec, csv = out, summary = list(latest_observation = format(ctx$ref, "%Y-%m"), denominator = sprintf("all items; core = %.1f%% of basket", core_w), core_contribution_pp = round(sum(unlist(last[parts])), 3)))
 }
 
@@ -114,7 +129,7 @@ build_onion5 <- function(ctx, ch) {
     `Core goods` = 12 * wide[[items[3]]], Shelter = 12 * wide$Shelter,
     `Rest of core services` = 12 * (wide[[items[5]]] - wide$Shelter), check.names = FALSE)
   out <- out[order(out$date), ]
-  out <- out[out$date >= as.Date(ch$params$display_start), ]
+  out <- out[out$date >= as.Date("2012-03-01"), ]
   parts <- c("Food", "Energy", "Core goods", "Shelter", "Rest of core services")
   last <- out[out$date == ctx$ref, ]
   if (nrow(last) != 1 || anyNA(last[parts])) stop("Published monthly effects are missing for the reference month.")
@@ -131,7 +146,7 @@ build_onion5 <- function(ctx, ch) {
     series = lapply(parts, \(k) list(key = k, label = k, color = unname(colors[k]))),
     facets = lapply(parts, \(k) list(id = k, label = k, series = list(list(key = k, label = k, color = unname(colors[k]))),
       ref_lines = list(list(value = round(means[[k]], 4), label = "2017-19 mean", color = cl$gold)))),
-    y = list(suffix = " pp", decimals = 1, signed = TRUE), windows = std_windows("Max (2017)"),
+    y = list(suffix = " pp", decimals = 1, signed = TRUE), windows = cpi_history_windows(min(out$date)),
     default_window = "3y", data = rows_of(out, parts))
   list(spec = spec, csv = out, summary = list(latest_observation = format(ctx$ref, "%Y-%m"), denominator = "all items",
     parts_sum_pp = round(sum(last[parts]), 3), latest_monthly_residual_pp = residual[check$date == ctx$ref]))
@@ -185,7 +200,8 @@ build_breadth <- function(ctx, ch) {
     weighted = if (all(is.na(g$weight))) NA_real_ else { gg <- g[!is.na(g$weight), ]; sum(gg$weight[gg$Pchange1a > thr]) / sum(gg$weight) },
     weight_covered = sum(g$weight, na.rm = TRUE))))
   agg <- agg[order(agg$date), ]
-  agg <- agg[agg$date >= as.Date("2018-01-01") & agg$date <= ctx$ref, ]
+  full_start <- as.Date("2012-03-01")
+  agg <- agg[agg$date >= full_start & agg$date <= ctx$ref, ]
   key <- if (isTRUE(p$weighted)) "weighted" else "unweighted"
   if (!(ctx$ref %in% agg$date[!is.na(agg[[key]])])) stop("Breadth is unavailable for the reference month (", format(ctx$ref, "%Y-%m"), ").")
   agg$pct <- 100 * agg[[key]]; last <- agg[agg$date == ctx$ref, ]
@@ -194,9 +210,11 @@ build_breadth <- function(ctx, ch) {
   spec <- list(schema = 1L, id = ch$id, type = "line", title = ch$title_neutral,
     subtitle = sprintf("Share of %s rising at %.0f%% or more, 1-month annualized, %s.", if (key == "weighted") "the basket" else paste(p$scope_label, "items"), 100 * thr,
       if (key == "weighted") "weighted by relative importance" else "unweighted"),
-    caption = credit(cfg, paste0(interp_note(ctx, items, "2018-01-01"), gap_note(agg, "pct", NULL, weighted = key == "weighted"))),
+    caption = credit(cfg, paste0(interp_note(ctx, items, full_start), gap_note(agg, "pct", NULL, weighted = key == "weighted"))),
     series = list(list(key = "pct", label = if (key == "weighted") "Weighted share" else "Share of items", color = cl$navy)), y = list(suffix = "%", decimals = 0, domain = c(0, 100)),
-    show_latest = TRUE, windows = std_windows("Max (2018)"), default_window = "max", data = rows_of(agg, "pct"))
+    show_latest = TRUE,
+    windows = cpi_history_windows(min(agg$date), list(list(id = "2018", label = "Since 2018", start = "2018-01-01"))),
+    default_window = "2018", data = rows_of(agg, "pct"))
   list(spec = spec, csv = agg[, c("date", "n_items", "unweighted", "weighted", "weight_covered")],
     summary = list(latest_observation = format(ctx$ref, "%Y-%m"), share_pct = round(last$pct, 2), items_with_data = last$n_items, items_listed = length(listed), denominator = denom))
 }

@@ -4,6 +4,7 @@ timezone: America/New_York
 bls:
   base_url: https://api.bls.gov/publicAPI/v2/timeseries/data/
   max_tries: 3
+  start_year: 1948        # pull full post-war CPS/CES history uniformly across active series (8 API calls instead of 10)
 display:
   palette:
     navy: "#2c3254"

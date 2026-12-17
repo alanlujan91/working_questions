@@ -82,6 +82,7 @@ header.site .wrap{max-width:1240px;min-height:54px;margin:0 auto;padding:0 44px;
 .fig-title-pop[hidden]{display:none}
 .fig-pop-prompt{margin:0 0 8px;font:500 12.5px/1.35 var(--body);color:var(--ink)}
 .fig-pop-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:4px}
+.fig-pop-head.fig-pop-sub-head{margin-top:8px}
 .fig-pop-head label{font:600 12px/1.2 var(--body);color:var(--muted)}
 .fig-pop-reset{appearance:none;background:none;border:0;padding:0;font:500 12px/1.2 var(--body);color:var(--accent);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 .fig-pop-reset[hidden]{display:none}

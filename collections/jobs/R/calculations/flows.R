@@ -246,16 +246,19 @@ build_four_types <- function(wide, chart, cfg, ref) {
 
 build_u_to_nlf <- function(wide, chart, cfg, ref) {
   stop_on_errors(basic_flow_checks(wide, ref))
-  w <- wide; d <- data.frame(date = w$date, value = w$LNS17900000 / w$LNS11000000)
-  d <- d[lubridate::year(d$date) >= 2022, ]
+  w <- wide; d <- trim_leading_all_na(data.frame(date = w$date, value = w$LNS17900000 / w$LNS11000000), "value")
   latest <- max(d$date[!is.na(d$value)]); v <- d$value[d$date == latest]
+  min_yr <- as.integer(format(min(d$date[!is.na(d$value)]), "%Y"))
+  wins <- append_history_windows(list(list(id = "1y", label = "1 Year", months = 12),
+                                      list(id = "2024", label = "Since Jan 2024", start = "2024-01-01"),
+                                      list(id = "2022", label = "Since Jan 2022", start = "2022-01-01")),
+                                 min_yr, c(2015L, 2000L, 1980L))
   spec <- list(schema = 1L, id = chart$id, type = "line", title = chart$title_neutral,
     subtitle = "Monthly flow from unemployed to not in the labor force, percent of the labor force.",
     caption = paste0("BLS CPS, seasonally adjusted. Monthly flow divided by the current civilian labor force. ", gap_note(), " ", cfg$display$byline, "."),
     series = list(list(key = "v", label = "Unemployed to not in LF, % of labor force", color = "#d93b8e")),
     y = list(suffix = "%", decimals = 2), show_latest = TRUE,
-    windows = list(list(id = "1y", label = "1 Year", months = 12), list(id = "2024", label = "Since Jan 2024", start = "2024-01-01"),
-                   list(id = "2022", label = "Since Jan 2022", start = "2022-01-01")),
+    windows = wins,
     default_window = "2022",
     data = lapply(seq_len(nrow(d)), \(i) list(date = format(d$date[i]), v = nz(100 * d$value[i]))))
   list(spec = spec, csv = data.frame(date = d$date, unemployed_to_not_in_lf_pct_lf = 100 * d$value),

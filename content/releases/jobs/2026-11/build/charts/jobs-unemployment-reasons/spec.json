@@ -71,13 +71,4396 @@
       "start": "2023-01-01"
     },
     {
+      "id": "2015",
+      "label": "Since Jan 2015",
+      "start": "2015-01-01"
+    },
+    {
+      "id": "2000",
+      "label": "Since Jan 2000",
+      "start": "2000-01-01"
+    },
+    {
+      "id": "1980",
+      "label": "Since Jan 1980",
+      "start": "1980-01-01"
+    },
+    {
       "id": "max",
-      "label": "Max (2019)",
+      "label": "Max (1967)",
       "start": null
     }
   ],
   "default_window": "2023",
   "data": [
+    {
+      "date": "1967-01-01",
+      "job_leavers": 0.5271,
+      "not_on_temporary_layoff": 1.0752,
+      "on_temporary_layoff": 0.4971,
+      "entrants": 1.9664
+    },
+    {
+      "date": "1967-02-01",
+      "job_leavers": 0.5358,
+      "not_on_temporary_layoff": 1.0873,
+      "on_temporary_layoff": 0.4639,
+      "entrants": 1.8113
+    },
+    {
+      "date": "1967-03-01",
+      "job_leavers": 0.5385,
+      "not_on_temporary_layoff": 1.0416,
+      "on_temporary_layoff": 0.4913,
+      "entrants": 1.77
+    },
+    {
+      "date": "1967-04-01",
+      "job_leavers": 0.5301,
+      "not_on_temporary_layoff": 1.0915,
+      "on_temporary_layoff": 0.547,
+      "entrants": 1.645
+    },
+    {
+      "date": "1967-05-01",
+      "job_leavers": 0.5744,
+      "not_on_temporary_layoff": 1.0355,
+      "on_temporary_layoff": 0.5393,
+      "entrants": 1.6412
+    },
+    {
+      "date": "1967-06-01",
+      "job_leavers": 0.5565,
+      "not_on_temporary_layoff": 1.1712,
+      "on_temporary_layoff": 0.541,
+      "entrants": 1.7432
+    },
+    {
+      "date": "1967-07-01",
+      "job_leavers": 0.5435,
+      "not_on_temporary_layoff": 1.016,
+      "on_temporary_layoff": 0.5693,
+      "entrants": 1.6279
+    },
+    {
+      "date": "1967-08-01",
+      "job_leavers": 0.5495,
+      "not_on_temporary_layoff": 0.9883,
+      "on_temporary_layoff": 0.561,
+      "entrants": 1.7282
+    },
+    {
+      "date": "1967-09-01",
+      "job_leavers": 0.5989,
+      "not_on_temporary_layoff": 1.068,
+      "on_temporary_layoff": 0.5359,
+      "entrants": 1.681
+    },
+    {
+      "date": "1967-10-01",
+      "job_leavers": 0.6586,
+      "not_on_temporary_layoff": 1.1305,
+      "on_temporary_layoff": 0.5,
+      "entrants": 1.7214
+    },
+    {
+      "date": "1967-11-01",
+      "job_leavers": 0.5896,
+      "not_on_temporary_layoff": 1.1472,
+      "on_temporary_layoff": 0.4706,
+      "entrants": 1.7317
+    },
+    {
+      "date": "1967-12-01",
+      "job_leavers": 0.5937,
+      "not_on_temporary_layoff": 1.111,
+      "on_temporary_layoff": 0.4523,
+      "entrants": 1.6664
+    },
+    {
+      "date": "1968-01-01",
+      "job_leavers": 0.5569,
+      "not_on_temporary_layoff": 1.1331,
+      "on_temporary_layoff": 0.4628,
+      "entrants": 1.485
+    },
+    {
+      "date": "1968-02-01",
+      "job_leavers": 0.5944,
+      "not_on_temporary_layoff": 1.0444,
+      "on_temporary_layoff": 0.4691,
+      "entrants": 1.7001
+    },
+    {
+      "date": "1968-03-01",
+      "job_leavers": 0.6006,
+      "not_on_temporary_layoff": 1.0082,
+      "on_temporary_layoff": 0.4524,
+      "entrants": 1.6254
+    },
+    {
+      "date": "1968-04-01",
+      "job_leavers": 0.5328,
+      "not_on_temporary_layoff": 0.9224,
+      "on_temporary_layoff": 0.4088,
+      "entrants": 1.6507
+    },
+    {
+      "date": "1968-05-01",
+      "job_leavers": 0.5542,
+      "not_on_temporary_layoff": 0.8891,
+      "on_temporary_layoff": 0.4287,
+      "entrants": 1.6031
+    },
+    {
+      "date": "1968-06-01",
+      "job_leavers": 0.5207,
+      "not_on_temporary_layoff": 0.8203,
+      "on_temporary_layoff": 0.4019,
+      "entrants": 1.9426
+    },
+    {
+      "date": "1968-07-01",
+      "job_leavers": 0.5584,
+      "not_on_temporary_layoff": 0.9345,
+      "on_temporary_layoff": 0.4014,
+      "entrants": 1.7462
+    },
+    {
+      "date": "1968-08-01",
+      "job_leavers": 0.5532,
+      "not_on_temporary_layoff": 0.9351,
+      "on_temporary_layoff": 0.4149,
+      "entrants": 1.6381
+    },
+    {
+      "date": "1968-09-01",
+      "job_leavers": 0.5225,
+      "not_on_temporary_layoff": 0.8915,
+      "on_temporary_layoff": 0.4185,
+      "entrants": 1.594
+    },
+    {
+      "date": "1968-10-01",
+      "job_leavers": 0.5297,
+      "not_on_temporary_layoff": 0.8909,
+      "on_temporary_layoff": 0.389,
+      "entrants": 1.565
+    },
+    {
+      "date": "1968-11-01",
+      "job_leavers": 0.5391,
+      "not_on_temporary_layoff": 0.8446,
+      "on_temporary_layoff": 0.4116,
+      "entrants": 1.645
+    },
+    {
+      "date": "1968-12-01",
+      "job_leavers": 0.5109,
+      "not_on_temporary_layoff": 0.784,
+      "on_temporary_layoff": 0.3775,
+      "entrants": 1.7127
+    },
+    {
+      "date": "1969-01-01",
+      "job_leavers": 0.5546,
+      "not_on_temporary_layoff": 0.8149,
+      "on_temporary_layoff": 0.4162,
+      "entrants": 1.6272
+    },
+    {
+      "date": "1969-02-01",
+      "job_leavers": 0.5086,
+      "not_on_temporary_layoff": 0.8086,
+      "on_temporary_layoff": 0.4087,
+      "entrants": 1.6246
+    },
+    {
+      "date": "1969-03-01",
+      "job_leavers": 0.5245,
+      "not_on_temporary_layoff": 0.9353,
+      "on_temporary_layoff": 0.3122,
+      "entrants": 1.6159
+    },
+    {
+      "date": "1969-04-01",
+      "job_leavers": 0.5356,
+      "not_on_temporary_layoff": 0.9093,
+      "on_temporary_layoff": 0.3911,
+      "entrants": 1.6417
+    },
+    {
+      "date": "1969-05-01",
+      "job_leavers": 0.4693,
+      "not_on_temporary_layoff": 0.8487,
+      "on_temporary_layoff": 0.3931,
+      "entrants": 1.6849
+    },
+    {
+      "date": "1969-06-01",
+      "job_leavers": 0.5564,
+      "not_on_temporary_layoff": 0.803,
+      "on_temporary_layoff": 0.4275,
+      "entrants": 1.6928
+    },
+    {
+      "date": "1969-07-01",
+      "job_leavers": 0.5357,
+      "not_on_temporary_layoff": 0.7621,
+      "on_temporary_layoff": 0.4936,
+      "entrants": 1.7247
+    },
+    {
+      "date": "1969-08-01",
+      "job_leavers": 0.5536,
+      "not_on_temporary_layoff": 0.8027,
+      "on_temporary_layoff": 0.4019,
+      "entrants": 1.7804
+    },
+    {
+      "date": "1969-09-01",
+      "job_leavers": 0.6016,
+      "not_on_temporary_layoff": 0.8119,
+      "on_temporary_layoff": 0.4244,
+      "entrants": 1.876
+    },
+    {
+      "date": "1969-10-01",
+      "job_leavers": 0.5387,
+      "not_on_temporary_layoff": 0.8074,
+      "on_temporary_layoff": 0.4712,
+      "entrants": 1.8615
+    },
+    {
+      "date": "1969-11-01",
+      "job_leavers": 0.5307,
+      "not_on_temporary_layoff": 0.8772,
+      "on_temporary_layoff": 0.4103,
+      "entrants": 1.6929
+    },
+    {
+      "date": "1969-12-01",
+      "job_leavers": 0.5489,
+      "not_on_temporary_layoff": 0.849,
+      "on_temporary_layoff": 0.5366,
+      "entrants": 1.6025
+    },
+    {
+      "date": "1970-01-01",
+      "job_leavers": 0.5635,
+      "not_on_temporary_layoff": 0.9722,
+      "on_temporary_layoff": 0.5465,
+      "entrants": 1.8358
+    },
+    {
+      "date": "1970-02-01",
+      "job_leavers": 0.5697,
+      "not_on_temporary_layoff": 1.0736,
+      "on_temporary_layoff": 0.6342,
+      "entrants": 1.9294
+    },
+    {
+      "date": "1970-03-01",
+      "job_leavers": 0.5685,
+      "not_on_temporary_layoff": 1.1273,
+      "on_temporary_layoff": 0.7043,
+      "entrants": 1.9746
+    },
+    {
+      "date": "1970-04-01",
+      "job_leavers": 0.6624,
+      "not_on_temporary_layoff": 1.1919,
+      "on_temporary_layoff": 0.7446,
+      "entrants": 2.0259
+    },
+    {
+      "date": "1970-05-01",
+      "job_leavers": 0.6329,
+      "not_on_temporary_layoff": 1.4015,
+      "on_temporary_layoff": 0.8159,
+      "entrants": 1.9192
+    },
+    {
+      "date": "1970-06-01",
+      "job_leavers": 0.6923,
+      "not_on_temporary_layoff": 1.3481,
+      "on_temporary_layoff": 0.8402,
+      "entrants": 2.0634
+    },
+    {
+      "date": "1970-07-01",
+      "job_leavers": 0.731,
+      "not_on_temporary_layoff": 1.357,
+      "on_temporary_layoff": 0.8854,
+      "entrants": 2.047
+    },
+    {
+      "date": "1970-08-01",
+      "job_leavers": 0.6889,
+      "not_on_temporary_layoff": 1.536,
+      "on_temporary_layoff": 0.8096,
+      "entrants": 2.1356
+    },
+    {
+      "date": "1970-09-01",
+      "job_leavers": 0.6823,
+      "not_on_temporary_layoff": 1.5057,
+      "on_temporary_layoff": 0.9993,
+      "entrants": 2.2277
+    },
+    {
+      "date": "1970-10-01",
+      "job_leavers": 0.7385,
+      "not_on_temporary_layoff": 1.6175,
+      "on_temporary_layoff": 1.0639,
+      "entrants": 2.1411
+    },
+    {
+      "date": "1970-11-01",
+      "job_leavers": 0.7182,
+      "not_on_temporary_layoff": 1.7248,
+      "on_temporary_layoff": 1.0772,
+      "entrants": 2.389
+    },
+    {
+      "date": "1970-12-01",
+      "job_leavers": 0.7016,
+      "not_on_temporary_layoff": 1.8298,
+      "on_temporary_layoff": 1.0338,
+      "entrants": 2.4322
+    },
+    {
+      "date": "1971-01-01",
+      "job_leavers": 0.7657,
+      "not_on_temporary_layoff": 1.8605,
+      "on_temporary_layoff": 0.9195,
+      "entrants": 2.3649
+    },
+    {
+      "date": "1971-02-01",
+      "job_leavers": 0.7607,
+      "not_on_temporary_layoff": 1.8947,
+      "on_temporary_layoff": 0.8959,
+      "entrants": 2.2655
+    },
+    {
+      "date": "1971-03-01",
+      "job_leavers": 0.6904,
+      "not_on_temporary_layoff": 1.8032,
+      "on_temporary_layoff": 0.8723,
+      "entrants": 2.5331
+    },
+    {
+      "date": "1971-04-01",
+      "job_leavers": 0.7159,
+      "not_on_temporary_layoff": 1.8845,
+      "on_temporary_layoff": 0.8803,
+      "entrants": 2.4468
+    },
+    {
+      "date": "1971-05-01",
+      "job_leavers": 0.7215,
+      "not_on_temporary_layoff": 1.9397,
+      "on_temporary_layoff": 0.8463,
+      "entrants": 2.4984
+    },
+    {
+      "date": "1971-06-01",
+      "job_leavers": 0.5902,
+      "not_on_temporary_layoff": 1.9222,
+      "on_temporary_layoff": 0.8052,
+      "entrants": 2.5279
+    },
+    {
+      "date": "1971-07-01",
+      "job_leavers": 0.6284,
+      "not_on_temporary_layoff": 1.967,
+      "on_temporary_layoff": 0.7968,
+      "entrants": 2.567
+    },
+    {
+      "date": "1971-08-01",
+      "job_leavers": 0.6897,
+      "not_on_temporary_layoff": 1.9522,
+      "on_temporary_layoff": 0.9011,
+      "entrants": 2.5782
+    },
+    {
+      "date": "1971-09-01",
+      "job_leavers": 0.7176,
+      "not_on_temporary_layoff": 1.8093,
+      "on_temporary_layoff": 0.9737,
+      "entrants": 2.4961
+    },
+    {
+      "date": "1971-10-01",
+      "job_leavers": 0.661,
+      "not_on_temporary_layoff": 1.8216,
+      "on_temporary_layoff": 0.853,
+      "entrants": 2.5262
+    },
+    {
+      "date": "1971-11-01",
+      "job_leavers": 0.7267,
+      "not_on_temporary_layoff": 1.9156,
+      "on_temporary_layoff": 0.8648,
+      "entrants": 2.5556
+    },
+    {
+      "date": "1971-12-01",
+      "job_leavers": 0.7334,
+      "not_on_temporary_layoff": 1.8301,
+      "on_temporary_layoff": 0.8561,
+      "entrants": 2.532
+    },
+    {
+      "date": "1972-01-01",
+      "job_leavers": 0.6758,
+      "not_on_temporary_layoff": 1.84,
+      "on_temporary_layoff": 0.763,
+      "entrants": 2.5844
+    },
+    {
+      "date": "1972-02-01",
+      "job_leavers": 0.7009,
+      "not_on_temporary_layoff": 1.7539,
+      "on_temporary_layoff": 0.7067,
+      "entrants": 2.5408
+    },
+    {
+      "date": "1972-03-01",
+      "job_leavers": 0.7493,
+      "not_on_temporary_layoff": 1.785,
+      "on_temporary_layoff": 0.6824,
+      "entrants": 2.5632
+    },
+    {
+      "date": "1972-04-01",
+      "job_leavers": 0.7043,
+      "not_on_temporary_layoff": 1.6983,
+      "on_temporary_layoff": 0.6743,
+      "entrants": 2.7028
+    },
+    {
+      "date": "1972-05-01",
+      "job_leavers": 0.7534,
+      "not_on_temporary_layoff": 1.8869,
+      "on_temporary_layoff": 0.6727,
+      "entrants": 2.4099
+    },
+    {
+      "date": "1972-06-01",
+      "job_leavers": 0.7183,
+      "not_on_temporary_layoff": 1.7608,
+      "on_temporary_layoff": 0.7091,
+      "entrants": 2.4217
+    },
+    {
+      "date": "1972-07-01",
+      "job_leavers": 0.7448,
+      "not_on_temporary_layoff": 1.758,
+      "on_temporary_layoff": 0.7321,
+      "entrants": 2.4029
+    },
+    {
+      "date": "1972-08-01",
+      "job_leavers": 0.7656,
+      "not_on_temporary_layoff": 1.8911,
+      "on_temporary_layoff": 0.6502,
+      "entrants": 2.387
+    },
+    {
+      "date": "1972-09-01",
+      "job_leavers": 0.7644,
+      "not_on_temporary_layoff": 1.7851,
+      "on_temporary_layoff": 0.6408,
+      "entrants": 2.3824
+    },
+    {
+      "date": "1972-10-01",
+      "job_leavers": 0.7875,
+      "not_on_temporary_layoff": 1.711,
+      "on_temporary_layoff": 0.5989,
+      "entrants": 2.4437
+    },
+    {
+      "date": "1972-11-01",
+      "job_leavers": 0.7261,
+      "not_on_temporary_layoff": 1.5915,
+      "on_temporary_layoff": 0.5982,
+      "entrants": 2.3507
+    },
+    {
+      "date": "1972-12-01",
+      "job_leavers": 0.7323,
+      "not_on_temporary_layoff": 1.5897,
+      "on_temporary_layoff": 0.5549,
+      "entrants": 2.2549
+    },
+    {
+      "date": "1973-01-01",
+      "job_leavers": 0.6652,
+      "not_on_temporary_layoff": 1.4928,
+      "on_temporary_layoff": 0.5544,
+      "entrants": 2.3066
+    },
+    {
+      "date": "1973-02-01",
+      "job_leavers": 0.7605,
+      "not_on_temporary_layoff": 1.4033,
+      "on_temporary_layoff": 0.5579,
+      "entrants": 2.3335
+    },
+    {
+      "date": "1973-03-01",
+      "job_leavers": 0.7834,
+      "not_on_temporary_layoff": 1.3585,
+      "on_temporary_layoff": 0.5301,
+      "entrants": 2.286
+    },
+    {
+      "date": "1973-04-01",
+      "job_leavers": 0.7572,
+      "not_on_temporary_layoff": 1.3514,
+      "on_temporary_layoff": 0.5167,
+      "entrants": 2.4478
+    },
+    {
+      "date": "1973-05-01",
+      "job_leavers": 0.717,
+      "not_on_temporary_layoff": 1.2486,
+      "on_temporary_layoff": 0.5867,
+      "entrants": 2.3545
+    },
+    {
+      "date": "1973-06-01",
+      "job_leavers": 0.7705,
+      "not_on_temporary_layoff": 1.4216,
+      "on_temporary_layoff": 0.4847,
+      "entrants": 2.162
+    },
+    {
+      "date": "1973-07-01",
+      "job_leavers": 0.7578,
+      "not_on_temporary_layoff": 1.3415,
+      "on_temporary_layoff": 0.4788,
+      "entrants": 2.2175
+    },
+    {
+      "date": "1973-08-01",
+      "job_leavers": 0.7329,
+      "not_on_temporary_layoff": 1.3138,
+      "on_temporary_layoff": 0.5418,
+      "entrants": 2.2232
+    },
+    {
+      "date": "1973-09-01",
+      "job_leavers": 0.7647,
+      "not_on_temporary_layoff": 1.3981,
+      "on_temporary_layoff": 0.4786,
+      "entrants": 2.1817
+    },
+    {
+      "date": "1973-10-01",
+      "job_leavers": 0.7389,
+      "not_on_temporary_layoff": 1.2604,
+      "on_temporary_layoff": 0.415,
+      "entrants": 2.1025
+    },
+    {
+      "date": "1973-11-01",
+      "job_leavers": 0.8764,
+      "not_on_temporary_layoff": 1.3504,
+      "on_temporary_layoff": 0.5633,
+      "entrants": 2.0592
+    },
+    {
+      "date": "1973-12-01",
+      "job_leavers": 0.8373,
+      "not_on_temporary_layoff": 1.4127,
+      "on_temporary_layoff": 0.5842,
+      "entrants": 2.0805
+    },
+    {
+      "date": "1974-01-01",
+      "job_leavers": 0.8246,
+      "not_on_temporary_layoff": 1.5483,
+      "on_temporary_layoff": 0.6886,
+      "entrants": 2.0603
+    },
+    {
+      "date": "1974-02-01",
+      "job_leavers": 0.8417,
+      "not_on_temporary_layoff": 1.4636,
+      "on_temporary_layoff": 0.7652,
+      "entrants": 2.0703
+    },
+    {
+      "date": "1974-03-01",
+      "job_leavers": 0.796,
+      "not_on_temporary_layoff": 1.4412,
+      "on_temporary_layoff": 0.7293,
+      "entrants": 2.0732
+    },
+    {
+      "date": "1974-04-01",
+      "job_leavers": 0.8216,
+      "not_on_temporary_layoff": 1.4854,
+      "on_temporary_layoff": 0.6978,
+      "entrants": 2.0715
+    },
+    {
+      "date": "1974-05-01",
+      "job_leavers": 0.7631,
+      "not_on_temporary_layoff": 1.4706,
+      "on_temporary_layoff": 0.6332,
+      "entrants": 2.3091
+    },
+    {
+      "date": "1974-06-01",
+      "job_leavers": 0.8338,
+      "not_on_temporary_layoff": 1.4749,
+      "on_temporary_layoff": 0.6869,
+      "entrants": 2.3196
+    },
+    {
+      "date": "1974-07-01",
+      "job_leavers": 0.8339,
+      "not_on_temporary_layoff": 1.5334,
+      "on_temporary_layoff": 0.7331,
+      "entrants": 2.3869
+    },
+    {
+      "date": "1974-08-01",
+      "job_leavers": 0.8538,
+      "not_on_temporary_layoff": 1.5827,
+      "on_temporary_layoff": 0.718,
+      "entrants": 2.3094
+    },
+    {
+      "date": "1974-09-01",
+      "job_leavers": 0.8228,
+      "not_on_temporary_layoff": 1.7008,
+      "on_temporary_layoff": 0.8142,
+      "entrants": 2.5722
+    },
+    {
+      "date": "1974-10-01",
+      "job_leavers": 0.9047,
+      "not_on_temporary_layoff": 1.7456,
+      "on_temporary_layoff": 0.855,
+      "entrants": 2.4363
+    },
+    {
+      "date": "1974-11-01",
+      "job_leavers": 0.8419,
+      "not_on_temporary_layoff": 1.9781,
+      "on_temporary_layoff": 1.1416,
+      "entrants": 2.6766
+    },
+    {
+      "date": "1974-12-01",
+      "job_leavers": 0.8579,
+      "not_on_temporary_layoff": 2.1513,
+      "on_temporary_layoff": 1.3634,
+      "entrants": 2.7139
+    },
+    {
+      "date": "1975-01-01",
+      "job_leavers": 0.8354,
+      "not_on_temporary_layoff": 2.6351,
+      "on_temporary_layoff": 1.5892,
+      "entrants": 2.8595
+    },
+    {
+      "date": "1975-02-01",
+      "job_leavers": 0.8289,
+      "not_on_temporary_layoff": 2.6181,
+      "on_temporary_layoff": 1.7461,
+      "entrants": 2.7216
+    },
+    {
+      "date": "1975-03-01",
+      "job_leavers": 0.8705,
+      "not_on_temporary_layoff": 2.7478,
+      "on_temporary_layoff": 1.9052,
+      "entrants": 2.8616
+    },
+    {
+      "date": "1975-04-01",
+      "job_leavers": 0.8994,
+      "not_on_temporary_layoff": 2.8416,
+      "on_temporary_layoff": 2.0728,
+      "entrants": 2.8994
+    },
+    {
+      "date": "1975-05-01",
+      "job_leavers": 0.9256,
+      "not_on_temporary_layoff": 3.0495,
+      "on_temporary_layoff": 2.1473,
+      "entrants": 3.0058
+    },
+    {
+      "date": "1975-06-01",
+      "job_leavers": 0.8539,
+      "not_on_temporary_layoff": 2.9805,
+      "on_temporary_layoff": 2.1619,
+      "entrants": 2.8651
+    },
+    {
+      "date": "1975-07-01",
+      "job_leavers": 0.8743,
+      "not_on_temporary_layoff": 3.0663,
+      "on_temporary_layoff": 1.8507,
+      "entrants": 2.8898
+    },
+    {
+      "date": "1975-08-01",
+      "job_leavers": 0.8369,
+      "not_on_temporary_layoff": 3.0437,
+      "on_temporary_layoff": 1.7173,
+      "entrants": 2.9725
+    },
+    {
+      "date": "1975-09-01",
+      "job_leavers": 0.8896,
+      "not_on_temporary_layoff": 3.1316,
+      "on_temporary_layoff": 1.8237,
+      "entrants": 2.8503
+    },
+    {
+      "date": "1975-10-01",
+      "job_leavers": 0.8805,
+      "not_on_temporary_layoff": 2.9279,
+      "on_temporary_layoff": 1.6962,
+      "entrants": 2.9777
+    },
+    {
+      "date": "1975-11-01",
+      "job_leavers": 0.9507,
+      "not_on_temporary_layoff": 3.0037,
+      "on_temporary_layoff": 1.4663,
+      "entrants": 2.8509
+    },
+    {
+      "date": "1975-12-01",
+      "job_leavers": 0.9438,
+      "not_on_temporary_layoff": 2.8048,
+      "on_temporary_layoff": 1.3865,
+      "entrants": 3.0294
+    },
+    {
+      "date": "1976-01-01",
+      "job_leavers": 0.9048,
+      "not_on_temporary_layoff": 2.8852,
+      "on_temporary_layoff": 1.0639,
+      "entrants": 2.9916
+    },
+    {
+      "date": "1976-02-01",
+      "job_leavers": 0.9327,
+      "not_on_temporary_layoff": 2.6969,
+      "on_temporary_layoff": 1.08,
+      "entrants": 2.9137
+    },
+    {
+      "date": "1976-03-01",
+      "job_leavers": 0.8255,
+      "not_on_temporary_layoff": 2.7611,
+      "on_temporary_layoff": 1.066,
+      "entrants": 2.8567
+    },
+    {
+      "date": "1976-04-01",
+      "job_leavers": 0.9139,
+      "not_on_temporary_layoff": 2.6852,
+      "on_temporary_layoff": 1.1353,
+      "entrants": 2.8826
+    },
+    {
+      "date": "1976-05-01",
+      "job_leavers": 0.9087,
+      "not_on_temporary_layoff": 2.6417,
+      "on_temporary_layoff": 1.0934,
+      "entrants": 2.7617
+    },
+    {
+      "date": "1976-06-01",
+      "job_leavers": 0.9355,
+      "not_on_temporary_layoff": 2.7815,
+      "on_temporary_layoff": 1.1044,
+      "entrants": 2.8503
+    },
+    {
+      "date": "1976-07-01",
+      "job_leavers": 1.0064,
+      "not_on_temporary_layoff": 2.7551,
+      "on_temporary_layoff": 1.1327,
+      "entrants": 2.8483
+    },
+    {
+      "date": "1976-08-01",
+      "job_leavers": 1.0285,
+      "not_on_temporary_layoff": 2.6866,
+      "on_temporary_layoff": 1.1081,
+      "entrants": 3.006
+    },
+    {
+      "date": "1976-09-01",
+      "job_leavers": 0.9829,
+      "not_on_temporary_layoff": 2.6265,
+      "on_temporary_layoff": 1.1527,
+      "entrants": 3.016
+    },
+    {
+      "date": "1976-10-01",
+      "job_leavers": 0.9896,
+      "not_on_temporary_layoff": 2.701,
+      "on_temporary_layoff": 1.0258,
+      "entrants": 2.9844
+    },
+    {
+      "date": "1976-11-01",
+      "job_leavers": 0.9151,
+      "not_on_temporary_layoff": 2.7413,
+      "on_temporary_layoff": 1.0478,
+      "entrants": 3.0981
+    },
+    {
+      "date": "1976-12-01",
+      "job_leavers": 0.8947,
+      "not_on_temporary_layoff": 2.7386,
+      "on_temporary_layoff": 1.1084,
+      "entrants": 3.0221
+    },
+    {
+      "date": "1977-01-01",
+      "job_leavers": 0.9763,
+      "not_on_temporary_layoff": 2.5914,
+      "on_temporary_layoff": 0.86,
+      "entrants": 3.0296
+    },
+    {
+      "date": "1977-02-01",
+      "job_leavers": 0.9224,
+      "not_on_temporary_layoff": 2.5771,
+      "on_temporary_layoff": 1.0503,
+      "entrants": 3.0403
+    },
+    {
+      "date": "1977-03-01",
+      "job_leavers": 0.957,
+      "not_on_temporary_layoff": 2.4614,
+      "on_temporary_layoff": 0.956,
+      "entrants": 3.0576
+    },
+    {
+      "date": "1977-04-01",
+      "job_leavers": 0.9071,
+      "not_on_temporary_layoff": 2.3553,
+      "on_temporary_layoff": 0.8644,
+      "entrants": 3.0408
+    },
+    {
+      "date": "1977-05-01",
+      "job_leavers": 0.9142,
+      "not_on_temporary_layoff": 2.321,
+      "on_temporary_layoff": 0.825,
+      "entrants": 2.9261
+    },
+    {
+      "date": "1977-06-01",
+      "job_leavers": 0.9627,
+      "not_on_temporary_layoff": 2.2555,
+      "on_temporary_layoff": 0.8548,
+      "entrants": 3.1193
+    },
+    {
+      "date": "1977-07-01",
+      "job_leavers": 0.8664,
+      "not_on_temporary_layoff": 2.2151,
+      "on_temporary_layoff": 0.8695,
+      "entrants": 2.9238
+    },
+    {
+      "date": "1977-08-01",
+      "job_leavers": 0.9067,
+      "not_on_temporary_layoff": 2.2734,
+      "on_temporary_layoff": 0.9007,
+      "entrants": 2.8964
+    },
+    {
+      "date": "1977-09-01",
+      "job_leavers": 0.8989,
+      "not_on_temporary_layoff": 2.2624,
+      "on_temporary_layoff": 0.8326,
+      "entrants": 2.9009
+    },
+    {
+      "date": "1977-10-01",
+      "job_leavers": 0.9157,
+      "not_on_temporary_layoff": 2.15,
+      "on_temporary_layoff": 0.8526,
+      "entrants": 2.8352
+    },
+    {
+      "date": "1977-11-01",
+      "job_leavers": 0.9078,
+      "not_on_temporary_layoff": 2.2063,
+      "on_temporary_layoff": 0.7666,
+      "entrants": 2.8605
+    },
+    {
+      "date": "1977-12-01",
+      "job_leavers": 0.9056,
+      "not_on_temporary_layoff": 2.0529,
+      "on_temporary_layoff": 0.7264,
+      "entrants": 2.7455
+    },
+    {
+      "date": "1978-01-01",
+      "job_leavers": 0.8694,
+      "not_on_temporary_layoff": 2.0293,
+      "on_temporary_layoff": 0.7703,
+      "entrants": 2.7807
+    },
+    {
+      "date": "1978-02-01",
+      "job_leavers": 0.9223,
+      "not_on_temporary_layoff": 1.9378,
+      "on_temporary_layoff": 0.7378,
+      "entrants": 2.7133
+    },
+    {
+      "date": "1978-03-01",
+      "job_leavers": 0.8824,
+      "not_on_temporary_layoff": 1.9359,
+      "on_temporary_layoff": 0.6994,
+      "entrants": 2.7905
+    },
+    {
+      "date": "1978-04-01",
+      "job_leavers": 0.8792,
+      "not_on_temporary_layoff": 1.9385,
+      "on_temporary_layoff": 0.6419,
+      "entrants": 2.6139
+    },
+    {
+      "date": "1978-05-01",
+      "job_leavers": 0.7782,
+      "not_on_temporary_layoff": 1.8784,
+      "on_temporary_layoff": 0.6664,
+      "entrants": 2.637
+    },
+    {
+      "date": "1978-06-01",
+      "job_leavers": 0.843,
+      "not_on_temporary_layoff": 1.7437,
+      "on_temporary_layoff": 0.6076,
+      "entrants": 2.616
+    },
+    {
+      "date": "1978-07-01",
+      "job_leavers": 0.8672,
+      "not_on_temporary_layoff": 1.833,
+      "on_temporary_layoff": 0.6729,
+      "entrants": 2.7559
+    },
+    {
+      "date": "1978-08-01",
+      "job_leavers": 0.8282,
+      "not_on_temporary_layoff": 1.7588,
+      "on_temporary_layoff": 0.6887,
+      "entrants": 2.6329
+    },
+    {
+      "date": "1978-09-01",
+      "job_leavers": 0.8619,
+      "not_on_temporary_layoff": 1.6781,
+      "on_temporary_layoff": 0.6732,
+      "entrants": 2.7462
+    },
+    {
+      "date": "1978-10-01",
+      "job_leavers": 0.8188,
+      "not_on_temporary_layoff": 1.8005,
+      "on_temporary_layoff": 0.6248,
+      "entrants": 2.5175
+    },
+    {
+      "date": "1978-11-01",
+      "job_leavers": 0.8188,
+      "not_on_temporary_layoff": 1.6396,
+      "on_temporary_layoff": 0.73,
+      "entrants": 2.6448
+    },
+    {
+      "date": "1978-12-01",
+      "job_leavers": 0.9084,
+      "not_on_temporary_layoff": 1.7368,
+      "on_temporary_layoff": 0.7379,
+      "entrants": 2.7464
+    },
+    {
+      "date": "1979-01-01",
+      "job_leavers": 0.9062,
+      "not_on_temporary_layoff": 1.701,
+      "on_temporary_layoff": 0.7938,
+      "entrants": 2.5034
+    },
+    {
+      "date": "1979-02-01",
+      "job_leavers": 0.8258,
+      "not_on_temporary_layoff": 1.7272,
+      "on_temporary_layoff": 0.8067,
+      "entrants": 2.5808
+    },
+    {
+      "date": "1979-03-01",
+      "job_leavers": 0.8701,
+      "not_on_temporary_layoff": 1.6914,
+      "on_temporary_layoff": 0.7783,
+      "entrants": 2.5251
+    },
+    {
+      "date": "1979-04-01",
+      "job_leavers": 0.8256,
+      "not_on_temporary_layoff": 1.6665,
+      "on_temporary_layoff": 0.8352,
+      "entrants": 2.4882
+    },
+    {
+      "date": "1979-05-01",
+      "job_leavers": 0.8553,
+      "not_on_temporary_layoff": 1.5926,
+      "on_temporary_layoff": 0.6422,
+      "entrants": 2.4757
+    },
+    {
+      "date": "1979-06-01",
+      "job_leavers": 0.84,
+      "not_on_temporary_layoff": 1.5272,
+      "on_temporary_layoff": 0.7225,
+      "entrants": 2.5106
+    },
+    {
+      "date": "1979-07-01",
+      "job_leavers": 0.8343,
+      "not_on_temporary_layoff": 1.7066,
+      "on_temporary_layoff": 0.7371,
+      "entrants": 2.4114
+    },
+    {
+      "date": "1979-08-01",
+      "job_leavers": 0.8602,
+      "not_on_temporary_layoff": 1.7118,
+      "on_temporary_layoff": 0.9125,
+      "entrants": 2.4949
+    },
+    {
+      "date": "1979-09-01",
+      "job_leavers": 0.8216,
+      "not_on_temporary_layoff": 1.7189,
+      "on_temporary_layoff": 0.7893,
+      "entrants": 2.5528
+    },
+    {
+      "date": "1979-10-01",
+      "job_leavers": 0.8136,
+      "not_on_temporary_layoff": 1.8117,
+      "on_temporary_layoff": 0.8382,
+      "entrants": 2.4551
+    },
+    {
+      "date": "1979-11-01",
+      "job_leavers": 0.8232,
+      "not_on_temporary_layoff": 1.738,
+      "on_temporary_layoff": 0.9394,
+      "entrants": 2.3863
+    },
+    {
+      "date": "1979-12-01",
+      "job_leavers": 0.7905,
+      "not_on_temporary_layoff": 1.7702,
+      "on_temporary_layoff": 0.9157,
+      "entrants": 2.604
+    },
+    {
+      "date": "1980-01-01",
+      "job_leavers": 0.7676,
+      "not_on_temporary_layoff": 1.9407,
+      "on_temporary_layoff": 1.0651,
+      "entrants": 2.5103
+    },
+    {
+      "date": "1980-02-01",
+      "job_leavers": 0.7957,
+      "not_on_temporary_layoff": 1.8763,
+      "on_temporary_layoff": 1.0788,
+      "entrants": 2.5249
+    },
+    {
+      "date": "1980-03-01",
+      "job_leavers": 0.7901,
+      "not_on_temporary_layoff": 1.9278,
+      "on_temporary_layoff": 1.102,
+      "entrants": 2.53
+    },
+    {
+      "date": "1980-04-01",
+      "job_leavers": 0.8791,
+      "not_on_temporary_layoff": 2.1137,
+      "on_temporary_layoff": 1.3707,
+      "entrants": 2.5481
+    },
+    {
+      "date": "1980-05-01",
+      "job_leavers": 0.8688,
+      "not_on_temporary_layoff": 2.2594,
+      "on_temporary_layoff": 1.617,
+      "entrants": 2.67
+    },
+    {
+      "date": "1980-06-01",
+      "job_leavers": 0.8719,
+      "not_on_temporary_layoff": 2.2898,
+      "on_temporary_layoff": 1.7653,
+      "entrants": 2.6147
+    },
+    {
+      "date": "1980-07-01",
+      "job_leavers": 0.838,
+      "not_on_temporary_layoff": 2.5215,
+      "on_temporary_layoff": 1.788,
+      "entrants": 2.6624
+    },
+    {
+      "date": "1980-08-01",
+      "job_leavers": 0.8776,
+      "not_on_temporary_layoff": 2.4994,
+      "on_temporary_layoff": 1.6685,
+      "entrants": 2.6591
+    },
+    {
+      "date": "1980-09-01",
+      "job_leavers": 0.8366,
+      "not_on_temporary_layoff": 2.5024,
+      "on_temporary_layoff": 1.5929,
+      "entrants": 2.6359
+    },
+    {
+      "date": "1980-10-01",
+      "job_leavers": 0.8268,
+      "not_on_temporary_layoff": 2.4701,
+      "on_temporary_layoff": 1.4878,
+      "entrants": 2.7308
+    },
+    {
+      "date": "1980-11-01",
+      "job_leavers": 0.8636,
+      "not_on_temporary_layoff": 2.629,
+      "on_temporary_layoff": 1.2876,
+      "entrants": 2.6895
+    },
+    {
+      "date": "1980-12-01",
+      "job_leavers": 0.775,
+      "not_on_temporary_layoff": 2.5738,
+      "on_temporary_layoff": 1.2976,
+      "entrants": 2.6231
+    },
+    {
+      "date": "1981-01-01",
+      "job_leavers": 0.8507,
+      "not_on_temporary_layoff": 2.5207,
+      "on_temporary_layoff": 1.2136,
+      "entrants": 2.8604
+    },
+    {
+      "date": "1981-02-01",
+      "job_leavers": 0.8241,
+      "not_on_temporary_layoff": 2.572,
+      "on_temporary_layoff": 1.2491,
+      "entrants": 2.7614
+    },
+    {
+      "date": "1981-03-01",
+      "job_leavers": 0.8365,
+      "not_on_temporary_layoff": 2.4403,
+      "on_temporary_layoff": 1.2473,
+      "entrants": 2.8622
+    },
+    {
+      "date": "1981-04-01",
+      "job_leavers": 0.8051,
+      "not_on_temporary_layoff": 2.4145,
+      "on_temporary_layoff": 1.2284,
+      "entrants": 2.7781
+    },
+    {
+      "date": "1981-05-01",
+      "job_leavers": 0.9183,
+      "not_on_temporary_layoff": 2.4821,
+      "on_temporary_layoff": 1.2333,
+      "entrants": 2.787
+    },
+    {
+      "date": "1981-06-01",
+      "job_leavers": 0.8478,
+      "not_on_temporary_layoff": 2.5942,
+      "on_temporary_layoff": 1.215,
+      "entrants": 2.7805
+    },
+    {
+      "date": "1981-07-01",
+      "job_leavers": 0.8641,
+      "not_on_temporary_layoff": 2.4614,
+      "on_temporary_layoff": 1.1671,
+      "entrants": 2.7414
+    },
+    {
+      "date": "1981-08-01",
+      "job_leavers": 0.8259,
+      "not_on_temporary_layoff": 2.6314,
+      "on_temporary_layoff": 1.2021,
+      "entrants": 2.7206
+    },
+    {
+      "date": "1981-09-01",
+      "job_leavers": 0.8652,
+      "not_on_temporary_layoff": 2.7398,
+      "on_temporary_layoff": 1.2725,
+      "entrants": 2.7832
+    },
+    {
+      "date": "1981-10-01",
+      "job_leavers": 0.8897,
+      "not_on_temporary_layoff": 2.6646,
+      "on_temporary_layoff": 1.4116,
+      "entrants": 2.9095
+    },
+    {
+      "date": "1981-11-01",
+      "job_leavers": 0.8349,
+      "not_on_temporary_layoff": 2.8068,
+      "on_temporary_layoff": 1.5691,
+      "entrants": 3.0878
+    },
+    {
+      "date": "1981-12-01",
+      "job_leavers": 0.8227,
+      "not_on_temporary_layoff": 3.007,
+      "on_temporary_layoff": 1.7822,
+      "entrants": 2.9831
+    },
+    {
+      "date": "1982-01-01",
+      "job_leavers": 0.7581,
+      "not_on_temporary_layoff": 3.1772,
+      "on_temporary_layoff": 1.7234,
+      "entrants": 2.8995
+    },
+    {
+      "date": "1982-02-01",
+      "job_leavers": 0.8541,
+      "not_on_temporary_layoff": 3.1672,
+      "on_temporary_layoff": 1.6498,
+      "entrants": 3.1279
+    },
+    {
+      "date": "1982-03-01",
+      "job_leavers": 0.815,
+      "not_on_temporary_layoff": 3.4299,
+      "on_temporary_layoff": 1.725,
+      "entrants": 3.0575
+    },
+    {
+      "date": "1982-04-01",
+      "job_leavers": 0.8268,
+      "not_on_temporary_layoff": 3.5476,
+      "on_temporary_layoff": 1.8239,
+      "entrants": 3.1133
+    },
+    {
+      "date": "1982-05-01",
+      "job_leavers": 0.7913,
+      "not_on_temporary_layoff": 3.6043,
+      "on_temporary_layoff": 1.7673,
+      "entrants": 3.2213
+    },
+    {
+      "date": "1982-06-01",
+      "job_leavers": 0.7658,
+      "not_on_temporary_layoff": 3.7282,
+      "on_temporary_layoff": 1.9104,
+      "entrants": 3.1559
+    },
+    {
+      "date": "1982-07-01",
+      "job_leavers": 0.7404,
+      "not_on_temporary_layoff": 3.8299,
+      "on_temporary_layoff": 1.9494,
+      "entrants": 3.384
+    },
+    {
+      "date": "1982-08-01",
+      "job_leavers": 0.7565,
+      "not_on_temporary_layoff": 3.7642,
+      "on_temporary_layoff": 2.016,
+      "entrants": 3.3408
+    },
+    {
+      "date": "1982-09-01",
+      "job_leavers": 0.7081,
+      "not_on_temporary_layoff": 3.9297,
+      "on_temporary_layoff": 2.2751,
+      "entrants": 3.349
+    },
+    {
+      "date": "1982-10-01",
+      "job_leavers": 0.7152,
+      "not_on_temporary_layoff": 4.3235,
+      "on_temporary_layoff": 2.2322,
+      "entrants": 3.2038
+    },
+    {
+      "date": "1982-11-01",
+      "job_leavers": 0.7024,
+      "not_on_temporary_layoff": 4.398,
+      "on_temporary_layoff": 2.2404,
+      "entrants": 3.4678
+    },
+    {
+      "date": "1982-12-01",
+      "job_leavers": 0.7337,
+      "not_on_temporary_layoff": 4.3022,
+      "on_temporary_layoff": 2.1452,
+      "entrants": 3.5631
+    },
+    {
+      "date": "1983-01-01",
+      "job_leavers": 0.7408,
+      "not_on_temporary_layoff": 4.2342,
+      "on_temporary_layoff": 1.9414,
+      "entrants": 3.4039
+    },
+    {
+      "date": "1983-02-01",
+      "job_leavers": 0.7575,
+      "not_on_temporary_layoff": 4.3477,
+      "on_temporary_layoff": 1.8548,
+      "entrants": 3.3561
+    },
+    {
+      "date": "1983-03-01",
+      "job_leavers": 0.8265,
+      "not_on_temporary_layoff": 4.3974,
+      "on_temporary_layoff": 1.7923,
+      "entrants": 3.2653
+    },
+    {
+      "date": "1983-04-01",
+      "job_leavers": 0.7462,
+      "not_on_temporary_layoff": 4.2913,
+      "on_temporary_layoff": 1.7884,
+      "entrants": 3.3313
+    },
+    {
+      "date": "1983-05-01",
+      "job_leavers": 0.7356,
+      "not_on_temporary_layoff": 4.3549,
+      "on_temporary_layoff": 1.7546,
+      "entrants": 3.2384
+    },
+    {
+      "date": "1983-06-01",
+      "job_leavers": 0.7177,
+      "not_on_temporary_layoff": 4.2126,
+      "on_temporary_layoff": 1.6464,
+      "entrants": 3.4797
+    },
+    {
+      "date": "1983-07-01",
+      "job_leavers": 0.6532,
+      "not_on_temporary_layoff": 4.0007,
+      "on_temporary_layoff": 1.5453,
+      "entrants": 3.3144
+    },
+    {
+      "date": "1983-08-01",
+      "job_leavers": 0.7128,
+      "not_on_temporary_layoff": 3.9846,
+      "on_temporary_layoff": 1.4951,
+      "entrants": 3.2807
+    },
+    {
+      "date": "1983-09-01",
+      "job_leavers": 0.764,
+      "not_on_temporary_layoff": 3.8647,
+      "on_temporary_layoff": 1.4007,
+      "entrants": 3.1853
+    },
+    {
+      "date": "1983-10-01",
+      "job_leavers": 0.7782,
+      "not_on_temporary_layoff": 3.689,
+      "on_temporary_layoff": 1.2374,
+      "entrants": 3.0878
+    },
+    {
+      "date": "1983-11-01",
+      "job_leavers": 0.7574,
+      "not_on_temporary_layoff": 3.4911,
+      "on_temporary_layoff": 1.1869,
+      "entrants": 3.0705
+    },
+    {
+      "date": "1983-12-01",
+      "job_leavers": 0.7505,
+      "not_on_temporary_layoff": 3.3545,
+      "on_temporary_layoff": 1.1876,
+      "entrants": 3.0215
+    },
+    {
+      "date": "1984-01-01",
+      "job_leavers": 0.7085,
+      "not_on_temporary_layoff": 3.2083,
+      "on_temporary_layoff": 1.0899,
+      "entrants": 3.0078
+    },
+    {
+      "date": "1984-02-01",
+      "job_leavers": 0.6926,
+      "not_on_temporary_layoff": 3.107,
+      "on_temporary_layoff": 1.0984,
+      "entrants": 2.8904
+    },
+    {
+      "date": "1984-03-01",
+      "job_leavers": 0.6938,
+      "not_on_temporary_layoff": 2.9934,
+      "on_temporary_layoff": 1.0913,
+      "entrants": 2.9899
+    },
+    {
+      "date": "1984-04-01",
+      "job_leavers": 0.7038,
+      "not_on_temporary_layoff": 2.993,
+      "on_temporary_layoff": 1.0044,
+      "entrants": 3.0611
+    },
+    {
+      "date": "1984-05-01",
+      "job_leavers": 0.7198,
+      "not_on_temporary_layoff": 2.7708,
+      "on_temporary_layoff": 1.0436,
+      "entrants": 2.8808
+    },
+    {
+      "date": "1984-06-01",
+      "job_leavers": 0.7064,
+      "not_on_temporary_layoff": 2.6956,
+      "on_temporary_layoff": 1.0341,
+      "entrants": 2.7799
+    },
+    {
+      "date": "1984-07-01",
+      "job_leavers": 0.7291,
+      "not_on_temporary_layoff": 2.899,
+      "on_temporary_layoff": 1.0353,
+      "entrants": 2.8682
+    },
+    {
+      "date": "1984-08-01",
+      "job_leavers": 0.7433,
+      "not_on_temporary_layoff": 2.6847,
+      "on_temporary_layoff": 1.0521,
+      "entrants": 3.0031
+    },
+    {
+      "date": "1984-09-01",
+      "job_leavers": 0.7466,
+      "not_on_temporary_layoff": 2.6876,
+      "on_temporary_layoff": 0.9951,
+      "entrants": 2.9221
+    },
+    {
+      "date": "1984-10-01",
+      "job_leavers": 0.7262,
+      "not_on_temporary_layoff": 2.7381,
+      "on_temporary_layoff": 1.0218,
+      "entrants": 2.8136
+    },
+    {
+      "date": "1984-11-01",
+      "job_leavers": 0.769,
+      "not_on_temporary_layoff": 2.7152,
+      "on_temporary_layoff": 0.9258,
+      "entrants": 2.7915
+    },
+    {
+      "date": "1984-12-01",
+      "job_leavers": 0.7593,
+      "not_on_temporary_layoff": 2.7579,
+      "on_temporary_layoff": 0.9513,
+      "entrants": 2.8495
+    },
+    {
+      "date": "1985-01-01",
+      "job_leavers": 0.7444,
+      "not_on_temporary_layoff": 2.6969,
+      "on_temporary_layoff": 1.0242,
+      "entrants": 2.8625
+    },
+    {
+      "date": "1985-02-01",
+      "job_leavers": 0.7408,
+      "not_on_temporary_layoff": 2.6385,
+      "on_temporary_layoff": 1.0359,
+      "entrants": 2.8091
+    },
+    {
+      "date": "1985-03-01",
+      "job_leavers": 0.7388,
+      "not_on_temporary_layoff": 2.5987,
+      "on_temporary_layoff": 0.9807,
+      "entrants": 2.9308
+    },
+    {
+      "date": "1985-04-01",
+      "job_leavers": 0.7327,
+      "not_on_temporary_layoff": 2.5865,
+      "on_temporary_layoff": 1.0769,
+      "entrants": 2.896
+    },
+    {
+      "date": "1985-05-01",
+      "job_leavers": 0.7689,
+      "not_on_temporary_layoff": 2.4646,
+      "on_temporary_layoff": 0.9242,
+      "entrants": 3.0156
+    },
+    {
+      "date": "1985-06-01",
+      "job_leavers": 0.8646,
+      "not_on_temporary_layoff": 2.593,
+      "on_temporary_layoff": 0.9994,
+      "entrants": 2.8809
+    },
+    {
+      "date": "1985-07-01",
+      "job_leavers": 0.7683,
+      "not_on_temporary_layoff": 2.7428,
+      "on_temporary_layoff": 0.9912,
+      "entrants": 2.8928
+    },
+    {
+      "date": "1985-08-01",
+      "job_leavers": 0.7659,
+      "not_on_temporary_layoff": 2.6073,
+      "on_temporary_layoff": 1.0018,
+      "entrants": 2.7053
+    },
+    {
+      "date": "1985-09-01",
+      "job_leavers": 0.7342,
+      "not_on_temporary_layoff": 2.5297,
+      "on_temporary_layoff": 1.0431,
+      "entrants": 2.8446
+    },
+    {
+      "date": "1985-10-01",
+      "job_leavers": 0.8007,
+      "not_on_temporary_layoff": 2.5089,
+      "on_temporary_layoff": 0.9936,
+      "entrants": 2.8111
+    },
+    {
+      "date": "1985-11-01",
+      "job_leavers": 0.7018,
+      "not_on_temporary_layoff": 2.5333,
+      "on_temporary_layoff": 0.9988,
+      "entrants": 2.7942
+    },
+    {
+      "date": "1985-12-01",
+      "job_leavers": 0.7692,
+      "not_on_temporary_layoff": 2.4692,
+      "on_temporary_layoff": 0.9703,
+      "entrants": 2.8164
+    },
+    {
+      "date": "1986-01-01",
+      "job_leavers": 0.8202,
+      "not_on_temporary_layoff": 2.2737,
+      "on_temporary_layoff": 0.9453,
+      "entrants": 2.6405
+    },
+    {
+      "date": "1986-02-01",
+      "job_leavers": 0.8333,
+      "not_on_temporary_layoff": 2.5641,
+      "on_temporary_layoff": 0.9702,
+      "entrants": 2.8234
+    },
+    {
+      "date": "1986-03-01",
+      "job_leavers": 0.842,
+      "not_on_temporary_layoff": 2.613,
+      "on_temporary_layoff": 0.9606,
+      "entrants": 2.7393
+    },
+    {
+      "date": "1986-04-01",
+      "job_leavers": 0.9428,
+      "not_on_temporary_layoff": 2.5026,
+      "on_temporary_layoff": 0.9266,
+      "entrants": 2.7908
+    },
+    {
+      "date": "1986-05-01",
+      "job_leavers": 0.8585,
+      "not_on_temporary_layoff": 2.6121,
+      "on_temporary_layoff": 0.9725,
+      "entrants": 2.7423
+    },
+    {
+      "date": "1986-06-01",
+      "job_leavers": 0.868,
+      "not_on_temporary_layoff": 2.7176,
+      "on_temporary_layoff": 0.9214,
+      "entrants": 2.7269
+    },
+    {
+      "date": "1986-07-01",
+      "job_leavers": 0.8677,
+      "not_on_temporary_layoff": 2.532,
+      "on_temporary_layoff": 0.9193,
+      "entrants": 2.7394
+    },
+    {
+      "date": "1986-08-01",
+      "job_leavers": 0.8269,
+      "not_on_temporary_layoff": 2.4122,
+      "on_temporary_layoff": 0.8785,
+      "entrants": 2.711
+    },
+    {
+      "date": "1986-09-01",
+      "job_leavers": 0.8683,
+      "not_on_temporary_layoff": 2.5373,
+      "on_temporary_layoff": 0.8995,
+      "entrants": 2.7155
+    },
+    {
+      "date": "1986-10-01",
+      "job_leavers": 0.859,
+      "not_on_temporary_layoff": 2.4866,
+      "on_temporary_layoff": 0.9138,
+      "entrants": 2.6511
+    },
+    {
+      "date": "1986-11-01",
+      "job_leavers": 0.9002,
+      "not_on_temporary_layoff": 2.4167,
+      "on_temporary_layoff": 0.8876,
+      "entrants": 2.6653
+    },
+    {
+      "date": "1986-12-01",
+      "job_leavers": 0.8642,
+      "not_on_temporary_layoff": 2.3758,
+      "on_temporary_layoff": 0.8954,
+      "entrants": 2.5267
+    },
+    {
+      "date": "1987-01-01",
+      "job_leavers": 0.7295,
+      "not_on_temporary_layoff": 2.3939,
+      "on_temporary_layoff": 0.8944,
+      "entrants": 2.6051
+    },
+    {
+      "date": "1987-02-01",
+      "job_leavers": 0.8672,
+      "not_on_temporary_layoff": 2.3715,
+      "on_temporary_layoff": 0.8353,
+      "entrants": 2.5344
+    },
+    {
+      "date": "1987-03-01",
+      "job_leavers": 0.8359,
+      "not_on_temporary_layoff": 2.3635,
+      "on_temporary_layoff": 0.825,
+      "entrants": 2.5899
+    },
+    {
+      "date": "1987-04-01",
+      "job_leavers": 0.8003,
+      "not_on_temporary_layoff": 2.2877,
+      "on_temporary_layoff": 0.8128,
+      "entrants": 2.4259
+    },
+    {
+      "date": "1987-05-01",
+      "job_leavers": 0.7866,
+      "not_on_temporary_layoff": 2.2199,
+      "on_temporary_layoff": 0.7808,
+      "entrants": 2.5132
+    },
+    {
+      "date": "1987-06-01",
+      "job_leavers": 0.8082,
+      "not_on_temporary_layoff": 2.255,
+      "on_temporary_layoff": 0.7698,
+      "entrants": 2.3896
+    },
+    {
+      "date": "1987-07-01",
+      "job_leavers": 0.8399,
+      "not_on_temporary_layoff": 2.1684,
+      "on_temporary_layoff": 0.7681,
+      "entrants": 2.286
+    },
+    {
+      "date": "1987-08-01",
+      "job_leavers": 0.8212,
+      "not_on_temporary_layoff": 2.0878,
+      "on_temporary_layoff": 0.7214,
+      "entrants": 2.3305
+    },
+    {
+      "date": "1987-09-01",
+      "job_leavers": 0.8166,
+      "not_on_temporary_layoff": 2.0656,
+      "on_temporary_layoff": 0.7083,
+      "entrants": 2.3315
+    },
+    {
+      "date": "1987-10-01",
+      "job_leavers": 0.8041,
+      "not_on_temporary_layoff": 2.0936,
+      "on_temporary_layoff": 0.8124,
+      "entrants": 2.2737
+    },
+    {
+      "date": "1987-11-01",
+      "job_leavers": 0.7773,
+      "not_on_temporary_layoff": 1.9968,
+      "on_temporary_layoff": 0.73,
+      "entrants": 2.3328
+    },
+    {
+      "date": "1987-12-01",
+      "job_leavers": 0.7786,
+      "not_on_temporary_layoff": 1.9167,
+      "on_temporary_layoff": 0.7099,
+      "entrants": 2.364
+    },
+    {
+      "date": "1988-01-01",
+      "job_leavers": 0.8531,
+      "not_on_temporary_layoff": 1.8823,
+      "on_temporary_layoff": 0.7142,
+      "entrants": 2.294
+    },
+    {
+      "date": "1988-02-01",
+      "job_leavers": 0.7981,
+      "not_on_temporary_layoff": 1.8967,
+      "on_temporary_layoff": 0.7247,
+      "entrants": 2.3094
+    },
+    {
+      "date": "1988-03-01",
+      "job_leavers": 0.9023,
+      "not_on_temporary_layoff": 1.8815,
+      "on_temporary_layoff": 0.722,
+      "entrants": 2.2363
+    },
+    {
+      "date": "1988-04-01",
+      "job_leavers": 0.8165,
+      "not_on_temporary_layoff": 1.7154,
+      "on_temporary_layoff": 0.6755,
+      "entrants": 2.2474
+    },
+    {
+      "date": "1988-05-01",
+      "job_leavers": 0.7731,
+      "not_on_temporary_layoff": 1.9906,
+      "on_temporary_layoff": 0.6715,
+      "entrants": 2.1657
+    },
+    {
+      "date": "1988-06-01",
+      "job_leavers": 0.7804,
+      "not_on_temporary_layoff": 1.8531,
+      "on_temporary_layoff": 0.7146,
+      "entrants": 2.0745
+    },
+    {
+      "date": "1988-07-01",
+      "job_leavers": 0.7554,
+      "not_on_temporary_layoff": 1.8452,
+      "on_temporary_layoff": 0.7118,
+      "entrants": 2.1477
+    },
+    {
+      "date": "1988-08-01",
+      "job_leavers": 0.8008,
+      "not_on_temporary_layoff": 1.8186,
+      "on_temporary_layoff": 0.7238,
+      "entrants": 2.1552
+    },
+    {
+      "date": "1988-09-01",
+      "job_leavers": 0.8126,
+      "not_on_temporary_layoff": 1.8481,
+      "on_temporary_layoff": 0.6953,
+      "entrants": 2.0613
+    },
+    {
+      "date": "1988-10-01",
+      "job_leavers": 0.8158,
+      "not_on_temporary_layoff": 1.7585,
+      "on_temporary_layoff": 0.7242,
+      "entrants": 2.0474
+    },
+    {
+      "date": "1988-11-01",
+      "job_leavers": 0.7804,
+      "not_on_temporary_layoff": 1.7923,
+      "on_temporary_layoff": 0.658,
+      "entrants": 2.0956
+    },
+    {
+      "date": "1988-12-01",
+      "job_leavers": 0.8057,
+      "not_on_temporary_layoff": 1.8186,
+      "on_temporary_layoff": 0.6614,
+      "entrants": 2.0445
+    },
+    {
+      "date": "1989-01-01",
+      "job_leavers": 0.791,
+      "not_on_temporary_layoff": 1.8211,
+      "on_temporary_layoff": 0.671,
+      "entrants": 2.1112
+    },
+    {
+      "date": "1989-02-01",
+      "job_leavers": 0.8048,
+      "not_on_temporary_layoff": 1.6941,
+      "on_temporary_layoff": 0.627,
+      "entrants": 2.066
+    },
+    {
+      "date": "1989-03-01",
+      "job_leavers": 0.7231,
+      "not_on_temporary_layoff": 1.6668,
+      "on_temporary_layoff": 0.6435,
+      "entrants": 2.0223
+    },
+    {
+      "date": "1989-04-01",
+      "job_leavers": 0.7907,
+      "not_on_temporary_layoff": 1.6971,
+      "on_temporary_layoff": 0.6596,
+      "entrants": 2.1163
+    },
+    {
+      "date": "1989-05-01",
+      "job_leavers": 0.8893,
+      "not_on_temporary_layoff": 1.5793,
+      "on_temporary_layoff": 0.652,
+      "entrants": 2.0482
+    },
+    {
+      "date": "1989-06-01",
+      "job_leavers": 0.8105,
+      "not_on_temporary_layoff": 1.6105,
+      "on_temporary_layoff": 0.6541,
+      "entrants": 2.2332
+    },
+    {
+      "date": "1989-07-01",
+      "job_leavers": 0.8115,
+      "not_on_temporary_layoff": 1.698,
+      "on_temporary_layoff": 0.6816,
+      "entrants": 2.0675
+    },
+    {
+      "date": "1989-08-01",
+      "job_leavers": 0.8416,
+      "not_on_temporary_layoff": 1.6905,
+      "on_temporary_layoff": 0.7071,
+      "entrants": 1.9232
+    },
+    {
+      "date": "1989-09-01",
+      "job_leavers": 0.8528,
+      "not_on_temporary_layoff": 1.6862,
+      "on_temporary_layoff": 0.6785,
+      "entrants": 2.0622
+    },
+    {
+      "date": "1989-10-01",
+      "job_leavers": 0.8027,
+      "not_on_temporary_layoff": 1.7945,
+      "on_temporary_layoff": 0.6417,
+      "entrants": 2.0683
+    },
+    {
+      "date": "1989-11-01",
+      "job_leavers": 0.836,
+      "not_on_temporary_layoff": 1.7282,
+      "on_temporary_layoff": 0.7751,
+      "entrants": 2.0524
+    },
+    {
+      "date": "1989-12-01",
+      "job_leavers": 0.8434,
+      "not_on_temporary_layoff": 1.7342,
+      "on_temporary_layoff": 0.7711,
+      "entrants": 2.0217
+    },
+    {
+      "date": "1990-01-01",
+      "job_leavers": 0.8956,
+      "not_on_temporary_layoff": 1.707,
+      "on_temporary_layoff": 0.8217,
+      "entrants": 1.9915
+    },
+    {
+      "date": "1990-02-01",
+      "job_leavers": 0.8496,
+      "not_on_temporary_layoff": 1.6824,
+      "on_temporary_layoff": 0.7398,
+      "entrants": 2.0698
+    },
+    {
+      "date": "1990-03-01",
+      "job_leavers": 0.8076,
+      "not_on_temporary_layoff": 1.7146,
+      "on_temporary_layoff": 0.7305,
+      "entrants": 2.0358
+    },
+    {
+      "date": "1990-04-01",
+      "job_leavers": 0.8763,
+      "not_on_temporary_layoff": 1.7533,
+      "on_temporary_layoff": 0.7624,
+      "entrants": 2.0159
+    },
+    {
+      "date": "1990-05-01",
+      "job_leavers": 0.7983,
+      "not_on_temporary_layoff": 1.7435,
+      "on_temporary_layoff": 0.7737,
+      "entrants": 2.0041
+    },
+    {
+      "date": "1990-06-01",
+      "job_leavers": 0.7756,
+      "not_on_temporary_layoff": 1.7966,
+      "on_temporary_layoff": 0.7438,
+      "entrants": 1.9933
+    },
+    {
+      "date": "1990-07-01",
+      "job_leavers": 0.8136,
+      "not_on_temporary_layoff": 1.8237,
+      "on_temporary_layoff": 0.8112,
+      "entrants": 2.0727
+    },
+    {
+      "date": "1990-08-01",
+      "job_leavers": 0.8397,
+      "not_on_temporary_layoff": 1.9636,
+      "on_temporary_layoff": 0.8032,
+      "entrants": 2.0811
+    },
+    {
+      "date": "1990-09-01",
+      "job_leavers": 0.8118,
+      "not_on_temporary_layoff": 1.9564,
+      "on_temporary_layoff": 0.9055,
+      "entrants": 2.1439
+    },
+    {
+      "date": "1990-10-01",
+      "job_leavers": 0.7984,
+      "not_on_temporary_layoff": 2.0755,
+      "on_temporary_layoff": 0.8794,
+      "entrants": 2.1429
+    },
+    {
+      "date": "1990-11-01",
+      "job_leavers": 0.8043,
+      "not_on_temporary_layoff": 2.1853,
+      "on_temporary_layoff": 0.9463,
+      "entrants": 2.1782
+    },
+    {
+      "date": "1990-12-01",
+      "job_leavers": 0.8506,
+      "not_on_temporary_layoff": 2.1769,
+      "on_temporary_layoff": 0.9323,
+      "entrants": 2.2609
+    },
+    {
+      "date": "1991-01-01",
+      "job_leavers": 0.809,
+      "not_on_temporary_layoff": 2.4199,
+      "on_temporary_layoff": 0.9424,
+      "entrants": 2.204
+    },
+    {
+      "date": "1991-02-01",
+      "job_leavers": 0.8221,
+      "not_on_temporary_layoff": 2.3964,
+      "on_temporary_layoff": 1.1451,
+      "entrants": 2.1949
+    },
+    {
+      "date": "1991-03-01",
+      "job_leavers": 0.8381,
+      "not_on_temporary_layoff": 2.6149,
+      "on_temporary_layoff": 1.0971,
+      "entrants": 2.2608
+    },
+    {
+      "date": "1991-04-01",
+      "job_leavers": 0.7412,
+      "not_on_temporary_layoff": 2.5595,
+      "on_temporary_layoff": 1.0692,
+      "entrants": 2.3082
+    },
+    {
+      "date": "1991-05-01",
+      "job_leavers": 0.8187,
+      "not_on_temporary_layoff": 2.6233,
+      "on_temporary_layoff": 1.0683,
+      "entrants": 2.3737
+    },
+    {
+      "date": "1991-06-01",
+      "job_leavers": 0.8288,
+      "not_on_temporary_layoff": 2.7095,
+      "on_temporary_layoff": 1.0512,
+      "entrants": 2.3431
+    },
+    {
+      "date": "1991-07-01",
+      "job_leavers": 0.7903,
+      "not_on_temporary_layoff": 2.8093,
+      "on_temporary_layoff": 0.9679,
+      "entrants": 2.2909
+    },
+    {
+      "date": "1991-08-01",
+      "job_leavers": 0.7618,
+      "not_on_temporary_layoff": 2.7515,
+      "on_temporary_layoff": 1.0234,
+      "entrants": 2.3567
+    },
+    {
+      "date": "1991-09-01",
+      "job_leavers": 0.7904,
+      "not_on_temporary_layoff": 2.9009,
+      "on_temporary_layoff": 0.9151,
+      "entrants": 2.285
+    },
+    {
+      "date": "1991-10-01",
+      "job_leavers": 0.7936,
+      "not_on_temporary_layoff": 2.8182,
+      "on_temporary_layoff": 0.9712,
+      "entrants": 2.4115
+    },
+    {
+      "date": "1991-11-01",
+      "job_leavers": 0.7956,
+      "not_on_temporary_layoff": 2.8674,
+      "on_temporary_layoff": 0.9542,
+      "entrants": 2.3978
+    },
+    {
+      "date": "1991-12-01",
+      "job_leavers": 0.7508,
+      "not_on_temporary_layoff": 2.993,
+      "on_temporary_layoff": 0.9845,
+      "entrants": 2.4364
+    },
+    {
+      "date": "1992-01-01",
+      "job_leavers": 0.8754,
+      "not_on_temporary_layoff": 2.9954,
+      "on_temporary_layoff": 0.9587,
+      "entrants": 2.4972
+    },
+    {
+      "date": "1992-02-01",
+      "job_leavers": 0.7279,
+      "not_on_temporary_layoff": 3.2113,
+      "on_temporary_layoff": 1.0102,
+      "entrants": 2.4629
+    },
+    {
+      "date": "1992-03-01",
+      "job_leavers": 0.703,
+      "not_on_temporary_layoff": 3.2499,
+      "on_temporary_layoff": 0.9874,
+      "entrants": 2.4435
+    },
+    {
+      "date": "1992-04-01",
+      "job_leavers": 0.7658,
+      "not_on_temporary_layoff": 3.2251,
+      "on_temporary_layoff": 0.9989,
+      "entrants": 2.3811
+    },
+    {
+      "date": "1992-05-01",
+      "job_leavers": 0.7836,
+      "not_on_temporary_layoff": 3.4093,
+      "on_temporary_layoff": 0.9733,
+      "entrants": 2.4282
+    },
+    {
+      "date": "1992-06-01",
+      "job_leavers": 0.7987,
+      "not_on_temporary_layoff": 3.3653,
+      "on_temporary_layoff": 1.026,
+      "entrants": 2.6553
+    },
+    {
+      "date": "1992-07-01",
+      "job_leavers": 0.8105,
+      "not_on_temporary_layoff": 3.3034,
+      "on_temporary_layoff": 0.9847,
+      "entrants": 2.6018
+    },
+    {
+      "date": "1992-08-01",
+      "job_leavers": 0.8739,
+      "not_on_temporary_layoff": 3.2617,
+      "on_temporary_layoff": 0.9556,
+      "entrants": 2.5705
+    },
+    {
+      "date": "1992-09-01",
+      "job_leavers": 0.779,
+      "not_on_temporary_layoff": 3.1416,
+      "on_temporary_layoff": 1.1097,
+      "entrants": 2.6085
+    },
+    {
+      "date": "1992-10-01",
+      "job_leavers": 0.7116,
+      "not_on_temporary_layoff": 3.2696,
+      "on_temporary_layoff": 0.9873,
+      "entrants": 2.4128
+    },
+    {
+      "date": "1992-11-01",
+      "job_leavers": 0.7832,
+      "not_on_temporary_layoff": 3.1618,
+      "on_temporary_layoff": 0.9382,
+      "entrants": 2.5506
+    },
+    {
+      "date": "1992-12-01",
+      "job_leavers": 0.7849,
+      "not_on_temporary_layoff": 3.0602,
+      "on_temporary_layoff": 0.9148,
+      "entrants": 2.5888
+    },
+    {
+      "date": "1993-01-01",
+      "job_leavers": 0.7547,
+      "not_on_temporary_layoff": 3.088,
+      "on_temporary_layoff": 0.7952,
+      "entrants": 2.602
+    },
+    {
+      "date": "1993-02-01",
+      "job_leavers": 0.7971,
+      "not_on_temporary_layoff": 2.9659,
+      "on_temporary_layoff": 0.8368,
+      "entrants": 2.5977
+    },
+    {
+      "date": "1993-03-01",
+      "job_leavers": 0.7947,
+      "not_on_temporary_layoff": 2.9993,
+      "on_temporary_layoff": 0.8733,
+      "entrants": 2.3663
+    },
+    {
+      "date": "1993-04-01",
+      "job_leavers": 0.7676,
+      "not_on_temporary_layoff": 3.0501,
+      "on_temporary_layoff": 0.8508,
+      "entrants": 2.4202
+    },
+    {
+      "date": "1993-05-01",
+      "job_leavers": 0.7543,
+      "not_on_temporary_layoff": 2.8322,
+      "on_temporary_layoff": 0.9399,
+      "entrants": 2.5359
+    },
+    {
+      "date": "1993-06-01",
+      "job_leavers": 0.7403,
+      "not_on_temporary_layoff": 2.9572,
+      "on_temporary_layoff": 0.8825,
+      "entrants": 2.4774
+    },
+    {
+      "date": "1993-07-01",
+      "job_leavers": 0.7365,
+      "not_on_temporary_layoff": 2.9151,
+      "on_temporary_layoff": 0.8802,
+      "entrants": 2.3741
+    },
+    {
+      "date": "1993-08-01",
+      "job_leavers": 0.7113,
+      "not_on_temporary_layoff": 2.8507,
+      "on_temporary_layoff": 0.9219,
+      "entrants": 2.3129
+    },
+    {
+      "date": "1993-09-01",
+      "job_leavers": 0.7295,
+      "not_on_temporary_layoff": 2.7625,
+      "on_temporary_layoff": 0.9384,
+      "entrants": 2.3347
+    },
+    {
+      "date": "1993-10-01",
+      "job_leavers": 0.7571,
+      "not_on_temporary_layoff": 2.7189,
+      "on_temporary_layoff": 0.994,
+      "entrants": 2.3261
+    },
+    {
+      "date": "1993-11-01",
+      "job_leavers": 0.781,
+      "not_on_temporary_layoff": 2.6906,
+      "on_temporary_layoff": 0.7648,
+      "entrants": 2.3398
+    },
+    {
+      "date": "1993-12-01",
+      "job_leavers": 0.748,
+      "not_on_temporary_layoff": 2.6281,
+      "on_temporary_layoff": 0.8173,
+      "entrants": 2.2749
+    },
+    {
+      "date": "1994-01-01",
+      "job_leavers": 0.6447,
+      "not_on_temporary_layoff": 2.4442,
+      "on_temporary_layoff": 0.8446,
+      "entrants": 2.7015
+    },
+    {
+      "date": "1994-02-01",
+      "job_leavers": 0.6597,
+      "not_on_temporary_layoff": 2.3931,
+      "on_temporary_layoff": 0.828,
+      "entrants": 2.7107
+    },
+    {
+      "date": "1994-03-01",
+      "job_leavers": 0.6258,
+      "not_on_temporary_layoff": 2.3643,
+      "on_temporary_layoff": 0.7646,
+      "entrants": 2.7569
+    },
+    {
+      "date": "1994-04-01",
+      "job_leavers": 0.6293,
+      "not_on_temporary_layoff": 2.2301,
+      "on_temporary_layoff": 0.7089,
+      "entrants": 2.9176
+    },
+    {
+      "date": "1994-05-01",
+      "job_leavers": 0.6094,
+      "not_on_temporary_layoff": 2.1066,
+      "on_temporary_layoff": 0.6339,
+      "entrants": 2.6816
+    },
+    {
+      "date": "1994-06-01",
+      "job_leavers": 0.6074,
+      "not_on_temporary_layoff": 2.1461,
+      "on_temporary_layoff": 0.7085,
+      "entrants": 2.5344
+    },
+    {
+      "date": "1994-07-01",
+      "job_leavers": 0.5855,
+      "not_on_temporary_layoff": 2.1492,
+      "on_temporary_layoff": 0.7524,
+      "entrants": 2.5419
+    },
+    {
+      "date": "1994-08-01",
+      "job_leavers": 0.5896,
+      "not_on_temporary_layoff": 2.0468,
+      "on_temporary_layoff": 0.8044,
+      "entrants": 2.593
+    },
+    {
+      "date": "1994-09-01",
+      "job_leavers": 0.6475,
+      "not_on_temporary_layoff": 2.0971,
+      "on_temporary_layoff": 0.6696,
+      "entrants": 2.4539
+    },
+    {
+      "date": "1994-10-01",
+      "job_leavers": 0.5776,
+      "not_on_temporary_layoff": 2.0509,
+      "on_temporary_layoff": 0.6847,
+      "entrants": 2.4768
+    },
+    {
+      "date": "1994-11-01",
+      "job_leavers": 0.533,
+      "not_on_temporary_layoff": 2.0054,
+      "on_temporary_layoff": 0.6839,
+      "entrants": 2.3906
+    },
+    {
+      "date": "1994-12-01",
+      "job_leavers": 0.529,
+      "not_on_temporary_layoff": 1.8833,
+      "on_temporary_layoff": 0.7344,
+      "entrants": 2.3137
+    },
+    {
+      "date": "1995-01-01",
+      "job_leavers": 0.537,
+      "not_on_temporary_layoff": 1.9191,
+      "on_temporary_layoff": 0.7581,
+      "entrants": 2.3592
+    },
+    {
+      "date": "1995-02-01",
+      "job_leavers": 0.598,
+      "not_on_temporary_layoff": 1.7841,
+      "on_temporary_layoff": 0.7758,
+      "entrants": 2.2768
+    },
+    {
+      "date": "1995-03-01",
+      "job_leavers": 0.6063,
+      "not_on_temporary_layoff": 1.7841,
+      "on_temporary_layoff": 0.7713,
+      "entrants": 2.261
+    },
+    {
+      "date": "1995-04-01",
+      "job_leavers": 0.6313,
+      "not_on_temporary_layoff": 1.835,
+      "on_temporary_layoff": 0.8025,
+      "entrants": 2.5583
+    },
+    {
+      "date": "1995-05-01",
+      "job_leavers": 0.6674,
+      "not_on_temporary_layoff": 1.953,
+      "on_temporary_layoff": 0.7569,
+      "entrants": 2.3125
+    },
+    {
+      "date": "1995-06-01",
+      "job_leavers": 0.6419,
+      "not_on_temporary_layoff": 1.7825,
+      "on_temporary_layoff": 0.8041,
+      "entrants": 2.3509
+    },
+    {
+      "date": "1995-07-01",
+      "job_leavers": 0.6249,
+      "not_on_temporary_layoff": 1.8135,
+      "on_temporary_layoff": 0.8342,
+      "entrants": 2.3628
+    },
+    {
+      "date": "1995-08-01",
+      "job_leavers": 0.6446,
+      "not_on_temporary_layoff": 1.8098,
+      "on_temporary_layoff": 0.8176,
+      "entrants": 2.3856
+    },
+    {
+      "date": "1995-09-01",
+      "job_leavers": 0.6455,
+      "not_on_temporary_layoff": 1.895,
+      "on_temporary_layoff": 0.6885,
+      "entrants": 2.4003
+    },
+    {
+      "date": "1995-10-01",
+      "job_leavers": 0.5704,
+      "not_on_temporary_layoff": 1.8845,
+      "on_temporary_layoff": 0.7836,
+      "entrants": 2.314
+    },
+    {
+      "date": "1995-11-01",
+      "job_leavers": 0.6319,
+      "not_on_temporary_layoff": 1.8731,
+      "on_temporary_layoff": 0.7948,
+      "entrants": 2.3173
+    },
+    {
+      "date": "1995-12-01",
+      "job_leavers": 0.683,
+      "not_on_temporary_layoff": 1.8632,
+      "on_temporary_layoff": 0.7622,
+      "entrants": 2.2866
+    },
+    {
+      "date": "1996-01-01",
+      "job_leavers": 0.6191,
+      "not_on_temporary_layoff": 1.8444,
+      "on_temporary_layoff": 0.8355,
+      "entrants": 2.3263
+    },
+    {
+      "date": "1996-02-01",
+      "job_leavers": 0.5656,
+      "not_on_temporary_layoff": 1.8736,
+      "on_temporary_layoff": 0.7943,
+      "entrants": 2.2647
+    },
+    {
+      "date": "1996-03-01",
+      "job_leavers": 0.5917,
+      "not_on_temporary_layoff": 1.8539,
+      "on_temporary_layoff": 0.7674,
+      "entrants": 2.2954
+    },
+    {
+      "date": "1996-04-01",
+      "job_leavers": 0.5509,
+      "not_on_temporary_layoff": 1.9369,
+      "on_temporary_layoff": 0.8215,
+      "entrants": 2.2997
+    },
+    {
+      "date": "1996-05-01",
+      "job_leavers": 0.5155,
+      "not_on_temporary_layoff": 1.7536,
+      "on_temporary_layoff": 0.8491,
+      "entrants": 2.4965
+    },
+    {
+      "date": "1996-06-01",
+      "job_leavers": 0.5168,
+      "not_on_temporary_layoff": 1.7637,
+      "on_temporary_layoff": 0.7495,
+      "entrants": 2.2446
+    },
+    {
+      "date": "1996-07-01",
+      "job_leavers": 0.5511,
+      "not_on_temporary_layoff": 1.7604,
+      "on_temporary_layoff": 0.7223,
+      "entrants": 2.3696
+    },
+    {
+      "date": "1996-08-01",
+      "job_leavers": 0.5647,
+      "not_on_temporary_layoff": 1.5956,
+      "on_temporary_layoff": 0.6773,
+      "entrants": 2.3006
+    },
+    {
+      "date": "1996-09-01",
+      "job_leavers": 0.5784,
+      "not_on_temporary_layoff": 1.6511,
+      "on_temporary_layoff": 0.7219,
+      "entrants": 2.2243
+    },
+    {
+      "date": "1996-10-01",
+      "job_leavers": 0.6041,
+      "not_on_temporary_layoff": 1.6358,
+      "on_temporary_layoff": 0.7108,
+      "entrants": 2.2621
+    },
+    {
+      "date": "1996-11-01",
+      "job_leavers": 0.6266,
+      "not_on_temporary_layoff": 1.7207,
+      "on_temporary_layoff": 0.7318,
+      "entrants": 2.2821
+    },
+    {
+      "date": "1996-12-01",
+      "job_leavers": 0.6498,
+      "not_on_temporary_layoff": 1.629,
+      "on_temporary_layoff": 0.7076,
+      "entrants": 2.3602
+    },
+    {
+      "date": "1997-01-01",
+      "job_leavers": 0.6349,
+      "not_on_temporary_layoff": 1.6758,
+      "on_temporary_layoff": 0.7043,
+      "entrants": 2.2753
+    },
+    {
+      "date": "1997-02-01",
+      "job_leavers": 0.5871,
+      "not_on_temporary_layoff": 1.6285,
+      "on_temporary_layoff": 0.712,
+      "entrants": 2.3294
+    },
+    {
+      "date": "1997-03-01",
+      "job_leavers": 0.5799,
+      "not_on_temporary_layoff": 1.5917,
+      "on_temporary_layoff": 0.744,
+      "entrants": 2.2746
+    },
+    {
+      "date": "1997-04-01",
+      "job_leavers": 0.5676,
+      "not_on_temporary_layoff": 1.5314,
+      "on_temporary_layoff": 0.7198,
+      "entrants": 2.2196
+    },
+    {
+      "date": "1997-05-01",
+      "job_leavers": 0.5929,
+      "not_on_temporary_layoff": 1.5075,
+      "on_temporary_layoff": 0.692,
+      "entrants": 2.1775
+    },
+    {
+      "date": "1997-06-01",
+      "job_leavers": 0.5925,
+      "not_on_temporary_layoff": 1.5916,
+      "on_temporary_layoff": 0.6806,
+      "entrants": 2.1056
+    },
+    {
+      "date": "1997-07-01",
+      "job_leavers": 0.5825,
+      "not_on_temporary_layoff": 1.4801,
+      "on_temporary_layoff": 0.6316,
+      "entrants": 2.1073
+    },
+    {
+      "date": "1997-08-01",
+      "job_leavers": 0.6515,
+      "not_on_temporary_layoff": 1.5606,
+      "on_temporary_layoff": 0.6097,
+      "entrants": 2.0232
+    },
+    {
+      "date": "1997-09-01",
+      "job_leavers": 0.627,
+      "not_on_temporary_layoff": 1.5387,
+      "on_temporary_layoff": 0.6234,
+      "entrants": 2.056
+    },
+    {
+      "date": "1997-10-01",
+      "job_leavers": 0.5438,
+      "not_on_temporary_layoff": 1.4074,
+      "on_temporary_layoff": 0.7282,
+      "entrants": 2.0339
+    },
+    {
+      "date": "1997-11-01",
+      "job_leavers": 0.495,
+      "not_on_temporary_layoff": 1.5143,
+      "on_temporary_layoff": 0.5841,
+      "entrants": 2.0123
+    },
+    {
+      "date": "1997-12-01",
+      "job_leavers": 0.525,
+      "not_on_temporary_layoff": 1.502,
+      "on_temporary_layoff": 0.708,
+      "entrants": 1.9708
+    },
+    {
+      "date": "1998-01-01",
+      "job_leavers": 0.5916,
+      "not_on_temporary_layoff": 1.4457,
+      "on_temporary_layoff": 0.6317,
+      "entrants": 1.995
+    },
+    {
+      "date": "1998-02-01",
+      "job_leavers": 0.566,
+      "not_on_temporary_layoff": 1.4455,
+      "on_temporary_layoff": 0.6112,
+      "entrants": 1.9845
+    },
+    {
+      "date": "1998-03-01",
+      "job_leavers": 0.5341,
+      "not_on_temporary_layoff": 1.4413,
+      "on_temporary_layoff": 0.7301,
+      "entrants": 2.0053
+    },
+    {
+      "date": "1998-04-01",
+      "job_leavers": 0.4484,
+      "not_on_temporary_layoff": 1.4276,
+      "on_temporary_layoff": 0.5228,
+      "entrants": 1.9169
+    },
+    {
+      "date": "1998-05-01",
+      "job_leavers": 0.5416,
+      "not_on_temporary_layoff": 1.4625,
+      "on_temporary_layoff": 0.5955,
+      "entrants": 1.8679
+    },
+    {
+      "date": "1998-06-01",
+      "job_leavers": 0.5376,
+      "not_on_temporary_layoff": 1.4303,
+      "on_temporary_layoff": 0.6111,
+      "entrants": 1.9155
+    },
+    {
+      "date": "1998-07-01",
+      "job_leavers": 0.564,
+      "not_on_temporary_layoff": 1.3766,
+      "on_temporary_layoff": 0.6716,
+      "entrants": 1.8752
+    },
+    {
+      "date": "1998-08-01",
+      "job_leavers": 0.5314,
+      "not_on_temporary_layoff": 1.3978,
+      "on_temporary_layoff": 0.6455,
+      "entrants": 1.9401
+    },
+    {
+      "date": "1998-09-01",
+      "job_leavers": 0.546,
+      "not_on_temporary_layoff": 1.4065,
+      "on_temporary_layoff": 0.6465,
+      "entrants": 1.9127
+    },
+    {
+      "date": "1998-10-01",
+      "job_leavers": 0.5323,
+      "not_on_temporary_layoff": 1.4138,
+      "on_temporary_layoff": 0.6364,
+      "entrants": 1.988
+    },
+    {
+      "date": "1998-11-01",
+      "job_leavers": 0.49,
+      "not_on_temporary_layoff": 1.4106,
+      "on_temporary_layoff": 0.602,
+      "entrants": 1.9114
+    },
+    {
+      "date": "1998-12-01",
+      "job_leavers": 0.5121,
+      "not_on_temporary_layoff": 1.4116,
+      "on_temporary_layoff": 0.6175,
+      "entrants": 1.7954
+    },
+    {
+      "date": "1999-01-01",
+      "job_leavers": 0.5209,
+      "not_on_temporary_layoff": 1.3316,
+      "on_temporary_layoff": 0.6288,
+      "entrants": 1.8215
+    },
+    {
+      "date": "1999-02-01",
+      "job_leavers": 0.5419,
+      "not_on_temporary_layoff": 1.3456,
+      "on_temporary_layoff": 0.6153,
+      "entrants": 1.8846
+    },
+    {
+      "date": "1999-03-01",
+      "job_leavers": 0.5493,
+      "not_on_temporary_layoff": 1.2672,
+      "on_temporary_layoff": 0.6149,
+      "entrants": 1.7545
+    },
+    {
+      "date": "1999-04-01",
+      "job_leavers": 0.5721,
+      "not_on_temporary_layoff": 1.3249,
+      "on_temporary_layoff": 0.6016,
+      "entrants": 1.784
+    },
+    {
+      "date": "1999-05-01",
+      "job_leavers": 0.5622,
+      "not_on_temporary_layoff": 1.3234,
+      "on_temporary_layoff": 0.5866,
+      "entrants": 1.7389
+    },
+    {
+      "date": "1999-06-01",
+      "job_leavers": 0.605,
+      "not_on_temporary_layoff": 1.274,
+      "on_temporary_layoff": 0.6316,
+      "entrants": 1.762
+    },
+    {
+      "date": "1999-07-01",
+      "job_leavers": 0.5587,
+      "not_on_temporary_layoff": 1.3181,
+      "on_temporary_layoff": 0.6067,
+      "entrants": 1.7829
+    },
+    {
+      "date": "1999-08-01",
+      "job_leavers": 0.5673,
+      "not_on_temporary_layoff": 1.2687,
+      "on_temporary_layoff": 0.6189,
+      "entrants": 1.7342
+    },
+    {
+      "date": "1999-09-01",
+      "job_leavers": 0.5608,
+      "not_on_temporary_layoff": 1.1961,
+      "on_temporary_layoff": 0.6317,
+      "entrants": 1.7898
+    },
+    {
+      "date": "1999-10-01",
+      "job_leavers": 0.543,
+      "not_on_temporary_layoff": 1.2342,
+      "on_temporary_layoff": 0.5795,
+      "entrants": 1.7972
+    },
+    {
+      "date": "1999-11-01",
+      "job_leavers": 0.5978,
+      "not_on_temporary_layoff": 1.1862,
+      "on_temporary_layoff": 0.612,
+      "entrants": 1.7104
+    },
+    {
+      "date": "1999-12-01",
+      "job_leavers": 0.5728,
+      "not_on_temporary_layoff": 1.1749,
+      "on_temporary_layoff": 0.56,
+      "entrants": 1.7585
+    },
+    {
+      "date": "2000-01-01",
+      "job_leavers": 0.5419,
+      "not_on_temporary_layoff": 1.2477,
+      "on_temporary_layoff": 0.5293,
+      "entrants": 1.7151
+    },
+    {
+      "date": "2000-02-01",
+      "job_leavers": 0.5384,
+      "not_on_temporary_layoff": 1.2685,
+      "on_temporary_layoff": 0.596,
+      "entrants": 1.6925
+    },
+    {
+      "date": "2000-03-01",
+      "job_leavers": 0.5743,
+      "not_on_temporary_layoff": 1.197,
+      "on_temporary_layoff": 0.5729,
+      "entrants": 1.6927
+    },
+    {
+      "date": "2000-04-01",
+      "job_leavers": 0.5786,
+      "not_on_temporary_layoff": 1.1145,
+      "on_temporary_layoff": 0.4953,
+      "entrants": 1.6287
+    },
+    {
+      "date": "2000-05-01",
+      "job_leavers": 0.5506,
+      "not_on_temporary_layoff": 1.1174,
+      "on_temporary_layoff": 0.6096,
+      "entrants": 1.767
+    },
+    {
+      "date": "2000-06-01",
+      "job_leavers": 0.4832,
+      "not_on_temporary_layoff": 1.0281,
+      "on_temporary_layoff": 0.6845,
+      "entrants": 1.7343
+    },
+    {
+      "date": "2000-07-01",
+      "job_leavers": 0.5735,
+      "not_on_temporary_layoff": 1.1351,
+      "on_temporary_layoff": 0.6066,
+      "entrants": 1.7002
+    },
+    {
+      "date": "2000-08-01",
+      "job_leavers": 0.5466,
+      "not_on_temporary_layoff": 1.2076,
+      "on_temporary_layoff": 0.6463,
+      "entrants": 1.7205
+    },
+    {
+      "date": "2000-09-01",
+      "job_leavers": 0.5536,
+      "not_on_temporary_layoff": 1.1662,
+      "on_temporary_layoff": 0.6041,
+      "entrants": 1.5626
+    },
+    {
+      "date": "2000-10-01",
+      "job_leavers": 0.5728,
+      "not_on_temporary_layoff": 1.1499,
+      "on_temporary_layoff": 0.5763,
+      "entrants": 1.6
+    },
+    {
+      "date": "2000-11-01",
+      "job_leavers": 0.547,
+      "not_on_temporary_layoff": 1.136,
+      "on_temporary_layoff": 0.6253,
+      "entrants": 1.6641
+    },
+    {
+      "date": "2000-12-01",
+      "job_leavers": 0.4984,
+      "not_on_temporary_layoff": 1.1442,
+      "on_temporary_layoff": 0.6792,
+      "entrants": 1.6538
+    },
+    {
+      "date": "2001-01-01",
+      "job_leavers": 0.5737,
+      "not_on_temporary_layoff": 1.2378,
+      "on_temporary_layoff": 0.7121,
+      "entrants": 1.6801
+    },
+    {
+      "date": "2001-02-01",
+      "job_leavers": 0.5769,
+      "not_on_temporary_layoff": 1.3507,
+      "on_temporary_layoff": 0.6687,
+      "entrants": 1.6235
+    },
+    {
+      "date": "2001-03-01",
+      "job_leavers": 0.5656,
+      "not_on_temporary_layoff": 1.4181,
+      "on_temporary_layoff": 0.7031,
+      "entrants": 1.58
+    },
+    {
+      "date": "2001-04-01",
+      "job_leavers": 0.5252,
+      "not_on_temporary_layoff": 1.4209,
+      "on_temporary_layoff": 0.7279,
+      "entrants": 1.6752
+    },
+    {
+      "date": "2001-05-01",
+      "job_leavers": 0.5715,
+      "not_on_temporary_layoff": 1.4646,
+      "on_temporary_layoff": 0.748,
+      "entrants": 1.586
+    },
+    {
+      "date": "2001-06-01",
+      "job_leavers": 0.5643,
+      "not_on_temporary_layoff": 1.5939,
+      "on_temporary_layoff": 0.708,
+      "entrants": 1.6504
+    },
+    {
+      "date": "2001-07-01",
+      "job_leavers": 0.5611,
+      "not_on_temporary_layoff": 1.6394,
+      "on_temporary_layoff": 0.6975,
+      "entrants": 1.6693
+    },
+    {
+      "date": "2001-08-01",
+      "job_leavers": 0.6177,
+      "not_on_temporary_layoff": 1.6855,
+      "on_temporary_layoff": 0.7468,
+      "entrants": 1.8718
+    },
+    {
+      "date": "2001-09-01",
+      "job_leavers": 0.5813,
+      "not_on_temporary_layoff": 1.7126,
+      "on_temporary_layoff": 0.8084,
+      "entrants": 1.8119
+    },
+    {
+      "date": "2001-10-01",
+      "job_leavers": 0.6135,
+      "not_on_temporary_layoff": 2.0814,
+      "on_temporary_layoff": 0.9224,
+      "entrants": 1.8073
+    },
+    {
+      "date": "2001-11-01",
+      "job_leavers": 0.5914,
+      "not_on_temporary_layoff": 2.2775,
+      "on_temporary_layoff": 0.8264,
+      "entrants": 1.874
+    },
+    {
+      "date": "2001-12-01",
+      "job_leavers": 0.6251,
+      "not_on_temporary_layoff": 2.3132,
+      "on_temporary_layoff": 0.7741,
+      "entrants": 2.011
+    },
+    {
+      "date": "2002-01-01",
+      "job_leavers": 0.6193,
+      "not_on_temporary_layoff": 2.3165,
+      "on_temporary_layoff": 0.8055,
+      "entrants": 1.9175
+    },
+    {
+      "date": "2002-02-01",
+      "job_leavers": 0.6084,
+      "not_on_temporary_layoff": 2.2951,
+      "on_temporary_layoff": 0.7798,
+      "entrants": 1.9502
+    },
+    {
+      "date": "2002-03-01",
+      "job_leavers": 0.6167,
+      "not_on_temporary_layoff": 2.3152,
+      "on_temporary_layoff": 0.7593,
+      "entrants": 2.075
+    },
+    {
+      "date": "2002-04-01",
+      "job_leavers": 0.6861,
+      "not_on_temporary_layoff": 2.4094,
+      "on_temporary_layoff": 0.7856,
+      "entrants": 2.0197
+    },
+    {
+      "date": "2002-05-01",
+      "job_leavers": 0.6175,
+      "not_on_temporary_layoff": 2.4286,
+      "on_temporary_layoff": 0.7796,
+      "entrants": 1.9974
+    },
+    {
+      "date": "2002-06-01",
+      "job_leavers": 0.5725,
+      "not_on_temporary_layoff": 2.4584,
+      "on_temporary_layoff": 0.7451,
+      "entrants": 2.0248
+    },
+    {
+      "date": "2002-07-01",
+      "job_leavers": 0.576,
+      "not_on_temporary_layoff": 2.3701,
+      "on_temporary_layoff": 0.8114,
+      "entrants": 2.0138
+    },
+    {
+      "date": "2002-08-01",
+      "job_leavers": 0.5848,
+      "not_on_temporary_layoff": 2.3612,
+      "on_temporary_layoff": 0.8048,
+      "entrants": 2.0047
+    },
+    {
+      "date": "2002-09-01",
+      "job_leavers": 0.5469,
+      "not_on_temporary_layoff": 2.3964,
+      "on_temporary_layoff": 0.7255,
+      "entrants": 1.9622
+    },
+    {
+      "date": "2002-10-01",
+      "job_leavers": 0.5953,
+      "not_on_temporary_layoff": 2.474,
+      "on_temporary_layoff": 0.7584,
+      "entrants": 1.9475
+    },
+    {
+      "date": "2002-11-01",
+      "job_leavers": 0.5612,
+      "not_on_temporary_layoff": 2.5207,
+      "on_temporary_layoff": 0.7494,
+      "entrants": 2.0498
+    },
+    {
+      "date": "2002-12-01",
+      "job_leavers": 0.6018,
+      "not_on_temporary_layoff": 2.5244,
+      "on_temporary_layoff": 0.7679,
+      "entrants": 2.068
+    },
+    {
+      "date": "2003-01-01",
+      "job_leavers": 0.5763,
+      "not_on_temporary_layoff": 2.4723,
+      "on_temporary_layoff": 0.7572,
+      "entrants": 2.0475
+    },
+    {
+      "date": "2003-02-01",
+      "job_leavers": 0.5277,
+      "not_on_temporary_layoff": 2.5038,
+      "on_temporary_layoff": 0.7714,
+      "entrants": 2.05
+    },
+    {
+      "date": "2003-03-01",
+      "job_leavers": 0.5581,
+      "not_on_temporary_layoff": 2.4763,
+      "on_temporary_layoff": 0.7821,
+      "entrants": 2.086
+    },
+    {
+      "date": "2003-04-01",
+      "job_leavers": 0.5619,
+      "not_on_temporary_layoff": 2.5117,
+      "on_temporary_layoff": 0.7701,
+      "entrants": 2.1724
+    },
+    {
+      "date": "2003-05-01",
+      "job_leavers": 0.5297,
+      "not_on_temporary_layoff": 2.628,
+      "on_temporary_layoff": 0.8539,
+      "entrants": 2.1392
+    },
+    {
+      "date": "2003-06-01",
+      "job_leavers": 0.5923,
+      "not_on_temporary_layoff": 2.6024,
+      "on_temporary_layoff": 0.7861,
+      "entrants": 2.2944
+    },
+    {
+      "date": "2003-07-01",
+      "job_leavers": 0.5373,
+      "not_on_temporary_layoff": 2.6201,
+      "on_temporary_layoff": 0.7625,
+      "entrants": 2.1804
+    },
+    {
+      "date": "2003-08-01",
+      "job_leavers": 0.5388,
+      "not_on_temporary_layoff": 2.6556,
+      "on_temporary_layoff": 0.7545,
+      "entrants": 2.1448
+    },
+    {
+      "date": "2003-09-01",
+      "job_leavers": 0.5712,
+      "not_on_temporary_layoff": 2.6002,
+      "on_temporary_layoff": 0.7835,
+      "entrants": 2.1156
+    },
+    {
+      "date": "2003-10-01",
+      "job_leavers": 0.548,
+      "not_on_temporary_layoff": 2.5396,
+      "on_temporary_layoff": 0.7504,
+      "entrants": 2.1354
+    },
+    {
+      "date": "2003-11-01",
+      "job_leavers": 0.6272,
+      "not_on_temporary_layoff": 2.4503,
+      "on_temporary_layoff": 0.7272,
+      "entrants": 2.0333
+    },
+    {
+      "date": "2003-12-01",
+      "job_leavers": 0.535,
+      "not_on_temporary_layoff": 2.3595,
+      "on_temporary_layoff": 0.7142,
+      "entrants": 2.0753
+    },
+    {
+      "date": "2004-01-01",
+      "job_leavers": 0.5564,
+      "not_on_temporary_layoff": 2.282,
+      "on_temporary_layoff": 0.7028,
+      "entrants": 2.1969
+    },
+    {
+      "date": "2004-02-01",
+      "job_leavers": 0.5603,
+      "not_on_temporary_layoff": 2.1989,
+      "on_temporary_layoff": 0.7164,
+      "entrants": 2.0912
+    },
+    {
+      "date": "2004-03-01",
+      "job_leavers": 0.588,
+      "not_on_temporary_layoff": 2.4098,
+      "on_temporary_layoff": 0.6948,
+      "entrants": 2.0947
+    },
+    {
+      "date": "2004-04-01",
+      "job_leavers": 0.57,
+      "not_on_temporary_layoff": 2.2737,
+      "on_temporary_layoff": 0.6776,
+      "entrants": 2.0286
+    },
+    {
+      "date": "2004-05-01",
+      "job_leavers": 0.5719,
+      "not_on_temporary_layoff": 2.2004,
+      "on_temporary_layoff": 0.6501,
+      "entrants": 2.1671
+    },
+    {
+      "date": "2004-06-01",
+      "job_leavers": 0.6198,
+      "not_on_temporary_layoff": 2.1097,
+      "on_temporary_layoff": 0.6734,
+      "entrants": 2.1796
+    },
+    {
+      "date": "2004-07-01",
+      "job_leavers": 0.6053,
+      "not_on_temporary_layoff": 2.143,
+      "on_temporary_layoff": 0.7076,
+      "entrants": 2.0191
+    },
+    {
+      "date": "2004-08-01",
+      "job_leavers": 0.595,
+      "not_on_temporary_layoff": 2.035,
+      "on_temporary_layoff": 0.6777,
+      "entrants": 2.1021
+    },
+    {
+      "date": "2004-09-01",
+      "job_leavers": 0.5522,
+      "not_on_temporary_layoff": 2.0968,
+      "on_temporary_layoff": 0.6377,
+      "entrants": 2.0826
+    },
+    {
+      "date": "2004-10-01",
+      "job_leavers": 0.5582,
+      "not_on_temporary_layoff": 2.1178,
+      "on_temporary_layoff": 0.6353,
+      "entrants": 2.1185
+    },
+    {
+      "date": "2004-11-01",
+      "job_leavers": 0.5946,
+      "not_on_temporary_layoff": 2.097,
+      "on_temporary_layoff": 0.6425,
+      "entrants": 2.0289
+    },
+    {
+      "date": "2004-12-01",
+      "job_leavers": 0.6207,
+      "not_on_temporary_layoff": 2.0721,
+      "on_temporary_layoff": 0.647,
+      "entrants": 2.037
+    },
+    {
+      "date": "2005-01-01",
+      "job_leavers": 0.5506,
+      "not_on_temporary_layoff": 2.0685,
+      "on_temporary_layoff": 0.6526,
+      "entrants": 1.9915
+    },
+    {
+      "date": "2005-02-01",
+      "job_leavers": 0.6437,
+      "not_on_temporary_layoff": 1.983,
+      "on_temporary_layoff": 0.6484,
+      "entrants": 2.1292
+    },
+    {
+      "date": "2005-03-01",
+      "job_leavers": 0.5924,
+      "not_on_temporary_layoff": 1.9024,
+      "on_temporary_layoff": 0.6362,
+      "entrants": 2.0978
+    },
+    {
+      "date": "2005-04-01",
+      "job_leavers": 0.609,
+      "not_on_temporary_layoff": 1.8868,
+      "on_temporary_layoff": 0.5553,
+      "entrants": 2.1064
+    },
+    {
+      "date": "2005-05-01",
+      "job_leavers": 0.6237,
+      "not_on_temporary_layoff": 1.827,
+      "on_temporary_layoff": 0.5916,
+      "entrants": 2.0809
+    },
+    {
+      "date": "2005-06-01",
+      "job_leavers": 0.5749,
+      "not_on_temporary_layoff": 1.7898,
+      "on_temporary_layoff": 0.6506,
+      "entrants": 2.0162
+    },
+    {
+      "date": "2005-07-01",
+      "job_leavers": 0.5467,
+      "not_on_temporary_layoff": 1.7674,
+      "on_temporary_layoff": 0.6284,
+      "entrants": 2.0324
+    },
+    {
+      "date": "2005-08-01",
+      "job_leavers": 0.5528,
+      "not_on_temporary_layoff": 1.7045,
+      "on_temporary_layoff": 0.6016,
+      "entrants": 2.0303
+    },
+    {
+      "date": "2005-09-01",
+      "job_leavers": 0.5755,
+      "not_on_temporary_layoff": 1.8112,
+      "on_temporary_layoff": 0.6882,
+      "entrants": 1.9833
+    },
+    {
+      "date": "2005-10-01",
+      "job_leavers": 0.5893,
+      "not_on_temporary_layoff": 1.742,
+      "on_temporary_layoff": 0.6167,
+      "entrants": 1.9833
+    },
+    {
+      "date": "2005-11-01",
+      "job_leavers": 0.6084,
+      "not_on_temporary_layoff": 1.7432,
+      "on_temporary_layoff": 0.5991,
+      "entrants": 2.0818
+    },
+    {
+      "date": "2005-12-01",
+      "job_leavers": 0.5446,
+      "not_on_temporary_layoff": 1.6997,
+      "on_temporary_layoff": 0.6219,
+      "entrants": 1.9956
+    },
+    {
+      "date": "2006-01-01",
+      "job_leavers": 0.5466,
+      "not_on_temporary_layoff": 1.6543,
+      "on_temporary_layoff": 0.5752,
+      "entrants": 1.9153
+    },
+    {
+      "date": "2006-02-01",
+      "job_leavers": 0.5789,
+      "not_on_temporary_layoff": 1.6443,
+      "on_temporary_layoff": 0.5908,
+      "entrants": 2.0094
+    },
+    {
+      "date": "2006-03-01",
+      "job_leavers": 0.5523,
+      "not_on_temporary_layoff": 1.6484,
+      "on_temporary_layoff": 0.6047,
+      "entrants": 1.8632
+    },
+    {
+      "date": "2006-04-01",
+      "job_leavers": 0.5653,
+      "not_on_temporary_layoff": 1.7358,
+      "on_temporary_layoff": 0.5872,
+      "entrants": 1.8312
+    },
+    {
+      "date": "2006-05-01",
+      "job_leavers": 0.5706,
+      "not_on_temporary_layoff": 1.6833,
+      "on_temporary_layoff": 0.6156,
+      "entrants": 1.7555
+    },
+    {
+      "date": "2006-06-01",
+      "job_leavers": 0.5471,
+      "not_on_temporary_layoff": 1.5593,
+      "on_temporary_layoff": 0.6666,
+      "entrants": 1.8559
+    },
+    {
+      "date": "2006-07-01",
+      "job_leavers": 0.5615,
+      "not_on_temporary_layoff": 1.5676,
+      "on_temporary_layoff": 0.621,
+      "entrants": 1.9891
+    },
+    {
+      "date": "2006-08-01",
+      "job_leavers": 0.5629,
+      "not_on_temporary_layoff": 1.5747,
+      "on_temporary_layoff": 0.5893,
+      "entrants": 1.9246
+    },
+    {
+      "date": "2006-09-01",
+      "job_leavers": 0.5209,
+      "not_on_temporary_layoff": 1.5508,
+      "on_temporary_layoff": 0.5802,
+      "entrants": 1.9121
+    },
+    {
+      "date": "2006-10-01",
+      "job_leavers": 0.5124,
+      "not_on_temporary_layoff": 1.4305,
+      "on_temporary_layoff": 0.6248,
+      "entrants": 1.8594
+    },
+    {
+      "date": "2006-11-01",
+      "job_leavers": 0.517,
+      "not_on_temporary_layoff": 1.5032,
+      "on_temporary_layoff": 0.6456,
+      "entrants": 1.8608
+    },
+    {
+      "date": "2006-12-01",
+      "job_leavers": 0.514,
+      "not_on_temporary_layoff": 1.4895,
+      "on_temporary_layoff": 0.6338,
+      "entrants": 1.7992
+    },
+    {
+      "date": "2007-01-01",
+      "job_leavers": 0.5106,
+      "not_on_temporary_layoff": 1.5561,
+      "on_temporary_layoff": 0.6667,
+      "entrants": 1.8421
+    },
+    {
+      "date": "2007-02-01",
+      "job_leavers": 0.553,
+      "not_on_temporary_layoff": 1.5413,
+      "on_temporary_layoff": 0.6785,
+      "entrants": 1.7525
+    },
+    {
+      "date": "2007-03-01",
+      "job_leavers": 0.5038,
+      "not_on_temporary_layoff": 1.5126,
+      "on_temporary_layoff": 0.5586,
+      "entrants": 1.8105
+    },
+    {
+      "date": "2007-04-01",
+      "job_leavers": 0.4868,
+      "not_on_temporary_layoff": 1.5443,
+      "on_temporary_layoff": 0.656,
+      "entrants": 1.825
+    },
+    {
+      "date": "2007-05-01",
+      "job_leavers": 0.4913,
+      "not_on_temporary_layoff": 1.5701,
+      "on_temporary_layoff": 0.6308,
+      "entrants": 1.7587
+    },
+    {
+      "date": "2007-06-01",
+      "job_leavers": 0.541,
+      "not_on_temporary_layoff": 1.6329,
+      "on_temporary_layoff": 0.5776,
+      "entrants": 1.7989
+    },
+    {
+      "date": "2007-07-01",
+      "job_leavers": 0.5397,
+      "not_on_temporary_layoff": 1.7347,
+      "on_temporary_layoff": 0.6664,
+      "entrants": 1.7353
+    },
+    {
+      "date": "2007-08-01",
+      "job_leavers": 0.5218,
+      "not_on_temporary_layoff": 1.7395,
+      "on_temporary_layoff": 0.6331,
+      "entrants": 1.7251
+    },
+    {
+      "date": "2007-09-01",
+      "job_leavers": 0.543,
+      "not_on_temporary_layoff": 1.741,
+      "on_temporary_layoff": 0.6003,
+      "entrants": 1.8486
+    },
+    {
+      "date": "2007-10-01",
+      "job_leavers": 0.5105,
+      "not_on_temporary_layoff": 1.7352,
+      "on_temporary_layoff": 0.6841,
+      "entrants": 1.8161
+    },
+    {
+      "date": "2007-11-01",
+      "job_leavers": 0.5018,
+      "not_on_temporary_layoff": 1.7493,
+      "on_temporary_layoff": 0.6448,
+      "entrants": 1.8468
+    },
+    {
+      "date": "2007-12-01",
+      "job_leavers": 0.5055,
+      "not_on_temporary_layoff": 1.8887,
+      "on_temporary_layoff": 0.627,
+      "entrants": 1.9575
+    },
+    {
+      "date": "2008-01-01",
+      "job_leavers": 0.5342,
+      "not_on_temporary_layoff": 1.8077,
+      "on_temporary_layoff": 0.6919,
+      "entrants": 1.8694
+    },
+    {
+      "date": "2008-02-01",
+      "job_leavers": 0.5181,
+      "not_on_temporary_layoff": 1.888,
+      "on_temporary_layoff": 0.6463,
+      "entrants": 1.8125
+    },
+    {
+      "date": "2008-03-01",
+      "job_leavers": 0.5172,
+      "not_on_temporary_layoff": 1.9785,
+      "on_temporary_layoff": 0.6978,
+      "entrants": 1.8355
+    },
+    {
+      "date": "2008-04-01",
+      "job_leavers": 0.5508,
+      "not_on_temporary_layoff": 1.9237,
+      "on_temporary_layoff": 0.7212,
+      "entrants": 1.7845
+    },
+    {
+      "date": "2008-05-01",
+      "job_leavers": 0.5625,
+      "not_on_temporary_layoff": 2.0615,
+      "on_temporary_layoff": 0.6941,
+      "entrants": 2.1322
+    },
+    {
+      "date": "2008-06-01",
+      "job_leavers": 0.5567,
+      "not_on_temporary_layoff": 2.1372,
+      "on_temporary_layoff": 0.7077,
+      "entrants": 2.1508
+    },
+    {
+      "date": "2008-07-01",
+      "job_leavers": 0.5697,
+      "not_on_temporary_layoff": 2.2432,
+      "on_temporary_layoff": 0.6953,
+      "entrants": 2.2639
+    },
+    {
+      "date": "2008-08-01",
+      "job_leavers": 0.6589,
+      "not_on_temporary_layoff": 2.3901,
+      "on_temporary_layoff": 0.8057,
+      "entrants": 2.2478
+    },
+    {
+      "date": "2008-09-01",
+      "job_leavers": 0.6437,
+      "not_on_temporary_layoff": 2.5309,
+      "on_temporary_layoff": 0.8702,
+      "entrants": 2.2087
+    },
+    {
+      "date": "2008-10-01",
+      "job_leavers": 0.6011,
+      "not_on_temporary_layoff": 2.8287,
+      "on_temporary_layoff": 0.8555,
+      "entrants": 2.2224
+    },
+    {
+      "date": "2008-11-01",
+      "job_leavers": 0.5995,
+      "not_on_temporary_layoff": 3.1085,
+      "on_temporary_layoff": 0.9189,
+      "entrants": 2.2349
+    },
+    {
+      "date": "2008-12-01",
+      "job_leavers": 0.6401,
+      "not_on_temporary_layoff": 3.3287,
+      "on_temporary_layoff": 0.9731,
+      "entrants": 2.3465
+    },
+    {
+      "date": "2009-01-01",
+      "job_leavers": 0.5843,
+      "not_on_temporary_layoff": 3.8603,
+      "on_temporary_layoff": 0.9708,
+      "entrants": 2.3222
+    },
+    {
+      "date": "2009-02-01",
+      "job_leavers": 0.5416,
+      "not_on_temporary_layoff": 4.2449,
+      "on_temporary_layoff": 0.9829,
+      "entrants": 2.5482
+    },
+    {
+      "date": "2009-03-01",
+      "job_leavers": 0.5722,
+      "not_on_temporary_layoff": 4.4935,
+      "on_temporary_layoff": 1.0471,
+      "entrants": 2.5303
+    },
+    {
+      "date": "2009-04-01",
+      "job_leavers": 0.5624,
+      "not_on_temporary_layoff": 4.7091,
+      "on_temporary_layoff": 1.0899,
+      "entrants": 2.594
+    },
+    {
+      "date": "2009-05-01",
+      "job_leavers": 0.5842,
+      "not_on_temporary_layoff": 4.9261,
+      "on_temporary_layoff": 1.1619,
+      "entrants": 2.6921
+    },
+    {
+      "date": "2009-06-01",
+      "job_leavers": 0.5294,
+      "not_on_temporary_layoff": 5.0518,
+      "on_temporary_layoff": 1.1065,
+      "entrants": 2.8
+    },
+    {
+      "date": "2009-07-01",
+      "job_leavers": 0.5767,
+      "not_on_temporary_layoff": 5.0168,
+      "on_temporary_layoff": 1.1087,
+      "entrants": 2.7598
+    },
+    {
+      "date": "2009-08-01",
+      "job_leavers": 0.5457,
+      "not_on_temporary_layoff": 5.176,
+      "on_temporary_layoff": 1.0719,
+      "entrants": 2.8301
+    },
+    {
+      "date": "2009-09-01",
+      "job_leavers": 0.5721,
+      "not_on_temporary_layoff": 5.2416,
+      "on_temporary_layoff": 1.2313,
+      "entrants": 2.8701
+    },
+    {
+      "date": "2009-10-01",
+      "job_leavers": 0.5872,
+      "not_on_temporary_layoff": 5.3705,
+      "on_temporary_layoff": 1.0872,
+      "entrants": 2.9346
+    },
+    {
+      "date": "2009-11-01",
+      "job_leavers": 0.6083,
+      "not_on_temporary_layoff": 5.3477,
+      "on_temporary_layoff": 0.9891,
+      "entrants": 2.9673
+    },
+    {
+      "date": "2009-12-01",
+      "job_leavers": 0.6028,
+      "not_on_temporary_layoff": 5.287,
+      "on_temporary_layoff": 0.9771,
+      "entrants": 3.0122
+    },
+    {
+      "date": "2010-01-01",
+      "job_leavers": 0.5935,
+      "not_on_temporary_layoff": 5.1328,
+      "on_temporary_layoff": 0.9532,
+      "entrants": 3.1567
+    },
+    {
+      "date": "2010-02-01",
+      "job_leavers": 0.5706,
+      "not_on_temporary_layoff": 5.2188,
+      "on_temporary_layoff": 1.0248,
+      "entrants": 3.0326
+    },
+    {
+      "date": "2010-03-01",
+      "job_leavers": 0.58,
+      "not_on_temporary_layoff": 5.1359,
+      "on_temporary_layoff": 1.0834,
+      "entrants": 3.0769
+    },
+    {
+      "date": "2010-04-01",
+      "job_leavers": 0.6015,
+      "not_on_temporary_layoff": 5.1894,
+      "on_temporary_layoff": 0.8996,
+      "entrants": 3.2072
+    },
+    {
+      "date": "2010-05-01",
+      "job_leavers": 0.6314,
+      "not_on_temporary_layoff": 5.0412,
+      "on_temporary_layoff": 0.9533,
+      "entrants": 2.9788
+    },
+    {
+      "date": "2010-06-01",
+      "job_leavers": 0.5781,
+      "not_on_temporary_layoff": 5.0034,
+      "on_temporary_layoff": 0.8808,
+      "entrants": 2.9125
+    },
+    {
+      "date": "2010-07-01",
+      "job_leavers": 0.5875,
+      "not_on_temporary_layoff": 5.0784,
+      "on_temporary_layoff": 0.7769,
+      "entrants": 2.9833
+    },
+    {
+      "date": "2010-08-01",
+      "job_leavers": 0.5646,
+      "not_on_temporary_layoff": 4.9862,
+      "on_temporary_layoff": 0.9371,
+      "entrants": 3.0178
+    },
+    {
+      "date": "2010-09-01",
+      "job_leavers": 0.5222,
+      "not_on_temporary_layoff": 5.0684,
+      "on_temporary_layoff": 0.869,
+      "entrants": 2.9979
+    },
+    {
+      "date": "2010-10-01",
+      "job_leavers": 0.5559,
+      "not_on_temporary_layoff": 4.9546,
+      "on_temporary_layoff": 0.8279,
+      "entrants": 3.097
+    },
+    {
+      "date": "2010-11-01",
+      "job_leavers": 0.558,
+      "not_on_temporary_layoff": 5.2217,
+      "on_temporary_layoff": 0.9356,
+      "entrants": 3.0624
+    },
+    {
+      "date": "2010-12-01",
+      "job_leavers": 0.5988,
+      "not_on_temporary_layoff": 4.8539,
+      "on_temporary_layoff": 0.8942,
+      "entrants": 3.0491
+    },
+    {
+      "date": "2011-01-01",
+      "job_leavers": 0.597,
+      "not_on_temporary_layoff": 4.7317,
+      "on_temporary_layoff": 0.7986,
+      "entrants": 3.0666
+    },
+    {
+      "date": "2011-02-01",
+      "job_leavers": 0.5796,
+      "not_on_temporary_layoff": 4.6021,
+      "on_temporary_layoff": 0.8498,
+      "entrants": 3.0252
+    },
+    {
+      "date": "2011-03-01",
+      "job_leavers": 0.579,
+      "not_on_temporary_layoff": 4.6213,
+      "on_temporary_layoff": 0.815,
+      "entrants": 3.0018
+    },
+    {
+      "date": "2011-04-01",
+      "job_leavers": 0.6194,
+      "not_on_temporary_layoff": 4.5622,
+      "on_temporary_layoff": 0.8395,
+      "entrants": 3.0747
+    },
+    {
+      "date": "2011-05-01",
+      "job_leavers": 0.5962,
+      "not_on_temporary_layoff": 4.5726,
+      "on_temporary_layoff": 0.8125,
+      "entrants": 3.0011
+    },
+    {
+      "date": "2011-06-01",
+      "job_leavers": 0.6319,
+      "not_on_temporary_layoff": 4.5479,
+      "on_temporary_layoff": 0.7715,
+      "entrants": 3.1015
+    },
+    {
+      "date": "2011-07-01",
+      "job_leavers": 0.6126,
+      "not_on_temporary_layoff": 4.5242,
+      "on_temporary_layoff": 0.7691,
+      "entrants": 3.0426
+    },
+    {
+      "date": "2011-08-01",
+      "job_leavers": 0.6367,
+      "not_on_temporary_layoff": 4.4413,
+      "on_temporary_layoff": 0.7681,
+      "entrants": 3.1048
+    },
+    {
+      "date": "2011-09-01",
+      "job_leavers": 0.6313,
+      "not_on_temporary_layoff": 4.4274,
+      "on_temporary_layoff": 0.7805,
+      "entrants": 3.1454
+    },
+    {
+      "date": "2011-10-01",
+      "job_leavers": 0.7054,
+      "not_on_temporary_layoff": 4.3154,
+      "on_temporary_layoff": 0.8099,
+      "entrants": 3.0248
+    },
+    {
+      "date": "2011-11-01",
+      "job_leavers": 0.6559,
+      "not_on_temporary_layoff": 4.1985,
+      "on_temporary_layoff": 0.7656,
+      "entrants": 3.0066
+    },
+    {
+      "date": "2011-12-01",
+      "job_leavers": 0.6182,
+      "not_on_temporary_layoff": 4.1021,
+      "on_temporary_layoff": 0.8039,
+      "entrants": 3.0137
+    },
+    {
+      "date": "2012-01-01",
+      "job_leavers": 0.6102,
+      "not_on_temporary_layoff": 3.8781,
+      "on_temporary_layoff": 0.8272,
+      "entrants": 2.9233
+    },
+    {
+      "date": "2012-02-01",
+      "job_leavers": 0.6692,
+      "not_on_temporary_layoff": 3.8611,
+      "on_temporary_layoff": 0.7519,
+      "entrants": 3.0445
+    },
+    {
+      "date": "2012-03-01",
+      "job_leavers": 0.7089,
+      "not_on_temporary_layoff": 3.8042,
+      "on_temporary_layoff": 0.7431,
+      "entrants": 3.0152
+    },
+    {
+      "date": "2012-04-01",
+      "job_leavers": 0.6522,
+      "not_on_temporary_layoff": 3.7154,
+      "on_temporary_layoff": 0.7156,
+      "entrants": 3.0852
+    },
+    {
+      "date": "2012-05-01",
+      "job_leavers": 0.5805,
+      "not_on_temporary_layoff": 3.762,
+      "on_temporary_layoff": 0.7419,
+      "entrants": 3.062
+    },
+    {
+      "date": "2012-06-01",
+      "job_leavers": 0.599,
+      "not_on_temporary_layoff": 3.7883,
+      "on_temporary_layoff": 0.7989,
+      "entrants": 2.9797
+    },
+    {
+      "date": "2012-07-01",
+      "job_leavers": 0.5595,
+      "not_on_temporary_layoff": 3.7064,
+      "on_temporary_layoff": 0.8732,
+      "entrants": 3.0152
+    },
+    {
+      "date": "2012-08-01",
+      "job_leavers": 0.6093,
+      "not_on_temporary_layoff": 3.6604,
+      "on_temporary_layoff": 0.7547,
+      "entrants": 2.9781
+    },
+    {
+      "date": "2012-09-01",
+      "job_leavers": 0.6123,
+      "not_on_temporary_layoff": 3.4558,
+      "on_temporary_layoff": 0.7637,
+      "entrants": 2.9428
+    },
+    {
+      "date": "2012-10-01",
+      "job_leavers": 0.6666,
+      "not_on_temporary_layoff": 3.5132,
+      "on_temporary_layoff": 0.7001,
+      "entrants": 2.9565
+    },
+    {
+      "date": "2012-11-01",
+      "job_leavers": 0.5884,
+      "not_on_temporary_layoff": 3.4628,
+      "on_temporary_layoff": 0.6985,
+      "entrants": 2.9948
+    },
+    {
+      "date": "2012-12-01",
+      "job_leavers": 0.6374,
+      "not_on_temporary_layoff": 3.4627,
+      "on_temporary_layoff": 0.7235,
+      "entrants": 3.1376
+    },
+    {
+      "date": "2013-01-01",
+      "job_leavers": 0.6407,
+      "not_on_temporary_layoff": 3.4938,
+      "on_temporary_layoff": 0.7717,
+      "entrants": 3.0187
+    },
+    {
+      "date": "2013-02-01",
+      "job_leavers": 0.6097,
+      "not_on_temporary_layoff": 3.4576,
+      "on_temporary_layoff": 0.6973,
+      "entrants": 2.9354
+    },
+    {
+      "date": "2013-03-01",
+      "job_leavers": 0.6297,
+      "not_on_temporary_layoff": 3.3063,
+      "on_temporary_layoff": 0.718,
+      "entrants": 2.8767
+    },
+    {
+      "date": "2013-04-01",
+      "job_leavers": 0.5715,
+      "not_on_temporary_layoff": 3.3058,
+      "on_temporary_layoff": 0.7735,
+      "entrants": 2.8869
+    },
+    {
+      "date": "2013-05-01",
+      "job_leavers": 0.6056,
+      "not_on_temporary_layoff": 3.2738,
+      "on_temporary_layoff": 0.6417,
+      "entrants": 2.9466
+    },
+    {
+      "date": "2013-06-01",
+      "job_leavers": 0.6607,
+      "not_on_temporary_layoff": 3.1878,
+      "on_temporary_layoff": 0.7403,
+      "entrants": 2.9708
+    },
+    {
+      "date": "2013-07-01",
+      "job_leavers": 0.624,
+      "not_on_temporary_layoff": 3.0129,
+      "on_temporary_layoff": 0.7487,
+      "entrants": 2.8933
+    },
+    {
+      "date": "2013-08-01",
+      "job_leavers": 0.5655,
+      "not_on_temporary_layoff": 3.1336,
+      "on_temporary_layoff": 0.6536,
+      "entrants": 2.8527
+    },
+    {
+      "date": "2013-09-01",
+      "job_leavers": 0.6256,
+      "not_on_temporary_layoff": 3.0452,
+      "on_temporary_layoff": 0.7155,
+      "entrants": 2.8056
+    },
+    {
+      "date": "2013-10-01",
+      "job_leavers": 0.5508,
+      "not_on_temporary_layoff": 3.0232,
+      "on_temporary_layoff": 1.0209,
+      "entrants": 2.7658
+    },
+    {
+      "date": "2013-11-01",
+      "job_leavers": 0.5603,
+      "not_on_temporary_layoff": 2.9904,
+      "on_temporary_layoff": 0.7052,
+      "entrants": 2.7025
+    },
+    {
+      "date": "2013-12-01",
+      "job_leavers": 0.551,
+      "not_on_temporary_layoff": 2.8508,
+      "on_temporary_layoff": 0.6496,
+      "entrants": 2.7117
+    },
+    {
+      "date": "2014-01-01",
+      "job_leavers": 0.5253,
+      "not_on_temporary_layoff": 2.7949,
+      "on_temporary_layoff": 0.6553,
+      "entrants": 2.542
+    },
+    {
+      "date": "2014-02-01",
+      "job_leavers": 0.5235,
+      "not_on_temporary_layoff": 2.8338,
+      "on_temporary_layoff": 0.6534,
+      "entrants": 2.6871
+    },
+    {
+      "date": "2014-03-01",
+      "job_leavers": 0.5095,
+      "not_on_temporary_layoff": 2.7732,
+      "on_temporary_layoff": 0.6704,
+      "entrants": 2.6944
+    },
+    {
+      "date": "2014-04-01",
+      "job_leavers": 0.5188,
+      "not_on_temporary_layoff": 2.6556,
+      "on_temporary_layoff": 0.6765,
+      "entrants": 2.384
+    },
+    {
+      "date": "2014-05-01",
+      "job_leavers": 0.5627,
+      "not_on_temporary_layoff": 2.5423,
+      "on_temporary_layoff": 0.6777,
+      "entrants": 2.5224
+    },
+    {
+      "date": "2014-06-01",
+      "job_leavers": 0.5485,
+      "not_on_temporary_layoff": 2.4578,
+      "on_temporary_layoff": 0.6339,
+      "entrants": 2.4597
+    },
+    {
+      "date": "2014-07-01",
+      "job_leavers": 0.5493,
+      "not_on_temporary_layoff": 2.4396,
+      "on_temporary_layoff": 0.6205,
+      "entrants": 2.5569
+    },
+    {
+      "date": "2014-08-01",
+      "job_leavers": 0.5438,
+      "not_on_temporary_layoff": 2.3532,
+      "on_temporary_layoff": 0.6962,
+      "entrants": 2.5331
+    },
+    {
+      "date": "2014-09-01",
+      "job_leavers": 0.5204,
+      "not_on_temporary_layoff": 2.2968,
+      "on_temporary_layoff": 0.605,
+      "entrants": 2.5013
+    },
+    {
+      "date": "2014-10-01",
+      "job_leavers": 0.4993,
+      "not_on_temporary_layoff": 2.2229,
+      "on_temporary_layoff": 0.5703,
+      "entrants": 2.5004
+    },
+    {
+      "date": "2014-11-01",
+      "job_leavers": 0.5265,
+      "not_on_temporary_layoff": 2.2065,
+      "on_temporary_layoff": 0.6582,
+      "entrants": 2.4257
+    },
+    {
+      "date": "2014-12-01",
+      "job_leavers": 0.5073,
+      "not_on_temporary_layoff": 2.1704,
+      "on_temporary_layoff": 0.6058,
+      "entrants": 2.3284
+    },
+    {
+      "date": "2015-01-01",
+      "job_leavers": 0.5528,
+      "not_on_temporary_layoff": 2.1066,
+      "on_temporary_layoff": 0.5801,
+      "entrants": 2.3919
+    },
+    {
+      "date": "2015-02-01",
+      "job_leavers": 0.5746,
+      "not_on_temporary_layoff": 2.016,
+      "on_temporary_layoff": 0.648,
+      "entrants": 2.2759
+    },
+    {
+      "date": "2015-03-01",
+      "job_leavers": 0.5516,
+      "not_on_temporary_layoff": 2.0007,
+      "on_temporary_layoff": 0.648,
+      "entrants": 2.2005
+    },
+    {
+      "date": "2015-04-01",
+      "job_leavers": 0.5355,
+      "not_on_temporary_layoff": 2.0075,
+      "on_temporary_layoff": 0.6405,
+      "entrants": 2.2596
+    },
+    {
+      "date": "2015-05-01",
+      "job_leavers": 0.5195,
+      "not_on_temporary_layoff": 2.0767,
+      "on_temporary_layoff": 0.7161,
+      "entrants": 2.2746
+    },
+    {
+      "date": "2015-06-01",
+      "job_leavers": 0.4871,
+      "not_on_temporary_layoff": 1.9425,
+      "on_temporary_layoff": 0.6488,
+      "entrants": 2.1979
+    },
+    {
+      "date": "2015-07-01",
+      "job_leavers": 0.5357,
+      "not_on_temporary_layoff": 1.9854,
+      "on_temporary_layoff": 0.607,
+      "entrants": 2.0949
+    },
+    {
+      "date": "2015-08-01",
+      "job_leavers": 0.4931,
+      "not_on_temporary_layoff": 1.9272,
+      "on_temporary_layoff": 0.6006,
+      "entrants": 2.0449
+    },
+    {
+      "date": "2015-09-01",
+      "job_leavers": 0.497,
+      "not_on_temporary_layoff": 1.8886,
+      "on_temporary_layoff": 0.5851,
+      "entrants": 2.0844
+    },
+    {
+      "date": "2015-10-01",
+      "job_leavers": 0.4995,
+      "not_on_temporary_layoff": 1.9075,
+      "on_temporary_layoff": 0.6344,
+      "entrants": 2.0602
+    },
+    {
+      "date": "2015-11-01",
+      "job_leavers": 0.4973,
+      "not_on_temporary_layoff": 1.9084,
+      "on_temporary_layoff": 0.5703,
+      "entrants": 2.1046
+    },
+    {
+      "date": "2015-12-01",
+      "job_leavers": 0.5157,
+      "not_on_temporary_layoff": 1.818,
+      "on_temporary_layoff": 0.5828,
+      "entrants": 2.1027
+    },
+    {
+      "date": "2016-01-01",
+      "job_leavers": 0.4865,
+      "not_on_temporary_layoff": 1.709,
+      "on_temporary_layoff": 0.5288,
+      "entrants": 2.0843
+    },
+    {
+      "date": "2016-02-01",
+      "job_leavers": 0.4822,
+      "not_on_temporary_layoff": 1.7379,
+      "on_temporary_layoff": 0.6014,
+      "entrants": 2.0587
+    },
+    {
+      "date": "2016-03-01",
+      "job_leavers": 0.5334,
+      "not_on_temporary_layoff": 1.8357,
+      "on_temporary_layoff": 0.5786,
+      "entrants": 2.0354
+    },
+    {
+      "date": "2016-04-01",
+      "job_leavers": 0.5398,
+      "not_on_temporary_layoff": 1.9341,
+      "on_temporary_layoff": 0.5574,
+      "entrants": 2.0014
+    },
+    {
+      "date": "2016-05-01",
+      "job_leavers": 0.5001,
+      "not_on_temporary_layoff": 1.7766,
+      "on_temporary_layoff": 0.5769,
+      "entrants": 1.9542
+    },
+    {
+      "date": "2016-06-01",
+      "job_leavers": 0.5196,
+      "not_on_temporary_layoff": 1.6777,
+      "on_temporary_layoff": 0.7077,
+      "entrants": 1.9929
+    },
+    {
+      "date": "2016-07-01",
+      "job_leavers": 0.5207,
+      "not_on_temporary_layoff": 1.7369,
+      "on_temporary_layoff": 0.6125,
+      "entrants": 1.9329
+    },
+    {
+      "date": "2016-08-01",
+      "job_leavers": 0.5597,
+      "not_on_temporary_layoff": 1.7222,
+      "on_temporary_layoff": 0.6173,
+      "entrants": 1.961
+    },
+    {
+      "date": "2016-09-01",
+      "job_leavers": 0.5773,
+      "not_on_temporary_layoff": 1.7707,
+      "on_temporary_layoff": 0.6618,
+      "entrants": 1.9673
+    },
+    {
+      "date": "2016-10-01",
+      "job_leavers": 0.5996,
+      "not_on_temporary_layoff": 1.6998,
+      "on_temporary_layoff": 0.6441,
+      "entrants": 1.9836
+    },
+    {
+      "date": "2016-11-01",
+      "job_leavers": 0.5931,
+      "not_on_temporary_layoff": 1.6789,
+      "on_temporary_layoff": 0.5454,
+      "entrants": 1.9122
+    },
+    {
+      "date": "2016-12-01",
+      "job_leavers": 0.5542,
+      "not_on_temporary_layoff": 1.6176,
+      "on_temporary_layoff": 0.6432,
+      "entrants": 1.8957
+    },
+    {
+      "date": "2017-01-01",
+      "job_leavers": 0.5432,
+      "not_on_temporary_layoff": 1.6539,
+      "on_temporary_layoff": 0.6503,
+      "entrants": 1.8544
+    },
+    {
+      "date": "2017-02-01",
+      "job_leavers": 0.5017,
+      "not_on_temporary_layoff": 1.6633,
+      "on_temporary_layoff": 0.6218,
+      "entrants": 1.8329
+    },
+    {
+      "date": "2017-03-01",
+      "job_leavers": 0.4946,
+      "not_on_temporary_layoff": 1.6317,
+      "on_temporary_layoff": 0.5989,
+      "entrants": 1.7466
+    },
+    {
+      "date": "2017-04-01",
+      "job_leavers": 0.4777,
+      "not_on_temporary_layoff": 1.6508,
+      "on_temporary_layoff": 0.5856,
+      "entrants": 1.7375
+    },
+    {
+      "date": "2017-05-01",
+      "job_leavers": 0.4917,
+      "not_on_temporary_layoff": 1.6162,
+      "on_temporary_layoff": 0.5329,
+      "entrants": 1.7555
+    },
+    {
+      "date": "2017-06-01",
+      "job_leavers": 0.5,
+      "not_on_temporary_layoff": 1.5463,
+      "on_temporary_layoff": 0.5706,
+      "entrants": 1.6493
+    },
+    {
+      "date": "2017-07-01",
+      "job_leavers": 0.463,
+      "not_on_temporary_layoff": 1.4614,
+      "on_temporary_layoff": 0.6294,
+      "entrants": 1.7244
+    },
+    {
+      "date": "2017-08-01",
+      "job_leavers": 0.4994,
+      "not_on_temporary_layoff": 1.5257,
+      "on_temporary_layoff": 0.6296,
+      "entrants": 1.7181
+    },
+    {
+      "date": "2017-09-01",
+      "job_leavers": 0.4648,
+      "not_on_temporary_layoff": 1.5074,
+      "on_temporary_layoff": 0.5598,
+      "entrants": 1.7097
+    },
+    {
+      "date": "2017-10-01",
+      "job_leavers": 0.4629,
+      "not_on_temporary_layoff": 1.4622,
+      "on_temporary_layoff": 0.567,
+      "entrants": 1.6556
+    },
+    {
+      "date": "2017-11-01",
+      "job_leavers": 0.477,
+      "not_on_temporary_layoff": 1.3813,
+      "on_temporary_layoff": 0.6147,
+      "entrants": 1.7306
+    },
+    {
+      "date": "2017-12-01",
+      "job_leavers": 0.4485,
+      "not_on_temporary_layoff": 1.4427,
+      "on_temporary_layoff": 0.5893,
+      "entrants": 1.6283
+    },
+    {
+      "date": "2018-01-01",
+      "job_leavers": 0.4468,
+      "not_on_temporary_layoff": 1.4679,
+      "on_temporary_layoff": 0.522,
+      "entrants": 1.6412
+    },
+    {
+      "date": "2018-02-01",
+      "job_leavers": 0.4784,
+      "not_on_temporary_layoff": 1.4526,
+      "on_temporary_layoff": 0.5359,
+      "entrants": 1.6306
+    },
+    {
+      "date": "2018-03-01",
+      "job_leavers": 0.5362,
+      "not_on_temporary_layoff": 1.399,
+      "on_temporary_layoff": 0.53,
+      "entrants": 1.5679
+    },
+    {
+      "date": "2018-04-01",
+      "job_leavers": 0.4964,
+      "not_on_temporary_layoff": 1.3581,
+      "on_temporary_layoff": 0.5316,
+      "entrants": 1.6554
+    },
+    {
+      "date": "2018-05-01",
+      "job_leavers": 0.527,
+      "not_on_temporary_layoff": 1.2864,
+      "on_temporary_layoff": 0.5005,
+      "entrants": 1.5212
+    },
+    {
+      "date": "2018-06-01",
+      "job_leavers": 0.4913,
+      "not_on_temporary_layoff": 1.315,
+      "on_temporary_layoff": 0.585,
+      "entrants": 1.5739
+    },
+    {
+      "date": "2018-07-01",
+      "job_leavers": 0.5131,
+      "not_on_temporary_layoff": 1.3016,
+      "on_temporary_layoff": 0.5297,
+      "entrants": 1.4519
+    },
+    {
+      "date": "2018-08-01",
+      "job_leavers": 0.5462,
+      "not_on_temporary_layoff": 1.2124,
+      "on_temporary_layoff": 0.5233,
+      "entrants": 1.4926
+    },
+    {
+      "date": "2018-09-01",
+      "job_leavers": 0.4535,
+      "not_on_temporary_layoff": 1.2234,
+      "on_temporary_layoff": 0.5164,
+      "entrants": 1.5344
+    },
+    {
+      "date": "2018-10-01",
+      "job_leavers": 0.4459,
+      "not_on_temporary_layoff": 1.2509,
+      "on_temporary_layoff": 0.5221,
+      "entrants": 1.5547
+    },
+    {
+      "date": "2018-11-01",
+      "job_leavers": 0.4354,
+      "not_on_temporary_layoff": 1.2387,
+      "on_temporary_layoff": 0.5386,
+      "entrants": 1.5341
+    },
+    {
+      "date": "2018-12-01",
+      "job_leavers": 0.5098,
+      "not_on_temporary_layoff": 1.3204,
+      "on_temporary_layoff": 0.4755,
+      "entrants": 1.5888
+    },
     {
       "date": "2019-01-01",
       "job_leavers": 0.4952,
