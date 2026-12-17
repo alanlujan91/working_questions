@@ -23,7 +23,7 @@ def _ensure_venv():
     """`python3 -m editor` from the repo root works without activating the venv: re-exec inside editor/.venv if needed."""
     import importlib.util, os
     venv_py = Path(__file__).resolve().parent / ".venv" / "bin" / "python"
-    if importlib.util.find_spec("markdown_it") is None or importlib.util.find_spec("yaml") is None:
+    if importlib.util.find_spec("markdown_it") is None or importlib.util.find_spec("yaml") is None or importlib.util.find_spec("PIL") is None:
         if venv_py.exists() and Path(sys.executable).resolve() != venv_py.resolve():
             os.execv(str(venv_py), [str(venv_py), "-m", "editor", *sys.argv[1:]])
         sys.exit("Missing dependencies. One-time setup:  python3 -m venv editor/.venv && editor/.venv/bin/pip install -r editor/requirements.txt")

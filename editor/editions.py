@@ -170,8 +170,14 @@ def redirect_html(month: str) -> str:
 def latest_root_html(html: str) -> str:
     """The newest edition's page re-homed one directory up, at public/releases/<slug>/, so a reader's URL for "the latest" never contains a month.
     Every site-level path in a published page starts with ../../../ (releases/<slug>/<YYYY-MM>/); from the slug folder it is ../../.
+    Rewrites og:url to the slug root while keeping og:image pointing at the dated folder's og.png?v=<hash> for cache busting.
     data-edition-root tells editions.js the page lives at the slug root (its edition links go down into month folders, its index.json is one level up)."""
     html = re.sub(r'((?:href|src)=")\.\./\.\./\.\./', r'\1../../', html)
+    html = re.sub(
+        r'(<meta\s+property="og:url"\s+content="https://workingmacro\.org/(?:releases|questions)/[^/]+/)(?:\d{4}-\d{2}(?:-\d{2})?)/(index\.html|library\.html)?(")',
+        lambda m: m.group(1) + (m.group(2) if m.group(2) == "library.html" else "") + m.group(3),
+        html,
+    )
     return html.replace('data-edition-kind=', 'data-edition-root="1" data-edition-kind=', 1)
 
 

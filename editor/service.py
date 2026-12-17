@@ -9,7 +9,7 @@ import shutil
 import threading
 from pathlib import Path
 
-from . import frontmatter, assemble, editions, questions, registry
+from . import frontmatter, assemble, editions, questions, registry, social
 from .adapters.base import BuildError, CollectionAdapter
 from .story import Chart, directive_text, parse
 
@@ -126,6 +126,53 @@ def render_files(page, text: str, out_dir: Path, mode: str = "draft", refs: dict
         asset_href = vendor_href = ed_info = None
         home = assemble.relhome(out_dir)
     index = None
+    fm = frontmatter.split(text)[0] if question else {}       # the title and answer this text carries (a frozen edition carries its own)
+    q_entry = next((e for e in questions.load(content_root) if e["slug"] == page.route.split("/")[-1]), None) if question else None
+    answer = (fm.get("answer") or None) if "answer" in fm else ((q_entry or {}).get("answer") or None if question else None)   # the homepage's one-sentence answer, shown as the italic deck under the title
+    social_meta = lib_social_meta = ""
+    if published:
+        if question:
+            q_title = fm.get("title") or page.title
+            card_desc = answer or (q_entry or {}).get("summary")
+            png_bytes = social.render_question_card(q_title, card_desc, out_dir / "og.png")
+            img_url = social.image_url_with_version(f"questions/{slug}/{month}/og.png", png_bytes)
+            social_meta = social.meta_tags(
+                title=q_title,
+                description=card_desc or social.SITE_DESCRIPTION,
+                url=f"{social.SITE_URL}questions/{slug}/{month}/",
+                image_url=img_url,
+                image_alt=q_title,
+                og_type="article",
+            )
+        else:
+            heading = assemble.page_heading(page, r["meta"])
+            coll = next(iter(r["builds"]))
+            build_dir = ADAPTERS[coll].build_dir(r["builds"][coll])
+            resolved_specs = {occ: res["spec"] for occ, res in r["resolved"].items() if res.get("status") == "built" and isinstance(res.get("spec"), dict)}
+            stats = social.extract_release_stats(slug, build_dir, resolved_specs)
+            pub_stamp = r["meta"].get("published_at")
+            updated_label = ""
+            if pub_stamp:
+                d = assemble._date(pub_stamp)
+                updated_label = f"Updated {d:%B} {d.day}, {d.year}"
+            png_bytes = social.render_release_card(heading, stats, updated_label, out_dir / "og.png")
+            img_url = social.image_url_with_version(f"releases/{slug}/{month}/og.png", png_bytes)
+            social_meta = social.meta_tags(
+                title=heading,
+                description=social.release_description(stats, heading),
+                url=f"{social.SITE_URL}releases/{slug}/{month}/",
+                image_url=img_url,
+                image_alt=heading,
+                og_type="article",
+            )
+            lib_social_meta = social.meta_tags(
+                title=page.library_title,
+                description=f"All charts for {heading} on Working Macro.",
+                url=f"{social.SITE_URL}releases/{slug}/{month}/library.html",
+                image_url=img_url,
+                image_alt=heading,
+                og_type="article",
+            )
     # Library: neutral titles for every registered chart of the first collection that offers one (none => no library page).
     lib_coll = None if question else next((c for c in page.collections if getattr(ADAPTERS[c], "HAS_LIBRARY", False) and c in r["builds"]), None)   # question pages have no chartbook
     pairs = [("index.html", index)]
@@ -133,7 +180,8 @@ def render_files(page, text: str, out_dir: Path, mode: str = "draft", refs: dict
         ref = r["builds"][lib_coll]
         body = ADAPTERS[lib_coll].run_resolver(ref, [], root=ROOT, chartbook=True)["chartbook"]
         library = assemble.build_library(ref.public(), body, mode=mode, home_href=home, ver=ver, title=page.library_title, png_titles=png_titles, editor_page=page.id if editor_preview else None,
-                                         rehearsal=bool(r["meta"].get("rehearsal")), asset_href=asset_href, vendor_href=vendor_href, editions=ed_info and {**ed_info, "kind": "library.html"}, source=assemble.data_source(lib_coll))
+                                         rehearsal=bool(r["meta"].get("rehearsal")), asset_href=asset_href, vendor_href=vendor_href, editions=ed_info and {**ed_info, "kind": "library.html"}, source=assemble.data_source(lib_coll),
+                                         social_meta=lib_social_meta)
         pairs.insert(0, ("library.html", library))
     # Bundle the frozen build CSV so reader downloads also work on local file URLs.
     for placement in r["parsed"].charts:
@@ -141,10 +189,8 @@ def render_files(page, text: str, out_dir: Path, mode: str = "draft", refs: dict
         read_csv = getattr(ADAPTERS.get(placement.collection), "chart_csv", None)
         if read_csv and chart.get("status") == "built":
             chart["spec"]["csv"] = read_csv(r["builds"][placement.collection], placement.chart_id)
-    fm = frontmatter.split(text)[0] if question else {}       # the title and answer this text carries (a frozen edition carries its own)
-    answer = (fm.get("answer") or None) if "answer" in fm else (next((e.get("answer") for e in questions.load(content_root) if e["slug"] == page.route.split("/")[-1]), None) if question else None)   # the homepage's one-sentence answer, shown as the italic deck under the title
     index = assemble.build_briefing(page, r["parsed"], r["meta"], r["resolved"], answer=answer, page_title=fm.get("title") or None, source_lines=source_lines and not published, mode=mode, home_href=home, ver=ver, library_href="library.html" if lib_coll else None, library_label=page.library_title, png_titles=png_titles,
-                                    asset_href=asset_href, vendor_href=vendor_href, editions=ed_info and {**ed_info, "kind": "index.html"})
+                                    asset_href=asset_href, vendor_href=vendor_href, editions=ed_info and {**ed_info, "kind": "index.html"}, social_meta=social_meta)
     pairs[-1] = ("index.html", index)
     for name, content in pairs:   # entry file last: it is the commit point
         tmp = out_dir / f".{name}.tmp"
@@ -256,6 +302,8 @@ def _activate(stage: Path, public_root: Path, month_dir: Path, ver: str, record:
         if library.is_file():
             shutil.copyfile(library, backup)
         _atomic_copy(stage / "library.html", library)
+    if (stage / "og.png").is_file():
+        _atomic_copy(stage / "og.png", month_dir / "og.png")
     try:
         _atomic_copy(stage / "index.html", month_dir / "index.html")
     except OSError:
@@ -428,6 +476,7 @@ def rebuild_site(pages: dict, public_root: Path | None = None, content_root: Pat
     import tempfile
     from .adapters.base import BuildRef, verify_hashes
     public_root = public_root or ROOT / "public"
+    social.ensure_site_card(public_root)
     jobs = []
     for page in pages.values():
         slug = editions.page_slug(page)

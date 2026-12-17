@@ -255,7 +255,8 @@ def _fmt(ymd: str | None) -> str:
     return date_label(ymd) if ymd else ""
 
 
-def archive_html(index: dict) -> str:
+def archive_html(index: dict, public_root: Path | None = None) -> str:
+    from . import social
     esc = html.escape
     rows = sorted(index["questions"], key=lambda q: (q["last_published_at"] or q["first_published"], q["slug"]), reverse=True)    # newest first
     visible = [q for q in rows if not (q["status"] == "draft" and not q["latest"])]
@@ -283,8 +284,15 @@ def archive_html(index: dict) -> str:
             if counts.get(cid):
                 tab_btns.append(f'<button type="button" role="tab" class="q-tab" data-cat="{esc(cid, quote=True)}" aria-selected="false">{esc(label)}<span class="tab-n">{counts[cid]}</span></button>')
         tabs_html = f'<div class="q-tabs" id="qtabs" role="tablist" aria-label="Question topics">{"".join(tab_btns)}</div>'
+    social_meta = social.meta_tags(
+        title="All questions · Working Macro",
+        description="Ongoing briefings on the U.S. economic debates that matter right now.",
+        url=f"{social.SITE_URL}questions/",
+        image_url=social.site_image_url(public_root),
+        image_alt=social.SITE_NAME,
+    )
     return ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            '<title>All questions · Working Macro</title><link rel="stylesheet" href="../site/theme.css?v=8"><link rel="stylesheet" href="../site/questions.css?v=2"></head>\n'
+            f'<title>All questions · Working Macro</title>{social_meta}<link rel="stylesheet" href="../site/theme.css?v=8"><link rel="stylesheet" href="../site/questions.css?v=2"></head>\n'
             '<body><header class="site"><div class="wrap"><a class="brand" href="../index.html"><img class="brand-mark" src="../site/mike-workbench.png?v=3" width="72" height="53" alt=""><span class="brand-name">Working Macro</span></a>'
             '<nav class="site-nav" aria-label="Site"><a href="index.html" aria-current="page">Questions</a><a href="../index.html#t-monthly">Releases</a><a href="../index.html#t-lab">Data Viz</a><a href="../calendar/index.html">Calendar</a><a href="../about/index.html">About</a></nav></div></header>'
             '<main class="wrap archive"><h1>All questions</h1>'
@@ -313,7 +321,7 @@ def write_index(public_root: Path, content_root: Path | None = None, titles: dic
             page = qdir / q["slug"] / q["latest"] / "index.html"
             _atomic(qdir / q["slug"] / "index.html", latest_root_html(page.read_text()) if page.is_file() else _redirect(q["latest"]))
     _write_index_files(qdir, index)
-    _atomic(qdir / "index.html", archive_html(index))
+    _atomic(qdir / "index.html", archive_html(index, public_root))
     from . import llms
     llms.write(public_root)
     return index
@@ -353,7 +361,7 @@ def select_homepage(entries, selected, public_root, content_root=None):
         if q["slug"] in by_slug:
             q.update(by_slug[q["slug"]])
     index["current"] = selected
-    _atomic(public_root / "questions/index.html", archive_html(index))
+    _atomic(public_root / "questions/index.html", archive_html(index, public_root))
     _write_index_files(public_root / "questions", index)
     _atomic(homepage, updated)
     save(entries, content_root)

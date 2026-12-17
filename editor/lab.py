@@ -118,12 +118,25 @@ def render_page(piece: dict, assets_ver: str) -> str:
 
 
 def _stage_files(piece: dict, staging: Path, page: str, ver: str, date: str, published_at: str) -> dict:
-    """Write one complete version (page, piece.js/css, data, optional thumbnail, lab.json) into `staging`. Returns the record."""
+    """Write one complete version (page, piece.js/css, data, optional thumbnail, og.png, lab.json) into `staging`. Returns the record."""
+    from . import social
     (staging / "data").mkdir(parents=True)
-    (staging / "index.html").write_text(page)
     for name in ("piece.js", "piece.css"): shutil.copyfile(piece["src"] / name, staging / name)
     for name in piece["files"] + ["PROVENANCE.md"]: shutil.copyfile(piece["src"] / "data" / name, staging / "data" / name)
-    if piece["thumbnail"]: shutil.copyfile(piece["src"] / piece["thumbnail"], staging / "thumb.png")
+    thumb_src = (piece["src"] / piece["thumbnail"]) if piece["thumbnail"] else None
+    if thumb_src: shutil.copyfile(thumb_src, staging / "thumb.png")
+    png_bytes = social.render_lab_card(piece["title"], piece["description"], thumb_src, staging / "og.png")
+    rel_dir = f"lab/{piece['slug']}" if piece["layout"] == "single" else f"lab/{piece['slug']}/{date}"
+    meta_block = social.meta_tags(
+        title=piece["title"],
+        description=piece["description"],
+        url=f"{social.SITE_URL}{rel_dir}/",
+        image_url=social.image_url_with_version(f"{rel_dir}/og.png", png_bytes),
+        image_alt=piece["title"],
+        og_type="article",
+        include_description_meta=('name="description"' not in page),
+    )
+    (staging / "index.html").write_text(social.inject_meta(page, meta_block))
     record = {"slug": piece["slug"], "title": piece["title"], "description": piece["description"], "date": date, "published_at": published_at, "data_mode": piece["mode"],
               "thumbnail": "thumb.png" if piece["thumbnail"] else None, "assets": ver,
               "data": {n: sha256(staging / "data" / n) for n in piece["files"]}}
@@ -172,20 +185,36 @@ ASSET_REF = re.compile(r"assets/[0-9a-f]{10}/")
 
 
 def rebuild(public_root: Path) -> list:
-    """Repoint every published Lab version's page at the current site-level public/assets/<hash>/ (the one rebuild-site keeps), then rewrite the redirects and picker.
-    Only the shared theme path changes: a version's piece, data and thumbnail are never touched, so a published version's content stays frozen while its styling follows the site
+    """Repoint every published Lab version's page at the current site-level public/assets/<hash>/ (the one rebuild-site keeps), refresh its og.png/social tags, then rewrite the redirects and picker.
+    Only the shared theme path and social metadata change: a version's piece, data and thumbnail are never touched, so a published version's content stays frozen while its styling follows the site
     (the page is repointed at the current shared assets, because rebuild-site deletes the assets no page references). A public root without a lab folder is left alone. Returns the versions repointed."""
-    from . import assemble
+    from . import assemble, social
     labdir = public_root / "lab"
     if not labdir.is_dir(): return []
     ver = assemble.copy_assets(public_root, shared=True)
     done = []
     for d in sorted(p for p in labdir.iterdir() if p.is_dir() and not p.name.startswith(".")):
+        single = _is_single(d)
         for v, vdir in _version_dirs(d):
             page = vdir / "index.html"; text = page.read_text(); new = ASSET_REF.sub(f"assets/{ver}/", text)
+            rec = json.loads((vdir / "lab.json").read_text())
+            thumb_path = (vdir / rec["thumbnail"]) if rec.get("thumbnail") else None
+            png_bytes = social.render_lab_card(rec["title"], rec["description"], thumb_path, vdir / "og.png")
+            rel_dir = f"lab/{d.name}" if single else f"lab/{d.name}/{v}"
+            meta_block = social.meta_tags(
+                title=rec["title"],
+                description=rec["description"],
+                url=f"{social.SITE_URL}{rel_dir}/",
+                image_url=social.image_url_with_version(f"{rel_dir}/og.png", png_bytes),
+                image_alt=rec["title"],
+                og_type="article",
+                include_description_meta=('name="description"' not in social._OG_BLOCK_RE.sub("", new)),
+            )
+            new = social.inject_meta(new, meta_block)
             if new != text:
                 _atomic(page, new)
-                rec = json.loads((vdir / "lab.json").read_text()); rec["assets"] = ver; _atomic(vdir / "lab.json", json.dumps(rec, indent=2) + "\n")
+                if rec.get("assets") != ver:
+                    rec["assets"] = ver; _atomic(vdir / "lab.json", json.dumps(rec, indent=2) + "\n")
                 done.append(f"{d.name}/{v}" if vdir != d else d.name)
     write_index(public_root)
     return done
@@ -232,7 +261,8 @@ def _redirect(latest: str) -> str:
             f'<body><p><a href="{latest}/index.html">Latest version: {latest}</a></p></body></html>\n')
 
 
-def picker_html(pieces: list) -> str:
+def picker_html(pieces: list, public_root: Path | None = None) -> str:
+    from . import social
     esc = html.escape
     cards = []
     for p in pieces:
@@ -243,8 +273,15 @@ def picker_html(pieces: list) -> str:
         cards.append(f'<li class="piece-card"><a href="{href}">{thumb}<span class="piece-title">{esc(p["title"])}</span></a>'
                      f'<p>{esc(p["description"])}</p><p class="meta">Published {esc(p["date"])}</p></li>')
     body = f'<ul class="piece-list">{"".join(cards)}</ul>' if cards else "<p>No pieces published yet.</p>"
+    social_meta = social.meta_tags(
+        title="Data Visualization Lab · Working Macro",
+        description="Interactive U.S. macroeconomic visualizations and data tools by Mike Konczal.",
+        url=f"{social.SITE_URL}lab/",
+        image_url=social.site_image_url(public_root),
+        image_alt=social.SITE_NAME,
+    )
     return ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            '<title>Data Visualization Lab</title><link rel="stylesheet" href="../site/theme.css?v=8"><link rel="stylesheet" href="../site/lab.css"></head>\n'
+            f'<title>Data Visualization Lab</title>{social_meta}<link rel="stylesheet" href="../site/theme.css?v=8"><link rel="stylesheet" href="../site/lab.css"></head>\n'
             '<body><main class="wrap lab-index"><p class="back"><a href="../index.html">Working Macro</a></p><h1>Data Visualization Lab</h1>'
             f'{body}</main></body></html>\n')
 
@@ -254,7 +291,7 @@ def write_index(public_root: Path) -> list:
     pieces = published_pieces(public_root)
     for p in pieces:
         if p["layout"] != "single": _atomic(public_root / "lab" / p["slug"] / "index.html", _redirect(p["versions"][0]))
-    _atomic(public_root / "lab" / "index.html", picker_html([p for p in pieces if p.get("listed", True)]))
+    _atomic(public_root / "lab" / "index.html", picker_html([p for p in pieces if p.get("listed", True)], public_root))
     from . import llms
     llms.write(public_root)
     return pieces

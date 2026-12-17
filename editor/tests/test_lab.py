@@ -214,7 +214,7 @@ class CompletedFertilityContentTests(unittest.TestCase):
             self.assertNotRegex(p.name, r"(?i)tracker")
             if p.is_file() and p.suffix in (".html", ".js", ".css", ".yml", ".md", ".json", ".csv"):
                 t = p.read_text(); self.assertNotRegex(t, r"(?i)tracker", str(p))
-                if p.suffix in (".html", ".js", ".css"): self.assertNotRegex(t, r"https?://(?!doi\.org|www\.w3\.org/2000/svg)", f"{p}: external URL (no CDN)")
+                if p.suffix in (".html", ".js", ".css"): self.assertNotRegex(t, r"https?://(?!doi\.org|www\.w3\.org/2000/svg|workingmacro\.org/)", f"{p}: external URL (no CDN)")
         home = (ROOT / "public" / "index.html").read_text()
         self.assertIn('href="lab/', home); self.assertNotIn("On hold", home)
 

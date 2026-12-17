@@ -315,13 +315,13 @@ def _related_briefings(page, home_href: str) -> str:
     return '<p class="related-briefings"><span>Related briefings:</span> ' + " &middot; ".join(links) + "</p>"
 
 
-def _shell(*, title, body, ver, mode, home_href, footer, scripts, rehearsal=False, asset_href=None, vendor_href=None, libs=True, editions=None) -> str:
+def _shell(*, title, body, ver, mode, home_href, footer, scripts, rehearsal=False, asset_href=None, vendor_href=None, libs=True, editions=None, social_meta: str = "") -> str:
     banner = ('<div class="banner rehearsal">DRAFT preview, not reviewed or published.' + (" REHEARSAL data: a practice pull, not a release vintage." if rehearsal else "") + "</div>") if mode != "published" else ""
     robots = '<meta name="robots" content="noindex">' if mode != "published" else ""
     a = asset_href or f"assets/{ver}"          # draft: assets next to the page; published: the site-level public/assets/<hash>/
     v = vendor_href or a                       # published pages load d3 and Plot straight from public/site/vendor/
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{robots}'
-            f'<title>{esc(title)}</title><link rel="stylesheet" href="{a}/theme.css"><link rel="stylesheet" href="{a}/style.css"></head><body>{banner}'
+            f'<title>{esc(title)}</title>{social_meta}<link rel="stylesheet" href="{a}/theme.css"><link rel="stylesheet" href="{a}/style.css"></head><body>{banner}'
             f'<header class="site"{edition_attrs(editions)}><div class="wrap"><a class="brand" href="{esc(home_href)}"><img class="brand-mark" src="{a}/mike-workbench.png" width="72" height="53" alt=""><span class="brand-name">Working Macro</span></a>{_site_nav(home_href)}{edition_select(editions)}'
             f'</div></header><main class="wrap">{body}</main>'
             + (f'<footer class="site"><div class="wrap">{footer}</div></footer>' if footer else '')
@@ -422,7 +422,7 @@ def _extract_footnotes(blocks):
 
 
 def build_briefing(page, parsed: Parsed, meta: dict, resolved: dict, *, mode: str, home_href: str, ver: str, library_href: str = "library.html", library_label: str = "All graphics", png_titles=None,
-                   asset_href=None, vendor_href=None, editions=None, answer=None, page_title=None, source_lines=False) -> str:
+                   asset_href=None, vendor_href=None, editions=None, answer=None, page_title=None, source_lines=False, social_meta: str = "") -> str:
     """meta: {"reference_month","build_id","run_id","edition_id","edition_status","built_at"}; resolved: occurrence -> result.
     source_lines (the editor's in-page edit view only, never published): each top-level prose element carries data-src="<first>-<last>", its
     1-based line range in story.md, and a question's title and answer carry data-fm="title" / data-fm="answer"."""
@@ -503,15 +503,15 @@ def build_briefing(page, parsed: Parsed, meta: dict, resolved: dict, *, mode: st
     else:
         footer = data + (f"Edition {ed}. " if mode == "published" else "") + tail
     return _shell(title=page_title or page_heading(page, meta), body=body, ver=ver, mode=mode, home_href=home_href,
-                  footer=footer, scripts=MOUNT_JS, rehearsal=bool(meta.get("rehearsal")), asset_href=asset_href, vendor_href=vendor_href, editions=editions)
+                  footer=footer, scripts=MOUNT_JS, rehearsal=bool(meta.get("rehearsal")), asset_href=asset_href, vendor_href=vendor_href, editions=editions, social_meta=social_meta)
 
 
-def build_library(meta, body, *, mode, home_href, ver, title="All graphics", rehearsal=False, png_titles=None, editor_page=None, asset_href=None, vendor_href=None, editions=None, source="BLS"):
+def build_library(meta, body, *, mode, home_href, ver, title="All graphics", rehearsal=False, png_titles=None, editor_page=None, asset_href=None, vendor_href=None, editions=None, source="BLS", social_meta: str = ""):
     footer = f"Data: {esc(source)}. Build <code>{esc(meta['build_id'])}</code> (reference {esc(meta['reference_month'])})."
     editor_script = (f'<script src="/static/editor/png-title.js" data-editor-page="{esc(editor_page)}"></script>' if editor_page else "")
     back = '<p class="back-to-briefing"><a href="index.html">&larr; Back to briefing</a></p>'
     return _shell(title=title, body=back + body, ver=ver, mode=mode, home_href=home_href,
-                  footer=footer, scripts=editor_script + f'<script id="png-titles" type="application/json">{_json(png_titles or {})}</script>' + MOUNT_JS + f'<script src="{asset_href or f"assets/{ver}"}/chartbook.js"></script>', rehearsal=rehearsal, asset_href=asset_href, vendor_href=vendor_href, editions=editions)
+                  footer=footer, scripts=editor_script + f'<script id="png-titles" type="application/json">{_json(png_titles or {})}</script>' + MOUNT_JS + f'<script src="{asset_href or f"assets/{ver}"}/chartbook.js"></script>', rehearsal=rehearsal, asset_href=asset_href, vendor_href=vendor_href, editions=editions, social_meta=social_meta)
 
 
 def relhome(out_dir: Path) -> str:

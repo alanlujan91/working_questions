@@ -196,17 +196,26 @@ def _add_heading_ids(rendered_html: str) -> str:
     return re.sub(r"<h2>(.*?)</h2>", repl, rendered_html)
 
 
-def render(markdown_text: str, title: str | None = None) -> str:
+def render(markdown_text: str, title: str | None = None, public_root: Path | None = None) -> str:
+    from . import social
     parsed_title, body_md = split(markdown_text)
     heading = " ".join(str(title if title is not None else parsed_title).split()) or TITLE
     body = _add_heading_ids(render_prose(body_md))
     has_task_model = f"<p>{TASK_MODEL_MARKER}</p>" in body
     if has_task_model:
         body = body.replace(f"<p>{TASK_MODEL_MARKER}</p>", TASK_MODEL_HTML)
+    social_meta = social.meta_tags(
+        title=heading,
+        description="About Working Macro, Mike Konczal's desk for U.S. macroeconomic data and analysis.",
+        url=f"{social.SITE_URL}about/",
+        image_url=social.site_image_url(public_root),
+        image_alt=social.SITE_NAME,
+    )
     return (
         '<!doctype html>\n<html lang="en"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
         f'<title>{html.escape(heading)}</title>'
+        f'{social_meta}'
         '<link rel="stylesheet" href="../site/theme.css?v=8"><link rel="stylesheet" href="../site/about.css?v=3"></head>\n'
         '<body><header class="site"><div class="wrap"><a class="brand" href="../index.html"><img class="brand-mark" src="../site/mike-workbench.png?v=3" width="72" height="53" alt=""><span class="brand-name">Working Macro</span></a>'
         '<nav class="site-nav" aria-label="Site"><a href="../questions/index.html">Questions</a><a href="../index.html#t-monthly">Releases</a><a href="../index.html#t-lab">Data Viz</a><a href="../calendar/index.html">Calendar</a><a href="index.html" aria-current="page">About</a></nav></div></header>'
@@ -228,7 +237,7 @@ def publish(root: Path = ROOT) -> Path:
     out = root / OUTPUT
     out.parent.mkdir(parents=True, exist_ok=True)
     tmp = out.with_name(out.name + ".tmp")
-    tmp.write_text(render(text), encoding="utf-8")
+    tmp.write_text(render(text, public_root=root / "public"), encoding="utf-8")
     os.replace(tmp, out)          # atomic: a failed render never leaves a half-written page
     return out
 
