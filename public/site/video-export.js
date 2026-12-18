@@ -924,7 +924,11 @@
 
     var dlBtn = el("button", { type: "button", class: "vd-primary", text: "Download video" });
     var replayBtn = el("button", { type: "button", class: "vd-btn", text: "Replay" });
+    var buttonsWrap = el("div", { class: "vd-buttons" }, [dlBtn, replayBtn]);
     var statusEl = el("p", { class: "vd-status", role: "status", "aria-live": "polite" });
+    var readyExport = null;
+    var shareReadyBtn = null;
+    var saveFileBtn = null;
 
     var timeOut = el("span", { text: defaultTotal.toFixed(1) });
     var scrubInput = el("input", { type: "range", min: "0", max: String(defaultTotal), step: "0.0333", value: String(defaultTotal) });
@@ -951,7 +955,7 @@
       ]),
       creditLbl,
       safeWrap,
-      el("div", { class: "vd-buttons" }, [dlBtn, replayBtn]),
+      buttonsWrap,
       statusEl,
       scrubWrap
     ]);
@@ -1008,36 +1012,98 @@
       state.rafId = global.requestAnimationFrame(tick);
     }
 
+    function triggerBlobDownload(blob, filename) {
+      var url = URL.createObjectURL(blob);
+      var a = doc.createElement("a");
+      a.href = url;
+      a.download = filename;
+      doc.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
+      statusEl.textContent = "Saved " + filename + " (" + (blob.size / 1e6).toFixed(1) + " MB).";
+    }
+
+    function clearReadyExport(clearStatus) {
+      if (!readyExport && !shareReadyBtn && !saveFileBtn) return;
+      readyExport = null;
+      if (shareReadyBtn) { shareReadyBtn.remove(); shareReadyBtn = null; }
+      if (saveFileBtn) { saveFileBtn.remove(); saveFileBtn = null; }
+      dlBtn.hidden = false;
+      if (clearStatus) statusEl.textContent = "";
+    }
+
+    function showReadyExport(entry) {
+      clearReadyExport(false);
+      readyExport = entry;
+      shareReadyBtn = el("button", { type: "button", class: "vd-share-primary", text: "Share video", "data-vd-action": "share" });
+      saveFileBtn = el("button", { type: "button", class: "vd-btn", text: "Save file", "data-vd-action": "save-file" });
+      buttonsWrap.insertBefore(shareReadyBtn, replayBtn);
+      buttonsWrap.insertBefore(saveFileBtn, replayBtn);
+      dlBtn.hidden = true;
+
+      shareReadyBtn.addEventListener("click", async function () {
+        if (!readyExport) return;
+        var current = readyExport;
+        shareReadyBtn.disabled = true;
+        try {
+          await global.navigator.share({ files: [current.file] });
+          statusEl.textContent = "Opened the share sheet for " + current.filename + ".";
+        } catch (shareErr) {
+          if (shareErr && shareErr.name === "AbortError") {
+            statusEl.textContent = "Share canceled. Tap Share video to try again, or Save file.";
+          } else {
+            triggerBlobDownload(current.blob, current.filename);
+            clearReadyExport(false);
+          }
+        } finally {
+          if (shareReadyBtn) shareReadyBtn.disabled = false;
+        }
+      });
+
+      saveFileBtn.addEventListener("click", function () {
+        if (!readyExport) return;
+        triggerBlobDownload(readyExport.blob, readyExport.filename);
+      });
+    }
+
     titleInput.addEventListener("input", function () {
       state.title = titleInput.value;
       if (typeof opts.onTitleChange === "function") opts.onTitleChange(state.title);
+      clearReadyExport(true);
       refresh();
     });
     subtitleInput.addEventListener("input", function () {
       state.subtitle = subtitleInput.value;
       if (typeof opts.onSubtitleChange === "function") opts.onSubtitleChange(state.subtitle);
+      clearReadyExport(true);
       refresh();
     });
     swWrap.addEventListener("change", function (ev) {
       if (ev.target && ev.target.value) {
         state.bg = ev.target.value;
+        clearReadyExport(true);
         refresh();
       }
     });
     customColor.addEventListener("input", function () {
       state.bg = customColor.value;
       swRadios.forEach(function (r) { r.checked = false; });
+      clearReadyExport(true);
       refresh();
     });
     fmtRadios.forEach(function (f) {
       f.radio.addEventListener("change", function () {
         if (f.radio.checked) {
           state.format = f.radio.value;
+          clearReadyExport(true);
           refresh();
         }
       });
     });
     function syncTiming(commitInputs) {
+      var prevDraw = state.drawDuration;
+      var prevHold = state.holdDuration;
       var rawDraw = drawInput.value.trim();
       var rawHold = holdInput.value.trim();
       if (commitInputs) {
@@ -1053,6 +1119,9 @@
           state.holdDuration = clampInt(rawHold, MIN_HOLD_SEC, MAX_HOLD_SEC, state.holdDuration);
         }
       }
+      if (state.drawDuration !== prevDraw || state.holdDuration !== prevHold) {
+        clearReadyExport(true);
+      }
       state.duration = state.drawDuration + state.holdDuration;
       totalOut.textContent = state.duration + "s total";
       if (!state.playing) state.now = state.duration;
@@ -1065,7 +1134,7 @@
     holdInput.addEventListener("change", function () { syncTiming(true); });
     drawInput.addEventListener("blur", function () { syncTiming(true); });
     holdInput.addEventListener("blur", function () { syncTiming(true); });
-    creditCb.addEventListener("change", function () { state.credit = creditCb.checked; refresh(); });
+    creditCb.addEventListener("change", function () { state.credit = creditCb.checked; clearReadyExport(true); refresh(); });
     safeCb.addEventListener("change", function () { state.safeOverlay = safeCb.checked; refresh(); });
     scrubInput.addEventListener("input", function () {
       state.playing = false;
@@ -1080,6 +1149,7 @@
     dialog.addEventListener("close", function () {
       state.playing = false;
       if (state.rafId) global.cancelAnimationFrame(state.rafId);
+      clearReadyExport(false);
       dialog.remove();
       if (opts.triggerBtn && opts.triggerBtn.focus) opts.triggerBtn.focus();
     });
@@ -1095,6 +1165,7 @@
         return;
       }
       syncTiming(true);
+      clearReadyExport(false);
       dlBtn.disabled = true;
       statusEl.textContent = "Loading video encoder…";
       try {
@@ -1147,29 +1218,32 @@
         };
         global.MacroDeskVideo._lastExport = info;
 
-        var phone = global.matchMedia && global.matchMedia("(pointer: coarse)").matches;
+        var phone = Boolean(global.matchMedia && global.matchMedia("(pointer: coarse)").matches);
         var file = typeof File === "function" ? new File([blob], filename, { type: "video/mp4" }) : null;
-        if (phone && file && global.navigator && global.navigator.canShare && global.navigator.canShare({ files: [file] })) {
+        var canShareFile = Boolean(
+          phone &&
+          file &&
+          global.navigator &&
+          typeof global.navigator.share === "function" &&
+          global.navigator.canShare &&
+          global.navigator.canShare({ files: [file] })
+        );
+        if (canShareFile) {
           try {
             await global.navigator.share({ files: [file] });
             statusEl.textContent = "Opened the share sheet for " + filename + ".";
             return;
           } catch (shareErr) {
+            showReadyExport({ file: file, blob: blob, filename: filename });
             if (shareErr && shareErr.name === "AbortError") {
-              statusEl.textContent = "Share canceled; nothing was saved.";
-              return;
+              statusEl.textContent = "Share canceled. Tap Share video to try again, or Save file.";
+            } else {
+              statusEl.textContent = "Video ready (" + (blob.size / 1e6).toFixed(1) + " MB). Tap Share video to open in Photos, TikTok, or other apps, or Save file.";
             }
+            return;
           }
         }
-        var url = URL.createObjectURL(blob);
-        var a = doc.createElement("a");
-        a.href = url;
-        a.download = filename;
-        doc.body.appendChild(a);
-        a.click();
-        a.remove();
-        setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
-        statusEl.textContent = "Saved " + filename + " (" + (blob.size / 1e6).toFixed(1) + " MB).";
+        triggerBlobDownload(blob, filename);
       } catch (err) {
         statusEl.textContent = (err && err.message === "no-avc")
           ? "This browser cannot encode H.264 video. Try current Chrome, Edge, or Safari."

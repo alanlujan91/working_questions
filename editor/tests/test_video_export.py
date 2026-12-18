@@ -162,6 +162,7 @@ def run():
         assert line_bytes[4:8] == b"ftyp", f"Line MP4 missing ftyp header: {line_bytes[:16]!r}"
         last_line = page.evaluate("() => window.MacroDeskVideo._lastExport")
         assert last_line["duration"] == 6 and last_line["drawDuration"] == 4 and last_line["holdDuration"] == 2, f"Unexpected _lastExport: {last_line}"
+        assert dlg.locator('button[data-vd-action="share"]').count() == 0, "Desktop export should not show mobile share button"
 
         dlg.locator("button.vd-close").click()
         dlg.wait_for(state="hidden", timeout=3000)
@@ -352,6 +353,172 @@ def run():
 run()
 """
 
+PLAYWRIGHT_MOBILE_SHARE_SCRIPT = r"""
+import json, sys
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+base_url = sys.argv[1]
+out_dir = Path(sys.argv[2])
+errors = []
+
+INIT_SCRIPT = '''
+(() => {
+  const origMatchMedia = window.matchMedia ? window.matchMedia.bind(window) : null;
+  window.matchMedia = function (q) {
+    if (q && q.indexOf("pointer: coarse") >= 0) {
+      return {
+        matches: true, media: q, onchange: null,
+        addListener() {}, removeListener() {},
+        addEventListener() {}, removeEventListener() {},
+        dispatchEvent() { return false; }
+      };
+    }
+    return origMatchMedia ? origMatchMedia(q) : {
+      matches: false, media: q, onchange: null,
+      addListener() {}, removeListener() {},
+      addEventListener() {}, removeEventListener() {},
+      dispatchEvent() { return false; }
+    };
+  };
+  window.__shareCalls = [];
+  window.__shareResults = [];
+  Object.defineProperty(navigator, "canShare", {
+    configurable: true,
+    value: function (data) {
+      return Boolean(data && data.files && data.files.length === 1);
+    }
+  });
+  Object.defineProperty(navigator, "share", {
+    configurable: true,
+    value: function (data) {
+      const file = data && data.files && data.files[0];
+      window.__shareCalls.push({
+        name: file ? file.name : null,
+        type: file ? file.type : null,
+        size: file ? file.size : 0
+      });
+      const next = window.__shareResults.length ? window.__shareResults.shift() : { ok: true };
+      if (next.ok) return Promise.resolve();
+      if (next.errorType === "DOMException") {
+        return Promise.reject(new DOMException(next.message || "share error", next.name || "NotAllowedError"));
+      }
+      return Promise.reject(new TypeError(next.message || "share unsupported"));
+    }
+  });
+})();
+'''
+
+def run():
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        context = browser.new_context(accept_downloads=True, viewport={"width": 390, "height": 844})
+        context.add_init_script(INIT_SCRIPT)
+        page = context.new_page()
+        page.on("pageerror", lambda err: errors.append(f"pageerror: {err}"))
+        page.on("console", lambda msg: errors.append(f"console.{msg.type}: {msg.text}") if msg.type == "error" else None)
+
+        downloads = []
+        page.on("download", lambda d: downloads.append(d))
+
+        page.goto(f"{base_url}/releases/jobs/index.html", wait_until="networkidle")
+        page.locator('button.fig-act-btn[data-fig-action="video"]').first.click()
+        dlg = page.locator("dialog.video-dialog[open]")
+        dlg.wait_for(state="visible", timeout=5000)
+
+        dlg.locator('input[name="vd-draw"]').fill("1")
+        dlg.locator('input[name="vd-draw"]').dispatch_event("change")
+        dlg.locator('input[name="vd-hold"]').fill("0")
+        dlg.locator('input[name="vd-hold"]').dispatch_event("change")
+
+        # Scenario A: gesture timeout -> Share video succeeds -> Save file works -> title edit invalidates
+        page.evaluate('''() => {
+            window.__shareCalls = [];
+            window.__shareResults = [
+                { ok: false, errorType: 'DOMException', name: 'NotAllowedError', message: 'gesture expired' },
+                { ok: true }
+            ];
+        }''')
+        dlg.locator("button.vd-primary").click()
+        share_btn = dlg.locator('button[data-vd-action="share"]')
+        save_btn = dlg.locator('button[data-vd-action="save-file"]')
+        share_btn.wait_for(state="visible", timeout=45000)
+        assert len(downloads) == 0, f"Expected no automatic download on gesture timeout, got {len(downloads)}"
+        assert save_btn.is_visible(), "Expected Save file button to be visible"
+        assert dlg.locator("button.vd-primary").is_hidden(), "Expected Download video button to be hidden"
+        status_a1 = dlg.locator(".vd-status").text_content() or ""
+        assert "Video ready" in status_a1, f"Unexpected status after timeout: {status_a1}"
+
+        share_btn.click()
+        page.wait_for_function("() => window.__shareCalls.length === 2", timeout=5000)
+        calls_a = page.evaluate("() => window.__shareCalls")
+        assert calls_a[1]["type"] == "video/mp4" and calls_a[1]["name"].endswith(".mp4") and calls_a[1]["size"] > 4096, f"Unexpected share call: {calls_a}"
+        status_a2 = dlg.locator(".vd-status").text_content() or ""
+        assert "Opened the share sheet for" in status_a2, f"Unexpected status after share tap: {status_a2}"
+
+        with page.expect_download(timeout=10000) as save_dl_info:
+            save_btn.click()
+        save_dl = save_dl_info.value
+        assert save_dl.suggested_filename.endswith(".mp4"), f"Expected .mp4, got {save_dl.suggested_filename}"
+        save_mp4 = out_dir / "mobile_save.mp4"
+        save_dl.save_as(str(save_mp4))
+        save_bytes = save_mp4.read_bytes()
+        assert len(save_bytes) > 4096 and save_bytes[4:8] == b"ftyp", "Invalid MP4 from Save file"
+
+        downloads.clear()
+        dlg.locator('input[name="vd-title"]').fill("Edited title")
+        dlg.locator('input[name="vd-title"]').dispatch_event("input")
+        assert share_btn.count() == 0 and save_btn.count() == 0, "Editing title should clear ready export buttons"
+        assert dlg.locator("button.vd-primary").is_visible(), "Editing title should restore Download video button"
+
+        # Scenario B: AbortError keeps ready export available
+        page.evaluate('''() => {
+            window.__shareCalls = [];
+            window.__shareResults = [
+                { ok: false, errorType: 'DOMException', name: 'AbortError', message: 'canceled' }
+            ];
+        }''')
+        dlg.locator("button.vd-primary").click()
+        share_btn.wait_for(state="visible", timeout=45000)
+        assert len(downloads) == 0, f"Expected no download on AbortError, got {len(downloads)}"
+        assert save_btn.is_visible(), "Expected Save file button on AbortError"
+        status_b = dlg.locator(".vd-status").text_content() or ""
+        assert "Share canceled" in status_b, f"Unexpected status on AbortError: {status_b}"
+
+        # Scenario C: fresh-tap navigator.share still fails with non-AbortError -> falls back to download
+        dlg.locator('input[name="vd-title"]').fill("Edited title 2")
+        dlg.locator('input[name="vd-title"]').dispatch_event("input")
+        assert dlg.locator("button.vd-primary").is_visible()
+        page.evaluate('''() => {
+            window.__shareCalls = [];
+            window.__shareResults = [
+                { ok: false, errorType: 'DOMException', name: 'NotAllowedError', message: 'gesture expired' },
+                { ok: false, errorType: 'TypeError', message: 'share unsupported' }
+            ];
+        }''')
+        dlg.locator("button.vd-primary").click()
+        share_btn.wait_for(state="visible", timeout=45000)
+        with page.expect_download(timeout=10000) as fb_dl_info:
+            share_btn.click()
+        fb_dl = fb_dl_info.value
+        assert fb_dl.suggested_filename.endswith(".mp4"), f"Expected .mp4, got {fb_dl.suggested_filename}"
+        fb_mp4 = out_dir / "mobile_fallback.mp4"
+        fb_dl.save_as(str(fb_mp4))
+        fb_bytes = fb_mp4.read_bytes()
+        assert len(fb_bytes) > 4096 and fb_bytes[4:8] == b"ftyp", "Invalid MP4 from fallback download"
+        dlg.locator("button.vd-primary").wait_for(state="visible", timeout=5000)
+        assert share_btn.count() == 0
+
+        assert not errors, f"Browser console/page errors: {errors}"
+        browser.close()
+        print(json.dumps({
+            "save_bytes": len(save_bytes),
+            "fallback_bytes": len(fb_bytes),
+        }))
+
+run()
+"""
+
 
 class _QuietHandler(http.server.SimpleHTTPRequestHandler):
     extensions_map = {
@@ -440,6 +607,31 @@ class VideoExportBrowserTests(unittest.TestCase):
             self.assertGreater(info["ces_mp4_bytes"], 4096)
             self.assertGreater(info["labor_mp4_bytes"], 4096)
             self.assertGreater(info["labor_share_mp4_bytes"], 4096)
+
+    def test_mobile_share_fallback_on_gesture_timeout(self):
+        py_bin = sys.executable
+        check = subprocess.run([py_bin, "-c", "import playwright"], capture_output=True)
+        if check.returncode != 0:
+            py_bin = shutil.which("python3") or ""
+            if not py_bin or subprocess.run([py_bin, "-c", "import playwright"], capture_output=True).returncode != 0:
+                raise unittest.SkipTest("Playwright not installed in .venv or python3")
+
+        base_url = f"http://127.0.0.1:{self.port}"
+        with tempfile.TemporaryDirectory() as tmpdir:
+            res = subprocess.run(
+                [py_bin, "-c", PLAYWRIGHT_MOBILE_SHARE_SCRIPT, base_url, tmpdir],
+                capture_output=True,
+                text=True,
+                timeout=120,
+            )
+            self.assertEqual(
+                res.returncode,
+                0,
+                f"Playwright mobile share fallback test failed:\nSTDOUT:\n{res.stdout}\nSTDERR:\n{res.stderr}",
+            )
+            info = json.loads(res.stdout.strip().splitlines()[-1])
+            self.assertGreater(info["save_bytes"], 4096)
+            self.assertGreater(info["fallback_bytes"], 4096)
 
 
 if __name__ == "__main__":
