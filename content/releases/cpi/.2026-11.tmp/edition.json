@@ -1,0 +1,16 @@
+{
+  "page": "cpi",
+  "collection": "cpi",
+  "state": "published",
+  "reference_month": "2026-11",
+  "first_published_at": "2026-12-10T13:34:55Z",
+  "published_at": "2026-12-18T14:55:19Z",
+  "run_id": "run-20261216T235806Z-ef9d",
+  "build_id": "build-20261218T145424Z-830e",
+  "edition_id": null,
+  "story_revision": "06c9c9fae5e0",
+  "assets": "489c1e1dc9",
+  "content_hash": "c5dfc7e17792a705fa8f9c15310c4a556f15265563fa1a6a343690c6071b8bb0",
+  "built_at": "2026-12-18T14:55:12Z",
+  "retrieved_at": "2026-12-16T23:58:06Z"
+}

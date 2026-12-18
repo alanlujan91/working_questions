@@ -1,8 +1,24 @@
-*(This is more AI-driven than the rest of the site for now.)*
+## Headline Growth
 
-## Where the Revisions Were
+Real GDP and real final sales to private domestic purchasers, quarterly growth at an annual rate, alongside the 2023-24 and 2025 averages.
 
-The second estimate pushed third-quarter real GDP growth up to a 4.3% annual rate, from 3.4% in the advance release. That turns a decent quarter into a strong one, especially against 2.2% in Q2. Income agrees: GDI grew 4.4%, putting the GDP/GDI average at 4.4% too. No earlier quarter's output components were revised.
+{{chart gdp/gdp-growth-overview}}
+
+The same two measures compared with a year earlier.
+
+{{chart gdp/gdp-yoy-growth}}
+
+## What Drove Growth
+
+Contributions to real GDP growth from consumption, investment, net exports, and government.
+
+{{chart gdp/gdp-contributions}}
+
+Contributions to real GDP growth from nonresidential investment, residential investment, and inventories.
+
+{{chart gdp/gdp-investment-components}}
+
+Coming out of the latest revisions, real GDP is still growing very strongly. Indeed, the second estimate pushed it up to a 4.3% annual rate, from 3.4% in the advance release. GDI grew 4.4%, putting the GDP/GDI average at 4.4% too. No earlier quarter's output components were revised.
 
 {{chart gdp/gdp-revisions-measures}}
 
@@ -19,8 +35,6 @@ The revisions come from two different sources. For consumer goods (+1.7 points n
 Intellectual property is the opposite case. Nominal spending barely moved, up 0.8 points. Instead, BEA cut its IP price index from +2.5% growth to a 1.6% decline, which by itself pushed real IP investment up 5.2 points. Across all of GDP, lower deflators explain roughly 0.4 of the 0.9-point revision.
 
 {{chart gdp/gdp-revisions-price-nominal}}
-
-Getting better spending data is one thing. Big swings in how BEA deflates software and IP are the piece to watch.
 
 ## Is This All AI?
 
@@ -47,23 +61,3 @@ So the revision (+0.37 points) accounts for all of the net 0.35-point contributi
 {{chart gdp/gdp-ai-net-contribution}}
 
 A few caveats apply. None of these lines cleanly isolate AI: software and info-processing equipment include ordinary business IT, and computer imports include household and non-AI purchases. The calculation is also a standard approximation of BEA's chain-weighted contributions (it matches BEA's published equipment and software numbers within a few hundredths of a point, though it isn't an official BEA series). And the big Q3 swings rest on numbers that get revised heavily: computer imports moved a quarter of a point between estimates, and the software price index moved almost nine points.
-
-## Headline Growth
-
-Real GDP and real final sales to private domestic purchasers, quarterly growth at an annual rate, alongside the 2023-24 and 2025 averages.
-
-{{chart gdp/gdp-growth-overview}}
-
-The same two measures compared with a year earlier.
-
-{{chart gdp/gdp-yoy-growth}}
-
-## What Drove Growth
-
-Contributions to real GDP growth from consumption, investment, net exports, and government.
-
-{{chart gdp/gdp-contributions}}
-
-Contributions to real GDP growth from nonresidential investment, residential investment, and inventories.
-
-{{chart gdp/gdp-investment-components}}

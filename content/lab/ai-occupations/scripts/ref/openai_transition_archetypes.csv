@@ -1,0 +1,924 @@
+occupation_name,occupation_code,archetype,human_necessity_category,estimated_2024_employment,labor_demand_elasticity
+Computer Systems Analysts,15-1211.00,Jobs that grow with AI,none,"248,900",1.15
+Computer Network Architects,15-1241.00,Jobs that grow with AI,none,"88,505",1.15
+Software Developers,15-1252.00,Jobs that grow with AI,none,"1,654,440",1.13
+Data Scientists,15-2051.00,Jobs that grow with AI,none,"77,813",1.12
+Computer and Information Research Scientists,15-1221.00,Jobs that grow with AI,none,"38,480",1.12
+Clinical Data Managers,15-2051.02,Jobs that grow with AI,none,"77,813",1.1
+Software Quality Assurance Analysts and Testers,15-1253.00,Jobs that grow with AI,none,"199,800",1.09
+Graphic Designers,27-1024.00,Jobs that grow with AI,none,"214,260",1.08
+Fundraisers,13-1131.00,Jobs that grow with AI,relational,"105,930",1.08
+Web Developers,15-1254.00,Jobs that grow with AI,none,"78,860",1.08
+Database Administrators,15-1242.00,Jobs that grow with AI,none,"73,180",1.08
+Film and Video Editors,27-4032.00,Jobs that grow with AI,none,"28,860",1.08
+Camera and Photographic Equipment Repairers,49-9061.00,Jobs with less immediate change,physical,"2,010",1.08
+Database Architects,15-1243.00,Jobs that grow with AI,none,"32,385",1.06
+Data Warehousing Specialists,15-1243.01,Jobs that grow with AI,none,"32,385",1.06
+Electro-Mechanical and Mechatronics Technologists and Technicians,17-3024.00,Jobs with less immediate change,physical,"7,340",1.06
+Robotics Technicians,17-3024.01,Jobs with less immediate change,physical,"7,340",1.06
+Industrial Engineers,17-2112.00,Jobs that grow with AI,none,"87,558",1.04
+Human Factors Engineers and Ergonomists,17-2112.01,Jobs that grow with AI,none,"87,558",1.04
+Validation Engineers,17-2112.02,Jobs that grow with AI,none,"87,558",1.04
+Manufacturing Engineers,17-2112.03,Jobs that grow with AI,none,"87,558",1.04
+Market Research Analysts and Marketing Specialists,13-1161.00,Jobs that grow with AI,none,"430,570",1.03
+Marketing Managers,11-2021.00,Jobs that grow with AI,none,"384,980",1.03
+Public Relations Specialists,27-3031.00,Jobs that grow with AI,relational,"280,590",1.03
+Logisticians,13-1081.00,Jobs that grow with AI,none,"78,547",1.03
+Logistics Engineers,13-1081.01,Jobs that grow with AI,none,"78,547",1.03
+Logistics Analysts,13-1081.02,Jobs that grow with AI,none,"78,547",1.03
+Web and Digital Interface Designers,15-1255.00,Jobs that grow with AI,none,"55,700",1.03
+Video Game Designers,15-1255.01,Jobs that grow with AI,none,"55,700",1.03
+Geographic Information Systems Technologists and Technicians,15-1299.02,Jobs at higher automation risk,none,"48,820",1.03
+Commercial and Industrial Designers,27-1021.00,Jobs that grow with AI,none,"30,250",1.03
+"Camera Operators, Television, Video, and Film",27-4031.00,Jobs that grow with AI,physical,"24,460",1.03
+Fashion Designers,27-1022.00,Jobs that grow with AI,none,"20,910",1.03
+Set and Exhibit Designers,27-1027.00,Jobs that grow with AI,none,"10,850",1.03
+Operations Research Analysts,15-2031.00,Jobs that grow with AI,none,"107,760",1.02
+Computer Hardware Engineers,17-2061.00,Jobs that grow with AI,none,"75,710",1.02
+Technical Writers,27-3042.00,Jobs that grow with AI,none,"55,530",1.02
+Credit Counselors,13-2071.00,Jobs that grow with AI,relational,"28,110",1.02
+Materials Engineers,17-2131.00,Jobs that grow with AI,none,"22,770",1.02
+Mechanical Engineering Technologists and Technicians,17-3027.00,Jobs that grow with AI,physical,"18,725",1.02
+Automotive Engineering Technicians,17-3027.01,Jobs that grow with AI,physical,"18,725",1.02
+"Agents and Business Managers of Artists, Performers, and Athletes",13-1011.00,Jobs that grow with AI,relational,"14,220",1.02
+Materials Scientists,19-2032.00,Jobs that grow with AI,none,"8,330",1.02
+Survey Researchers,19-3022.00,Jobs that grow with AI,none,"7,720",1.02
+"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",41-4012.00,Jobs that grow with AI,relational,"1,266,860",1.01
+Computer and Information Systems Managers,11-3021.00,Jobs that grow with AI,relational,"645,970",1.01
+Training and Development Specialists,13-1151.00,Jobs that grow with AI,relational,"436,610",1.01
+Financial and Investment Analysts,13-2051.00,Jobs that grow with AI,none,"340,580",1.01
+Business Continuity Planners,13-1199.04,Jobs that grow with AI,none,"282,050",1.01
+Sustainability Specialists,13-1199.05,Jobs that grow with AI,none,"282,050",1.01
+Security Management Specialists,13-1199.07,Jobs that grow with AI,none,"282,050",1.01
+Personal Financial Advisors,13-2052.00,Jobs that grow with AI,regulatory_accountability,"270,480",1.01
+"Medical Scientists, Except Epidemiologists",19-1042.00,Jobs that grow with AI,none,"156,300",1.01
+Computer Programmers,15-1251.00,Jobs that grow with AI,none,"109,870",1.01
+Chemists,19-2031.00,Jobs that grow with AI,none,"83,250",1.01
+Aerospace Engineers,17-2011.00,Jobs that grow with AI,none,"68,440",1.01
+Health Education Specialists,21-1091.00,Jobs that grow with AI,relational,"65,150",1.01
+Community Health Workers,21-1094.00,Jobs that grow with AI,relational,"60,730",1.01
+Training and Development Managers,11-3131.00,Jobs that grow with AI,relational,"44,960",1.01
+"Entertainment and Recreation Managers, Except Gambling",11-9072.00,Jobs that grow with AI,relational,"36,700",1.01
+Writers and Authors,27-3043.00,Jobs that grow with AI,none,"23,900",1.01
+"Poets, Lyricists and Creative Writers",27-3043.05,Jobs that grow with AI,none,"23,900",1.01
+Bioengineers and Biomedical Engineers,17-2031.00,Jobs that grow with AI,none,"21,860",1.01
+Statisticians,15-2041.00,Jobs that grow with AI,none,"14,900",1.01
+Biostatisticians,15-2041.01,Jobs that grow with AI,none,"14,900",1.01
+Food Scientists and Technologists,19-1012.00,Jobs that grow with AI,none,"14,370",1.01
+Neuropsychologists,19-3039.02,Jobs that grow with AI,regulatory_accountability,"8,895",1.01
+Clinical Neuropsychologists,19-3039.03,Jobs that grow with AI,regulatory_accountability,"8,895",1.01
+Political Scientists,19-3094.00,Jobs that grow with AI,none,"5,950",1.01
+Animal Scientists,19-1011.00,Jobs that grow with AI,none,"2,470",1.01
+Genetic Counselors,29-9092.00,Jobs that grow with AI,relational,"3,510",1
+Geographers,19-3092.00,Jobs that grow with AI,none,"1,380",1
+Search Marketing Strategists,13-1161.01,Jobs that grow with AI,none,"430,570",0.99
+Floral Designers,27-1023.00,Jobs with less immediate change,physical,"40,160",0.99
+Media Programming Directors,27-2012.03,Jobs that grow with AI,relational,"36,318",0.99
+Media Technical Directors/Managers,27-2012.05,Jobs that grow with AI,relational,"36,318",0.99
+Architectural and Civil Drafters,17-3011.00,Jobs that grow with AI,none,"109,550",0.98
+Sales Engineers,41-9031.00,Jobs that grow with AI,none,"56,690",0.98
+Mechanical Drafters,17-3013.00,Jobs that grow with AI,none,"39,900",0.98
+Landscape Architects,17-1012.00,Jobs that grow with AI,regulatory_accountability,"19,580",0.98
+Mechanical Engineers,17-2141.00,Jobs that grow with AI,none,"95,587",0.97
+Fuel Cell Engineers,17-2141.01,Jobs that grow with AI,none,"95,587",0.97
+Automotive Engineers,17-2141.02,Jobs that grow with AI,none,"95,587",0.97
+Electrical and Electronic Engineering Technologists and Technicians,17-3023.00,Jobs with less immediate change,physical,"92,710",0.97
+Clinical and Counseling Psychologists,19-3033.00,Jobs that grow with AI,regulatory_accountability,"72,190",0.97
+Audio and Video Technicians,27-4011.00,Jobs that grow with AI,physical,"70,080",0.97
+Soil and Plant Scientists,19-1013.00,Jobs that grow with AI,none,"16,600",0.97
+Agricultural Engineers,17-2021.00,Jobs that grow with AI,regulatory_accountability,"1,680",0.97
+"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",41-3091.00,Jobs that grow with AI,none,"1,189,330",0.96
+Management Analysts,13-1111.00,Jobs that grow with AI,relational,"893,900",0.96
+Health Informatics Specialists,15-1211.01,Jobs that grow with AI,none,"248,900",0.96
+Tutors,25-3041.00,Jobs that grow with AI,relational,"174,660",0.96
+Computer Network Support Specialists,15-1231.00,Jobs that grow with AI,none,"146,450",0.96
+Advertising Sales Agents,41-3011.00,Jobs that grow with AI,relational,"97,470",0.96
+Editors,27-3041.00,Jobs that grow with AI,none,"95,480",0.96
+Telecommunications Engineering Specialists,15-1241.01,Jobs that grow with AI,none,"88,505",0.96
+Public Relations Managers,11-2032.00,Jobs that grow with AI,relational,"76,060",0.96
+Tax Preparers,13-2082.00,Jobs that grow with AI,regulatory_accountability,"73,570",0.96
+Telemarketers,41-9041.00,Jobs at higher automation risk,none,"66,430",0.96
+Travel Agents,41-3041.00,Jobs at higher automation risk,none,"59,150",0.96
+"News Analysts, Reporters, and Journalists",27-3023.00,Jobs that grow with AI,relational,"41,550",0.96
+Special Effects Artists and Animators,27-1014.00,Jobs that grow with AI,none,"21,280",0.96
+Advertising and Promotions Managers,11-2011.00,Jobs that grow with AI,relational,"21,100",0.96
+Substance Abuse and Behavioral Disorder Counselors,21-1011.00,Jobs with less immediate change,relational,"220,190",0.95
+Speech-Language Pathologists,29-1127.00,Jobs with less immediate change,relational,"178,790",0.95
+Business Intelligence Analysts,15-2051.01,Jobs that grow with AI,none,"77,813",0.95
+Dietitians and Nutritionists,29-1031.00,Jobs that grow with AI,regulatory_accountability,"76,570",0.95
+"Electronics Engineers, Except Computer",17-2072.00,Jobs that grow with AI,none,"46,970",0.95
+Radio Frequency Identification Device Specialists,17-2072.01,Jobs that grow with AI,none,"46,970",0.95
+Cartographers and Photogrammetrists,17-1021.00,Jobs that grow with AI,none,"12,790",0.95
+Conservation Scientists,19-1031.00,Jobs with less immediate change,regulatory_accountability,"8,530",0.95
+Range Managers,19-1031.02,Jobs with less immediate change,regulatory_accountability,"8,530",0.95
+Park Naturalists,19-1031.03,Jobs with less immediate change,regulatory_accountability,"8,530",0.95
+Sales Managers,11-2022.00,Jobs that grow with AI,relational,"603,710",0.94
+"Purchasing Agents, Except Wholesale, Retail, and Farm Products",13-1023.00,Jobs at higher automation risk,none,"162,300",0.94
+Insurance Underwriters,13-2053.00,Jobs that grow with AI,regulatory_accountability,"107,820",0.94
+"Buyers and Purchasing Agents, Farm Products",13-1021.00,Jobs at higher automation risk,none,"162,300",0.93
+Non-Destructive Testing Specialists,17-3029.01,Jobs with less immediate change,physical,"32,205",0.93
+Photonics Technicians,17-3029.08,Jobs with less immediate change,physical,"32,205",0.93
+Chemical Engineers,17-2041.00,Jobs that grow with AI,regulatory_accountability,"20,330",0.93
+"Energy Engineers, Except Wind and Solar",17-2199.03,Jobs that grow with AI,regulatory_accountability,"18,844",0.93
+Mechatronics Engineers,17-2199.05,Jobs that grow with AI,regulatory_accountability,"18,844",0.93
+Microsystems Engineers,17-2199.06,Jobs that grow with AI,regulatory_accountability,"18,844",0.93
+Photonics Engineers,17-2199.07,Jobs that grow with AI,regulatory_accountability,"18,844",0.93
+Robotics Engineers,17-2199.08,Jobs that grow with AI,regulatory_accountability,"18,844",0.93
+Nanosystems Engineers,17-2199.09,Jobs that grow with AI,regulatory_accountability,"18,844",0.93
+Wind Energy Engineers,17-2199.10,Jobs that grow with AI,regulatory_accountability,"18,844",0.93
+Solar Energy Systems Engineers,17-2199.11,Jobs that grow with AI,regulatory_accountability,"18,844",0.93
+Zoologists and Wildlife Biologists,19-1023.00,Jobs that grow with AI,none,"16,920",0.93
+Environmental Engineering Technologists and Technicians,17-3025.00,Jobs that grow with AI,physical,"12,500",0.93
+"Geological Technicians, Except Hydrologic Technicians",19-4043.00,Jobs that will reorganize,physical,"9,710",0.93
+Economists,19-3011.00,Jobs that grow with AI,none,"7,940",0.93
+Environmental Economists,19-3011.01,Jobs that grow with AI,none,"7,940",0.93
+Hydrologic Technicians,19-4044.00,Jobs with less immediate change,physical,"2,940",0.93
+Civil Engineering Technologists and Technicians,17-3022.00,Jobs that grow with AI,physical,"62,130",0.92
+Agricultural Technicians,19-4012.00,Jobs that grow with AI,physical,"7,170",0.92
+Precision Agriculture Technicians,19-4012.01,Jobs that grow with AI,physical,"7,170",0.92
+Historians,19-3093.00,Jobs that grow with AI,none,"3,140",0.92
+Coaches and Scouts,27-2022.00,Jobs that grow with AI,relational,"250,940",0.91
+"Architects, Except Landscape and Naval",17-1011.00,Jobs that grow with AI,regulatory_accountability,"111,140",0.91
+Urban and Regional Planners,19-3051.00,Jobs that grow with AI,regulatory_accountability,"43,040",0.91
+Quality Control Analysts,19-4099.01,Jobs that grow with AI,none,"35,700",0.91
+Remote Sensing Technicians,19-4099.03,Jobs that grow with AI,none,"35,700",0.91
+Petroleum Engineers,17-2171.00,Jobs that grow with AI,none,"18,970",0.91
+Gambling and Sports Book Writers and Runners,39-3012.00,Jobs that grow with AI,regulatory_accountability,"7,600",0.91
+Mental Health Counselors,21-1014.00,Jobs with less immediate change,relational,"220,190",0.9
+Surveying and Mapping Technicians,17-3031.00,Jobs that grow with AI,physical,"56,720",0.88
+Electrical Engineers,17-2071.00,Jobs that grow with AI,regulatory_accountability,"188,790",0.87
+Chemical Technicians,19-4031.00,Jobs that grow with AI,physical,"55,640",0.87
+"Environmental Science and Protection Technicians, Including Health",19-4042.00,Jobs that grow with AI,regulatory_accountability,"39,390",0.87
+Environmental Engineers,17-2081.00,Jobs that grow with AI,regulatory_accountability,"37,950",0.87
+Forest and Conservation Technicians,19-4071.00,Jobs with less immediate change,physical,"31,080",0.87
+Electrical and Electronics Drafters,17-3012.00,Jobs that grow with AI,none,"20,020",0.87
+Bioinformatics Scientists,19-1029.01,Jobs that grow with AI,none,"14,928",0.87
+Molecular and Cellular Biologists,19-1029.02,Jobs that grow with AI,none,"14,928",0.87
+Geneticists,19-1029.03,Jobs that grow with AI,none,"14,928",0.87
+Biologists,19-1029.04,Jobs that grow with AI,none,"14,928",0.87
+Marine Engineers and Naval Architects,17-2121.00,Jobs that grow with AI,regulatory_accountability,"8,440",0.87
+Hydrologists,19-2043.00,Jobs that grow with AI,none,"5,720",0.87
+Industrial-Organizational Psychologists,19-3032.00,Jobs that grow with AI,regulatory_accountability,"1,050",0.87
+Physicists,19-2012.00,Jobs that grow with AI,none,"21,340",0.86
+Atmospheric and Space Scientists,19-2021.00,Jobs that grow with AI,none,"8,780",0.86
+Sociologists,19-3041.00,Jobs that grow with AI,none,"2,950",0.86
+Transportation Planners,19-3099.01,Jobs that grow with AI,none,"36,970",0.85
+Clinical Research Coordinators,11-9121.01,Jobs that grow with AI,regulatory_accountability,"33,623",0.85
+Social Science Research Assistants,19-4061.00,Jobs that grow with AI,none,"32,940",0.85
+Remote Sensing Scientists and Technologists,19-2099.01,Jobs that grow with AI,none,"22,580",0.85
+"Geoscientists, Except Hydrologists and Geographers",19-2042.00,Jobs that grow with AI,none,"22,510",0.85
+Foresters,19-1032.00,Jobs with less immediate change,physical,"9,650",0.85
+Aerospace Engineering and Operations Technologists and Technicians,17-3021.00,Jobs that grow with AI,physical,"9,060",0.85
+"Mining and Geological Engineers, Including Mining Safety Engineers",17-2151.00,Jobs that grow with AI,physical,"6,770",0.85
+Bioinformatics Technicians,15-2099.01,Jobs at higher automation risk,none,"4,660",0.85
+Biochemists and Biophysicists,19-1021.00,Jobs at higher automation risk,none,"34,520",0.83
+Nuclear Technicians,19-4051.00,Jobs with less immediate change,physical,"2,995",0.83
+Nuclear Monitoring Technicians,19-4051.02,Jobs with less immediate change,physical,"2,995",0.83
+"Educational, Guidance, and Career Counselors and Advisors",21-1012.00,Jobs that will reorganize,relational,"342,350",0.82
+Online Merchants,13-1199.06,Jobs at higher automation risk,none,"282,050",0.82
+Supply Chain Managers,11-3071.04,Jobs that will reorganize,regulatory_accountability,"106,500",0.82
+Librarians and Media Collections Specialists,25-4022.00,Jobs that will reorganize,none,"131,830",0.81
+Purchasing Managers,11-3061.00,Jobs at higher automation risk,none,"81,240",0.81
+Interior Designers,27-1025.00,Jobs that will reorganize,none,"69,580",0.81
+School Psychologists,19-3034.00,Jobs that will reorganize,regulatory_accountability,"63,830",0.81
+Transportation Engineers,17-2051.01,Jobs that will reorganize,regulatory_accountability,"118,470",0.8
+Occupational Health and Safety Specialists,19-5011.00,Jobs that will reorganize,physical,"128,430",0.79
+Residential Advisors,39-9041.00,Jobs with less immediate change,relational,"82,810",0.79
+Forensic Science Technicians,19-4092.00,Jobs that will reorganize,regulatory_accountability,"19,450",0.79
+Calibration Technologists and Technicians,17-3028.00,Jobs with less immediate change,physical,"15,320",0.79
+Nuclear Engineers,17-2161.00,Jobs that will reorganize,regulatory_accountability,"14,740",0.79
+Food Science Technicians,19-4013.00,Jobs with less immediate change,none,"14,200",0.79
+Anthropologists and Archeologists,19-3091.00,Jobs that will reorganize,relational,"8,070",0.79
+Astronomers,19-2011.00,Jobs at higher automation risk,none,"1,560",0.79
+"Transportation, Storage, and Distribution Managers",11-3071.00,Jobs that will reorganize,regulatory_accountability,"106,500",0.78
+Interpreters and Translators,27-3091.00,Jobs at higher automation risk,none,"53,360",0.78
+Environmental Restoration Planners,19-2041.02,Jobs that will reorganize,regulatory_accountability,"21,233",0.77
+Industrial Engineering Technologists and Technicians,17-3026.00,Jobs that will reorganize,physical,"36,705",0.76
+Semiconductor Processing Technicians,51-9141.00,Jobs with less immediate change,physical,"32,150",0.76
+Fence Erectors,47-4031.00,Jobs with less immediate change,physical,"22,640",0.76
+"Electric Motor, Power Tool, and Related Repairers",49-2092.00,Jobs with less immediate change,physical,"16,570",0.76
+"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",51-6091.00,Jobs with less immediate change,physical,"14,900",0.76
+"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",51-6063.00,Jobs with less immediate change,physical,"14,530",0.76
+Bicycle Repairers,49-3091.00,Jobs with less immediate change,physical,"12,590",0.76
+Etchers and Engravers,51-9194.00,Jobs with less immediate change,physical,"8,390",0.76
+Geodetic Surveyors,17-1022.01,Jobs that will reorganize,regulatory_accountability,"26,540",0.74
+Photographic Process Workers and Processing Machine Operators,51-9151.00,Jobs at higher automation risk,none,"5,550",0.74
+Industrial Ecologists,19-2041.03,Jobs that will reorganize,regulatory_accountability,"21,233",0.73
+Fast Food and Counter Workers,35-3023.00,Jobs with less immediate change,physical,"1,890,465",0.72
+Baristas,35-3023.01,Jobs with less immediate change,physical,"1,890,465",0.72
+"Cooks, Fast Food",35-2011.00,Jobs with less immediate change,physical,"668,230",0.72
+Exercise Trainers and Group Fitness Instructors,39-9031.00,Jobs with less immediate change,physical,"303,620",0.72
+"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",51-4072.00,Jobs with less immediate change,physical,"154,820",0.72
+"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51-4081.00,Jobs with less immediate change,physical,"129,850",0.72
+Civil Engineers,17-2051.00,Jobs that will reorganize,regulatory_accountability,"118,470",0.72
+Cabinetmakers and Bench Carpenters,51-7011.00,Jobs with less immediate change,physical,"79,540",0.72
+Skincare Specialists,39-5094.00,Jobs with less immediate change,physical,"70,240",0.72
+"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51-4033.00,Jobs with less immediate change,physical,"70,110",0.72
+"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",51-7042.00,Jobs with less immediate change,physical,"63,350",0.72
+"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",47-3015.00,Jobs with less immediate change,physical,"43,640",0.72
+"Sawing Machine Setters, Operators, and Tenders, Wood",51-7041.00,Jobs with less immediate change,physical,"43,140",0.72
+Actors,27-2011.00,Jobs with less immediate change,physical,"38,800",0.72
+Musicians and Singers,27-2042.00,Jobs with less immediate change,physical,"38,350",0.72
+Home Appliance Repairers,49-9031.00,Jobs with less immediate change,physical,"31,940",0.72
+"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",51-9021.00,Jobs with less immediate change,physical,"28,550",0.72
+Solar Photovoltaic Installers,47-2231.00,Jobs with less immediate change,physical,"28,280",0.72
+Food Cooking Machine Operators and Tenders,51-3093.00,Jobs with less immediate change,physical,"27,660",0.72
+Travel Guides,39-7012.00,Jobs that will reorganize,physical,"24,505",0.72
+Upholsterers,51-6093.00,Jobs with less immediate change,physical,"20,990",0.72
+Animal Trainers,39-2011.00,Jobs with less immediate change,physical,"20,110",0.72
+Recreational Vehicle Service Technicians,49-3092.00,Jobs with less immediate change,physical,"18,710",0.72
+Taxi Drivers,53-3054.00,Jobs with less immediate change,physical,"17,510",0.72
+Furniture Finishers,51-7021.00,Jobs with less immediate change,physical,"14,230",0.72
+Tapers,47-2082.00,Jobs with less immediate change,physical,"12,500",0.72
+"Coil Winders, Tapers, and Finishers",51-2021.00,Jobs with less immediate change,none,"12,170",0.72
+Jewelers and Precious Stone and Metal Workers,51-9071.00,Jobs with less immediate change,physical,"11,710",0.72
+Gem and Diamond Workers,51-9071.06,Jobs with less immediate change,physical,"11,710",0.72
+Segmental Pavers,47-4091.00,Jobs with less immediate change,physical,"10,648",0.72
+"Fine Artists, Including Painters, Sculptors, and Illustrators",27-1013.00,Jobs with less immediate change,physical,"10,000",0.72
+"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",51-4022.00,Jobs with less immediate change,physical,"8,760",0.72
+"Pourers and Casters, Metal",51-4052.00,Jobs with less immediate change,physical,"5,830",0.72
+Craft Artists,27-1012.00,Jobs with less immediate change,physical,"4,370",0.72
+Floor Sanders and Finishers,47-2043.00,Jobs with less immediate change,physical,"4,140",0.72
+Fabric and Apparel Patternmakers,51-6092.00,Jobs at higher automation risk,none,"2,860",0.72
+"Cooks, Private Household",35-2013.00,Jobs with less immediate change,physical,900,0.72
+Timing Device Assemblers and Adjusters,51-2061.00,Jobs with less immediate change,physical,230,0.72
+Epidemiologists,19-1041.00,Jobs that will reorganize,regulatory_accountability,"11,460",0.71
+Recreation Workers,39-9032.00,Jobs with less immediate change,physical,"309,640",0.7
+Rehabilitation Counselors,21-1015.00,Jobs with less immediate change,relational,"88,930",0.7
+Speech-Language Pathology Assistants,31-9099.01,Jobs with less immediate change,physical,"51,825",0.7
+Chiropractors,29-1011.00,Jobs with less immediate change,physical,"37,630",0.7
+Lodging Managers,11-9081.00,Jobs that will reorganize,regulatory_accountability,"41,350",0.69
+"Environmental Scientists and Specialists, Including Health",19-2041.00,Jobs that will reorganize,regulatory_accountability,"21,233",0.69
+Retail Salespersons,41-2031.00,Jobs with less immediate change,physical,"3,800,250",0.68
+Customer Service Representatives,43-4051.00,Jobs at higher automation risk,none,"2,725,930",0.68
+"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",37-2011.00,Jobs with less immediate change,physical,"2,199,900",0.68
+Driver/Sales Workers,53-3031.00,Jobs that will reorganize,physical,"417,420",0.68
+Self-Enrichment Teachers,25-3021.00,Jobs that will reorganize,relational,"308,520",0.68
+Bakers,51-3011.00,Jobs with less immediate change,physical,"231,890",0.68
+Cost Estimators,13-1051.00,Jobs at higher automation risk,none,"219,530",0.68
+Information Security Analysts,15-1212.00,Jobs at higher automation risk,none,"179,430",0.68
+"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",41-4011.00,Jobs that will reorganize,relational,"146,965",0.68
+Solar Sales Representatives and Assessors,41-4011.07,Jobs that will reorganize,relational,"146,965",0.68
+Electrical and Electronic Equipment Assemblers,51-2022.00,Jobs with less immediate change,physical,"130,570",0.68
+Sewing Machine Operators,51-6031.00,Jobs with less immediate change,physical,"109,590",0.68
+Pest Control Workers,37-2021.00,Jobs with less immediate change,physical,"96,110",0.68
+Massage Therapists,31-9011.00,Jobs with less immediate change,physical,"96,040",0.68
+Demonstrators and Product Promoters,41-9011.00,Jobs with less immediate change,none,"64,770",0.68
+Art Directors,27-1011.00,Jobs that will reorganize,relational,"50,370",0.68
+Web Administrators,15-1299.01,Jobs at higher automation risk,none,"48,820",0.68
+Document Management Specialists,15-1299.03,Jobs at higher automation risk,none,"48,820",0.68
+Penetration Testers,15-1299.04,Jobs at higher automation risk,none,"48,820",0.68
+Information Security Engineers,15-1299.05,Jobs at higher automation risk,none,"48,820",0.68
+Digital Forensics Analysts,15-1299.06,Jobs at higher automation risk,none,"48,820",0.68
+Blockchain Engineers,15-1299.07,Jobs at higher automation risk,none,"48,820",0.68
+Computer Systems Engineers/Architects,15-1299.08,Jobs at higher automation risk,none,"48,820",0.68
+Information Technology Project Managers,15-1299.09,Jobs at higher automation risk,none,"48,820",0.68
+"Floor Layers, Except Carpet, Wood, and Hard Tiles",47-2042.00,Jobs with less immediate change,physical,"24,850",0.68
+Tour Guides and Escorts,39-7011.00,Jobs with less immediate change,physical,"24,505",0.68
+Motorboat Mechanics and Service Technicians,49-3051.00,Jobs with less immediate change,physical,"24,250",0.68
+Climate Change Policy Analysts,19-2041.01,Jobs that will reorganize,regulatory_accountability,"21,233",0.68
+Plasterers and Stucco Masons,47-2161.00,Jobs with less immediate change,physical,"20,880",0.68
+"Tailors, Dressmakers, and Custom Sewers",51-6052.00,Jobs with less immediate change,physical,"16,290",0.68
+Motorcycle Mechanics,49-3052.00,Jobs with less immediate change,physical,"14,010",0.68
+Hearing Aid Specialists,29-2092.00,Jobs with less immediate change,physical,"10,580",0.68
+"Electronic Equipment Installers and Repairers, Motor Vehicles",49-2096.00,Jobs with less immediate change,physical,"10,140",0.68
+Lighting Technicians,27-4015.00,Jobs with less immediate change,physical,"10,130",0.68
+Dancers,27-2031.00,Jobs with less immediate change,physical,"9,060",0.68
+"Molders, Shapers, and Casters, Except Metal and Plastic",51-9195.00,Jobs with less immediate change,physical,"8,688",0.68
+"Stone Cutters and Carvers, Manufacturing",51-9195.03,Jobs with less immediate change,physical,"8,688",0.68
+"Glass Blowers, Molders, Benders, and Finishers",51-9195.04,Jobs with less immediate change,physical,"8,688",0.68
+"Potters, Manufacturing",51-9195.05,Jobs with less immediate change,physical,"8,688",0.68
+"Arbitrators, Mediators, and Conciliators",23-1022.00,Jobs that will reorganize,regulatory_accountability,"7,860",0.68
+Musical Instrument Repairers and Tuners,49-9063.00,Jobs with less immediate change,physical,"5,730",0.68
+Models,41-9012.00,Jobs with less immediate change,physical,"5,350",0.68
+Proofreaders and Copy Markers,43-9081.00,Jobs at higher automation risk,none,"5,160",0.68
+"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",41-9091.00,Jobs with less immediate change,none,"4,590",0.68
+Mathematicians,Jobs that will reorganize,Jobs at higher automation risk,none,"2,220",0.68
+"Patternmakers, Metal and Plastic",51-4062.00,Jobs with less immediate change,physical,"1,570",0.68
+Paperhangers,47-2142.00,Jobs with less immediate change,physical,"1,520",0.68
+"Model Makers, Wood",51-7031.00,Jobs with less immediate change,physical,360,0.68
+Stockers and Order Fillers,53-7065.00,Jobs with less immediate change,physical,"2,779,530",0.67
+Heavy and Tractor-Trailer Truck Drivers,53-3032.00,Jobs with less immediate change,physical,"2,070,480",0.67
+"Laborers and Freight, Stock, and Material Movers, Hand",53-7062.00,Jobs with less immediate change,physical,"1,491,265",0.67
+Recycling and Reclamation Workers,53-7062.04,Jobs with less immediate change,physical,"1,491,265",0.67
+Industrial Truck and Tractor Operators,53-7051.00,Jobs with less immediate change,physical,"805,770",0.67
+"Packers and Packagers, Hand",53-7064.00,Jobs with less immediate change,physical,"601,440",0.67
+Amusement and Recreation Attendants,39-3091.00,Jobs with less immediate change,none,"371,590",0.67
+"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",51-4031.00,Jobs with less immediate change,physical,"174,430",0.67
+Bill and Account Collectors,43-3011.00,Jobs at higher automation risk,none,"165,020",0.67
+"Bus Drivers, Transit and Intercity",53-3052.00,Jobs with less immediate change,physical,"148,980",0.67
+Manicurists and Pedicurists,39-5092.00,Jobs with less immediate change,physical,"147,820",0.67
+Parking Attendants,53-6021.00,Jobs with less immediate change,physical,"134,650",0.67
+"Airline Pilots, Copilots, and Flight Engineers",53-2011.00,Jobs with less immediate change,physical,"99,300",0.67
+"Paper Goods Machine Setters, Operators, and Tenders",51-9196.00,Jobs with less immediate change,physical,"96,950",0.67
+"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",51-4021.00,Jobs with less immediate change,none,"65,700",0.67
+"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",51-9041.00,Jobs with less immediate change,physical,"57,310",0.67
+Tool and Die Makers,51-4111.00,Jobs with less immediate change,physical,"55,130",0.67
+"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",51-9012.00,Jobs with less immediate change,physical,"54,200",0.67
+Crane and Tower Operators,53-7021.00,Jobs with less immediate change,physical,"42,000",0.67
+Engine and Other Machine Assemblers,51-2031.00,Jobs with less immediate change,physical,"38,420",0.67
+"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",51-4122.00,Jobs with less immediate change,physical,"36,290",0.67
+Outdoor Power Equipment and Other Small Engine Mechanics,49-3053.00,Jobs with less immediate change,physical,"34,240",0.67
+"Coin, Vending, and Amusement Machine Servicers and Repairers",49-9091.00,Jobs with less immediate change,physical,"28,260",0.67
+Computer Numerically Controlled Tool Programmers,51-9162.00,Jobs at higher automation risk,none,"28,230",0.67
+"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",51-4023.00,Jobs with less immediate change,physical,"22,350",0.67
+Audiovisual Equipment Installers and Repairers,49-2097.00,Jobs with less immediate change,physical,"22,170",0.67
+"Chemistry Teachers, Postsecondary",25-1052.00,Jobs that will reorganize,relational,"20,390",0.67
+"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51-4034.00,Jobs with less immediate change,physical,"18,970",0.67
+Foundry Mold and Coremakers,51-4071.00,Jobs with less immediate change,physical,"12,720",0.67
+Fire-Prevention and Protection Engineers,17-2111.02,Jobs that will reorganize,regulatory_accountability,"11,610",0.67
+"Painting, Coating, and Decorating Workers",51-9123.00,Jobs with less immediate change,physical,"8,470",0.67
+Shoe and Leather Workers and Repairers,51-6041.00,Jobs with less immediate change,physical,"7,640",0.67
+Cooling and Freezing Equipment Operators and Tenders,51-9193.00,Jobs with less immediate change,physical,"6,590",0.67
+Animal Breeders,45-2021.00,Jobs with less immediate change,physical,"1,730",0.67
+Watch and Clock Repairers,49-9064.00,Jobs with less immediate change,physical,"1,300",0.67
+Farm Labor Contractors,13-1074.00,Jobs with less immediate change,regulatory_accountability,410,0.67
+Landscaping and Groundskeeping Workers,37-3011.00,Jobs with less immediate change,physical,"943,430",0.65
+"Inspectors, Testers, Sorters, Samplers, and Weighers",51-9061.00,Jobs that will reorganize,physical,"591,180",0.65
+"Painters, Construction and Maintenance",47-2141.00,Jobs with less immediate change,physical,"224,180",0.65
+Computer Numerically Controlled Tool Operators,51-9161.00,Jobs with less immediate change,physical,"176,950",0.65
+Printing Press Operators,51-5112.00,Jobs with less immediate change,physical,"145,110",0.65
+"Meeting, Convention, and Event Planners",13-1121.00,Jobs that will reorganize,relational,"134,670",0.65
+Gambling Dealers,39-3011.00,Jobs with less immediate change,physical,"82,980",0.65
+Security and Fire Alarm Systems Installers,49-2098.00,Jobs with less immediate change,physical,"81,510",0.65
+"Opticians, Dispensing",29-2081.00,Jobs that will reorganize,physical,"79,690",0.65
+Couriers and Messengers,43-5021.00,Jobs with less immediate change,physical,"71,920",0.65
+Photographers,27-4021.00,Jobs that will reorganize,physical,"51,230",0.65
+Nanotechnology Engineering Technologists and Technicians,17-3026.01,Jobs that will reorganize,physical,"36,705",0.65
+Acupuncturists,29-1291.00,Jobs with less immediate change,physical,"8,440",0.65
+Exercise Physiologists,29-1128.00,Jobs with less immediate change,physical,"8,110",0.65
+Orthodontists,29-1023.00,Jobs with less immediate change,physical,"5,150",0.65
+Prosthodontists,29-1024.00,Jobs with less immediate change,physical,760,0.65
+"Dispatchers, Except Police, Fire, and Ambulance",43-5032.00,Jobs at higher automation risk,none,"211,000",0.64
+"Career/Technical Education Teachers, Postsecondary",25-1194.00,Jobs that will reorganize,relational,"111,150",0.64
+"Art, Drama, and Music Teachers, Postsecondary",25-1121.00,Jobs that will reorganize,relational,"97,890",0.64
+"Maintenance and Repair Workers, General",49-9071.00,Jobs with less immediate change,physical,"1,531,700",0.63
+Security Guards,33-9032.00,Jobs with less immediate change,physical,"1,241,770",0.63
+Light Truck Drivers,53-3033.00,Jobs with less immediate change,physical,"994,410",0.63
+Maids and Housekeeping Cleaners,37-2012.00,Jobs with less immediate change,physical,"854,910",0.63
+Carpenters,47-2031.00,Jobs with less immediate change,physical,"697,740",0.63
+"Securities, Commodities, and Financial Services Sales Agents",41-3031.00,Jobs that grow with AI,regulatory_accountability,"472,300",0.86
+Packaging and Filling Machine Operators and Tenders,51-9111.00,Jobs with less immediate change,none,"383,860",0.63
+Paralegals and Legal Assistants,23-2011.00,Jobs at higher automation risk,none,"367,220",0.63
+Machinists,51-4041.00,Jobs with less immediate change,physical,"298,790",0.63
+Loan Officers,13-2072.00,Jobs that will reorganize,regulatory_accountability,"290,530",0.63
+Parts Salespersons,41-2022.00,Jobs at higher automation risk,none,"265,060",0.63
+Instructional Coordinators,25-9031.00,Jobs at higher automation risk,none,"210,850",0.63
+Merchandise Displayers and Window Trimmers,27-1026.00,Jobs with less immediate change,physical,"192,480",0.63
+Real Estate Sales Agents,41-9022.00,Jobs that will reorganize,regulatory_accountability,"190,600",0.63
+"Mobile Heavy Equipment Mechanics, Except Engines",49-3042.00,Jobs with less immediate change,physical,"180,270",0.63
+"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",51-9124.00,Jobs with less immediate change,physical,"159,500",0.63
+"Telecommunications Equipment Installers and Repairers, Except Line Installers",49-2022.00,Jobs with less immediate change,physical,"153,890",0.63
+Butchers and Meat Cutters,51-3021.00,Jobs with less immediate change,physical,"140,040",0.63
+Roofers,47-2181.00,Jobs with less immediate change,physical,"136,740",0.63
+Electromechanical Equipment Assemblers,51-2023.00,Jobs with less immediate change,physical,"130,570",0.63
+Water/Wastewater Engineers,17-2051.02,Jobs that will reorganize,regulatory_accountability,"118,470",0.63
+"Postal Service Mail Sorters, Processors, and Processing Machine Operators",43-5053.00,Jobs with less immediate change,physical,"111,930",0.63
+Telecommunications Line Installers and Repairers,49-9052.00,Jobs with less immediate change,physical,"98,360",0.63
+Drywall and Ceiling Tile Installers,47-2081.00,Jobs with less immediate change,physical,"82,900",0.63
+Financial Quantitative Analysts,13-2099.01,Jobs that will reorganize,none,"63,725",0.63
+"Fraud Examiners, Investigators and Analysts",13-2099.04,Jobs that will reorganize,none,"63,725",0.63
+"Maintenance Workers, Machinery",49-9043.00,Jobs with less immediate change,physical,"56,540",0.63
+Structural Metal Fabricators and Fitters,51-2041.00,Jobs with less immediate change,physical,"53,380",0.63
+Commercial Pilots,53-2012.00,Jobs with less immediate change,physical,"51,830",0.63
+Real Estate Brokers,41-9021.00,Jobs that will reorganize,regulatory_accountability,"49,590",0.63
+Cargo and Freight Agents,43-5011.00,Jobs at higher automation risk,none,"48,900",0.63
+Freight Forwarders,43-5011.01,Jobs at higher automation risk,none,"48,900",0.63
+Tree Trimmers and Pruners,37-3013.00,Jobs with less immediate change,physical,"47,870",0.63
+"Paving, Surfacing, and Tamping Equipment Operators",47-2071.00,Jobs with less immediate change,physical,"45,680",0.63
+Concierges,39-6012.00,Jobs that will reorganize,relational,"44,200",0.63
+Producers and Directors,27-2012.00,Jobs that will reorganize,relational,"36,318",0.63
+Talent Directors,27-2012.04,Jobs that will reorganize,relational,"36,318",0.63
+Appraisers of Personal and Business Property,13-2022.00,Jobs that will reorganize,regulatory_accountability,"24,564",0.63
+Weatherization Installers and Technicians,47-4099.03,Jobs with less immediate change,physical,"22,882",0.63
+Tire Builders,51-9197.00,Jobs with less immediate change,physical,"20,970",0.63
+Fiberglass Laminators and Fabricators,51-2051.00,Jobs with less immediate change,physical,"18,520",0.63
+Barbers,39-5011.00,Jobs with less immediate change,physical,"18,100",0.63
+Chemical Plant and System Operators,51-8091.00,Jobs with less immediate change,physical,"17,840",0.63
+"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",47-3011.00,Jobs with less immediate change,physical,"15,660",0.63
+Carpet Installers,47-2041.00,Jobs with less immediate change,physical,"14,980",0.63
+Continuous Mining Machine Operators,47-5041.00,Jobs with less immediate change,physical,"14,340",0.63
+"Rotary Drill Operators, Oil and Gas",47-5012.00,Jobs with less immediate change,physical,"13,090",0.63
+"Grinding and Polishing Workers, Hand",51-9022.00,Jobs with less immediate change,physical,"11,850",0.63
+Farm and Home Management Educators,25-9021.00,Jobs that will reorganize,relational,"10,260",0.63
+Stonemasons,47-2022.00,Jobs with less immediate change,physical,"8,750",0.63
+Costume Attendants,39-3092.00,Jobs with less immediate change,physical,"6,290",0.63
+"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51-4032.00,Jobs with less immediate change,physical,"5,310",0.63
+Choreographers,27-2032.00,Jobs with less immediate change,relational,"3,430",0.63
+"Makeup Artists, Theatrical and Performance",39-5091.00,Jobs with less immediate change,physical,"3,320",0.63
+"Model Makers, Metal and Plastic",51-4061.00,Jobs with less immediate change,physical,"3,230",0.63
+"Rock Splitters, Quarry",47-5051.00,Jobs with less immediate change,physical,"3,080",0.63
+"Sewers, Hand",51-6051.00,Jobs with less immediate change,physical,"2,240",0.63
+Terrazzo Workers and Finishers,47-2053.00,Jobs with less immediate change,physical,"1,450",0.63
+Team Assemblers,51-2092.00,Jobs with less immediate change,physical,"1,457,800",0.62
+Tire Repairers and Changers,49-3093.00,Jobs with less immediate change,physical,"106,620",0.62
+Millwrights,49-9044.00,Jobs with less immediate change,physical,"40,660",0.62
+Word Processors and Typists,43-9022.00,Jobs at higher automation risk,none,"36,030",0.62
+"Pressers, Textile, Garment, and Related Materials",51-6021.00,Jobs with less immediate change,physical,"26,830",0.62
+"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",51-4191.00,Jobs with less immediate change,physical,"14,590",0.62
+"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",51-9192.00,Jobs with less immediate change,none,"13,890",0.62
+"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",17-2111.00,Jobs that will reorganize,regulatory_accountability,"11,610",0.62
+"Textile Cutting Machine Setters, Operators, and Tenders",51-6062.00,Jobs with less immediate change,none,"8,960",0.62
+Helpers--Extraction Workers,47-5081.00,Jobs with less immediate change,physical,"6,720",0.62
+Textile Bleaching and Dyeing Machine Operators and Tenders,51-6061.00,Jobs with less immediate change,physical,"5,820",0.62
+"Tool Grinders, Filers, and Sharpeners",51-4194.00,Jobs with less immediate change,physical,"5,730",0.62
+"Layout Workers, Metal and Plastic",51-4192.00,Jobs with less immediate change,physical,"5,610",0.62
+Shoe Machine Operators and Tenders,51-6042.00,Jobs with less immediate change,none,"3,270",0.62
+Home Health Aides,31-1121.00,Jobs with less immediate change,physical,"1,994,070",0.61
+"Cooks, Restaurant",35-2014.00,Jobs with less immediate change,physical,"1,452,130",0.61
+Bartenders,35-3011.00,Jobs with less immediate change,physical,"745,610",0.61
+Electricians,47-2111.00,Jobs with less immediate change,physical,"742,580",0.61
+Automotive Service Technicians and Mechanics,49-3023.00,Jobs with less immediate change,physical,"688,840",0.61
+Counter and Rental Clerks,41-2021.00,Jobs at higher automation risk,none,"398,620",0.61
+Cleaners of Vehicles and Equipment,53-7061.00,Jobs with less immediate change,physical,"373,960",0.61
+"Property, Real Estate, and Community Association Managers",11-9141.00,Jobs that will reorganize,regulatory_accountability,"296,640",0.61
+"Hairdressers, Hairstylists, and Cosmetologists",39-5012.00,Jobs with less immediate change,physical,"295,460",0.61
+Animal Caretakers,39-2021.00,Jobs with less immediate change,physical,"277,300",0.61
+Laundry and Dry-Cleaning Workers,51-6011.00,Jobs with less immediate change,physical,"195,360",0.61
+Geothermal Technicians,49-9099.01,Jobs with less immediate change,physical,"183,690",0.61
+Food Batchmakers,51-3092.00,Jobs with less immediate change,physical,"171,660",0.61
+"Cooks, Short Order",35-2015.00,Jobs with less immediate change,physical,"150,420",0.61
+Veterinary Technologists and Technicians,29-2056.00,Jobs with less immediate change,physical,"131,320",0.61
+"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",37-1012.00,Jobs with less immediate change,physical,"124,130",0.61
+Veterinarians,29-1131.00,Jobs with less immediate change,physical,"80,630",0.61
+"Education and Childcare Administrators, Preschool and Daycare",11-9031.00,Jobs that will reorganize,regulatory_accountability,"71,620",0.61
+Marriage and Family Therapists,21-1013.00,Jobs with less immediate change,relational,"65,870",0.61
+Private Detectives and Investigators,33-9021.00,Jobs that will reorganize,regulatory_accountability,"38,700",0.61
+"Insulation Workers, Floor, Ceiling, and Wall",47-2131.00,Jobs with less immediate change,physical,"38,610",0.61
+Fundraising Managers,11-2033.00,Jobs that will reorganize,relational,"36,920",0.61
+Dental Laboratory Technicians,51-9081.00,Jobs with less immediate change,physical,"33,920",0.61
+"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",51-4193.00,Jobs with less immediate change,physical,"31,510",0.61
+Occupational Health and Safety Technicians,19-5012.00,Jobs with less immediate change,physical,"31,450",0.61
+Athletic Trainers,29-9091.00,Jobs with less immediate change,physical,"28,950",0.61
+Mechanical Door Repairers,49-9011.00,Jobs with less immediate change,physical,"27,970",0.61
+Helpers--Carpenters,47-3012.00,Jobs with less immediate change,physical,"24,610",0.61
+Broadcast Announcers and Radio Disc Jockeys,27-3011.00,Jobs at higher automation risk,none,"23,880",0.61
+Automotive Glass Installers and Repairers,49-3022.00,Jobs with less immediate change,physical,"18,940",0.61
+Recreational Therapists,29-1125.00,Jobs with less immediate change,physical,"15,060",0.61
+Audiologists,29-1181.00,Jobs that will reorganize,regulatory_accountability,"14,730",0.61
+Music Directors and Composers,27-2041.00,Jobs that will reorganize,relational,"12,330",0.61
+Art Therapists,29-1129.01,Jobs that will reorganize,relational,"9,660",0.61
+Music Therapists,29-1129.02,Jobs that will reorganize,relational,"9,660",0.61
+Desktop Publishers,43-9031.00,Jobs at higher automation risk,none,"4,000",0.61
+Motorboat Operators,53-5022.00,Jobs with less immediate change,physical,"2,380",0.61
+Construction Laborers,47-2061.00,Jobs with less immediate change,physical,"1,057,660",0.59
+Human Resources Specialists,13-1071.00,Jobs that will reorganize,regulatory_accountability,"917,460",0.59
+"Business Teachers, Postsecondary",25-1011.00,Jobs that will reorganize,relational,"81,780",0.59
+"Service Unit Operators, Oil and Gas",47-5013.00,Jobs with less immediate change,physical,"44,120",0.59
+"Psychology Teachers, Postsecondary",25-1066.00,Jobs that will reorganize,relational,"41,610",0.59
+Pipelayers,47-2151.00,Jobs with less immediate change,physical,"33,580",0.59
+"Earth Drillers, Except Oil and Gas",47-5023.00,Jobs with less immediate change,physical,"17,410",0.59
+"Political Science Teachers, Postsecondary",25-1065.00,Jobs that will reorganize,relational,"17,170",0.59
+"Social Work Teachers, Postsecondary",25-1113.00,Jobs that will reorganize,relational,"13,350",0.59
+"Radio, Cellular, and Tower Equipment Installers and Repairers",49-2021.00,Jobs with less immediate change,physical,"11,400",0.59
+Forest and Conservation Workers,45-4011.00,Jobs with less immediate change,physical,"5,630",0.59
+Cashiers,41-2011.00,Jobs that will reorganize,physical,"3,148,030",0.58
+First-Line Supervisors of Retail Sales Workers,41-1011.00,Jobs at higher automation risk,none,"1,113,160",0.58
+"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",25-9042.00,Jobs that will reorganize,relational,"687,650",0.58
+"First-Line Supervisors of Mechanics, Installers, and Repairers",49-1011.00,Jobs that will reorganize,regulatory_accountability,"600,680",0.58
+Dining Room and Cafeteria Attendants and Bartender Helpers,35-9011.00,Jobs with less immediate change,physical,"522,010",0.58
+Insurance Sales Agents,41-3021.00,Jobs that will reorganize,none,"469,480",0.58
+Operating Engineers and Other Construction Equipment Operators,47-2073.00,Jobs with less immediate change,physical,"469,270",0.58
+Industrial Machinery Mechanics,49-9041.00,Jobs with less immediate change,physical,"421,940",0.58
+"Claims Adjusters, Examiners, and Investigators",13-1031.00,Jobs at higher automation risk,none,"305,020",0.58
+Bus and Truck Mechanics and Diesel Engine Specialists,49-3031.00,Jobs with less immediate change,physical,"287,230",0.58
+Physical Therapists,29-1123.00,Jobs that will reorganize,physical,"248,630",0.58
+"Plumbers, Pipefitters, and Steamfitters",47-2152.00,Jobs with less immediate change,physical,"227,970",0.58
+Solar Thermal Installers and Technicians,47-2152.04,Jobs with less immediate change,physical,"227,970",0.58
+Chefs and Head Cooks,35-1011.00,Jobs with less immediate change,physical,"182,320",0.58
+First-Line Supervisors of Housekeeping and Janitorial Workers,37-1011.00,Jobs with less immediate change,physical,"174,660",0.58
+"Teaching Assistants, Postsecondary",25-9044.00,Jobs that will reorganize,relational,"155,010",0.58
+Sheet Metal Workers,47-2211.00,Jobs with less immediate change,physical,"117,470",0.58
+Biological Technicians,19-4021.00,Jobs that will reorganize,physical,"76,190",0.58
+Brickmasons and Blockmasons,47-2021.00,Jobs with less immediate change,physical,"53,520",0.58
+"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",25-3011.00,Jobs that will reorganize,relational,"36,260",0.58
+Surveyors,17-1022.00,Jobs that will reorganize,regulatory_accountability,"26,540",0.58
+"Insulation Workers, Mechanical",47-2132.00,Jobs with less immediate change,physical,"25,640",0.58
+Logging Equipment Operators,45-4022.00,Jobs with less immediate change,physical,"22,520",0.58
+Compensation and Benefits Managers,11-3111.00,Jobs that will reorganize,regulatory_accountability,"20,070",0.58
+"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",51-3091.00,Jobs with less immediate change,none,"19,500",0.58
+Locksmiths and Safe Repairers,49-9094.00,Jobs with less immediate change,physical,"15,550",0.58
+"Electrical and Electronics Installers and Repairers, Transportation Equipment",49-2093.00,Jobs with less immediate change,physical,"7,310",0.58
+"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",47-3014.00,Jobs with less immediate change,physical,"7,220",0.58
+Oral and Maxillofacial Surgeons,29-1022.00,Jobs with less immediate change,physical,"5,330",0.58
+Helpers--Roofers,47-3016.00,Jobs with less immediate change,physical,"5,170",0.58
+Manufactured Building and Mobile Home Installers,49-9095.00,Jobs with less immediate change,physical,"2,610",0.58
+Hoist and Winch Operators,53-7041.00,Jobs with less immediate change,physical,"2,480",0.58
+"Refractory Materials Repairers, Except Brickmasons",49-9045.00,Jobs with less immediate change,physical,"1,100",0.58
+"Substitute Teachers, Short-Term",25-3031.00,Jobs with less immediate change,relational,"481,300",0.57
+"Preschool Teachers, Except Special Education",25-2011.00,Jobs with less immediate change,physical,"445,080",0.57
+Chemical Equipment Operators and Tenders,51-9011.00,Jobs with less immediate change,physical,"127,410",0.57
+Riggers,49-9096.00,Jobs with less immediate change,physical,"24,190",0.57
+"Farmers, Ranchers, and Other Agricultural Managers",11-9013.00,Jobs with less immediate change,physical,"5,910",0.57
+Fallers,45-4021.00,Jobs with less immediate change,physical,"4,110",0.57
+"Rail Yard Engineers, Dinkey Operators, and Hostlers",53-4013.00,Jobs with less immediate change,physical,"3,300",0.57
+"Family and Consumer Sciences Teachers, Postsecondary",25-1192.00,Jobs that will reorganize,relational,"2,630",0.57
+Waiters and Waitresses,35-3031.00,Jobs with less immediate change,physical,"2,302,690",0.56
+Project Management Specialists,13-1082.00,Jobs that grow with AI,relational,"1,006,160",0.91
+Medical Assistants,31-9092.00,Jobs that will reorganize,physical,"793,460",0.56
+Computer User Support Specialists,15-1232.00,Jobs at higher automation risk,none,"697,210",0.56
+Medical and Health Services Managers,11-9111.00,Jobs that will reorganize,regulatory_accountability,"565,840",0.56
+"Welders, Cutters, Solderers, and Brazers",51-4121.00,Jobs with less immediate change,physical,"424,040",0.56
+Postal Service Mail Carriers,43-5052.00,Jobs with less immediate change,physical,"336,040",0.56
+Network and Computer Systems Administrators,15-1244.00,Jobs at higher automation risk,none,"318,570",0.56
+Shuttle Drivers and Chauffeurs,53-3053.00,Jobs with less immediate change,physical,"229,630",0.56
+Dental Hygienists,29-1292.00,Jobs with less immediate change,physical,"219,070",0.56
+"Interviewers, Except Eligibility and Loan",43-4111.00,Jobs at higher automation risk,none,"157,310",0.56
+"Meat, Poultry, and Fish Cutters and Trimmers",51-3022.00,Jobs with less immediate change,physical,"141,090",0.56
+Labor Relations Specialists,13-1075.00,Jobs that will reorganize,relational,"64,590",0.56
+Medical Equipment Repairers,49-9062.00,Jobs with less immediate change,physical,"60,830",0.56
+Glaziers,47-2121.00,Jobs with less immediate change,physical,"57,000",0.56
+Financial Risk Specialists,13-2054.00,Jobs at higher automation risk,none,"56,320",0.56
+"Cutting and Slicing Machine Setters, Operators, and Tenders",51-9032.00,Jobs with less immediate change,physical,"47,540",0.56
+Tile and Stone Setters,47-2044.00,Jobs with less immediate change,physical,"38,740",0.56
+Farm Equipment Mechanics and Service Technicians,49-3041.00,Jobs with less immediate change,physical,"36,880",0.56
+Print Binding and Finishing Workers,51-5113.00,Jobs with less immediate change,physical,"36,470",0.56
+Sailors and Marine Oilers,53-5011.00,Jobs with less immediate change,physical,"31,360",0.56
+"Graders and Sorters, Agricultural Products",45-2041.00,Jobs with less immediate change,none,"26,870",0.56
+Prepress Technicians and Workers,51-5111.00,Jobs at higher automation risk,none,"23,070",0.56
+Metal-Refining Furnace Operators and Tenders,51-4051.00,Jobs with less immediate change,physical,"20,330",0.56
+"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",51-9051.00,Jobs with less immediate change,physical,"16,160",0.56
+"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",51-4035.00,Jobs with less immediate change,physical,"13,810",0.56
+Museum Technicians and Conservators,25-4013.00,Jobs with less immediate change,physical,"13,070",0.56
+Sound Engineering Technicians,27-4014.00,Jobs that will reorganize,physical,"13,050",0.56
+"Pump Operators, Except Wellhead Pumpers",53-7072.00,Jobs with less immediate change,physical,"12,600",0.56
+"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",53-4022.00,Jobs with less immediate change,physical,"12,460",0.56
+"Derrick Operators, Oil and Gas",47-5011.00,Jobs with less immediate change,physical,"11,040",0.56
+Dermatologists,29-1213.00,Jobs that will reorganize,physical,"10,080",0.56
+Nurse Midwives,29-1161.00,Jobs with less immediate change,physical,"8,280",0.56
+"Disc Jockeys, Except Radio",27-2091.00,Jobs that will reorganize,relational,"8,170",0.56
+"Cutters and Trimmers, Hand",51-9031.00,Jobs with less immediate change,physical,"7,070",0.56
+Log Graders and Scalers,45-4023.00,Jobs that will reorganize,physical,"3,310",0.56
+Accountants and Auditors,13-2011.00,Jobs that will reorganize,regulatory_accountability,"1,448,290",0.55
+Nursing Assistants,31-1131.00,Jobs with less immediate change,physical,"1,388,430",0.55
+Food Preparation Workers,35-2021.00,Jobs with less immediate change,physical,"888,770",0.55
+"Child, Family, and School Social Workers",21-1021.00,Jobs with less immediate change,regulatory_accountability,"382,960",0.55
+Dental Assistants,31-9091.00,Jobs with less immediate change,physical,"375,430",0.55
+Nurse Practitioners,29-1171.00,Jobs that will reorganize,regulatory_accountability,"307,390",0.55
+"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",45-2092.00,Jobs with less immediate change,physical,"261,690",0.55
+Medical Records Specialists,29-2072.00,Jobs at higher automation risk,none,"187,910",0.55
+Mental Health and Substance Abuse Social Workers,21-1023.00,Jobs with less immediate change,relational,"125,910",0.55
+Physical Therapist Assistants,31-2021.00,Jobs with less immediate change,physical,"108,010",0.55
+"Mixing and Blending Machine Setters, Operators, and Tenders",51-9023.00,Jobs with less immediate change,physical,"100,840",0.55
+Occupational Therapists,29-1122.00,Jobs with less immediate change,relational,"76,140",0.55
+"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",29-1122.01,Jobs with less immediate change,relational,"76,140",0.55
+Orderlies,31-1132.00,Jobs with less immediate change,physical,"53,020",0.55
+Endoscopy Technicians,31-9099.02,Jobs with less immediate change,physical,"51,825",0.55
+Machine Feeders and Offbearers,53-7063.00,Jobs with less immediate change,physical,"46,690",0.55
+Optometrists,29-1041.00,Jobs with less immediate change,regulatory_accountability,"41,890",0.55
+Magnetic Resonance Imaging Technologists,29-2035.00,Jobs that will reorganize,physical,"41,530",0.55
+Baggage Porters and Bellhops,39-6011.00,Jobs with less immediate change,physical,"31,220",0.55
+Agricultural Equipment Operators,45-2091.00,Jobs with less immediate change,physical,"30,940",0.55
+Psychiatrists,29-1223.00,Jobs that will reorganize,regulatory_accountability,"24,800",0.55
+"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",51-6064.00,Jobs with less immediate change,none,"20,600",0.55
+Adhesive Bonding Machine Operators and Tenders,51-9191.00,Jobs with less immediate change,physical,"12,170",0.55
+Wind Turbine Service Technicians,49-9081.00,Jobs with less immediate change,physical,"11,220",0.55
+Orthotists and Prosthetists,29-2091.00,Jobs with less immediate change,physical,"9,930",0.55
+Podiatrists,29-1081.00,Jobs that will reorganize,physical,"9,520",0.55
+Subway and Streetcar Operators,53-4041.00,Jobs with less immediate change,physical,"9,200",0.55
+Archivists,25-4011.00,Jobs at higher automation risk,none,"7,050",0.55
+Crematory Operators,39-4012.00,Jobs with less immediate change,physical,"2,950",0.55
+"Patternmakers, Wood",51-7032.00,Jobs with less immediate change,physical,180,0.55
+Fishing and Hunting Workers,45-3031.00,Jobs with less immediate change,physical,0,0.55
+"Career/Technical Education Teachers, Secondary School",25-2032.00,Jobs with less immediate change,relational,"104,450",0.54
+"Mathematical Science Teachers, Postsecondary",25-1022.00,Jobs that will reorganize,relational,"48,820",0.54
+"Communications Teachers, Postsecondary",25-1122.00,Jobs that will reorganize,relational,"29,260",0.54
+"Foreign Language and Literature Teachers, Postsecondary",25-1124.00,Jobs that will reorganize,relational,"21,170",0.54
+"History Teachers, Postsecondary",25-1125.00,Jobs that will reorganize,relational,"19,860",0.54
+Microbiologists,19-1022.00,Jobs at higher automation risk,none,"19,760",0.54
+"Physics Teachers, Postsecondary",25-1054.00,Jobs that will reorganize,relational,"13,590",0.54
+"Recreation and Fitness Studies Teachers, Postsecondary",25-1193.00,Jobs that will reorganize,relational,"12,680",0.54
+"Economics Teachers, Postsecondary",25-1063.00,Jobs that will reorganize,relational,"12,420",0.54
+"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",25-1051.00,Jobs that will reorganize,relational,"11,480",0.54
+"Architecture Teachers, Postsecondary",25-1031.00,Jobs that will reorganize,relational,"9,120",0.54
+"Library Science Teachers, Postsecondary",25-1082.00,Jobs that will reorganize,relational,"4,100",0.54
+Medical Dosimetrists,29-2036.00,Jobs that will reorganize,regulatory_accountability,"3,970",0.54
+Lawyers,23-1011.00,Jobs that will reorganize,regulatory_accountability,"747,750",0.53
+Financial Managers,11-3031.00,Jobs that will reorganize,regulatory_accountability,"272,873",0.53
+Treasurers and Controllers,11-3031.01,Jobs that will reorganize,regulatory_accountability,"272,873",0.53
+Investment Fund Managers,11-3031.03,Jobs that will reorganize,regulatory_accountability,"272,873",0.53
+Aircraft Mechanics and Service Technicians,49-3011.00,Jobs with less immediate change,physical,"136,390",0.53
+Electrical Power-Line Installers and Repairers,49-9051.00,Jobs with less immediate change,physical,"123,680",0.53
+Credit Analysts,13-2041.00,Jobs at higher automation risk,none,"67,370",0.53
+Structural Iron and Steel Workers,47-2221.00,Jobs with less immediate change,physical,"64,720",0.53
+Hazardous Materials Removal Workers,47-4041.00,Jobs with less immediate change,physical,"50,570",0.53
+"Control and Valve Installers and Repairers, Except Mechanical Door",49-9012.00,Jobs with less immediate change,physical,"46,920",0.53
+"Pediatricians, General",29-1221.00,Jobs that will reorganize,regulatory_accountability,"42,960",0.53
+Actuaries,15-2011.00,Jobs that will reorganize,regulatory_accountability,"28,340",0.53
+"Pesticide Handlers, Sprayers, and Applicators, Vegetation",37-3012.00,Jobs with less immediate change,physical,"25,200",0.53
+Athletes and Sports Competitors,27-2021.00,Jobs with less immediate change,physical,"14,370",0.53
+Shampooers,39-5093.00,Jobs with less immediate change,physical,"8,890",0.53
+Commercial Divers,49-9092.00,Jobs with less immediate change,physical,"3,430",0.53
+"Teaching Assistants, Special Education",25-9043.00,Jobs that will reorganize,relational,"687,650",0.52
+First-Line Supervisors of Production and Operating Workers,51-1011.00,Jobs that will reorganize,regulatory_accountability,"685,140",0.52
+Dishwashers,35-9021.00,Jobs with less immediate change,physical,"471,670",0.52
+First-Line Supervisors of Construction Trades and Extraction Workers,47-1011.00,Jobs with less immediate change,physical,"403,040",0.52
+Solar Energy Installation Managers,47-1011.03,Jobs that will reorganize,physical,"403,040",0.52
+"Ushers, Lobby Attendants, and Ticket Takers",39-3031.00,Jobs with less immediate change,physical,"119,210",0.52
+Regulatory Affairs Managers,11-9199.01,Jobs that will reorganize,relational,"105,163",0.52
+Compliance Managers,11-9199.02,Jobs that will reorganize,relational,"105,163",0.52
+Loss Prevention Managers,11-9199.08,Jobs that will reorganize,relational,"105,163",0.52
+Wind Energy Operations Managers,11-9199.09,Jobs that will reorganize,relational,"105,163",0.52
+Wind Energy Development Managers,11-9199.10,Jobs that will reorganize,relational,"105,163",0.52
+Brownfield Redevelopment Specialists and Site Managers,11-9199.11,Jobs that will reorganize,relational,"105,163",0.52
+Automotive and Watercraft Service Attendants,53-6031.00,Jobs with less immediate change,physical,"98,270",0.52
+"Helpers--Installation, Maintenance, and Repair Workers",49-9098.00,Jobs with less immediate change,physical,"97,540",0.52
+First-Line Supervisors of Material-Moving Machine and Vehicle Operators,53-1043.00,Jobs with less immediate change,regulatory_accountability,"75,969",0.52
+"Farmworkers, Farm, Ranch, and Aquacultural Animals",45-2093.00,Jobs with less immediate change,physical,"35,420",0.52
+Appraisers and Assessors of Real Estate,13-2023.00,Jobs that will reorganize,regulatory_accountability,"34,506",0.52
+Septic Tank Servicers and Sewer Pipe Cleaners,47-4071.00,Jobs with less immediate change,physical,"29,050",0.52
+"Locker Room, Coatroom, and Dressing Room Attendants",39-3093.00,Jobs with less immediate change,physical,"14,960",0.52
+Reinforcing Iron and Rebar Workers,47-2171.00,Jobs with less immediate change,physical,"14,140",0.52
+Parking Enforcement Workers,33-3041.00,Jobs with less immediate change,physical,"7,770",0.52
+"Explosives Workers, Ordnance Handling Experts, and Blasters",47-5032.00,Jobs with less immediate change,physical,"5,680",0.52
+General and Operations Managers,11-1021.00,Jobs at higher automation risk,none,"3,584,420",0.51
+Personal Care Aides,31-1122.00,Jobs with less immediate change,physical,"1,994,070",0.51
+First-Line Supervisors of Food Preparation and Serving Workers,35-1012.00,Jobs that will reorganize,regulatory_accountability,"1,187,460",0.51
+Social and Human Service Assistants,21-1093.00,Jobs that will reorganize,relational,"424,220",0.51
+"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",49-9021.00,Jobs with less immediate change,physical,"396,870",0.51
+Construction Managers,11-9021.00,Jobs that will reorganize,regulatory_accountability,"348,330",0.51
+Childcare Workers,39-9011.00,Jobs with less immediate change,physical,"260,090",0.51
+Nannies,39-9011.01,Jobs with less immediate change,physical,"260,090",0.51
+Administrative Services Managers,11-3012.00,Jobs at higher automation risk,none,"254,140",0.51
+Food Service Managers,11-9051.00,Jobs at higher automation risk,none,"244,230",0.51
+"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",53-1042.00,Jobs with less immediate change,regulatory_accountability,"226,786",0.51
+Recycling Coordinators,53-1042.01,Jobs with less immediate change,regulatory_accountability,"226,786",0.51
+First-Line Supervisors of Non-Retail Sales Workers,41-1012.00,Jobs that will reorganize,relational,"219,010",0.51
+Cement Masons and Concrete Finishers,47-2051.00,Jobs with less immediate change,physical,"205,230",0.51
+Healthcare Social Workers,21-1022.00,Jobs that will reorganize,relational,"185,940",0.51
+Helpers--Production Workers,51-9198.00,Jobs with less immediate change,physical,"167,490",0.51
+"Wholesale and Retail Buyers, Except Farm Products",13-1022.00,Jobs at higher automation risk,none,"162,300",0.51
+Automotive Body and Related Repairers,49-3021.00,Jobs with less immediate change,physical,"155,220",0.51
+Psychiatric Technicians,29-2053.00,Jobs with less immediate change,physical,"136,300",0.51
+Veterinary Assistants and Laboratory Animal Caretakers,31-9096.00,Jobs with less immediate change,physical,"114,190",0.51
+"Dentists, General",29-1021.00,Jobs with less immediate change,physical,"113,490",0.51
+First-Line Supervisors of Personal Service Workers,39-1022.00,Jobs that will reorganize,regulatory_accountability,"107,060",0.51
+"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",39-1014.00,Jobs with less immediate change,relational,"92,830",0.51
+Ophthalmic Medical Technicians,29-2057.00,Jobs that will reorganize,physical,"76,520",0.51
+School Bus Monitors,33-9094.00,Jobs with less immediate change,relational,"72,140",0.51
+Facilities Managers,11-3013.00,Jobs that will reorganize,regulatory_accountability,"70,545",0.51
+Security Managers,11-3013.01,Jobs that will reorganize,regulatory_accountability,"70,545",0.51
+First-Line Supervisors of Security Workers,33-1091.00,Jobs that will reorganize,physical,"70,310",0.51
+Slaughterers and Meat Packers,51-3023.00,Jobs with less immediate change,physical,"67,500",0.51
+"Electrical and Electronics Repairers, Commercial and Industrial Equipment",49-2094.00,Jobs with less immediate change,physical,"59,990",0.51
+"Biological Science Teachers, Postsecondary",25-1042.00,Jobs that will reorganize,relational,"53,250",0.51
+Railroad Conductors and Yardmasters,53-4031.00,Jobs with less immediate change,regulatory_accountability,"42,710",0.51
+Industrial Production Managers,11-3051.00,Jobs that will reorganize,regulatory_accountability,"39,063",0.51
+Quality Control Systems Managers,11-3051.01,Jobs that will reorganize,regulatory_accountability,"39,063",0.51
+Geothermal Production Managers,11-3051.02,Jobs that will reorganize,regulatory_accountability,"39,063",0.51
+Biofuels Production Managers,11-3051.03,Jobs that will reorganize,regulatory_accountability,"39,063",0.51
+Biomass Power Plant Managers,11-3051.04,Jobs that will reorganize,regulatory_accountability,"39,063",0.51
+Hydroelectric Production Managers,11-3051.06,Jobs that will reorganize,regulatory_accountability,"39,063",0.51
+"Computer Science Teachers, Postsecondary",25-1021.00,Jobs that will reorganize,relational,"36,240",0.51
+"Switchboard Operators, Including Answering Service",43-2011.00,Jobs at higher automation risk,none,"35,730",0.51
+"Excavating and Loading Machine and Dragline Operators, Surface Mining",47-5022.00,Jobs with less immediate change,physical,"34,210",0.51
+Natural Sciences Managers,11-9121.00,Jobs that will reorganize,regulatory_accountability,"33,623",0.51
+Water Resource Specialists,11-9121.02,Jobs that will reorganize,regulatory_accountability,"33,623",0.51
+Locomotive Engineers,53-4011.00,Jobs with less immediate change,physical,"31,990",0.51
+"Morticians, Undertakers, and Funeral Arrangers",39-4031.00,Jobs with less immediate change,regulatory_accountability,"25,700",0.51
+Passenger Attendants,53-6061.00,Jobs with less immediate change,physical,"25,340",0.51
+"Office Machine Operators, Except Computer",43-9071.00,Jobs at higher automation risk,none,"24,740",0.51
+Air Traffic Controllers,53-2021.00,Jobs with less immediate change,regulatory_accountability,"22,400",0.51
+Broadcast Technicians,27-4012.00,Jobs that will reorganize,physical,"21,080",0.51
+Wellhead Pumpers,53-7073.00,Jobs with less immediate change,physical,"17,350",0.51
+Rail-Track Laying and Maintenance Equipment Operators,47-4061.00,Jobs with less immediate change,physical,"16,480",0.51
+Gas Plant Operators,51-8092.00,Jobs with less immediate change,physical,"15,910",0.51
+Gambling Cage Workers,43-3041.00,Jobs with less immediate change,none,"13,490",0.51
+Curators,25-4012.00,Jobs that will reorganize,relational,"12,280",0.51
+Power Plant Operators,51-8013.00,Jobs with less immediate change,physical,"10,240",0.51
+Biomass Plant Technicians,51-8013.03,Jobs with less immediate change,physical,"10,240",0.51
+Hydroelectric Plant Technicians,51-8013.04,Jobs with less immediate change,physical,"10,240",0.51
+Aircraft Cargo Handling Supervisors,53-1041.00,Jobs that will reorganize,physical,"10,160",0.51
+Power Distributors and Dispatchers,51-8012.00,Jobs that will reorganize,regulatory_accountability,"9,180",0.51
+Traffic Technicians,53-6041.00,Jobs that will reorganize,regulatory_accountability,"7,580",0.51
+Gas Compressor and Gas Pumping Station Operators,53-7071.00,Jobs with less immediate change,physical,"5,110",0.51
+Occupational Therapy Aides,31-2012.00,Jobs with less immediate change,physical,"5,000",0.51
+Pile Driver Operators,47-2072.00,Jobs with less immediate change,physical,"3,040",0.51
+Pharmacists,29-1051.00,Jobs that will reorganize,regulatory_accountability,"328,870",0.5
+Social and Community Service Managers,11-9151.00,Jobs that will reorganize,regulatory_accountability,"195,490",0.5
+"Eligibility Interviewers, Government Programs",43-4061.00,Jobs that will reorganize,regulatory_accountability,"156,260",0.5
+Surgical Technologists,29-2055.00,Jobs with less immediate change,physical,"113,890",0.5
+Paramedics,29-2043.00,Jobs with less immediate change,physical,"99,530",0.5
+First-Line Supervisors of Firefighting and Prevention Workers,33-1021.00,Jobs with less immediate change,physical,"93,680",0.5
+Diagnostic Medical Sonographers,29-2032.00,Jobs with less immediate change,physical,"86,460",0.5
+Medical and Clinical Laboratory Technicians,29-2012.00,Jobs with less immediate change,none,"85,760",0.5
+Histology Technicians,29-2012.01,Jobs with less immediate change,none,"85,760",0.5
+Physician Assistants,29-1071.00,Jobs that will reorganize,regulatory_accountability,"77,770",0.5
+Anesthesiologist Assistants,29-1071.01,Jobs that will reorganize,regulatory_accountability,"77,770",0.5
+Construction and Building Inspectors,47-4011.00,Jobs that will reorganize,regulatory_accountability,"68,605",0.5
+Energy Auditors,47-4011.01,Jobs that will reorganize,regulatory_accountability,"68,605",0.5
+Cardiovascular Technologists and Technicians,29-2031.00,Jobs with less immediate change,physical,"61,180",0.5
+First-Line Supervisors of Correctional Officers,33-1011.00,Jobs with less immediate change,physical,"53,390",0.5
+Nurse Anesthetists,29-1151.00,Jobs with less immediate change,physical,"50,350",0.5
+Occupational Therapy Assistants,31-2011.00,Jobs with less immediate change,physical,"47,910",0.5
+Medical and Clinical Laboratory Technologists,29-2011.00,Jobs that will reorganize,regulatory_accountability,"42,880",0.5
+Cytogenetic Technologists,29-2011.01,Jobs that will reorganize,regulatory_accountability,"42,880",0.5
+Cytotechnologists,29-2011.02,Jobs that will reorganize,regulatory_accountability,"42,880",0.5
+Histotechnologists,29-2011.04,Jobs that will reorganize,regulatory_accountability,"42,880",0.5
+Anesthesiologists,29-1211.00,Jobs with less immediate change,physical,"41,890",0.5
+Midwives,29-9099.01,Jobs that will reorganize,physical,"36,970",0.5
+Detectives and Criminal Investigators,33-3021.00,Jobs that will reorganize,regulatory_accountability,"36,930",0.5
+Intelligence Analysts,33-3021.06,Jobs that will reorganize,regulatory_accountability,"36,930",0.5
+Emergency Medicine Physicians,29-1214.00,Jobs that will reorganize,physical,"33,680",0.5
+Funeral Attendants,39-4021.00,Jobs with less immediate change,relational,"30,560",0.5
+Dietetic Technicians,29-2051.00,Jobs that will reorganize,relational,"29,950",0.5
+Radiologists,29-1224.00,Jobs that will reorganize,regulatory_accountability,"26,290",0.5
+Ophthalmic Laboratory Technicians,51-9083.00,Jobs with less immediate change,physical,"18,740",0.5
+Radiation Therapists,29-1124.00,Jobs with less immediate change,physical,"18,700",0.5
+Cardiologists,29-1212.00,Jobs that will reorganize,physical,"18,020",0.5
+Nuclear Medicine Technologists,29-2033.00,Jobs that will reorganize,physical,"16,960",0.5
+Bailiffs,33-3011.00,Jobs with less immediate change,physical,"16,910",0.5
+"Orthopedic Surgeons, Except Pediatric",29-1242.00,Jobs with less immediate change,physical,"14,160",0.5
+Fire Inspectors and Investigators,33-2021.00,Jobs with less immediate change,regulatory_accountability,"14,050",0.5
+"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",53-3011.00,Jobs with less immediate change,physical,"12,080",0.5
+"Physicians, Pathologists",29-1222.00,Jobs that will reorganize,regulatory_accountability,"11,800",0.5
+Medical Appliance Technicians,51-9082.00,Jobs with less immediate change,physical,"11,490",0.5
+Ship Engineers,53-5031.00,Jobs with less immediate change,physical,"8,580",0.5
+"Insurance Appraisers, Auto Damage",13-1032.00,Jobs that will reorganize,physical,"7,790",0.5
+Neurologists,29-1217.00,Jobs that will reorganize,regulatory_accountability,"7,700",0.5
+Telephone Operators,43-2021.00,Jobs at higher automation risk,none,"3,950",0.5
+Embalmers,39-4011.00,Jobs with less immediate change,physical,"3,420",0.5
+Pediatric Surgeons,29-1243.00,Jobs with less immediate change,physical,"1,050",0.5
+"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",35-9031.00,Jobs with less immediate change,physical,"427,150",0.49
+"Hotel, Motel, and Resort Desk Clerks",43-4081.00,Jobs that will reorganize,physical,"261,430",0.49
+Reservation and Transportation Ticket Agents and Travel Clerks,43-4181.00,Jobs at higher automation risk,none,"127,440",0.49
+"Petroleum Pump System Operators, Refinery Operators, and Gaugers",51-8093.00,Jobs with less immediate change,physical,"34,860",0.49
+Conveyor Operators and Tenders,53-7011.00,Jobs with less immediate change,physical,"26,060",0.49
+Gambling Change Persons and Booth Cashiers,41-2012.00,Jobs with less immediate change,none,"21,930",0.49
+"Meter Readers, Utilities",43-5041.00,Jobs with less immediate change,physical,"19,620",0.49
+Biofuels Processing Technicians,51-8099.01,Jobs with less immediate change,physical,"15,950",0.49
+"Tank Car, Truck, and Ship Loaders",53-7121.00,Jobs with less immediate change,physical,"10,920",0.49
+"Loading and Moving Machine Operators, Underground Mining",47-5044.00,Jobs with less immediate change,physical,"6,130",0.49
+Nuclear Power Reactor Operators,51-8011.00,Jobs with less immediate change,regulatory_accountability,"5,720",0.49
+Motion Picture Projectionists,39-3021.00,Jobs with less immediate change,none,"1,950",0.49
+"Special Education Teachers, Middle School",25-2057.00,Jobs with less immediate change,relational,"95,330",0.48
+"Philosophy and Religion Teachers, Postsecondary",25-1126.00,Jobs that will reorganize,relational,"20,840",0.48
+"Geography Teachers, Postsecondary",25-1064.00,Jobs that will reorganize,relational,"3,290",0.48
+"Forestry and Conservation Science Teachers, Postsecondary",25-1043.00,Jobs that will reorganize,relational,"1,310",0.48
+"Health Specialties Teachers, Postsecondary",25-1071.00,Jobs that will reorganize,relational,"229,720",0.47
+Flight Attendants,53-2031.00,Jobs with less immediate change,physical,"130,110",0.47
+Water and Wastewater Treatment Plant and System Operators,51-8031.00,Jobs with less immediate change,physical,"126,750",0.47
+"Nursing Instructors and Teachers, Postsecondary",25-1072.00,Jobs that will reorganize,relational,"74,250",0.47
+"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",43-5111.00,Jobs with less immediate change,none,"49,720",0.47
+"Title Examiners, Abstractors, and Searchers",23-2093.00,Jobs at higher automation risk,none,"48,170",0.47
+"Roustabouts, Oil and Gas",47-5071.00,Jobs with less immediate change,physical,"45,330",0.47
+"Engineering Teachers, Postsecondary",25-1032.00,Jobs that will reorganize,relational,"39,910",0.47
+Adapted Physical Education Specialists,25-2059.01,Jobs with less immediate change,relational,"39,350",0.47
+"First-Line Supervisors of Farming, Fishing, and Forestry Workers",45-1011.00,Jobs with less immediate change,physical,"29,530",0.47
+Aircraft Service Attendants,53-6032.00,Jobs with less immediate change,physical,"27,310",0.47
+Elevator and Escalator Installers and Repairers,47-4021.00,Jobs with less immediate change,physical,"23,340",0.47
+Avionics Technicians,49-2091.00,Jobs with less immediate change,physical,"20,900",0.47
+Rail Car Repairers,49-3043.00,Jobs with less immediate change,physical,"18,300",0.47
+Airfield Operations Specialists,53-2022.00,Jobs that will reorganize,physical,"16,640",0.47
+"Criminal Justice and Law Enforcement Teachers, Postsecondary",25-1111.00,Jobs that will reorganize,relational,"13,560",0.47
+Animal Control Workers,33-9011.00,Jobs with less immediate change,physical,"11,790",0.47
+"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",25-1062.00,Jobs that will reorganize,relational,"11,430",0.47
+Boilermakers,47-2011.00,Jobs with less immediate change,physical,"10,170",0.47
+Signal and Track Switch Repairers,49-9097.00,Jobs with less immediate change,physical,"8,210",0.47
+Transportation Inspectors,53-6051.00,Jobs with less immediate change,physical,"7,773",0.47
+Aviation Inspectors,53-6051.01,Jobs with less immediate change,physical,"7,773",0.47
+"Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation",53-6051.07,Jobs with less immediate change,physical,"7,773",0.47
+"Environmental Science Teachers, Postsecondary",25-1053.00,Jobs that will reorganize,relational,"7,130",0.47
+"Anthropology and Archeology Teachers, Postsecondary",25-1061.00,Jobs that will reorganize,relational,"5,260",0.47
+Bridge and Lock Tenders,53-6011.00,Jobs with less immediate change,physical,"2,720",0.47
+"Roof Bolters, Mining",47-5043.00,Jobs with less immediate change,physical,"2,230",0.47
+Dredge Operators,53-7031.00,Jobs with less immediate change,physical,"1,030",0.47
+First-Line Supervisors of Police and Detectives,33-1012.00,Jobs that will reorganize,regulatory_accountability,"153,130",0.46
+"Special Education Teachers, Kindergarten",25-2055.00,Jobs with less immediate change,relational,"115,785",0.46
+"Special Education Teachers, Elementary School",25-2056.00,Jobs with less immediate change,relational,"115,785",0.46
+"English Language and Literature Teachers, Postsecondary",25-1123.00,Jobs that will reorganize,relational,"59,590",0.46
+"Education Teachers, Postsecondary",25-1081.00,Jobs that will reorganize,relational,"59,090",0.46
+Police Identification and Records Officers,33-3021.02,Jobs that will reorganize,regulatory_accountability,"36,930",0.46
+"Special Education Teachers, Preschool",25-2051.00,Jobs with less immediate change,relational,"28,200",0.46
+Judicial Law Clerks,23-1012.00,Jobs that will reorganize,regulatory_accountability,"13,220",0.46
+"Agricultural Sciences Teachers, Postsecondary",25-1041.00,Jobs that will reorganize,relational,"8,700",0.46
+"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",43-6014.00,Jobs at higher automation risk,none,"1,737,820",0.45
+First-Line Supervisors of Office and Administrative Support Workers,43-1011.00,Jobs at higher automation risk,none,"1,495,580",0.45
+Registered Nurses,29-1141.00,Jobs that will reorganize,physical,"656,402",0.45
+Acute Care Nurses,29-1141.01,Jobs that will reorganize,physical,"656,402",0.45
+Advanced Practice Psychiatric Nurses,29-1141.02,Jobs that will reorganize,physical,"656,402",0.45
+Critical Care Nurses,29-1141.03,Jobs that will reorganize,physical,"656,402",0.45
+Clinical Nurse Specialists,29-1141.04,Jobs that will reorganize,physical,"656,402",0.45
+Licensed Practical and Licensed Vocational Nurses,29-2061.00,Jobs that will reorganize,physical,"632,430",0.45
+Pharmacy Technicians,29-2052.00,Jobs that will reorganize,physical,"487,920",0.45
+Executive Secretaries and Executive Administrative Assistants,43-6011.00,Jobs at higher automation risk,none,"472,770",0.45
+"Cooks, Institution and Cafeteria",35-2012.00,Jobs with less immediate change,physical,"448,260",0.45
+"Bus Drivers, School",53-3051.00,Jobs with less immediate change,physical,"387,920",0.45
+Correctional Officers and Jailers,33-3012.00,Jobs with less immediate change,physical,"365,380",0.45
+Customs and Border Protection Officers,33-3051.04,Jobs with less immediate change,physical,"333,495",0.45
+"Education Administrators, Kindergarten through Secondary",11-9032.00,Jobs that will reorganize,regulatory_accountability,"319,630",0.45
+"Food Servers, Nonrestaurant",35-3041.00,Jobs with less immediate change,physical,"271,780",0.45
+Radiologic Technologists and Technicians,29-2034.00,Jobs with less immediate change,physical,"223,460",0.45
+Human Resources Managers,11-3121.00,Jobs that will reorganize,regulatory_accountability,"215,520",0.45
+Emergency Medical Technicians,29-2042.00,Jobs with less immediate change,physical,"177,980",0.45
+"Education Administrators, Postsecondary",11-9033.00,Jobs that will reorganize,regulatory_accountability,"176,420",0.45
+Highway Maintenance Workers,47-4051.00,Jobs with less immediate change,physical,"151,750",0.45
+"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",33-9092.00,Jobs with less immediate change,physical,"143,590",0.45
+Refuse and Recyclable Material Collectors,53-7081.00,Jobs with less immediate change,physical,"139,180",0.45
+Phlebotomists,31-9097.00,Jobs with less immediate change,physical,"138,880",0.45
+Respiratory Therapists,29-1126.00,Jobs with less immediate change,physical,"136,420",0.45
+Family Medicine Physicians,29-1215.00,Jobs that will reorganize,regulatory_accountability,"107,950",0.45
+Chief Sustainability Officers,11-1011.03,Jobs that will reorganize,regulatory_accountability,"105,925",0.45
+Architectural and Engineering Managers,11-9041.00,Jobs that will reorganize,regulatory_accountability,"105,170",0.45
+Biofuels/Biodiesel Technology and Product Development Managers,11-9041.01,Jobs that will reorganize,regulatory_accountability,"105,170",0.45
+"Compensation, Benefits, and Job Analysis Specialists",13-1141.00,Jobs at higher automation risk,none,"102,370",0.45
+Public Safety Telecommunicators,43-5031.00,Jobs that will reorganize,regulatory_accountability,"101,140",0.45
+Crossing Guards and Flaggers,33-9091.00,Jobs with less immediate change,physical,"90,180",0.45
+Probation Officers and Correctional Treatment Specialists,21-1092.00,Jobs with less immediate change,regulatory_accountability,"86,820",0.45
+Retail Loss Prevention Specialists,33-9099.02,Jobs that will reorganize,physical,"83,110",0.45
+First-Line Supervisors of Passenger Attendants,53-1044.00,Jobs with less immediate change,regulatory_accountability,"75,969",0.45
+Library Technicians,25-4031.00,Jobs at higher automation risk,none,"73,770",0.45
+Medical Equipment Preparers,31-9093.00,Jobs with less immediate change,physical,"72,760",0.45
+General Internal Medicine Physicians,29-1216.00,Jobs that will reorganize,regulatory_accountability,"66,640",0.45
+Helpers--Electricians,47-3013.00,Jobs with less immediate change,physical,"64,440",0.45
+Financial Examiners,13-2061.00,Jobs that will reorganize,regulatory_accountability,"62,830",0.45
+Clergy,21-2011.00,Jobs with less immediate change,relational,"58,080",0.45
+Neurodiagnostic Technologists,29-2099.01,Jobs that will reorganize,physical,"58,020",0.45
+Ophthalmic Medical Technologists,29-2099.05,Jobs that will reorganize,physical,"58,020",0.45
+Patient Representatives,29-2099.08,Jobs that will reorganize,physical,"58,020",0.45
+Compliance Officers,13-1041.00,Jobs that will reorganize,regulatory_accountability,"56,824",0.45
+Environmental Compliance Inspectors,13-1041.01,Jobs that will reorganize,regulatory_accountability,"56,824",0.45
+Equal Opportunity Representatives and Officers,13-1041.03,Jobs that will reorganize,regulatory_accountability,"56,824",0.45
+Government Property Inspectors and Investigators,13-1041.04,Jobs that will reorganize,regulatory_accountability,"56,824",0.45
+Coroners,13-1041.06,Jobs that will reorganize,regulatory_accountability,"56,824",0.45
+Regulatory Affairs Specialists,13-1041.07,Jobs that will reorganize,regulatory_accountability,"56,824",0.45
+Customs Brokers,13-1041.08,Jobs that will reorganize,regulatory_accountability,"56,824",0.45
+"Tax Examiners and Collectors, and Revenue Agents",13-2081.00,Jobs that will reorganize,regulatory_accountability,"53,530",0.45
+Allergists and Immunologists,29-1229.01,Jobs that will reorganize,regulatory_accountability,"52,560",0.45
+Hospitalists,29-1229.02,Jobs that will reorganize,regulatory_accountability,"52,560",0.45
+Urologists,29-1229.03,Jobs that will reorganize,regulatory_accountability,"52,560",0.45
+Physical Medicine and Rehabilitation Physicians,29-1229.04,Jobs that will reorganize,regulatory_accountability,"52,560",0.45
+Preventive Medicine Physicians,29-1229.05,Jobs that will reorganize,regulatory_accountability,"52,560",0.45
+Sports Medicine Physicians,29-1229.06,Jobs that will reorganize,regulatory_accountability,"52,560",0.45
+Budget Analysts,13-2031.00,Jobs at higher automation risk,none,"47,170",0.45
+Transportation Security Screeners,33-9093.00,Jobs with less immediate change,physical,"46,340",0.45
+Physical Therapist Aides,31-2022.00,Jobs with less immediate change,physical,"44,010",0.45
+Pharmacy Aides,31-9095.00,Jobs with less immediate change,none,"41,100",0.45
+Health Information Technologists and Medical Registrars,29-9021.00,Jobs at higher automation risk,none,"37,620",0.45
+"Captains, Mates, and Pilots of Water Vessels",53-5021.00,Jobs with less immediate change,physical,"35,390",0.45
+Psychiatric Aides,31-1133.00,Jobs with less immediate change,physical,"34,900",0.45
+"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",51-2011.00,Jobs with less immediate change,physical,"32,890",0.45
+Stationary Engineers and Boiler Operators,51-8021.00,Jobs with less immediate change,physical,"30,780",0.45
+First-Line Supervisors of Gambling Services Workers,39-1013.00,Jobs that will reorganize,regulatory_accountability,"25,530",0.45
+"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",49-2095.00,Jobs with less immediate change,physical,"23,040",0.45
+Surgical Assistants,29-9093.00,Jobs with less immediate change,physical,"22,860",0.45
+"Directors, Religious Activities and Education",21-2021.00,Jobs that will reorganize,relational,"21,460",0.45
+Obstetricians and Gynecologists,29-1218.00,Jobs that will reorganize,physical,"19,900",0.45
+Naturopathic Physicians,29-1299.01,Jobs that will reorganize,regulatory_accountability,"15,435",0.45
+Orthoptists,29-1299.02,Jobs that will reorganize,regulatory_accountability,"15,435",0.45
+"Umpires, Referees, and Other Sports Officials",27-2023.00,Jobs with less immediate change,regulatory_accountability,"15,080",0.45
+Postmasters and Mail Superintendents,11-9131.00,Jobs that will reorganize,regulatory_accountability,"13,810",0.45
+Funeral Home Managers,11-9171.00,Jobs with less immediate change,relational,"13,120",0.45
+Court Reporters and Simultaneous Captioners,27-3092.00,Jobs that will reorganize,regulatory_accountability,"12,630",0.45
+Emergency Management Directors,11-9161.00,Jobs that will reorganize,regulatory_accountability,"12,570",0.45
+"Ophthalmologists, Except Pediatric",29-1241.00,Jobs that will reorganize,physical,"12,110",0.45
+Agricultural Inspectors,45-2011.00,Jobs with less immediate change,regulatory_accountability,"12,090",0.45
+Gambling Surveillance Officers and Gambling Investigators,33-9031.00,Jobs at higher automation risk,none,"10,000",0.45
+Fish and Game Wardens,33-3031.00,Jobs with less immediate change,physical,"6,420",0.45
+Fitness and Wellness Coordinators,11-9179.01,Jobs at higher automation risk,none,"5,245",0.45
+Spa Managers,11-9179.02,Jobs with less immediate change,physical,"5,245",0.45
+Gambling Managers,11-9071.00,Jobs that will reorganize,regulatory_accountability,"4,620",0.45
+Forest Fire Inspectors and Prevention Specialists,33-2022.00,Jobs with less immediate change,physical,"2,780",0.45
+Firefighters,33-2011.00,Jobs with less immediate change,physical,"332,240",0.43
+"Law Teachers, Postsecondary",25-1112.00,Jobs that will reorganize,relational,"22,800",0.43
+Transit and Railroad Police,33-3052.00,Jobs with less immediate change,regulatory_accountability,"3,000",0.43
+Statistical Assistants,43-9111.00,Jobs at higher automation risk,none,"5,900",0.42
+"Office Clerks, General",43-9061.00,Jobs at higher automation risk,none,"2,510,550",0.41
+"Elementary School Teachers, Except Special Education",25-2021.00,Jobs that will reorganize,relational,"1,393,310",0.41
+"Secondary School Teachers, Except Special and Career/Technical Education",25-2031.00,Jobs that will reorganize,relational,"1,072,540",0.41
+"Middle School Teachers, Except Special and Career/Technical Education",25-2022.00,Jobs that will reorganize,relational,"620,370",0.41
+Police and Sheriff's Patrol Officers,33-3051.00,Jobs with less immediate change,physical,"333,495",0.41
+"Special Education Teachers, Secondary School",25-2058.00,Jobs with less immediate change,relational,"162,780",0.41
+"Kindergarten Teachers, Except Special Education",25-2012.00,Jobs with less immediate change,relational,"114,410",0.41
+Chief Executives,11-1011.00,Jobs that will reorganize,regulatory_accountability,"105,925",0.41
+Legislators,11-1031.00,Jobs that will reorganize,regulatory_accountability,"26,510",0.41
+"Judges, Magistrate Judges, and Magistrates",23-1023.00,Jobs that will reorganize,regulatory_accountability,"25,580",0.41
+"Administrative Law Judges, Adjudicators, and Hearing Officers",23-1021.00,Jobs that will reorganize,regulatory_accountability,"16,230",0.41
+"Career/Technical Education Teachers, Middle School",25-2023.00,Jobs with less immediate change,relational,"14,200",0.41
+"Sociology Teachers, Postsecondary",25-1067.00,Jobs that will reorganize,relational,"12,380",0.41
+New Accounts Clerks,43-4141.00,Jobs at higher automation risk,none,"38,030",0.39
+"Bookkeeping, Accounting, and Auditing Clerks",43-3031.00,Jobs at higher automation risk,none,"1,455,770",0.38
+Procurement Clerks,43-3061.00,Jobs at higher automation risk,none,"59,900",0.38
+Legal Secretaries and Administrative Assistants,43-6012.00,Jobs at higher automation risk,none,"154,540",0.36
+"Credit Authorizers, Checkers, and Clerks",43-4041.00,Jobs at higher automation risk,none,"11,960",0.36
+Correspondence Clerks,43-4021.00,Jobs at higher automation risk,none,"6,260",0.36
+"Shipping, Receiving, and Inventory Clerks",43-5071.00,Jobs at higher automation risk,none,"857,630",0.35
+Billing and Posting Clerks,43-3021.00,Jobs at higher automation risk,none,"417,500",0.35
+Data Entry Keyers,43-9021.00,Jobs at higher automation risk,none,"135,280",0.35
+"Computer, Automated Teller, and Office Machine Repairers",49-2011.00,Jobs with less immediate change,physical,"73,010",0.35
+Receptionists and Information Clerks,43-4171.00,Jobs at higher automation risk,none,"964,530",0.34
+Loan Interviewers and Clerks,43-4131.00,Jobs at higher automation risk,none,"173,100",0.34
+Medical Secretaries and Administrative Assistants,43-6013.00,Jobs at higher automation risk,none,"830,760",0.33
+Tellers,43-3071.00,Jobs at higher automation risk,none,"339,340",0.33
+Brokerage Clerks,43-4011.00,Jobs at higher automation risk,none,"40,090",0.33
+"Library Assistants, Clerical",43-4121.00,Jobs at higher automation risk,none,"80,070",0.32
+Postal Service Clerks,43-5051.00,Jobs with less immediate change,none,"78,060",0.32
+Medical Transcriptionists,31-9094.00,Jobs at higher automation risk,none,"43,070",0.31
+"Production, Planning, and Expediting Clerks",43-5061.00,Jobs at higher automation risk,none,"385,000",0.29
+"Human Resources Assistants, Except Payroll and Timekeeping",43-4161.00,Jobs at higher automation risk,none,"92,580",0.29
+File Clerks,43-4071.00,Jobs at higher automation risk,none,"78,980",0.29
+Insurance Claims and Policy Processing Clerks,43-9041.00,Jobs at higher automation risk,none,"229,070",0.28
+Order Clerks,43-4151.00,Jobs at higher automation risk,none,"83,420",0.28
+"Mail Clerks and Mail Machine Operators, Except Postal Service",43-9051.00,Jobs with less immediate change,none,"62,730",0.26
+"Court, Municipal, and License Clerks",43-4031.00,Jobs that will reorganize,regulatory_accountability,"170,010",0.25
+Payroll and Timekeeping Clerks,43-3051.00,Jobs at higher automation risk,none,"156,950",0.25

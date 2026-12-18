@@ -73,7 +73,7 @@ TASK_MODEL_HTML = (
     '<div class="tm-row">'
     '<div class="tm-rail">'
     '<div><h3 class="tm-title tm-title-warn">2. Automation (displacement)</h3><p class="tm-desc">AI takes cleaning, charts, and policy summaries. Over 40% of the week opens up—if nothing fills it, pay or jobs shrink.</p></div>'
-    '<div class="tm-week"><div class="tm-week-lbl"><span>Work week</span><span class="tm-week-warn">57% Me, 43% freed</span></div><div class="tm-bar"><span class="tm-seg-me" style="width:57%"></span><span class="tm-seg-freed" style="width:43%"></span></div></div>'
+    '<div class="tm-week"><div class="tm-week-lbl"><span>Work week</span><span class="tm-week-warn">57% me, 43% freed</span></div><div class="tm-bar"><span class="tm-seg-me" style="width:57%"></span><span class="tm-seg-freed" style="width:43%"></span></div></div>'
     '</div>'
     '<div class="tm-stage">'
     '<svg viewBox="0 0 685 98" role="img" aria-label="Stage 2 Automation: AI takes 3 more tasks, leaving 4 human tasks and 43 percent freed hours">'

@@ -1,7 +1,7 @@
 # One Data Visualization Lab piece (embedded in the ai-effects question page).
 # Publish with:  python3 -m editor lab publish ai-occupations
 title: AI Exposure and Occupation Employment
-description: Trailing 12-month CPS occupation employment growth versus Anthropic Economic Index observed AI exposure.
+description: Trailing 12-month CPS occupation employment growth versus consensus AI exposure across four benchmarks and OpenAI transition tiers.
 status: published
 listed: false
 versions: single

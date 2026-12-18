@@ -2316,13 +2316,14 @@
       el("label", { class: "breadth-cutoff-box" }, [cutoffInput, el("span", { text: "%" }), datalist])
     ]);
 
-    var controls = el("div", { class: "rate-controls-row breadth-controls" }, [
-      segGroup("Inflation basket", basketKeys.map(function (k) { return [k, baskets[k].label || k.toUpperCase()]; }),
-        function () { return state.basket; }, function (v) { state.basket = v; }),
-      cutoffWrap,
-      segGroup("Weighting", [["unweighted", "Unweighted"], ["weighted", "Spending-weighted"]],
-        function () { return state.weighting; }, function (v) { state.weighting = v; })
-    ]);
+    var controlItems = [];
+    if (basketKeys.length > 1) {
+      controlItems.push(segGroup("Inflation basket", basketKeys.map(function (k) { return [k, baskets[k].label || k.toUpperCase()]; }),
+        function () { return state.basket; }, function (v) { state.basket = v; }));
+    }
+    controlItems.push(cutoffWrap, segGroup("Weighting", [["unweighted", "Unweighted"], ["weighted", "Spending-weighted"]],
+      function () { return state.weighting; }, function (v) { state.weighting = v; }));
+    var controls = el("div", { class: "rate-controls-row breadth-controls" }, controlItems);
     var chart = el("div", {});
     container.replaceChildren(controls, chart);
 

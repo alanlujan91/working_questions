@@ -12,6 +12,7 @@ make_context <- function(cpi, cfg, root, ref, wages = NULL) {
   sa$value_published <- sa$value; sa$value <- sa$value_interp
   sa <- add_changes(sa)
   list(cfg = cfg, root = root, ref = ref, sa = sa, sa_raw = sa,       # sa_raw kept as an alias: every figure now uses the interpolated series
+       cpi_raw = cpi,
        wages = wages,                                                    # the run's average hourly earnings (NULL for runs before Dec 2026)
        nsa = add_changes(us_series(cpi, "U")[!is.na(us_series(cpi, "U")$date), ]),
        support = list(most_prices = readr::read_csv(file.path(root, "collections/cpi/support/most_prices.csv"), show_col_types = FALSE),
@@ -252,6 +253,8 @@ BUILDERS <- list(momentum = build_momentum, onion3 = build_onion3, onion5 = buil
                  breadth = build_breadth, negative_share = build_negative_share, since = build_since)
 source(file.path(root, "collections/cpi/R/real_wages.R"))
 BUILDERS$real_wages <- build_real_wages
+source(file.path(root, "collections/cpi/R/breadth_interactive.R"))
+BUILDERS$breadth_interactive <- build_breadth_interactive
 
 # ---- series resolution (for metadata and the inventory) ---------------------------------------------------------------------------------------
 chart_item_names <- function(ctx, ch) {
@@ -263,6 +266,11 @@ chart_item_names <- function(ctx, ch) {
     unique(c(p$item_name, p$base_item, unlist(p$subtract), unlist(p$add_on), unlist(p$items))))
 }
 series_for_chart <- function(ctx, ch) {
+  if (identical(ch$calc, "breadth_interactive")) {
+    m <- prepare_cpi_breadth_model(ctx$cpi_raw, ctx$ref)
+    return(list(series_id = unique(stats::na.omit(c(m$items$adjusted, m$items$unadjusted))),
+      item_names = m$items$name[m$items$kind != "headline"], unmatched = character()))
+  }
   if (identical(ch$calc, "real_wages")) {
     return(list(series_id = c("CUSR0000SA0", unname(WAGE_SERIES)),
       item_names = c("All items", "All Employees", "Production and Nonsupervisory Workers"), unmatched = character()))

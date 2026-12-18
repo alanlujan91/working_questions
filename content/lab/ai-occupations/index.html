@@ -6,7 +6,7 @@
 <meta name="description" content="{{description}}">
 <title>{{title}} | Data Visualization Lab</title>
 <link rel="stylesheet" href="{{assets}}/theme.css">
-<link rel="stylesheet" href="piece.css?v=4">
+<link rel="stylesheet" href="piece.css?v=5">
 <script>if(location.search.indexOf("embed=1")>=0){document.documentElement.classList.add("embedded");function wqPost(){parent.postMessage({wqEmbedHeight:document.documentElement.getBoundingClientRect().height},"*")}addEventListener("load",function(){wqPost();if(window.ResizeObserver)new ResizeObserver(wqPost).observe(document.body)})}</script>
 </head>
 <body>
@@ -30,9 +30,18 @@
   <div class="viz-header">
     <div>
       <h1>AI Exposure and Occupation Employment</h1>
-      <p class="viz-sub" id="viz-sub">Trailing 12-month CPS employment change through October 2026 versus Anthropic Economic Index observed AI exposure (occupations &gt; 150k).</p>
+      <p class="viz-sub" id="viz-sub">Trailing 12-month CPS employment change through October 2026 versus consensus AI exposure across four benchmarks (occupations &gt; 150k).</p>
     </div>
     <div class="header-controls">
+      <label class="ctrl-label">Exposure metric
+        <select class="wq-select" id="metric-sel" aria-label="AI exposure metric">
+          <option value="pca" selected>Consensus (4-measure PCA)</option>
+          <option value="aei">Anthropic observed (AEI)</option>
+          <option value="eloundou">Eloundou et al. (GPT β)</option>
+          <option value="msft">Microsoft Copilot</option>
+          <option value="felten_lm">Felten et al. (LM AIOE)</option>
+        </select>
+      </label>
       <label class="ctrl-label">Change window
         <select class="wq-select" id="win-sel" aria-label="Employment change window">
           <option value="12">Past 12 months</option>
@@ -54,6 +63,16 @@
       <label class="ctrl-label">Highlight group
         <select class="wq-select" id="major-sel" aria-label="Highlight major occupation group"></select>
       </label>
+      <label class="ctrl-label">OpenAI tier
+        <select class="wq-select" id="tier-sel" aria-label="OpenAI job transition tier">
+          <option value="all" selected>All tiers</option>
+          <option value="color">Color by all 4 tiers</option>
+          <option value="grow">Could grow with AI</option>
+          <option value="reorg">Likely to reorganize</option>
+          <option value="auto">Higher automation risk</option>
+          <option value="less">Less immediate change</option>
+        </select>
+      </label>
     </div>
   </div>
 
@@ -67,7 +86,7 @@
     <div class="tooltip" id="scatter-tip"></div>
   </div>
   <div class="fig-footer scatter-footer">
-    <p class="cap">IPUMS CPS Basic Monthly (trailing 12-month average) and Anthropic Economic Index observed exposure. Mike Konczal.</p>
+    <p class="cap" id="scatter-cap">IPUMS CPS Basic Monthly (trailing 12-month average) and 4-measure consensus AI exposure. Mike Konczal.</p>
     <div class="fig-footer-tools" id="scatter-footer-tools">
       <button type="button" class="fig-quiet-btn" id="dl-scatter-csv">CSV</button>
     </div>
@@ -184,13 +203,13 @@
   <details class="methods-note">
     <summary>Sources and measurement notes</summary>
     <p>Occupation employment comes from IPUMS CPS Basic Monthly microdata (civilian ages 16+, weighted by <code>WTFINL</code>, native 2018 Census occupation codes from January 2020 onward; military occupations excluded). To remove seasonality without seasonal-adjustment modeling, each monthly point averages weighted employment over the trailing 12 calendar months (dividing by 11 observed months for windows spanning the missing October 2025 CPS survey). CPS resets population controls each January, which can introduce small level steps across years.</p>
-    <p>AI exposure uses the <strong>Anthropic Economic Index (AEI)</strong> Observed Exposure metric (<code>Anthropic/EconomicIndex</code>, <code>labor_market_impacts/job_exposure.csv</code>, 756 6-digit SOC occupations), matched directly to 2018 Census occupation codes via the official Census 2018 crosswalk (using May 2025 BLS OEWS national employment weights where a Census code combines multiple 6-digit SOCs). Minor (3-digit) and Major (2-digit) SOC group scores are CPS-employment-weighted averages of their matched constituent occupations. To limit household-survey sampling noise, both Minor groups and Detailed occupations require at least 150k latest 12-month average workers.</p>
+    <p>Five AI exposure metrics are mapped onto 2018 Census occupation codes via the official Census crosswalk (using May 2025 BLS OEWS employment weights only for genuine wildcard/grouped codes, without cross-code prefix fallbacks): <strong>Consensus (4-measure PCA)</strong>, the 0–100 rescaled first principal component of the four benchmarks below (projecting from available components when at least two are present); <strong>Anthropic Observed (AEI)</strong> (<code>labor_market_impacts/job_exposure.csv</code>); <strong>Eloundou et al. (GPT &beta;)</strong>, averaging human and GPT-4 task-speedup ratings; <strong>Microsoft Copilot</strong> applicability (Tomlinson et al. 2025); and <strong>Felten et al. Language Modeling AIOE</strong> (bridged from 2010 SOC via the Census 2010-to-2018 crosswalk). <strong>OpenAI transition tiers</strong> map OpenAI’s 4-archetype AI Jobs Transition Framework (<em>Could grow with AI</em>, <em>Likely to reorganize</em>, <em>Higher automation risk</em>, and <em>Less immediate change</em>) from O*NET-SOC to 2018 Census codes, with Minor and Major groups showing the CPS-employment-weighted modal tier. To limit household-survey sampling noise, Minor groups and Detailed occupations require at least 150k latest 12-month average workers.</p>
   </details>
 </main>
 
 <script type="application/json" id="ai-occ-data"><!--lab-data:ai_occupations.json--></script>
 <script src="{{assets}}/png-export.js"></script>
 <script src="{{assets}}/video-export.js"></script>
-<script src="piece.js?v=3"></script>
+<script src="piece.js?v=4"></script>
 </body>
 </html>

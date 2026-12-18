@@ -52,6 +52,110 @@
     return `${winKey}-month`;
   }
 
+  const METRICS = {
+    pca: {
+      col: "s_pca",
+      label: "Consensus (4-measure PCA)",
+      short: "PCA",
+      axisLabel: "Consensus AI exposure index (0–100)",
+      subDesc: "consensus AI exposure across four benchmarks",
+      tipLabel: "Consensus exposure (0–100)",
+      regLabel: "Consensus AI exposure (4-measure PCA)",
+      sourceNote: "4-measure consensus PCA (Eloundou, Felten LM, Microsoft Copilot, Anthropic AEI).",
+      fmt: v => Number(v).toFixed(1),
+      bandFmt: v => `PCA ${Number(v).toFixed(1)}`,
+      tickFmt: v => String(Math.round(v)),
+      domain: () => ({ min: 0, max: 100, ticks: [0, 25, 50, 75, 100] })
+    },
+    aei: {
+      col: "s_aei",
+      label: "Anthropic observed (AEI)",
+      short: "AEI",
+      axisLabel: "AEI observed AI exposure (%)",
+      subDesc: "Anthropic Economic Index observed AI exposure",
+      tipLabel: "AEI observed exposure",
+      regLabel: "Anthropic AEI observed exposure",
+      sourceNote: "Anthropic Economic Index observed exposure.",
+      fmt: v => Number(v).toFixed(1) + "%",
+      bandFmt: v => `AEI ${Number(v).toFixed(1)}%`,
+      tickFmt: v => Math.round(v) + "%",
+      domain: xs => {
+        const hi = Math.min(90, Math.max(40, Math.ceil(Math.max(...xs) / 10) * 10));
+        return { min: 0, max: hi, ticks: Array.from({ length: 7 }, (_, i) => (i / 6) * hi) };
+      }
+    },
+    eloundou: {
+      col: "s_eloundou",
+      label: "Eloundou et al. (GPT β)",
+      short: "GPT β",
+      axisLabel: "Eloundou et al. GPT β exposure (%)",
+      subDesc: "Eloundou et al. (2023) mean GPT β exposure",
+      tipLabel: "Eloundou GPT β exposure",
+      regLabel: "Eloundou et al. GPT β exposure",
+      sourceNote: "Eloundou, Manning, Mishkin & Rock (2023) mean β (human + GPT-4).",
+      fmt: v => Number(v).toFixed(1) + "%",
+      bandFmt: v => `β ${Number(v).toFixed(1)}%`,
+      tickFmt: v => Math.round(v) + "%",
+      domain: xs => {
+        const hi = Math.min(90, Math.max(40, Math.ceil(Math.max(...xs) / 10) * 10));
+        return { min: 0, max: hi, ticks: Array.from({ length: 7 }, (_, i) => (i / 6) * hi) };
+      }
+    },
+    msft: {
+      col: "s_msft",
+      label: "Microsoft Copilot",
+      short: "Copilot",
+      axisLabel: "Microsoft Copilot applicability (%)",
+      subDesc: "Microsoft Copilot AI applicability score",
+      tipLabel: "Copilot applicability",
+      regLabel: "Microsoft Copilot applicability",
+      sourceNote: "Tomlinson et al. / Microsoft Working with AI (2025).",
+      fmt: v => Number(v).toFixed(1) + "%",
+      bandFmt: v => `MSFT ${Number(v).toFixed(1)}%`,
+      tickFmt: v => Math.round(v) + "%",
+      domain: xs => {
+        const hi = Math.min(60, Math.max(30, Math.ceil(Math.max(...xs) / 10) * 10));
+        return { min: 0, max: hi, ticks: Array.from({ length: 7 }, (_, i) => (i / 6) * hi) };
+      }
+    },
+    felten_lm: {
+      col: "s_felten_lm",
+      label: "Felten et al. (LM AIOE)",
+      short: "LM-AIOE",
+      axisLabel: "Felten et al. Language Modeling AIOE (z-score)",
+      subDesc: "Felten et al. (2023) Language Modeling AIOE",
+      tipLabel: "Felten LM-AIOE (z)",
+      regLabel: "Felten et al. Language Modeling AIOE",
+      sourceNote: "Felten, Raj & Seamans (2023) LM-AIOE bridged from 2010 SOC.",
+      fmt: v => (v > 0 ? "+" : "") + Number(v).toFixed(2),
+      bandFmt: v => `LM ${(v > 0 ? "+" : "") + Number(v).toFixed(2)}`,
+      tickFmt: v => (v > 0 ? "+" : "") + (Math.abs(v) < 1e-6 ? "0" : Number(v).toFixed(1)),
+      domain: xs => {
+        const lo = Math.min(-1.5, Math.floor(Math.min(...xs) * 2) / 2);
+        const hi = Math.max(1.5, Math.ceil(Math.max(...xs) * 2) / 2);
+        const ticks = [];
+        for (let v = lo; v <= hi + 1e-6; v += 0.5) {
+          if (Math.abs(v * 2 - Math.round(v * 2)) < 1e-6 && Math.round(v * 2) % 2 === 0 || (hi - lo) <= 3.5) {
+            ticks.push(Number(v.toFixed(1)));
+          }
+        }
+        return { min: lo, max: hi, ticks };
+      }
+    }
+  };
+
+  const TIERS = {
+    grow:  { label: "Could grow with AI",     short: "Grow with AI",    color: "#0f5c66" },
+    reorg: { label: "Likely to reorganize",   short: "Reorganize",      color: "#e0a81e" },
+    auto:  { label: "Higher automation risk", short: "Automation risk", color: "#d55e00" },
+    less:  { label: "Less immediate change",  short: "Less immediate",  color: "#2f7eb2" }
+  };
+  const TIER_ORDER = ["grow", "reorg", "auto", "less"];
+
+  function activeMetric() {
+    return METRICS[st.metric] || METRICS.pca;
+  }
+
   function computeMetrics(item, winKey) {
     const empArr = DATA.ts.emp12[item.code];
     const urArr  = DATA.ts.ur12[item.code];
@@ -61,13 +165,17 @@
     const empChgK = (emp != null && empBase != null) ? (emp - empBase) : null;
     const empChgPct = (emp != null && empBase != null && empBase > 0) ? (100 * (emp / empBase - 1)) : null;
     const ur = urArr ? urArr[END_IDX] : null;
-    return { ...item, emp, empChgK, empChgPct, ur };
+    const m = activeMetric();
+    const xVal = item[m.col] != null ? item[m.col] : null;
+    return { ...item, emp, empChgK, empChgPct, ur, xVal };
   }
 
   const st = {
+    metric: "pca",
     win: "12",
     lvl: "3",
     major: "all",
+    tier: "all",
     sort: "ai_desc",
     search: "",
     jobsRange: "48",
@@ -86,17 +194,34 @@
     const labels = { "2": "Major groups", "3": "Minor groups", "4": "Detailed" };
     document.querySelectorAll("#level-seg button").forEach(btn => {
       const k = btn.dataset.lvl;
-      const n = getLevelComputed(k).filter(d => d.emp != null && d.empChgPct != null && d.ai_exp != null).length;
+      const n = getLevelComputed(k).filter(d => d.emp != null && d.empChgPct != null && d.xVal != null).length;
       btn.textContent = `${labels[k]} (${n})`;
     });
   }
 
+  function tierColor(tierKey) {
+    return (TIERS[tierKey] && TIERS[tierKey].color) || "#8b95a0";
+  }
+
+  function dotLegendItems() {
+    if (st.tier === "all") {
+      return [
+        { label: "Occupations", color: "#0f5c66", mark: "dot" },
+        { label: "Selected occupation", color: "#d55e00", mark: "dot" }
+      ];
+    }
+    return TIER_ORDER.map(k => ({ label: TIERS[k].label, color: TIERS[k].color, mark: "dot" }));
+  }
+
   function updateLegend(maxEmp) {
     const leg = document.getElementById("color-legend");
-    leg.innerHTML =
-      `<span class="legend-item"><span class="swatch" style="background:#0f5c66"></span>Occupations</span>` +
-      `<span class="legend-item"><span class="swatch" style="background:#d55e00"></span>Selected occupation</span>` +
-      (st.major !== "all" ? `<span class="legend-item" style="color:var(--accent)">Click empty space to reset to All occupations</span>` : "");
+    const itemsHtml = dotLegendItems().map(it =>
+      `<span class="legend-item"><span class="swatch" style="background:${it.color}"></span>${it.label}</span>`
+    ).join("");
+    const resetHint = (st.major !== "all" || (st.tier !== "all" && st.tier !== "color"))
+      ? `<span class="legend-item" style="color:var(--accent)">Click empty space to reset filters</span>`
+      : "";
+    leg.innerHTML = itemsHtml + resetHint;
 
     const refVals = maxEmp > 10000 ? [500, 5000, 15000] : (maxEmp > 2500 ? [250, 1500, 5000] : [250, 1000, 3000]);
     const rFn = e => Math.max(4, Math.min(23, 3.2 + Math.sqrt(e / maxEmp) * 20));
@@ -120,26 +245,32 @@
 
     const bgRect = svgEl("rect", {
       x: 0, y: 0, width: W, height: H, fill: "transparent",
-      style: st.major !== "all" ? "cursor:pointer" : "cursor:default"
+      style: (st.major !== "all" || st.tier !== "all") ? "cursor:pointer" : "cursor:default"
     });
     bgRect.addEventListener("click", () => {
-      if (st.major !== "all") {
+      if (st.major !== "all" || (st.tier !== "all" && st.tier !== "color")) {
         st.major = "all";
         document.getElementById("major-sel").value = "all";
+        if (st.tier !== "color") {
+          st.tier = "all";
+          document.getElementById("tier-sel").value = "all";
+        }
         renderAll();
       }
     });
     svg.appendChild(bgRect);
 
-    const valid = items.filter(d => d.emp != null && d.empChgPct != null && d.ai_exp != null);
+    const valid = items.filter(d => d.emp != null && d.empChgPct != null && d.xVal != null);
     if (!valid.length) return;
     const maxEmp = Math.max(...valid.map(d => d.emp));
     updateLegend(maxEmp);
 
-    const xs = valid.map(d => d.ai_exp);
+    const m = activeMetric();
+    const xs = valid.map(d => d.xVal);
     const ys = valid.map(d => d.empChgPct);
-    const xMin = 0;
-    const xMax = Math.min(90, Math.max(40, Math.ceil(Math.max(...xs) / 10) * 10));
+    const dom = m.domain(xs);
+    const xMin = dom.min;
+    const xMax = dom.max;
     const yMin = Math.max(-30, Math.min(-10, Math.floor(Math.min(...ys) / 5) * 5));
     const yMax = Math.min(35, Math.max(10, Math.ceil(Math.max(...ys) / 5) * 5));
 
@@ -155,12 +286,15 @@
       svg.appendChild(svgEl("text", { x: pad.left - 8, y: py + 4, "text-anchor": "end", "font-family": "Jost, sans-serif", "font-size": "11.5", fill: "#4e5c5e", "pointer-events": "none" }, (r > 0 ? "+" : "") + (r === 0 ? "0" : r) + "%"));
     }
 
-    for (let t = 0; t <= 6; t++) {
-      const val = xMin + (t / 6) * (xMax - xMin);
+    dom.ticks.forEach((val, t) => {
       const px = sx(val);
-      if (t > 0 && px - pad.left < 24) continue;
+      if (t > 0 && px - pad.left < 20) return;
       svg.appendChild(svgEl("line", { x1: px, x2: px, y1: H - pad.bottom, y2: H - pad.bottom + 4, stroke: "#4e5c5e", "stroke-width": 1, "pointer-events": "none" }));
-      svg.appendChild(svgEl("text", { x: px, y: H - pad.bottom + 18, "text-anchor": "middle", "font-family": "Jost, sans-serif", "font-size": "11.5", fill: "#4e5c5e", "pointer-events": "none" }, Math.round(val) + "%"));
+      svg.appendChild(svgEl("text", { x: px, y: H - pad.bottom + 18, "text-anchor": "middle", "font-family": "Jost, sans-serif", "font-size": "11.5", fill: "#4e5c5e", "pointer-events": "none" }, m.tickFmt(val)));
+    });
+
+    if (xMin < 0 && xMax > 0) {
+      svg.appendChild(svgEl("line", { x1: sx(0), x2: sx(0), y1: pad.top, y2: H - pad.bottom, stroke: "#d2dfe0", "stroke-width": 1, "stroke-dasharray": "4,3", "pointer-events": "none" }));
     }
 
     // Bold black y = 0% horizontal axis
@@ -198,14 +332,15 @@
     const yAxisTxt = st.win === "chatgpt"
       ? `Employment change, Nov 2022–${fmtDateShort(END_DATE)} (%)`
       : `${st.win}-month employment change (%)`;
-    svg.appendChild(svgEl("text", { x: pad.left + plotW / 2, y: H - 6, "text-anchor": "middle", "font-family": "Jost, sans-serif", "font-size": "12", "font-weight": "500", fill: "#16191d", "pointer-events": "none" }, "AEI observed AI exposure (%)"));
+    svg.appendChild(svgEl("text", { x: pad.left + plotW / 2, y: H - 6, "text-anchor": "middle", "font-family": "Jost, sans-serif", "font-size": "12", "font-weight": "500", fill: "#16191d", "pointer-events": "none" }, m.axisLabel));
     svg.appendChild(svgEl("text", {
       x: 15, y: pad.top + plotH / 2, "text-anchor": "middle",
       transform: `rotate(-90 15 ${pad.top + plotH / 2})`,
       "font-family": "Jost, sans-serif", "font-size": "12", "font-weight": "500", fill: "#16191d", "pointer-events": "none"
     }, yAxisTxt));
 
-    const isActiveDot = d => st.major === "all" || d.major === st.major;
+    const tierFiltered = st.tier !== "all" && st.tier !== "color";
+    const isActiveDot = d => (st.major === "all" || d.major === st.major) && (!tierFiltered || d.openai_tier === st.tier);
     const ordered = [...valid].sort((a, b) => {
       const aT = a.code === st.selectedCode ? 3 : (a.code === st.hoveredCode ? 2 : (isActiveDot(a) ? 1 : 0));
       const bT = b.code === st.selectedCode ? 3 : (b.code === st.hoveredCode ? 2 : (isActiveDot(b) ? 1 : 0));
@@ -213,7 +348,7 @@
     });
 
     const activeSet = valid.filter(isActiveDot);
-    const byAi = [...activeSet].sort((a, b) => b.ai_exp - a.ai_exp);
+    const byAi = [...activeSet].sort((a, b) => b.xVal - a.xVal);
     const byY  = [...activeSet].sort((a, b) => a.empChgPct - b.empChgPct);
     const autoLbl = new Set([
       ...byAi.slice(0, 5).map(d => d.code),
@@ -230,22 +365,27 @@
       const active = isActiveDot(d);
       const isSel = d.code === st.selectedCode;
       const isHov = d.code === st.hoveredCode;
-      const cx = sx(d.ai_exp), cy = sy(d.empChgPct), r = sr(d.emp);
+      const cx = sx(d.xVal), cy = sy(d.empChgPct), r = sr(d.emp);
+      const dotFill = st.tier === "all" ? (isSel ? "#d55e00" : "#0f5c66") : tierColor(d.openai_tier);
 
       const c = svgEl("circle", {
         cx, cy, r: (isSel || isHov) ? r + 1.5 : r,
-        fill: isSel ? "#d55e00" : "#0f5c66",
-        "fill-opacity": (isSel || isHov) ? 0.92 : (active ? 0.72 : 0.14),
-        stroke: (isSel || isHov) ? "#16191d" : (active ? "#ffffff" : "none"),
-        "stroke-width": isSel ? 2.4 : (isHov ? 1.8 : 1),
+        fill: dotFill,
+        "fill-opacity": (isSel || isHov) ? 0.94 : (active ? 0.74 : 0.13),
+        stroke: isSel ? "#16191d" : (isHov ? "#16191d" : (active ? "#ffffff" : "none")),
+        "stroke-width": isSel ? 2.6 : (isHov ? 1.8 : 1),
         style: "cursor:pointer"
       });
 
+      const tierTxt = d.openai_tier && TIERS[d.openai_tier]
+        ? TIERS[d.openai_tier].label + (st.lvl !== "4" && d.tier_share != null ? ` (${Math.round(d.tier_share)}% of emp)` : "")
+        : "Unclassified";
       const showTip = e => {
         tip.innerHTML =
           `<strong>${d.name}</strong><br>${d.major_name}<br>` +
           `12m avg jobs: ${fmtJobs(d.emp)} (${fmtJobsChg(d.empChgK)} / ${fmtPct(d.empChgPct)})<br>` +
-          `AEI observed exposure: <strong>${d.ai_exp.toFixed(1)}%</strong><br>` +
+          `${m.tipLabel}: <strong>${m.fmt(d.xVal)}</strong><br>` +
+          `OpenAI tier: ${tierTxt}<br>` +
           `12m avg unemp. rate: ${d.ur != null ? d.ur.toFixed(1) + "%" : "—"}`;
         const rc = wrap.getBoundingClientRect();
         let left = e.clientX - rc.left + 12, top = e.clientY - rc.top - 16;
@@ -263,6 +403,10 @@
         if (st.major !== "all" && d.major !== st.major) {
           st.major = "all";
           document.getElementById("major-sel").value = "all";
+        }
+        if (tierFiltered && d.openai_tier !== st.tier) {
+          st.tier = "color";
+          document.getElementById("tier-sel").value = "color";
         }
         renderAll();
       });
@@ -304,14 +448,17 @@
     const majName = DATA.majors.find(m => m.code === st.major)?.name || "All occupations";
     const lvlName = st.lvl === "2" ? "Major groups" : (st.lvl === "3" ? "Minor groups" : "Detailed");
     const q = st.search.trim().toLowerCase();
+    const m = activeMetric();
+    const tierFiltered = st.tier !== "all" && st.tier !== "color";
 
     const filtered = items
-      .filter(d => d.emp != null && d.empChgPct != null && d.ai_exp != null)
+      .filter(d => d.emp != null && d.empChgPct != null && d.xVal != null)
       .filter(d => st.major === "all" || d.major === st.major)
+      .filter(d => !tierFiltered || d.openai_tier === st.tier)
       .filter(d => !q || d.name.toLowerCase().includes(q) || d.soc.includes(q));
 
     filtered.sort((a, b) => {
-      if (st.sort === "ai_desc") return b.ai_exp - a.ai_exp;
+      if (st.sort === "ai_desc") return b.xVal - a.xVal;
       if (st.sort === "pct_asc") return a.empChgPct - b.empChgPct;
       if (st.sort === "k_asc") return a.empChgK - b.empChgK;
       if (st.sort === "k_desc") return b.empChgK - a.empChgK;
@@ -323,7 +470,8 @@
     const showK = st.sort === "k_asc" || st.sort === "k_desc";
     const showUr = st.sort === "ur_desc";
     const sel = items.find(x => x.code === st.selectedCode);
-    document.getElementById("band-title").textContent = `${majName} (${filtered.length} ${lvlName})`;
+    const tierHead = tierFiltered && TIERS[st.tier] ? ` · ${TIERS[st.tier].short}` : "";
+    document.getElementById("band-title").textContent = `${majName}${tierHead} (${filtered.length} ${lvlName})`;
     const bandSub = document.getElementById("band-sub");
     if (sel && st.lvl !== "2") {
       const parentChain = sel.minor_name ? `${sel.major_name} / ${sel.minor_name}` : sel.major_name;
@@ -342,7 +490,7 @@
     } else {
       bandSub.textContent = showUr
         ? `Showing ${winLabel(st.win)} job change (%) and 12m avg unemployment rate — hover to locate, click to inspect below`
-        : `Showing ${winLabel(st.win)} job change (${showK ? "k" : "%"}) and AEI observed exposure (%) — hover to locate, click to inspect below`;
+        : `Showing ${winLabel(st.win)} job change (${showK ? "k" : "%"}) and ${m.label} — hover to locate, click to inspect below`;
     }
 
     const grid = document.getElementById("band-grid");
@@ -356,7 +504,7 @@
       if (isSel) selectedEl = btn;
       const cls = d.empChgPct < 0 ? "neg" : (d.empChgPct > 0 ? "pos" : "");
       const v1 = showK ? fmtJobsChg(d.empChgK) : fmtPct(d.empChgPct);
-      const v2 = showUr ? (d.ur != null ? `UR ${d.ur.toFixed(1)}%` : "—") : `AEI ${d.ai_exp.toFixed(1)}%`;
+      const v2 = showUr ? (d.ur != null ? `UR ${d.ur.toFixed(1)}%` : "—") : m.bandFmt(d.xVal);
       btn.innerHTML =
         `<span class="band-item-name" title="${d.name}">${d.name}</span>` +
         `<span class="band-item-vals"><span class="${cls}">${v1}</span><span style="color:var(--muted)">${v2}</span></span>`;
@@ -601,10 +749,13 @@
         renderAll();
       });
     }
+    const m = activeMetric();
+    const tierLbl = d.openai_tier && TIERS[d.openai_tier] ? TIERS[d.openai_tier].short : "—";
     document.getElementById("ins-kpis").innerHTML =
       `<div class="ins-kpi"><span>12m avg jobs</span><strong>${fmtJobs(d.emp)}</strong></div>` +
       `<div class="ins-kpi"><span>${winLabel(st.win)} chg</span><strong class="${d.empChgK < 0 ? "neg" : "pos"}">${fmtJobsChg(d.empChgK)} (${fmtPct(d.empChgPct)})</strong></div>` +
-      `<div class="ins-kpi"><span>AEI exposure</span><strong>${d.ai_exp.toFixed(1)}%</strong></div>` +
+      `<div class="ins-kpi"><span>${m.short} exposure</span><strong>${d.xVal != null ? m.fmt(d.xVal) : "—"}</strong></div>` +
+      `<div class="ins-kpi"><span>OpenAI tier</span><strong>${tierLbl}</strong></div>` +
       `<div class="ins-kpi"><span>12m unemp. rate</span><strong>${d.ur != null ? d.ur.toFixed(1) + "%" : "—"}</strong></div>`;
 
     const empFull = DATA.ts.emp12[d.code] || [];
@@ -653,7 +804,7 @@
     const urA  = DATA.ts.ur12[d.code] || [];
     const yoy = (arr, i) => (i >= 12 && arr[i] != null && arr[i - 12] > 0) ? (100 * (arr[i] / arr[i - 12] - 1)).toFixed(2) : "";
 
-    const rows = [["month_ending", "soc_code", "occupation", "emp_12m_avg_k", "emp_12m_yoy_pct", "all_employed_12m_yoy_pct", "unemp_rate_12m_pct", "aei_observed_exposure_pct"]];
+    const rows = [["month_ending", "soc_code", "occupation", "emp_12m_avg_k", "emp_12m_yoy_pct", "all_employed_12m_yoy_pct", "unemp_rate_12m_pct", "pca_consensus_0_100", "aei_observed_pct", "eloundou_gpt_beta_pct", "msft_copilot_pct", "felten_lm_aioe_z", "openai_tier"]];
     for (let i = startIdx; i <= END_IDX; i++) {
       rows.push([
         DATA.dates[i] + "-01",
@@ -663,7 +814,12 @@
         yoy(empA, i),
         yoy(totA, i),
         urA[i] ?? "",
-        d.ai_exp
+        d.s_pca ?? "",
+        d.s_aei ?? "",
+        d.s_eloundou ?? "",
+        d.s_msft ?? "",
+        d.s_felten_lm ?? "",
+        d.openai_tier ?? ""
       ]);
     }
     const blob = new Blob([rows.map(r => r.join(",")).join("\n") + "\n"], { type: "text/csv;charset=utf-8" });
@@ -690,29 +846,35 @@
       .map(s => ({ label: s.name, color: s.color, dash: s.dash ? s.dash.replace(/,/g, " ") : null }));
   }
 
-  const CAPTION_SCATTER = "IPUMS CPS Basic Monthly (trailing 12-month average) and Anthropic Economic Index observed exposure.";
   const CAPTION_TS = {
     jobs: "IPUMS CPS Basic Monthly, trailing 12-month average.",
     jobspct: "IPUMS CPS Basic Monthly, trailing 12-month average vs. prior 12 months."
   };
 
-  // Every occupation plotted at the current level and window; "highlighted" marks the selected major group.
+  // Every occupation plotted at the current level and window; "highlighted" marks the selected major group & tier.
   function downloadScatterCsv() {
-    const valid = getLevelComputed().filter(d => d.emp != null && d.empChgPct != null && d.ai_exp != null);
+    const valid = getLevelComputed().filter(d => d.emp != null && d.empChgPct != null && d.xVal != null);
     const q = v => `"${String(v || "").replace(/"/g, '""')}"`;
-    const rows = [["soc_code", "occupation", "major_group", "level", "window", "end_month", "emp_12m_avg_k", "emp_change_k", "emp_change_pct", "unemp_rate_12m_pct", "aei_observed_exposure_pct", "highlighted"]];
+    const tierFiltered = st.tier !== "all" && st.tier !== "color";
+    const rows = [["soc_code", "occupation", "major_group", "level", "window", "end_month", "emp_12m_avg_k", "emp_change_k", "emp_change_pct", "unemp_rate_12m_pct", "pca_consensus_0_100", "aei_observed_pct", "eloundou_gpt_beta_pct", "msft_copilot_pct", "felten_lm_aioe_z", "openai_tier", "highlighted"]];
     valid.forEach(d => {
       rows.push([
         d.soc, q(d.name), q(d.major_name), st.lvl, q(winLabel(st.win)), END_DATE + "-01",
         d.emp.toFixed(2), d.empChgK != null ? d.empChgK.toFixed(2) : "", d.empChgPct.toFixed(2),
-        d.ur != null ? d.ur.toFixed(2) : "", d.ai_exp.toFixed(2),
-        st.major === "all" || d.major === st.major ? 1 : 0
+        d.ur != null ? d.ur.toFixed(2) : "",
+        d.s_pca != null ? d.s_pca.toFixed(1) : "",
+        d.s_aei != null ? d.s_aei.toFixed(2) : "",
+        d.s_eloundou != null ? d.s_eloundou.toFixed(2) : "",
+        d.s_msft != null ? d.s_msft.toFixed(2) : "",
+        d.s_felten_lm != null ? d.s_felten_lm.toFixed(2) : "",
+        d.openai_tier || "",
+        (st.major === "all" || d.major === st.major) && (!tierFiltered || d.openai_tier === st.tier) ? 1 : 0
       ]);
     });
     const blob = new Blob([rows.map(r => r.join(",")).join("\n") + "\n"], { type: "text/csv;charset=utf-8" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = `cps_occ_scatter_${st.lvl}_${st.win}_${END_DATE}.csv`;
+    a.download = `cps_occ_scatter_${st.metric}_${st.lvl}_${st.win}_${END_DATE}.csv`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1500);
   }
@@ -774,9 +936,11 @@
   // Panel A minor groups / Panel B detailed occupations, Yes/— control rows. Column order follows build_data.R's ladder.
   function renderRegressionTable() {
     const table = document.getElementById("reg-table");
-    const A = DATA.regressions && DATA.regressions.minor;
+    const regSet = DATA.regressions && (DATA.regressions[st.metric] || DATA.regressions);
+    const A = regSet && regSet.minor;
     if (!table || !A || !A.length) return;
-    const B = (DATA.regressions.detailed || []).length === A.length ? DATA.regressions.detailed : null;
+    const B = (regSet.detailed || []).length === A.length ? regSet.detailed : null;
+    const m = activeMetric();
     const k = A.length;
     const prefIdx = A.findIndex(r => r.preferred);
     const stars = p => p < 0.01 ? "***" : p < 0.05 ? "**" : p < 0.10 ? "*" : "";
@@ -788,9 +952,14 @@
     const nb = t => t.replace(" ", " ");
     const window12 = `${nb(fmtDateShort(DATA.dates[END_IDX - 12]))}–<wbr>${nb(fmtDateShort(END_DATE))}`;
 
+    const regSub = document.getElementById("reg-sub");
+    if (regSub) {
+      regSub.textContent = `Weighted least squares using ${m.regLabel}. Dependent variable: 12-month log change in occupation employment (×100).`;
+    }
+
     function panel(name, rows, n) {
       return `<tr class="panel-row"><th scope="rowgroup" colspan="${k + 1}">${name}</th></tr>` +
-        `<tr><th scope="row">AI exposure (per 10 points)</th>${rows.map((r, i) => `<td ${cls(i, "coef")}>${neg(r.b)}<sup>${stars(r.p)}</sup></td>`).join("")}</tr>` +
+        `<tr><th scope="row">AI exposure (+1 SD)</th>${rows.map((r, i) => `<td ${cls(i, "coef")}>${neg(r.b)}<sup>${stars(r.p)}</sup></td>`).join("")}</tr>` +
         `<tr class="se-row"><th scope="row"></th>${rows.map((r, i) => `<td ${cls(i)}>(${r.se.toFixed(2)})</td>`).join("")}</tr>` +
         `<tr><th scope="row">Observations</th>${rows.map((r, i) => `<td ${cls(i)}>${r.n}</td>`).join("")}</tr>` +
         `<tr class="${n ? "" : "panel-end"}"><th scope="row">R<sup>2</sup></th>${rows.map((r, i) => `<td ${cls(i)}>${r.r2.toFixed(2)}</td>`).join("")}</tr>`;
@@ -810,30 +979,44 @@
     const noteEl = document.getElementById("reg-note");
     if (noteEl) {
       noteEl.textContent =
-        "Coefficients give the percentage-point change in employment growth for a 10-point increase in AEI observed exposure. " +
+        `Coefficients give the percentage-point change in employment growth for a one-standard-deviation (employment-weighted) increase in ${m.regLabel}. ` +
         "Columns (1)–(3) are weighted by base-period employment; column (3) adds each occupation’s annualized log growth from December 2020 to January 2025. " +
         "Column (4) is a pre-ChatGPT placebo: annualized log growth from December 2020 to November 2022, weighted by December 2020 employment. " +
         "HC1 robust standard errors in parentheses. * p < 0.10, ** p < 0.05, *** p < 0.01. Shaded column is the preferred specification. " +
-        "Source: IPUMS CPS Basic Monthly and Anthropic Economic Index. Mike Konczal.";
+        `Source: IPUMS CPS Basic Monthly and ${m.sourceNote} Mike Konczal.`;
+    }
+  }
+
+  function updateScatterChrome() {
+    const m = activeMetric();
+    const subEl = document.getElementById("viz-sub");
+    if (subEl) {
+      subEl.textContent = `Trailing 12-month CPS employment change through ${DATA.meta.latest_label} versus ${m.subDesc} (occupations > ${DATA.meta.min_detail_emp_k}k).`;
+    }
+    const capEl = document.getElementById("scatter-cap");
+    if (capEl) {
+      capEl.textContent = `IPUMS CPS Basic Monthly (trailing 12-month average) and ${m.sourceNote} Mike Konczal.`;
     }
   }
 
   function renderAll() {
     document.querySelectorAll("#level-seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lvl === st.lvl ? "true" : "false"));
+    updateScatterChrome();
     const items = getLevelComputed();
-    const valid = items.filter(d => d.emp != null && d.empChgPct != null && d.ai_exp != null);
-    const active = valid.filter(d => st.major === "all" || d.major === st.major);
+    const valid = items.filter(d => d.emp != null && d.empChgPct != null && d.xVal != null);
+    const tierFiltered = st.tier !== "all" && st.tier !== "color";
+    const active = valid.filter(d => (st.major === "all" || d.major === st.major) && (!tierFiltered || d.openai_tier === st.tier));
     if (active.length && !active.some(d => d.code === st.selectedCode)) {
       st.selectedCode = active[0].code;
     }
     renderScatter(items);
     renderBand(items);
     renderInspector(items);
+    renderRegressionTable();
   }
 
   function init() {
-    document.getElementById("viz-sub").textContent =
-      `Trailing 12-month CPS employment change through ${DATA.meta.latest_label} versus Anthropic Economic Index observed AI exposure (occupations > ${DATA.meta.min_detail_emp_k}k).`;
+    updateScatterChrome();
     updateLevelCounts();
 
     const majSel = document.getElementById("major-sel");
@@ -845,6 +1028,25 @@
     });
     majSel.value = st.major;
     majSel.addEventListener("change", () => { st.major = majSel.value; renderAll(); });
+
+    const metricSel = document.getElementById("metric-sel");
+    if (metricSel) {
+      metricSel.value = st.metric;
+      metricSel.addEventListener("change", () => {
+        st.metric = metricSel.value;
+        updateLevelCounts();
+        renderAll();
+      });
+    }
+
+    const tierSel = document.getElementById("tier-sel");
+    if (tierSel) {
+      tierSel.value = st.tier;
+      tierSel.addEventListener("change", () => {
+        st.tier = tierSel.value;
+        renderAll();
+      });
+    }
 
     document.getElementById("win-sel").addEventListener("change", e => {
       st.win = e.target.value;
@@ -905,21 +1107,19 @@
         const majName = st.major === "all" ? "" : (" — " + (DATA.majors.find(m => m.code === st.major)?.name || ""));
         return `AI Exposure and ${lvlName} Employment${majName}`;
       },
-      getContextKey: () => [st.lvl, st.major, st.win].join("|"),
+      getContextKey: () => [st.metric, st.tier, st.lvl, st.major, st.win].join("|"),
       onExport: ({ title, mode }) => {
         const svg = document.getElementById("scatter-svg");
         if (!svg) return Promise.resolve();
+        const m = activeMetric();
         const opts = {
           title,
           subtitle: document.getElementById("viz-sub").textContent + ` (${winLabel(st.win)}).`,
-          caption: CAPTION_SCATTER,
-          legend: [
-            { label: "Occupations", color: "#0f5c66", mark: "dot" },
-            { label: "Selected occupation", color: "#d55e00", mark: "dot" }
-          ],
+          caption: `IPUMS CPS Basic Monthly (trailing 12-month average) and ${m.sourceNote}`,
+          legend: dotLegendItems(),
           svg,
           scaleToPlotWidth: true,
-          filename: `cps_occ_scatter_${st.lvl}_${st.win}_${END_DATE}.png`
+          filename: `cps_occ_scatter_${st.metric}_${st.lvl}_${st.win}_${END_DATE}.png`
         };
         return mode === "copy" ? MacroDeskPng.copyPng(opts) : MacroDeskPng.exportPng(opts);
       }
@@ -928,7 +1128,6 @@
     wireInspectorExport("jobs", "ts-jobs-svg", { suffix: "k", decimals: 0, tick_decimals: 0 }, { titleSuffix: "Total Employment (12-Month Average)", filePrefix: "jobs" });
     wireInspectorExport("jobspct", "ts-jobspct-svg", { suffix: "%", decimals: 1, tick_decimals: 0, signed: true, zero: true }, { titleSuffix: "12-Month Job Growth", filePrefix: "jobs_yoy" });
 
-    renderRegressionTable();
     renderAll();
   }
 

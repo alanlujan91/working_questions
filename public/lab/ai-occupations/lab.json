@@ -1,14 +1,14 @@
 {
   "slug": "ai-occupations",
   "title": "AI Exposure and Occupation Employment",
-  "description": "Trailing 12-month CPS occupation employment growth versus Anthropic Economic Index observed AI exposure.",
-  "date": "2026-12-16",
-  "published_at": "2026-12-16T14:35:36-05:00",
+  "description": "Trailing 12-month CPS occupation employment growth versus consensus AI exposure across four benchmarks and OpenAI transition tiers.",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T09:51:23-05:00",
   "data_mode": "static",
   "thumbnail": "thumb.png",
   "assets": "fdef7b76db",
   "data": {
-    "ai_occupations.json": "a1ee4d5d9130d2fc9ae3968749745b9b5594664b1f42c70b5768073827b182e4"
+    "ai_occupations.json": "c6211861884f7ea66641d06e06009181601354c388675bfa19bcad437e99bece"
   },
   "layout": "single",
   "listed": false
