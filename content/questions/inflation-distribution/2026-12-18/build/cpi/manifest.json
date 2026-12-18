@@ -1,0 +1,227 @@
+{
+  "build_id": "build-20261216T235837Z-a3eb",
+  "run_id": "run-20261216T235806Z-ef9d",
+  "reference_month": "2026-11",
+  "built_at": "2026-12-16T23:58:46Z",
+  "run_status": "complete",
+  "rehearsal": false,
+  "run_note": null,
+  "retrieved_utc": "2026-12-16T23:58:06Z",
+  "r_version": "R version 4.4.2 (2024-10-31)",
+  "packages": {
+    "dplyr": "1.2.1",
+    "tidyr": "1.3.2",
+    "jsonlite": "2.0.0",
+    "yaml": "2.3.12",
+    "tidyusmacro": "0.3.0"
+  },
+  "code_sha256": {
+    "collections/cpi/R/bls_api.R": "3e47283b026ab541e6903a3f8580266c941c88d192bf629a550b426f01b1cd85",
+    "collections/cpi/R/calc.R": "b8fd19f0477308c344e157c50e85337a37309b2dc37cfaf50142e10eaaf1b1de",
+    "collections/cpi/R/charts.R": "eb4a656b35077684f715f3caad761c6612a3c7374812ce059bdc4d613fd390d4",
+    "collections/cpi/R/checks.R": "09f22968059af7dc3d055904f89725d07578fec3dbe823d88e0db42e592f74a2",
+    "collections/cpi/R/real_wages.R": "07f0e317c1b0fec24fafbd17f19124df18c392de734dc14b3894e4cb8f19f14b",
+    "collections/cpi/R/review_html.R": "ae53ecfca9bb423002c3c88056dce138a694ca0afac8700e62576e436f056edb",
+    "collections/cpi/R/review.R": "ab858bc5bd24d6bbbdd995df5c84d73c7b56ab115ddbce5322cbd5c2e0c7e314",
+    "collections/cpi/R/snapshot.R": "0065aeb0eded1e5762162636aa6565c77dc3beb04c27ee6ea3dc333ed6f3088b",
+    "collections/cpi/charts/cpi-breadth-all.yml": "27b4a8d5601ab4fbeb948e0a2336097e4533328df01738f30af58362f980e4ca",
+    "collections/cpi/charts/cpi-breadth-core.yml": "2c28b97be01d1ff7d51394cc40aec6165330b7a7f1fe64ba5e8c4d8cba1a5e56",
+    "collections/cpi/charts/cpi-breadth-weighted.yml": "802c1f574a56b29dadfcb2de33ba59811a4564e8fb562cf01c0878733f96fade",
+    "collections/cpi/charts/cpi-core-goods-breakdown.yml": "76d9c82dbb6e7196f402ade1495e8d719d23c58a59a9c4ffed52d41e64268ab8",
+    "collections/cpi/charts/cpi-core-momentum.yml": "bd79209c2b1ec554394639e08ec625ea6c735fb5c004e2fcd3c1cf5f6a86d38c",
+    "collections/cpi/charts/cpi-core-services-auto-insurance.yml": "3fbc7da454109dd82c852dc53d37fc673ef39f0924fc0cf6d401703c6ff462da",
+    "collections/cpi/charts/cpi-core-services-breakdown.yml": "2b6ea0900cc494b3206db94e5e0425fdaa8c7a23bd3e36739a1104d078ae0e2d",
+    "collections/cpi/charts/cpi-electricity-since.yml": "9caf482e9f2484e196d21ed9156699544791eeb8013c4521f26b3688b3e8a373",
+    "collections/cpi/charts/cpi-energy-headline.yml": "0d7b51f5a60d250a7d236c17bc4c1d770f698ba8f74997cc2e7762d2b8d018e3",
+    "collections/cpi/charts/cpi-food-energy.yml": "ef783a475336aa55e5b45a4a56047811ecb4dcecd1271a48f6855899a677f8de",
+    "collections/cpi/charts/cpi-negative-share.yml": "e7e1866d2ec875ea859b6934bfee6557056fa8d117269d3bfa3861d4109d04fe",
+    "collections/cpi/charts/cpi-onion-core.yml": "b02c2732751016ffb9f9c3f6299ba7947b2fa78c3b00a3468dd343fbc3848b2b",
+    "collections/cpi/charts/cpi-onion-headline.yml": "3380e994e005498f04e63634ab1a279520dcaf47d405431dde958390bae4d3c6",
+    "collections/cpi/charts/cpi-real-wages-since.yml": "6c780d21b3592cf6ed5be2631791a90e4985b1a4cd7193cd2f717a07d441d10e",
+    "collections/cpi/charts/cpi-real-wages-yoy.yml": "8ffc693e475602d9e7e631373baf8aff86f13ddd82c1306e1a2cc0d14ddb37b2",
+    "collections/cpi/charts/cpi-ridgeline.yml": "0572cbcb7daad330137b77e16d60e60f706fc9e8fbf95c681329fef38ab8fc1c",
+    "collections/cpi/charts/cpi-supercore-momentum.yml": "510e62e5c335e229db43507d195281637c41533368b10378fc4342c66ae6f38e",
+    "collections/cpi/charts/cpi-transportation-services-breakdown.yml": "b0c49a0386821dba837682cc0c63b4e6086c2114808121b33237dd5842188084",
+    "collections/cpi/charts/cpi-transportation-services-momentum.yml": "1d020163c2aa6342aa132e697f8b9085bcedcace064002383e67037bc96c1358",
+    "collections/cpi/support/mediancpi_component_table.csv": "6220055d44bc81e2410c3b899ea583341ac559b1791d3b0ac1f6a0a5bb8950b4",
+    "collections/cpi/support/most_prices.csv": "21b8cbce87107a4dd0273da3e20c50bda2c244f2c3c63b53a9b632ecf35823b4",
+    "collections/cpi/briefing_default.yml": "43a255ed7ba8ccabef6148dd0760738267791285481b1c3e0d40033ba95e0bb3",
+    "collections/cpi/config.yml": "e286d5ff4b8e1f90c38ff077c0d3076712ab4d1939248eb9131be5e219533bf5",
+    "public/site/renderer.js": "ca28d8326314f68f7319442d35ef0b396af878859d867629f576c72c82bc04bf"
+  },
+  "results": {
+    "cpi-breadth-all": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "share_pct": 46.38,
+        "items_with_data": 138,
+        "items_listed": 179,
+        "denominator": "138 of 179 listed all items have data this month (unweighted count)."
+      }
+    },
+    "cpi-breadth-core": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "share_pct": 39.24,
+        "items_with_data": 79,
+        "items_listed": 115,
+        "denominator": "79 of 115 listed core items have data this month (unweighted count)."
+      }
+    },
+    "cpi-breadth-weighted": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "share_pct": 53.72,
+        "items_with_data": 138,
+        "items_listed": 179,
+        "denominator": "138 of 179 listed all items have data; they carry 85.0% of the all-items basket."
+      }
+    },
+    "cpi-core-goods-breakdown": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "denominator": "all items",
+        "parts_sum_pp": -0.256,
+        "items_not_found": []
+      }
+    },
+    "cpi-core-momentum": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "m1_pct": 2.977,
+        "m3_pct": 3.56,
+        "m6_pct": 2.762
+      }
+    },
+    "cpi-core-services-auto-insurance": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "denominator": "all items",
+        "parts_sum_pp": 2.661,
+        "items_not_found": []
+      }
+    },
+    "cpi-core-services-breakdown": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "denominator": "all items",
+        "parts_sum_pp": 2.661,
+        "items_not_found": []
+      }
+    },
+    "cpi-electricity-since": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "since_pct": 10.5
+      }
+    },
+    "cpi-energy-headline": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "denominator": "all items",
+        "parts_sum_pp": -0.991,
+        "items_not_found": []
+      }
+    },
+    "cpi-food-energy": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "denominator": "all items",
+        "parts_sum_pp": -3.232,
+        "items_not_found": []
+      }
+    },
+    "cpi-negative-share": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "share_pct": 21.32,
+        "items_with_data": 136,
+        "items_listed": 179
+      }
+    },
+    "cpi-onion-core": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "denominator": "all items; core = 78.9% of basket",
+        "core_contribution_pp": 2.196
+      }
+    },
+    "cpi-onion-headline": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "denominator": "all items",
+        "parts_sum_pp": -1.152,
+        "latest_monthly_residual_pp": -0.0130311370290109
+      }
+    },
+    "cpi-real-wages-since": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "all_pct": 0.549977325071449,
+        "production_pct": 0.948287951546223,
+        "baseline": "2024-12-01",
+        "deflator": "CUSR0000SA0",
+        "earnings_series": ["CES0500000003", "CES0500000008"]
+      }
+    },
+    "cpi-real-wages-yoy": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "all_pct": -0.732204671723535,
+        "production_pct": -0.353475427221217,
+        "baseline": null,
+        "deflator": "CUSR0000SA0",
+        "earnings_series": ["CES0500000003", "CES0500000008"]
+      }
+    },
+    "cpi-ridgeline": {
+      "status": "held",
+      "reason": "The shared renderer has no density or ridgeline chart type. Held rather than approximated; needs a renderer addition decided with Mike."
+    },
+    "cpi-supercore-momentum": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "m1_pct": 2.666,
+        "m3_pct": 3.541,
+        "m6_pct": 2.692
+      }
+    },
+    "cpi-transportation-services-breakdown": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "denominator": "all items",
+        "parts_sum_pp": 0.231,
+        "items_not_found": [
+          "Motor vehicle fees"
+        ]
+      }
+    },
+    "cpi-transportation-services-momentum": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11",
+        "m1_pct": 3.704,
+        "m3_pct": 7.132,
+        "m6_pct": 4.305
+      }
+    }
+  },
+  "build_seconds": 13.8
+}

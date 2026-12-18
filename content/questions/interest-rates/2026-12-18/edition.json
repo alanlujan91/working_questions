@@ -1,0 +1,25 @@
+{
+  "page": "interest-rates",
+  "kind": "question",
+  "state": "published",
+  "snapshot_date": "2026-12-18",
+  "first_published_at": "2026-12-18T14:09:47Z",
+  "published_at": "2026-12-18T14:09:47Z",
+  "sources": [
+    {
+      "collection": "rates",
+      "reference_month": "2026-12",
+      "run_id": "run-20261218T140443Z-e06c",
+      "build_id": "build-20261218T140443Z-9f95",
+      "built_at": "2026-12-18T14:04:43Z",
+      "retrieved_at": "2026-12-18T14:03:32Z",
+      "edition_id": null
+    }
+  ],
+  "story_revision": "2b375ebca79fb86",
+  "story_sha256": "2b375ebca79fb861ec3e33b622cce2b95047bcf706ded2af37ad0371cb157db7",
+  "graphics_updated_at": "2026-12-18T14:09:47Z",
+  "text_updated_at": "2026-12-18T14:09:47Z",
+  "assets": "fdef7b76db",
+  "content_hash": "7b0fae8728d3cedd16a9216663ed5398934a9a3bf4f036f6c966b055cd0c0848"
+}

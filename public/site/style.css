@@ -322,3 +322,8 @@ footer.site{border-top:1px solid var(--rule);margin-top:36px;padding:18px 0 40px
   .tr-sliders,.tr-sliders.three-up{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){.tr-eq-col,.tr-reset,.tr-rstar-mode button{transition:none}}
+@media(pointer:coarse){
+  .chart-figure{touch-action:manipulation}
+  .edition-select,.chart-controls select,.library-filters select,.library-filters input,.breadth-cutoff-input,.rate-date-input,.fig-drawer-select{font-size:16px}
+  .breadth-cutoff-input{width:60px}
+}

@@ -3,7 +3,7 @@ window.RELEASES_INDEX = {
     "cpi": {
       "title": "CPI Briefing",
       "latest": "2026-11",
-      "last_published_at": "2026-12-16T23:58:58Z",
+      "last_published_at": "2026-12-18T14:09:51Z",
       "months": [
         "2026-11"
       ],
@@ -21,7 +21,7 @@ window.RELEASES_INDEX = {
     "gdp": {
       "title": "GDP Briefing",
       "latest": "2026-09",
-      "last_published_at": "2026-12-16T23:59:02Z",
+      "last_published_at": "2026-12-18T14:09:55Z",
       "months": [
         "2026-09"
       ],
@@ -66,7 +66,7 @@ window.RELEASES_INDEX = {
     "productivity": {
       "title": "Productivity Briefing",
       "latest": "2026-09",
-      "last_published_at": "2026-12-15T02:28:07Z",
+      "last_published_at": "2026-12-18T14:09:59Z",
       "months": [
         "2026-09"
       ],

@@ -33,22 +33,46 @@ if (!is.null(req$edition) && nzchar(req$edition)) {
 }
 items <- setNames(ed$charts %||% list(), vapply(ed$charts %||% list(), \(x) x$id, character(1)))
 
+spec_cache <- new.env(parent = emptyenv())
+load_spec <- function(id) {
+  if (!exists(id, envir = spec_cache, inherits = FALSE)) {
+    assign(id, jsonlite::fromJSON(file.path(bdir, "charts", id, "spec.json"), simplifyVector = FALSE), envir = spec_cache)
+  }
+  get(id, envir = spec_cache, inherits = FALSE)
+}
+
 resolve_one <- function(id, window) {
   res <- bm$results[[id]]
   if (is.null(id) || is.null(reg[[id]]) && is.null(res))
     return(list(status = "unknown", reason = "Chart ID is not in the registry or this build."))
   if (is.null(res)) return(list(status = "absent", reason = "Not in this build.", title = reg[[id]]$title_neutral))
   if (!identical(res$status, "built")) return(list(status = res$status, reason = res$reason %||% "Not built in this run.", title = reg[[id]]$title_neutral %||% id))
-  sp <- jsonlite::fromJSON(file.path(bdir, "charts", id, "spec.json"), simplifyVector = FALSE)
+  sp_orig <- load_spec(id)
+  sp <- sp_orig
   if (!is.null(hooks$resolve)) sp <- hooks$resolve(sp, reg[[id]])
   item <- items[[id]]
   sp <- apply_edition_item(sp, item)
   w <- apply_window(sp, window)
-  list(status = "built", reason = NULL, title = w$spec$title, window_ok = w$ok, window_reason = w$reason,
-       windows = lapply(w$spec$windows %||% list(), \(x) list(id = x$id, label = x$label)),
-       default_window = w$spec$default_window,
-       headline_status = if (!is.null(item$headline)) (item$headline_status %||% "proposed") else NULL,
-       spec = w$spec)
+  sp_new <- w$spec
+  out <- list(status = "built", reason = NULL, title = sp_new$title, window_ok = w$ok, window_reason = w$reason,
+              windows = lapply(sp_new$windows %||% list(), \(x) list(id = x$id, label = x$label)),
+              default_window = sp_new$default_window,
+              headline_status = if (!is.null(item$headline)) (item$headline_status %||% "proposed") else NULL)
+  if (isTRUE(req$patch_only)) {
+    patch <- setNames(list(), character(0))
+    for (k in names(sp_new)) {
+      if (!(k %in% names(sp_orig)) || !identical(sp_orig[[k]], sp_new[[k]])) {
+        patch[k] <- list(sp_new[[k]])
+      }
+    }
+    drop <- setdiff(names(sp_orig), names(sp_new))
+    out$chart_id <- id
+    out$spec_patch <- patch
+    out$spec_drop <- as.list(drop)
+  } else {
+    out$spec <- sp_new
+  }
+  out
 }
 results <- list()
 for (p in req$placements %||% list()) results[[p$occurrence]] <- resolve_one(p$chart_id, p$window)

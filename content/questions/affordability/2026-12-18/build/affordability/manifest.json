@@ -1,0 +1,67 @@
+{
+  "build_id": "build-20261218T140449Z-340b",
+  "run_id": "run-20261218T140449Z-13d3",
+  "reference_month": "2026-11",
+  "built_at": "2026-12-18T14:04:50Z",
+  "retrieved_utc": "2026-12-18T14:04:36Z",
+  "rehearsal": false,
+  "upstream": {
+    "pce": {
+      "run_id": "run-20261125T134949Z-219e",
+      "source": "latest.txt",
+      "reference_month": "2026-10",
+      "sha256": "98ae15eeee2a6884a75a0fafaffe006548af00e5c932b8f7acd08b97d7eacf8a"
+    },
+    "real_wages": {
+      "cpi_build_id": "build-20261216T235837Z-a3eb",
+      "source": "latest.txt",
+      "file": "charts/cpi-real-wages-yoy/data.csv",
+      "sha256": "ccddf236b7474b930cdb8d6513102e9e8481276bd5b9ff08b5fa80f5f3181f09"
+    }
+  },
+  "run_status": "complete",
+  "results": {
+    "sentiment-headline": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11-01"
+      }
+    },
+    "sentiment-groups": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10-01"
+      }
+    },
+    "sentiment-mode": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-05-01"
+      }
+    },
+    "sentiment-reasons": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10-01"
+      }
+    },
+    "wages-real-yoy": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11-01"
+      }
+    },
+    "cost-drivers": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2027-01-01"
+      }
+    },
+    "essentials-prices": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10-01"
+      }
+    }
+  }
+}

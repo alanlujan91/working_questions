@@ -10,7 +10,7 @@ import threading
 from pathlib import Path
 
 from . import frontmatter, assemble, editions, questions, registry, social
-from .adapters.base import BuildError, CollectionAdapter
+from .adapters.base import BuildError, CollectionAdapter, _edition_field
 from .story import Chart, directive_text, parse
 
 ROOT = registry.ROOT
@@ -39,21 +39,70 @@ def read_png_titles(page):
     return json.loads(path.read_text()) if path.exists() else {}
 
 
+def _resolve_empty_collection(ref) -> dict:
+    """Resolve metadata for a collection with zero placed charts without spawning R."""
+    ed_id = ref.edition_id
+    ed_status = None
+    if ref.edition and Path(ref.edition).is_file():
+        ed_path = Path(ref.edition)
+        ed_build = _edition_field(ed_path, "build_id")
+        if ed_build != ref.build_id:
+            raise BuildError(f"Edition references build {ed_build}, not {ref.build_id}")
+        ed_id = ed_id or _edition_field(ed_path, "release_id")
+        ed_status = _edition_field(ed_path, "status")
+    return {"results": {}, "edition_id": ed_id, "edition_status": ed_status}
+
+
 def resolve_page(page, text: str, refs: dict | None = None, min_reference_month: str | None = None) -> dict:
     """Parse the story and resolve every placement against its collection's selected build. No files written."""
     parsed = parse(text)
     result = {"parsed": parsed, "meta": None, "resolved": {}, "errors": [], "builds": {}}
+    per_coll = {}
+    active = []
     for coll in page.collections:
         adapter = ADAPTERS[coll]
         mine = [c for c in parsed.charts if c.collection == coll]
         try:
             ref = (refs or {}).get(coll) or adapter.resolve_build(ROOT, min_reference_month)
-            out = adapter.run_resolver(ref, [{"occurrence": c.occurrence, "chart_id": c.chart_id, "window": c.window} for c in mine])
         except BuildError as e:
+            per_coll[coll] = ("error", e, mine)
+            continue
+        if not mine:
+            try:
+                per_coll[coll] = ("ok", ref, _resolve_empty_collection(ref))
+            except BuildError as e:
+                per_coll[coll] = ("error", e, mine)
+        else:
+            active.append((coll, adapter, ref, mine))
+    if len(active) == 1:
+        coll, adapter, ref, mine = active[0]
+        try:
+            out = adapter.run_resolver(ref, [{"occurrence": c.occurrence, "chart_id": c.chart_id, "window": c.window} for c in mine])
+            per_coll[coll] = ("ok", ref, out)
+        except BuildError as e:
+            per_coll[coll] = ("error", e, mine)
+    elif len(active) > 1:
+        def _run_one(item):
+            coll, adapter, ref, mine = item
+            return coll, ref, adapter.run_resolver(ref, [{"occurrence": c.occurrence, "chart_id": c.chart_id, "window": c.window} for c in mine])
+        with concurrent.futures.ThreadPoolExecutor(max_workers=len(active)) as pool:
+            futs = {item[0]: pool.submit(_run_one, item) for item in active}
+            for item in active:
+                coll, _, _, mine = item
+                try:
+                    _, ref, out = futs[coll].result()
+                    per_coll[coll] = ("ok", ref, out)
+                except BuildError as e:
+                    per_coll[coll] = ("error", e, mine)
+    for coll in page.collections:
+        entry = per_coll[coll]
+        if entry[0] == "error":
+            _, e, mine = entry
             result["errors"].append(f"{coll}: {e}")
             for c in mine:
                 result["resolved"][c.occurrence] = {"status": "unavailable", "reason": f"No eligible {coll} build: {e}"}
             continue
+        _, ref, out = entry
         result["builds"][coll] = ref
         result["resolved"].update(out["results"])
         result.setdefault("sources", []).append({"collection": coll, "reference_month": ref.reference_month, "build_id": ref.build_id, "run_id": ref.run_id})
@@ -83,8 +132,17 @@ def snapshot_date(published_at: str) -> str:
     return assemble._date(published_at).isoformat()
 
 
+def _copy_resolved(r: dict) -> dict:
+    """Shallow-copy a resolved page dict (and each chart spec) so render_files never mutates a caller's cached result."""
+    return {
+        **r,
+        "meta": dict(r["meta"]) if r.get("meta") is not None else None,
+        "resolved": {k: ({**v, "spec": dict(v["spec"])} if isinstance(v.get("spec"), dict) else dict(v)) for k, v in r["resolved"].items()},
+    }
+
+
 def render_files(page, text: str, out_dir: Path, mode: str = "draft", refs: dict | None = None, published_at: str | None = None, png_titles=None, editor_preview=False, prior_publication=None,
-                 public_root: Path | None = None, content_root: Path | None = None, text_updated_at: str | None = None, source_lines: bool = False) -> dict:
+                 public_root: Path | None = None, content_root: Path | None = None, text_updated_at: str | None = None, source_lines: bool = False, resolved: dict | None = None) -> dict:
     """Write index.html, library.html and the asset directory into out_dir (created if needed). Returns a summary.
 
     draft:     assets/<hash>/ (everything, vendor libraries included) is copied next to the pages, so a preview is self-contained.
@@ -92,7 +150,7 @@ def render_files(page, text: str, out_dir: Path, mode: str = "draft", refs: dict
                relative to their FINAL home, public/releases/<slug>/<YYYY-MM>/, and carry the edition dropdown data."""
     if png_titles is None:
         png_titles = read_png_titles(page)
-    r = resolve_page(page, text, refs)
+    r = _copy_resolved(resolved) if resolved is not None else resolve_page(page, text, refs)
     if r["meta"] is None:
         raise BuildError("; ".join(r["errors"]) or "no data build available")
     question = editions.is_question(page)
@@ -319,12 +377,12 @@ def _activate(stage: Path, public_root: Path, month_dir: Path, ver: str, record:
 BLOCKING_STATUSES = ("unknown", "unavailable", "absent")
 
 
-def publish_problems(page, text: str, refs: dict, strict: bool = False) -> list:
+def publish_problems(page, text: str, refs: dict, strict: bool = False, resolved: dict | None = None) -> list:
     """The publish gate, shared by the editor's Publish (server.State.publish) and graphics refresh: resolve `text` against `refs` and list what must stop a
     publication, as [{"line", "message"}]. Always blocking: story syntax errors, a collection with no eligible build, a chart that is unknown, unavailable or
     absent in its build, and a saved window the chart does not offer. `strict` (refresh: no human is there to click through a confirmation) also blocks charts
     that are pending or held in the build, which the editor only asks about."""
-    r = resolve_page(page, text, refs)
+    r = resolved if resolved is not None else resolve_page(page, text, refs)
     problems = [d for d in r["parsed"].diagnostics if d["level"] == "error"] + [{"line": 0, "message": e} for e in r["errors"]]
     bad = BLOCKING_STATUSES + (("pending", "held") if strict else ())
     for c in r["parsed"].charts:
@@ -355,7 +413,7 @@ def text_updated_at(page, text: str, key: str, now: str, content_root: Path | No
 
 
 def publish(page, text: str, refs: dict, story_revision: str, stage_root: Path, public_root: Path | None = None, content_root: Path | None = None,
-            _fail_before_entry: bool = False, png_titles=None, now: str | None = None) -> dict:
+            _fail_before_entry: bool = False, png_titles=None, now: str | None = None, resolved: dict | None = None) -> dict:
     """Publish a releases/<slug> page (reference month YYYY-MM) or a questions/<slug> page (snapshot date YYYY-MM-DD, any number of collections;
     a question freezes content/questions/<slug>/<date>/ with one build folder per collection and rewrites public/questions/index.json and archive).
     Release flow: Stage a complete candidate, validate it, then activate:
@@ -380,7 +438,7 @@ def publish(page, text: str, refs: dict, story_revision: str, stage_root: Path, 
     stage = stage_root / secrets.token_hex(6)
     txt_updated = text_updated_at(page, text, snapshot_date(now), now, content_root) if question else None
     try:
-        s = render_files(page, text, stage, mode="published", refs=refs, published_at=now, png_titles=titles, public_root=public_root, content_root=content_root, text_updated_at=txt_updated)
+        s = render_files(page, text, stage, mode="published", refs=refs, published_at=now, png_titles=titles, public_root=public_root, content_root=content_root, text_updated_at=txt_updated, resolved=resolved)
         ver = validate_candidate(stage, s["charts"], public_root)
         meta = s["meta"]
         if question:
@@ -462,10 +520,11 @@ def publish_graphics(page, stage_root: Path, public_root: Path | None = None, co
         action = "new month, graphics only" + (f" (story rolled over; {rolled['archived_to']})" if rolled.get("archived_to") else "")
     if not parse(text).charts:
         raise BuildError(f"page {page.id}: the story names no charts; nothing to publish")
-    problems = publish_problems(page, text, {coll: ref}, strict=True)
+    resolved = resolve_page(page, text, {coll: ref})
+    problems = publish_problems(page, text, {coll: ref}, strict=True, resolved=resolved)
     if problems:
         raise BuildError("; ".join(p["message"] for p in problems))
-    record = publish(page, text, {coll: ref}, story_sha256(text)[:16], stage_root, public_root=public_root, content_root=content_root, now=now)
+    record = publish(page, text, {coll: ref}, story_sha256(text)[:16], stage_root, public_root=public_root, content_root=content_root, now=now, resolved=resolved)
     return {"status": "published", "action": action, "reference_month": month, "build_id": ref.build_id, "record": record}
 
 
@@ -588,10 +647,11 @@ def refresh_question(page, public_root: Path | None = None, content_root: Path |
                             "new": {"build_id": ref.build_id, "reference_month": ref.reference_month}})
     if not changes:
         return {"status": "current", "changes": [], "snapshot": last}
-    problems = publish_problems(page, text, refs, strict=True)         # the same gate as the editor's Publish, stricter: no one is here to confirm a pending or held chart
+    resolved = resolve_page(page, text, refs)
+    problems = publish_problems(page, text, refs, strict=True, resolved=resolved)         # the same gate as the editor's Publish, stricter: no one is here to confirm a pending or held chart
     if problems:
         raise BuildError("the story cannot be published on the newest data; nothing was published. " + "; ".join(p["message"] for p in problems))
-    record = publish(page, text, refs, rec.get("story_revision", ""), stage_root or ROOT / ".editor-work" / "stage", public_root, content_root, png_titles=titles, now=now)
+    record = publish(page, text, refs, rec.get("story_revision", ""), stage_root or ROOT / ".editor-work" / "stage", public_root, content_root, png_titles=titles, now=now, resolved=resolved)
     return {"status": "published", "changes": changes, "record": record, "snapshot": record["snapshot_date"]}
 
 

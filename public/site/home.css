@@ -227,3 +227,4 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 .question-filter-field input{border:0;background:transparent;font:400 14.5px/1.2 var(--body);color:var(--ink);width:100%;min-width:0;outline:none}
 .question-filter-count{font:400 13.5px/1.3 var(--body);color:var(--muted)}
 @media(max-width:580px){.question-head{gap:2px 12px}.question-head h2{font-size:25px}.question-tabs{gap:2px 14px}}
+@media(pointer:coarse){.question-filter-field input{font-size:16px}}

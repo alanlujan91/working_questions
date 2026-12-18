@@ -1,0 +1,34 @@
+{
+  "page": "deportations-native-workers",
+  "kind": "question",
+  "state": "published",
+  "snapshot_date": "2026-12-18",
+  "first_published_at": "2026-12-18T14:09:50Z",
+  "published_at": "2026-12-18T14:09:50Z",
+  "sources": [
+    {
+      "collection": "jobs",
+      "reference_month": "2026-11",
+      "run_id": "run-20261216T235500Z-075e",
+      "build_id": "build-20261216T235526Z-b395",
+      "built_at": "2026-12-16T23:55:27Z",
+      "retrieved_at": "2026-12-16T23:55:19Z",
+      "edition_id": null
+    },
+    {
+      "collection": "deportations",
+      "reference_month": "2026-08",
+      "run_id": "run-20261206T041739Z-fe0a",
+      "build_id": "build-20261206T041739Z-0542",
+      "built_at": "2026-12-06T04:17:39Z",
+      "retrieved_at": "2026-09-23T03:00:00Z",
+      "edition_id": null
+    }
+  ],
+  "story_revision": "f7924abe63af8e7",
+  "story_sha256": "f7924abe63af8e706248e4af91eb78532bec8d6bab51a27962008552b6f1a3cb",
+  "graphics_updated_at": "2026-12-18T14:09:50Z",
+  "text_updated_at": "2026-12-18T14:09:50Z",
+  "assets": "fdef7b76db",
+  "content_hash": "a312bbe7c367eca3733ea78f1922845126e182c2b79caf61f50e104f17113f77"
+}

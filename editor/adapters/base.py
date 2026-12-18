@@ -252,12 +252,28 @@ class CollectionAdapter:
 
     def run_resolver(self, ref: BuildRef, placements: list, library: bool = False, root: Path = ROOT, *, chartbook: bool = False) -> dict:
         """placements: [{"occurrence","chart_id","window"}]. One batch call to R."""
+        bdir = self.build_dir(ref, root)
         with tempfile.TemporaryDirectory() as td:
             req, out = Path(td) / "req.json", Path(td) / "out.json"
-            req.write_text(json.dumps({"build_id": ref.build_id, "build_dir": str(self.build_dir(ref, root)), "reference_month": ref.reference_month,
-                                       "edition": ref.edition, "library": library, "chartbook": chartbook, "placements": placements}))
+            req.write_text(json.dumps({"build_id": ref.build_id, "build_dir": str(bdir), "reference_month": ref.reference_month,
+                                       "edition": ref.edition, "library": library, "chartbook": chartbook, "patch_only": True, "placements": placements}))
             r = subprocess.run(["Rscript", str(root / "collections/_shared/scripts/resolve.R"), "--collection", self.name, "--request", str(req), "--out", str(out)],
                                capture_output=True, text=True, cwd=root)
             if r.returncode != 0 or not out.exists():
                 raise BuildError("resolver failed: " + (r.stderr.strip().splitlines() or ["unknown error"])[-1])
-            return _json(out)
+            data = _json(out)
+        spec_cache = {}
+        for res in (data.get("results") or {}).values():
+            if res.get("status") == "built" and "spec_patch" in res:
+                cid = res.pop("chart_id")
+                patch = res.pop("spec_patch")
+                drop = res.pop("spec_drop", []) or []
+                if cid not in spec_cache:
+                    spec_cache[cid] = _json(bdir / "charts" / cid / "spec.json")
+                sp = dict(spec_cache[cid])
+                for k in drop:
+                    sp.pop(k, None)
+                if isinstance(patch, dict):
+                    sp.update(patch)
+                res["spec"] = sp
+        return data

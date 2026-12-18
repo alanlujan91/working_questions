@@ -1,0 +1,34 @@
+{
+  "page": "ai-effects",
+  "kind": "question",
+  "state": "published",
+  "snapshot_date": "2026-12-18",
+  "first_published_at": "2026-12-18T14:10:42Z",
+  "published_at": "2026-12-18T14:10:42Z",
+  "sources": [
+    {
+      "collection": "ipums",
+      "reference_month": "2026-09",
+      "run_id": "run-20261123T013938Z-ae5f",
+      "build_id": "build-20261123T014930Z-c0e6",
+      "built_at": "2026-11-23T01:49:31Z",
+      "retrieved_at": null,
+      "edition_id": null
+    },
+    {
+      "collection": "aieffects",
+      "reference_month": "2026-11",
+      "run_id": "run-20261218T132734Z-7602",
+      "build_id": "build-20261218T132734Z-bf15",
+      "built_at": "2026-12-18T13:27:34Z",
+      "retrieved_at": "run-20261123T013938Z-ae5f",
+      "edition_id": null
+    }
+  ],
+  "story_revision": "8fdc636daa065399",
+  "story_sha256": "4cd9f0cdd27ad803a68e78e24f52566ebae39ec8b3effc8471645b4cd89178ea",
+  "graphics_updated_at": "2026-12-18T14:10:42Z",
+  "text_updated_at": "2026-12-16T22:13:29Z",
+  "assets": "fdef7b76db",
+  "content_hash": "a7734868513469a1ee3c1f8ee6f52ee002b2f34938343e7943e9b8d841a95701"
+}

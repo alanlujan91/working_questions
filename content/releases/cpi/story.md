@@ -17,5 +17,3 @@
 ## Will Wages Catch Up?
 
 {{chart cpi/cpi-real-wages-yoy}}
-
-## A Difficult Mix for the Fed

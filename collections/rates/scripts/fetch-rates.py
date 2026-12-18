@@ -5,7 +5,7 @@ Sources:
   ICE BofA IG/HY OAS, S&P 500, Broad Dollar, FOMC SEP longer-run median, NBER USREC)
 - Federal Reserve Board DKW_updates.csv (D'Amico-Kim-Wei 4-way nominal yield decomposition)
 - New York Fed ACMTermPremium.xls (ACM daily term premia)
-- CBOT 30-day Federal Funds futures via Yahoo Finance (Dec 2026 - Jun 2027 meetings)
+- CBOT 30-day Federal Funds futures via Yahoo Finance (Jan 2027 - Jun 2027 meetings)
 """
 import argparse
 import json
@@ -104,12 +104,12 @@ def main():
             if acm:
                 zf.writestr("ACMTermPremium.xls", acm)
 
-            # 5. CBOT 30-day Fed Funds futures (Dec 2026 - Jun 2027)
-            for contract in ["X26", "Z26", "G27", "H27", "K27", "M27"]:
+            # 5. CBOT 30-day Fed Funds futures (Jan 2027 - Jun 2027)
+            for contract in ["G27", "H27", "K27", "M27"]:
                 symbol = f"ZQ{contract}.CBT"
                 data = fetch(
                     f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=6mo&interval=1d",
-                    optional=(contract == "M27"),
+                    optional=False,
                     ua="Mozilla/5.0",
                 )
                 if data:

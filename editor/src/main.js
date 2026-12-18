@@ -233,9 +233,11 @@ function showConflict(b) {
   mk("Load the disk version", () => { conflict = false; box.hidden = true; revision = b.revision; dirty = false; loadText(b.text, b.meta); setSave("saved", "Loaded disk version"); refreshInfo(); });
   mk("Keep mine and overwrite", () => { conflict = false; box.hidden = true; revision = b.revision; dirty = true; save(); });
 }
+let resolveSeq = 0;
 async function refreshInfo() {
+  const seq = ++resolveSeq;
   const r = await api("/api/page/" + PAGE + "/resolve", jsonOpt("POST", { text: view.state.doc.toString() }));
-  if (r.ok) applyInfo(r.body);
+  if (r.ok && seq === resolveSeq) applyInfo(r.body);
 }
 function applyInfo(i) { info = i; view.dispatch({ effects: setInfo.of(i) }); renderStatus(); }
 
@@ -306,22 +308,24 @@ async function publish() {
   if (publishing) return;
   publishing = true;
   const button = $("#publish-btn"); button.disabled = true; button.setAttribute("aria-busy", "true"); button.textContent = "Publishing…";
-  publishFeedback("Publishing… Saving your draft and preparing the page.", "pending");
+  publishFeedback("Publishing… Saving your draft and updating the reader page.", "pending");
   try {
-  // One click: save, build the exact draft server-side (no preview window), and publish that build.
-  clearTimeout(saveTimer); await save();
+  // One click: save any pending edits and publish directly in a single server pass (no intermediate preview build).
+  clearTimeout(saveTimer); clearTimeout(resolveTimer); ++resolveSeq;
+  await save();
   if (dirty || conflict) { publishFeedback("Not published. Resolve the save problem, then try Publish again.", "error"); return; }
-  const pv = await api("/api/page/" + PAGE + "/preview", jsonOpt("POST", payload()));
-  if (!pv.ok) { if (pv.status === 409) showConflict(pv.body); publishFeedback("Not published. " + (pv.body.error || "Could not prepare the page. Try again."), "error"); return; }
-  revision = pv.body.revision; lastPreview = { token: pv.body.url.split("/").filter(Boolean)[2], revision: pv.body.revision, build_id: pv.body.meta.build_id };
-  await refreshInfo();
-  const prop = Object.entries(info.cards || {}).filter(([, c]) => c.headline_status === "proposed").map(([k]) => k.split("|")[0]);
-  const held = Object.entries(info.cards || {}).filter(([, c]) => c.status && c.status !== "built").map(([k, c]) => k.split("|")[0] + " (" + c.status + ")");
-  // Only interrupt for things worth a second look; a clean draft publishes immediately.
-  if ((prop.length || held.length) && !await confirmPublication((prop.length ? "Headlines still marked PROPOSED: " + prop.join(", ") : "") + (held.length ? "\nCharts not available in this build: " + held.join(", ") : ""))) { publishFeedback("Not published. Your draft is saved.", "info"); return; }
-  publishFeedback("Publishing… Updating the reader page.", "pending");
-  const r = await api("/api/page/" + PAGE + "/publish", jsonOpt("POST", { token: lastPreview.token }));
-  if (r.ok) { window.__published = r.body.record; lastPreview = null; setPub(r.body.record, "Published. Reader page updated.");
+  let r = await api("/api/page/" + PAGE + "/publish", jsonOpt("POST", { revision, confirmed: false }));
+  if (!r.ok && r.status === 409 && r.body.reason === "needs_confirm") {
+    if (r.body.info) applyInfo(r.body.info);
+    const prop = r.body.proposed || [], held = r.body.held || [];
+    const msg = (prop.length ? "Headlines still marked PROPOSED: " + prop.join(", ") : "") + (held.length ? "\nCharts not available in this build: " + held.join(", ") : "");
+    if (!await confirmPublication(msg)) { publishFeedback("Not published. Your draft is saved.", "info"); return; }
+    publishFeedback("Publishing… Updating the reader page.", "pending");
+    r = await api("/api/page/" + PAGE + "/publish", jsonOpt("POST", { revision, confirmed: true }));
+  }
+  if (r.ok) {
+    if (r.body.info) applyInfo(r.body.info);
+    window.__published = r.body.record; lastPreview = null; setPub(r.body.record, "Published. Reader page updated.");
     const time = new Intl.DateTimeFormat("en-US", {timeZone:"America/New_York",hour:"numeric",minute:"2-digit",second:"2-digit",timeZoneName:"short"}).format(new Date(r.body.record.published_at));
     publishFeedback("Published at " + time + ". The reader page is updated.", "success", r.body.record);
   }

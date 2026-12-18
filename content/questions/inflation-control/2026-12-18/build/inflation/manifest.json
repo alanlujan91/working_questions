@@ -1,0 +1,123 @@
+{
+  "build_id": "build-20261218T132429Z-f7c2",
+  "run_id": "run-20261218T132429Z-2586",
+  "reference_month": "2026-11",
+  "built_at": "2026-12-18T13:24:29Z",
+  "retrieved_utc": "2026-12-16T23:58:06Z",
+  "run_status": "complete",
+  "rehearsal": false,
+  "vintages": {
+    "cpi": {
+      "run_id": "run-20261216T235806Z-ef9d",
+      "source": "latest.txt",
+      "reference_month": "2026-11",
+      "latest_month": "2026-11",
+      "retrieved_utc": "2026-12-16T23:58:06Z",
+      "rehearsal": false
+    },
+    "pce": {
+      "run_id": "run-20261125T134949Z-219e",
+      "source": "latest.txt",
+      "reference_month": "2026-10",
+      "latest_month": "2026-10",
+      "retrieved_utc": "2026-11-25T13:49:49Z",
+      "rehearsal": false
+    },
+    "eci": {
+      "run_id": "run-20261111T144509Z-bcd2",
+      "source": "newest complete run",
+      "reference_month": "2026-09",
+      "latest_quarter_start": "2026-07",
+      "retrieved_utc": "2026-11-11T14:45:09Z",
+      "rehearsal": false
+    },
+    "fred": {
+      "file": "fred-20261211T0231Z.zip",
+      "latest_month_fedfunds": "2026-11",
+      "latest_month_unrate": "2026-11"
+    },
+    "sep_rstar": {
+      "file": "fred-extra-20261213-FEDTARMDLR.csv",
+      "latest_quarter": "2026-10"
+    },
+    "cleveland": {
+      "file": "cleveland-20261211.csv",
+      "latest_month": "2026-11"
+    },
+    "contributions": {
+      "pce_build_id": "build-20261216T235554Z-4710",
+      "source": "latest.txt",
+      "file": "contribution_table.csv",
+      "latest_month": "2026-10",
+      "sha256": "482b44f871fb60021c4627475659f5bb3acaae997e38446b0f8e43e60005d488"
+    },
+    "distribution_lab": {
+      "file": "content/lab/inflation-distribution/data/distribution.json",
+      "sha256": "ef8ef83e71e2e136eb352c7edc4dd71e64b13163e97917d8f931ecdc607c5653"
+    },
+    "measures_as_of": {
+      "Headline PCE": "2026-10",
+      "Core PCE": "2026-10",
+      "Headline CPI": "2026-11",
+      "Core CPI": "2026-11",
+      "Non-housing core PCE services": "2026-10",
+      "Cleveland median CPI": "2026-11",
+      "Dallas trimmed-mean PCE": "2026-10",
+      "Cleveland trimmed-mean CPI": "2026-11",
+      "Implicit GDP price deflator": "2026-09",
+      "SF Fed cyclical core PCE": "2026-10",
+      "NY Fed multivariate core trend PCE": "2026-10",
+      "Atlanta sticky-price CPI": "2026-11",
+      "Atlanta core sticky-price CPI": "2026-11"
+    }
+  },
+  "vintage_rule": "Each input is its newest saved vintage. CPI, PCE and ECI come from their canonical runs (the run wins wherever it covers a period); FRED supplies the other series. inflation-measures: each row reports its own latest month (as_of), so CPI rows can lead PCE rows. inflation-cpi-pce-gap: core CPI runs to the CPI run's last month; core PCE and the spread to the PCE run's last month. inflation-policy: a quarter appears only when every input has all three of its months.",
+  "results": {
+    "inflation-policy": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-07-01"
+      }
+    },
+    "inflation-spending": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-07-01"
+      }
+    },
+    "inflation-wages": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-07-01"
+      }
+    },
+    "inflation-contributions": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-10-01"
+      }
+    },
+    "inflation-measures": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11-01"
+      }
+    },
+    "inflation-distribution": {
+      "status": "held",
+      "reason": "Retired PNG copied from the median_pce_inflation project (May 2026). Question pages embed the live inflation-distribution Lab piece instead; a live chart here needs a renderer type sized by expenditure weight."
+    },
+    "inflation-breadth": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11-01"
+      }
+    },
+    "inflation-cpi-pce-gap": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-11-01"
+      }
+    }
+  }
+}

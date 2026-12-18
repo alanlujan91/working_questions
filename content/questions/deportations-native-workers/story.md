@@ -24,7 +24,7 @@ During the 2024 campaign, J.D. Vance argued deportations would pull back in "sev
 
 {{chart deportations/dep-education-unrate}}
 
-If enforcement tightened the market for less-educated workers first, it should show up here. Smoothing monthly IPUMS CPS noise with a three-month moving average, 2026 unemployment wasn't any lower than 2024 in any of the three non-college groups: less than high school, high school only, or some college / associate degree.
+If enforcement tightened the market for less-educated workers first, it should show up here. Smoothing monthly IPUMS CPS noise with a three-month moving average, by August 2026 unemployment was higher than in 2024 (and averaged higher across January–August) in all three non-college groups: less than high school, high school only, or some college / associate degree.
 
 ## Did states with bigger noncitizen drops see native employment gains?
 

@@ -37,6 +37,7 @@
 }
 
 html:not(.embedded){scrollbar-gutter:stable}
+button,a,summary,select,input:not([type="range"]),label{touch-action:manipulation}
 
 @font-face{font-family:'Newsreader';font-style:normal;font-weight:400 700;font-display:fallback;src:url(fonts/newsreader.ttf) format('truetype')}
 @font-face{font-family:'Jost';font-style:normal;font-weight:400;font-display:fallback;src:url(fonts/jost-400.ttf) format('truetype')}
@@ -165,4 +166,7 @@ dialog.video-dialog::backdrop{background:rgba(22,25,29,.56)}
 }
 @media(prefers-reduced-motion:reduce){
   .vd-close,.vd-swatch,.vd-primary,.vd-share-primary,.vd-btn,.vd-num-wrap{transition:none}
+}
+@media(pointer:coarse){
+  .title-dialog input,.fig-pop-input,.vd-field input[type="text"],.vd-num-wrap input[type="number"]{font-size:16px}
 }

@@ -2,7 +2,7 @@
 title: What Is Going on with the Gender Split of Jobs?
 answer: Women have accounted for 91.7% of net payroll gains since December 2024, driven overwhelmingly by faster growth in female-heavy industries such as health care rather than shifts within industries.
 ---
-*(This is more AI-driven than the rest of the site for now.)* Through November 2026, women have added 819,000 payroll jobs since December 2024 while men have added 74,000. That puts women at 91.7% of cumulative net job gains (and 80.1% over the past twelve months). Men were actually net negative through August 2026 (−6,000), edged positive in September (+61,000) and October (+116,000), and then slipped back to +74,000 in November.
+*(This is more AI-driven than the rest of the site for now.)* Through November 2026, women have added 819,000 payroll jobs since December 2024 while men have added 74,000. That puts women at 91.7% of cumulative net job gains (and 80.1% over the past twelve months). Men were actually net negative through July 2026 (−4,000), edged positive in August (+36,000), September (+61,000), and October (+116,000), and then slipped back to +74,000 in November.
 
 That's nothing like recent expansions. In 2023–2024, men gained 1.89 million jobs (47.5%) against 2.09 million for women (52.5%). In 2021–2022, it was 5.74 million (48.7%) vs. 6.06 million (51.3%). Even across 2015–2019, men picked up 4.53 million (40.4%) against 6.69 million for women (59.6%).
 

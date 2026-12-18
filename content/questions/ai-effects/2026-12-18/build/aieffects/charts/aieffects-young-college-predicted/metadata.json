@@ -1,0 +1,10 @@
+{
+  "id": "aieffects-young-college-predicted",
+  "run_id": "run-20261218T132734Z-7602",
+  "summary": {
+    "latest_observation": "2026-09",
+    "actual_pct": 5.6,
+    "predicted_pct": 3.4,
+    "gap_pp": 2.3
+  }
+}

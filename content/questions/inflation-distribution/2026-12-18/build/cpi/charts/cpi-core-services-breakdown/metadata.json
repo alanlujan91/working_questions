@@ -1,0 +1,32 @@
+{
+  "id": "cpi-core-services-breakdown",
+  "calc": "contrib",
+  "params": {
+    "base_item": "Services less energy services",
+    "subtract": ["Shelter", "Medical care services", "Transportation services"],
+    "add_on": "Food away from home",
+    "rest_name": "Rest of Variable",
+    "display_start": "2022-01-01",
+    "palette": "RdPu",
+    "basket_label": "Services less energy services split into shelter, medical care services, transportation services and the rest, plus food away from home."
+  },
+  "seasonal": "SA",
+  "basket": "Services less energy services + Food away from home",
+  "denominator": "All items",
+  "horizon": "1 month, annualized by compounding",
+  "weight_column": "weight",
+  "source": {
+    "script": "0_run_analysis.R ('Graphic 4')",
+    "outputs": "graphics/g4_services_breakdown.png",
+    "note": "Stale title 'Transportation Services Drive Increase in January' replaced. Food away from home is added on top of services, as in the source, so the stack is not exactly core services."
+  },
+  "series": ["CUSR0000SASLE", "CUSR0000SAH1", "CUSR0000SAM2", "CUSR0000SAS4", "CUSR0000SEFV"],
+  "items_unmatched": [],
+  "run_id": "run-20261216T235806Z-ef9d",
+  "summary": {
+    "latest_observation": "2026-11",
+    "denominator": "all items",
+    "parts_sum_pp": 2.661,
+    "items_not_found": []
+  }
+}

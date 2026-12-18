@@ -33,6 +33,7 @@ VENDOR_ASSETS = {n for n, _ in assemble.VENDOR_FILES}
 PUBLIC = ROOT / "public"
 KEY_RE = re.compile(r"^[0-9a-f]{24}$")
 TOKEN_RE = re.compile(r"^[0-9a-f]{12}$")
+REV_RE = re.compile(r"^[0-9a-f]{16}$")
 
 
 def split_for_editor(page, text: str) -> dict:
@@ -207,11 +208,10 @@ class State:
         self.library_cache[ck] = {"charts": listing}
         return self.library_cache[ck]
 
-    def card_info(self, page, text: str):
-        """Resolve each distinct (chart, window) used by the story. Returns info keyed by 'collection/chart|window'."""
-        r = service.resolve_page(page, text, self.pin(page))
+    def _card_info_from_resolved(self, page, r: dict, titles: dict | None = None) -> dict:
+        """Format resolved chart placements and register thumbnails without re-running R."""
         info = {}
-        titles = service.read_png_titles(page)
+        titles = service.read_png_titles(page) if titles is None else titles
         for c in r["parsed"].charts:
             res = r["resolved"].get(c.occurrence, {})
             k = f"{c.collection}/{c.chart_id}|{c.window or ''}"
@@ -229,6 +229,10 @@ class State:
         notes = [n for ref in r["builds"].values() for n in ref.notes]
         return {"cards": info, "meta": meta, "errors": r["errors"], "diagnostics": r["parsed"].diagnostics, "notes": notes}
 
+    def card_info(self, page, text: str):
+        """Resolve each distinct (chart, window) used by the story. Returns info keyed by 'collection/chart|window'."""
+        return self._card_info_from_resolved(page, service.resolve_page(page, text, self.pin(page)))
+
     def publish(self, page, token: str):
         """Publish exactly the previewed draft. Refuses (409) if the draft or the active data changed since that preview."""
         pdir = WORK / "preview" / page.id / token
@@ -244,14 +248,38 @@ class State:
         # Each collection's pinned build must be the one previewed (older previews recorded only the first build_id).
         if any(ref.build_id != (rec.get("builds") or {}).get(c, rec["build_id"]) for c, ref in pinned.items()):
             return 409, {"reason": "data_changed", "error": "The draft is pinned to different data than this preview. Preview again."}
-        problems = service.publish_problems(page, text, pinned)      # shared with graphics refresh (service.refresh_question)
+        resolved = service.resolve_page(page, text, pinned)
+        problems = service.publish_problems(page, text, pinned, resolved=resolved)      # shared with graphics refresh (service.refresh_question)
         if problems:
             return 409, {"reason": "blocked", "error": "Fix these before publishing.", "problems": problems}
         titles = service.read_png_titles(page)
         if titles != rec.get("png_titles", {}):
             return 409, {"reason": "titles_changed", "error": "A PNG title changed. Preview again before publishing."}
-        record = service.publish(page, text, pinned, rec["story_revision"], WORK / "stage", png_titles=titles)
+        record = service.publish(page, text, pinned, rec["story_revision"], WORK / "stage", png_titles=titles, resolved=resolved)
         return 200, {"record": record}
+
+    def publish_direct(self, page, revision: str, confirmed: bool = False):
+        """Publish the current saved draft in a single resolution pass without staging an intermediate preview."""
+        cur_text, cur_rev = self.read(page)
+        if cur_rev != revision:
+            return 409, {"reason": "draft_changed", "error": "The draft changed after it was saved. Try Publish again."}
+        pinned = self.pin(page)
+        diff = self.latest_differs(page)
+        if diff:
+            return 409, {"reason": "data_changed", "error": "A newer data build arrived. Refresh data, review the draft, then publish.", "latest": diff}
+        resolved = service.resolve_page(page, cur_text, pinned)
+        problems = service.publish_problems(page, cur_text, pinned, resolved=resolved)
+        if problems:
+            return 409, {"reason": "blocked", "error": "Fix these before publishing.", "problems": problems}
+        titles = service.read_png_titles(page)
+        info = self._card_info_from_resolved(page, resolved, titles=titles)
+        if not confirmed:
+            proposed = [k.split("|")[0] for k, c in info["cards"].items() if c.get("headline_status") == "proposed"]
+            held = [f"{k.split('|')[0]} ({c['status']})" for k, c in info["cards"].items() if c.get("status") and c["status"] != "built"]
+            if proposed or held:
+                return 409, {"reason": "needs_confirm", "proposed": proposed, "held": held, "info": info}
+        record = service.publish(page, cur_text, pinned, cur_rev, WORK / "stage", png_titles=titles, resolved=resolved)
+        return 200, {"record": record, "info": info}
 
     def update_graphics(self, page):
         """The editor's "Update graphics" button: service.refresh_question for the open question. The story the editor holds is neither read nor published."""
@@ -602,7 +630,11 @@ class Handler(BaseHTTPRequestHandler):
                 if not page: return
                 d = self._json()
                 if m.group(2) == "publish":
-                    code, body = self.st.publish(page, d.get("token", "")) if TOKEN_RE.match(d.get("token", "")) else (400, {"error": "bad token"})
+                    if "token" in d or "revision" not in d:
+                        code, body = self.st.publish(page, d.get("token", "")) if TOKEN_RE.match(d.get("token", "")) else (400, {"error": "bad token"})
+                    else:
+                        rev = str(d.get("revision") or "")
+                        code, body = self.st.publish_direct(page, rev, confirmed=bool(d.get("confirmed"))) if REV_RE.match(rev) else (400, {"error": "bad revision"})
                     return self._send(code, body)
                 if m.group(2) == "update-graphics":
                     code, body = self.st.update_graphics(page); return self._send(code, body)

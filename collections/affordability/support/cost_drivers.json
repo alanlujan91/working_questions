@@ -11,17 +11,18 @@
       "url": "https://www.kff.org/affordable-care-act/state-indicator/average-marketplace-premiums-by-metal-tier/"
     },
     "median_home_price.csv": {
-      "sha256": "1fd53038b445f48e1f73cea92f0d4de3ef1e3cc119f9489f565c5072594f0462",
+      "sha256": "22b47e26e3c7a1d9faa34f40204d5c86399ab97815f9fded16cd34cffdf475bd",
       "measure": "Median sales price of houses sold in the United States, dollars, quarterly, not seasonally adjusted",
-      "source": "Census Bureau and HUD via FRED (MSPUS)",
-      "url": "https://fred.stlouisfed.org/series/MSPUS"
+      "source": "Census Bureau and HUD via FRED (MSPUS), downloaded by refresh_costs.R",
+      "url": "https://fred.stlouisfed.org/series/MSPUS",
+      "retrieved": "2026-12-18T14:04:10Z"
     },
     "electricity.csv": {
-      "sha256": "ac4e847233b97a95655c31a619f1244859bdd4d692803c91dd3bf78e2e674007",
+      "sha256": "24b8d2cafb4631b33a96ea740a453596c2ad023492e5cf0d404b643478e7a590",
       "measure": "Average electricity price, dollars per kilowatt-hour, U.S. city average, not seasonally adjusted",
       "source": "BLS Average Price Data via FRED (APU000072610), downloaded by refresh_costs.R",
       "url": "https://fred.stlouisfed.org/series/APU000072610",
-      "retrieved": "2026-12-11T02:39:36Z"
+      "retrieved": "2026-12-18T14:04:10Z"
     }
   }
 }

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "rates-international",
+  "type": "category_bar",
+  "title": "Did U.S. long rates rise more than their peers?",
+  "subtitle": "Change in local-currency 10-year government yields, Nov 2025 to Nov 2026, basis points.",
+  "caption": "OECD via FRED, monthly benchmark yields. Mike Konczal.",
+  "data": [
+    {
+      "series_id": "IRLTLT01USM156N",
+      "name": "United States",
+      "start_month": "2025-11-01",
+      "end_month": "2026-11-01",
+      "start_pct": 4.09,
+      "end_pct": 4.97,
+      "value": 88,
+      "order": 1,
+      "group": "peers",
+      "tip": "United States: 4.09% to 4.97%"
+    },
+    {
+      "series_id": "IRLTLT01GBM156N",
+      "name": "United Kingdom",
+      "start_month": "2025-11-01",
+      "end_month": "2026-11-01",
+      "start_pct": 4.4985,
+      "end_pct": 5.1974,
+      "value": 70,
+      "order": 2,
+      "group": "peers",
+      "tip": "United Kingdom: 4.50% to 5.20%"
+    },
+    {
+      "series_id": "IRLTLT01DEM156N",
+      "name": "Germany",
+      "start_month": "2025-11-01",
+      "end_month": "2026-11-01",
+      "start_pct": 2.6575,
+      "end_pct": 3.2955,
+      "value": 64,
+      "order": 3,
+      "group": "peers",
+      "tip": "Germany: 2.66% to 3.30%"
+    },
+    {
+      "series_id": "IRLTLT01JPM156N",
+      "name": "Japan",
+      "start_month": "2025-11-01",
+      "end_month": "2026-11-01",
+      "start_pct": 1.805,
+      "end_pct": 2.64,
+      "value": 84,
+      "order": 4,
+      "group": "peers",
+      "tip": "Japan: 1.80% to 2.64%"
+    }
+  ],
+  "groups": [
+    {
+      "id": "peers",
+      "label": ""
+    }
+  ],
+  "panel_columns": 1,
+  "marker": "dot",
+  "highlight": "United States",
+  "y": {
+    "decimals": 0,
+    "signed": true
+  }
+}

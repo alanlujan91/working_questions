@@ -38,4 +38,4 @@ The diffusion index tracks the breadth of hiring across private industries, with
 
 {{chart labormarket/labormarket-wages-vs-cpi}}
 
-Private-sector average hourly earnings rose 3.2% over the year to October while consumer prices rose 3.9%, leaving real wages negative, and wage growth slowed further to 3.0% in November. Switch to the Employment Cost Index and the picture is the same: private wage rates rose 3.1% over the year to the third quarter against 3.7% inflation through September. Because the ECI holds the mix of jobs fixed, a shift toward lower-paid industries can’t by itself explain that shortfall. Even people who kept their jobs had reason to feel squeezed.
+Private-sector average hourly earnings rose 3.0% over the year to November while consumer prices rose 3.7%, leaving real wages negative. Switch to the Employment Cost Index and the picture is the same: private wage rates rose 3.1% over the year to the third quarter against 3.7% inflation through September. Because the ECI holds the mix of jobs fixed, a shift toward lower-paid industries can’t by itself explain that shortfall. Even people who kept their jobs had reason to feel squeezed.

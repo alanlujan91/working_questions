@@ -221,8 +221,8 @@ tryCatch({
     results[["rates-international"]] <- list(status = "unavailable", reason = "This vintage predates OECD coverage.")
   }
 
-  # ---- 3. Fed funds futures path (Dec 2026 - Jun 2027) ----
-  contracts <- c("X26", "Z26", "G27", "H27", "K27", "M27")
+  # ---- 3. Fed funds futures path (Jan 2027 - Jun 2027) ----
+  contracts <- c("G27", "H27", "K27", "M27")
   read_contract <- function(code) {
     fpath <- file.path(tmp, paste0("ZQ", code, ".CBT.json"))
     if (!file.exists(fpath)) return(NULL)
@@ -236,17 +236,17 @@ tryCatch({
   c_list <- purrr::compact(purrr::map(contracts, read_contract))
   strip <- purrr::reduce(c_list, dplyr::inner_join, by = "date") |>
     tidyr::drop_na() |>
-    dplyr::filter(date >= as.Date("2026-09-01"), date < as.Date("2026-12-09")) |>
+    dplyr::filter(date >= as.Date("2026-10-01"), date < as.Date("2027-01-27")) |>
     dplyr::arrange(date)
   fed_path <- strip |>
     dplyr::transmute(
       date,
-      dec = round((31 * Z26 - 9 * X26) / 22, 2),
       jan = round(G27, 2),
       mar = round((31 * H27 - 17 * G27) / 14, 2),
-      apr = round(K27, 2)
+      apr = round(K27, 2),
+      jun = round((30 * M27 - 9 * K27) / 21, 2)
     )
-  meetings <- tibble::tibble(key = c("dec", "jan", "mar", "apr"), label = c("Dec 9", "Jan 27", "Mar 17", "Apr 28"))
+  meetings <- tibble::tibble(key = c("jan", "mar", "apr", "jun"), label = c("Jan 27", "Mar 17", "Apr 28", "Jun 9"))
   emit("fed-path", "yield_curve",
        "Futures-implied effective federal funds rate after each scheduled meeting, percent.",
        list(data = fed_path, maturities = meetings, level_label = "Rate (%)", axis_key = "meeting",

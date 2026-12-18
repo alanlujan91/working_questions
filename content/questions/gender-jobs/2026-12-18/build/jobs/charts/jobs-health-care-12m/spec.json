@@ -1,0 +1,2217 @@
+{
+  "schema": 1,
+  "id": "jobs-health-care-12m",
+  "type": "line",
+  "title": "12-month change in nonfarm employment: health care vs all other jobs",
+  "subtitle": "Health care and social assistance: 62% of the net change in total nonfarm employment over the 12 months to November 2026, and 125% since January 2025 (baseline month December 2024). Change over the prior 12 months, in thousands of jobs; a share of a net change exceeds 100% when the other group loses jobs.",
+  "subset_subtitle": "Change over the prior 12 months, thousands of jobs.",
+  "caption": "CES, seasonally adjusted, total nonfarm employment. Health care and social assistance versus all other jobs. Mike Konczal.",
+  "series": [
+    {
+      "key": "all_other",
+      "label": "All Other Jobs",
+      "color": "#2c3254"
+    },
+    {
+      "key": "health_care",
+      "label": "Health Care",
+      "color": "#1B7F5A"
+    }
+  ],
+  "y": {
+    "suffix": "k",
+    "decimals": 0,
+    "tip_decimals": 1,
+    "signed": false
+  },
+  "show_latest": true,
+  "windows": [
+    {
+      "id": "1y",
+      "label": "1 Year",
+      "months": 12
+    },
+    {
+      "id": "2023",
+      "label": "Since Jan 2023",
+      "start": "2023-01-01"
+    },
+    {
+      "id": "2015",
+      "label": "Since Jan 2015",
+      "start": "2015-01-01"
+    },
+    {
+      "id": "2000",
+      "label": "Since Jan 2000",
+      "start": "2000-01-01"
+    },
+    {
+      "id": "max",
+      "label": "Max (1991)",
+      "start": null
+    }
+  ],
+  "default_window": "2023",
+  "data": [
+    {
+      "date": "1991-01-01",
+      "all_other": -628.8,
+      "health_care": 490.8
+    },
+    {
+      "date": "1991-02-01",
+      "all_other": -1191.5,
+      "health_care": 490.5
+    },
+    {
+      "date": "1991-03-01",
+      "all_other": -1554.9,
+      "health_care": 482.9
+    },
+    {
+      "date": "1991-04-01",
+      "all_other": -1810.4,
+      "health_care": 486.4
+    },
+    {
+      "date": "1991-05-01",
+      "all_other": -2048.3,
+      "health_care": 473.3
+    },
+    {
+      "date": "1991-06-01",
+      "all_other": -2002,
+      "health_care": 482
+    },
+    {
+      "date": "1991-07-01",
+      "all_other": -2004,
+      "health_care": 479
+    },
+    {
+      "date": "1991-08-01",
+      "all_other": -1792.4,
+      "health_care": 485.4
+    },
+    {
+      "date": "1991-09-01",
+      "all_other": -1671.2,
+      "health_care": 484.2
+    },
+    {
+      "date": "1991-10-01",
+      "all_other": -1499.1,
+      "health_care": 483.1
+    },
+    {
+      "date": "1991-11-01",
+      "all_other": -1403.2,
+      "health_care": 481.2
+    },
+    {
+      "date": "1991-12-01",
+      "all_other": -1317.7,
+      "health_care": 479.7
+    },
+    {
+      "date": "1992-01-01",
+      "all_other": -1156.7,
+      "health_care": 463.7
+    },
+    {
+      "date": "1992-02-01",
+      "all_other": -880.7,
+      "health_care": 457.7
+    },
+    {
+      "date": "1992-03-01",
+      "all_other": -643.9,
+      "health_care": 442.9
+    },
+    {
+      "date": "1992-04-01",
+      "all_other": -266.9,
+      "health_care": 432.9
+    },
+    {
+      "date": "1992-05-01",
+      "all_other": -39.5,
+      "health_care": 432.5
+    },
+    {
+      "date": "1992-06-01",
+      "all_other": -28.4,
+      "health_care": 404.4
+    },
+    {
+      "date": "1992-07-01",
+      "all_other": 84.3,
+      "health_care": 418.7
+    },
+    {
+      "date": "1992-08-01",
+      "all_other": 213.6,
+      "health_care": 402.4
+    },
+    {
+      "date": "1992-09-01",
+      "all_other": 232.6,
+      "health_care": 383.4
+    },
+    {
+      "date": "1992-10-01",
+      "all_other": 397.3,
+      "health_care": 380.7
+    },
+    {
+      "date": "1992-11-01",
+      "all_other": 597.4,
+      "health_care": 385.6
+    },
+    {
+      "date": "1992-12-01",
+      "all_other": 799.1,
+      "health_care": 372.9
+    },
+    {
+      "date": "1993-01-01",
+      "all_other": 1061.9,
+      "health_care": 363.1
+    },
+    {
+      "date": "1993-02-01",
+      "all_other": 1368.8,
+      "health_care": 366.2
+    },
+    {
+      "date": "1993-03-01",
+      "all_other": 1276.3,
+      "health_care": 360.7
+    },
+    {
+      "date": "1993-04-01",
+      "all_other": 1413.9,
+      "health_care": 370.1
+    },
+    {
+      "date": "1993-05-01",
+      "all_other": 1544.5,
+      "health_care": 380.5
+    },
+    {
+      "date": "1993-06-01",
+      "all_other": 1652.4,
+      "health_care": 383.6
+    },
+    {
+      "date": "1993-07-01",
+      "all_other": 1885.9,
+      "health_care": 375.1
+    },
+    {
+      "date": "1993-08-01",
+      "all_other": 1902.2,
+      "health_care": 381.8
+    },
+    {
+      "date": "1993-09-01",
+      "all_other": 2118.2,
+      "health_care": 378.8
+    },
+    {
+      "date": "1993-10-01",
+      "all_other": 2221.3,
+      "health_care": 373.7
+    },
+    {
+      "date": "1993-11-01",
+      "all_other": 2341.1,
+      "health_care": 362.9
+    },
+    {
+      "date": "1993-12-01",
+      "all_other": 2455.6,
+      "health_care": 367.4
+    },
+    {
+      "date": "1994-01-01",
+      "all_other": 2447.6,
+      "health_care": 363.4
+    },
+    {
+      "date": "1994-02-01",
+      "all_other": 2392.6,
+      "health_care": 342.4
+    },
+    {
+      "date": "1994-03-01",
+      "all_other": 2882.9,
+      "health_care": 358.1
+    },
+    {
+      "date": "1994-04-01",
+      "all_other": 2928.8,
+      "health_care": 360.2
+    },
+    {
+      "date": "1994-05-01",
+      "all_other": 2995.8,
+      "health_care": 355.2
+    },
+    {
+      "date": "1994-06-01",
+      "all_other": 3127.3,
+      "health_care": 369.7
+    },
+    {
+      "date": "1994-07-01",
+      "all_other": 3169.5,
+      "health_care": 384.5
+    },
+    {
+      "date": "1994-08-01",
+      "all_other": 3319.5,
+      "health_care": 382.5
+    },
+    {
+      "date": "1994-09-01",
+      "all_other": 3417.4,
+      "health_care": 380.6
+    },
+    {
+      "date": "1994-10-01",
+      "all_other": 3342.8,
+      "health_care": 380.2
+    },
+    {
+      "date": "1994-11-01",
+      "all_other": 3496.3,
+      "health_care": 383.7
+    },
+    {
+      "date": "1994-12-01",
+      "all_other": 3458.4,
+      "health_care": 390.6
+    },
+    {
+      "date": "1995-01-01",
+      "all_other": 3505.1,
+      "health_care": 398.9
+    },
+    {
+      "date": "1995-02-01",
+      "all_other": 3493.1,
+      "health_care": 418.9
+    },
+    {
+      "date": "1995-03-01",
+      "all_other": 3246.1,
+      "health_care": 416.9
+    },
+    {
+      "date": "1995-04-01",
+      "all_other": 3076.7,
+      "health_care": 400.3
+    },
+    {
+      "date": "1995-05-01",
+      "all_other": 2739.2,
+      "health_care": 384.8
+    },
+    {
+      "date": "1995-06-01",
+      "all_other": 2676.9,
+      "health_care": 375.1
+    },
+    {
+      "date": "1995-07-01",
+      "all_other": 2440.3,
+      "health_care": 333.7
+    },
+    {
+      "date": "1995-08-01",
+      "all_other": 2409.8,
+      "health_care": 334.2
+    },
+    {
+      "date": "1995-09-01",
+      "all_other": 2268.4,
+      "health_care": 358.6
+    },
+    {
+      "date": "1995-10-01",
+      "all_other": 2220,
+      "health_care": 349
+    },
+    {
+      "date": "1995-11-01",
+      "all_other": 1944.5,
+      "health_care": 353.5
+    },
+    {
+      "date": "1995-12-01",
+      "all_other": 1806.8,
+      "health_care": 344.2
+    },
+    {
+      "date": "1996-01-01",
+      "all_other": 1495.1,
+      "health_care": 316.9
+    },
+    {
+      "date": "1996-02-01",
+      "all_other": 1715.9,
+      "health_care": 328.1
+    },
+    {
+      "date": "1996-03-01",
+      "all_other": 1757.3,
+      "health_care": 326.7
+    },
+    {
+      "date": "1996-04-01",
+      "all_other": 1761,
+      "health_care": 331
+    },
+    {
+      "date": "1996-05-01",
+      "all_other": 2103.5,
+      "health_care": 347.5
+    },
+    {
+      "date": "1996-06-01",
+      "all_other": 2142.2,
+      "health_care": 336.8
+    },
+    {
+      "date": "1996-07-01",
+      "all_other": 2280.6,
+      "health_care": 356.4
+    },
+    {
+      "date": "1996-08-01",
+      "all_other": 2217.2,
+      "health_care": 334.8
+    },
+    {
+      "date": "1996-09-01",
+      "all_other": 2200,
+      "health_care": 327
+    },
+    {
+      "date": "1996-10-01",
+      "all_other": 2295.7,
+      "health_care": 343.3
+    },
+    {
+      "date": "1996-11-01",
+      "all_other": 2439.6,
+      "health_care": 342.4
+    },
+    {
+      "date": "1996-12-01",
+      "all_other": 2487.3,
+      "health_care": 330.7
+    },
+    {
+      "date": "1997-01-01",
+      "all_other": 2679.7,
+      "health_care": 359.3
+    },
+    {
+      "date": "1997-02-01",
+      "all_other": 2592.6,
+      "health_care": 342.4
+    },
+    {
+      "date": "1997-03-01",
+      "all_other": 2663.2,
+      "health_care": 335.8
+    },
+    {
+      "date": "1997-04-01",
+      "all_other": 2783.8,
+      "health_care": 347.2
+    },
+    {
+      "date": "1997-05-01",
+      "all_other": 2714.3,
+      "health_care": 348.7
+    },
+    {
+      "date": "1997-06-01",
+      "all_other": 2702.4,
+      "health_care": 343.6
+    },
+    {
+      "date": "1997-07-01",
+      "all_other": 2731.5,
+      "health_care": 363.5
+    },
+    {
+      "date": "1997-08-01",
+      "all_other": 2534.7,
+      "health_care": 354.3
+    },
+    {
+      "date": "1997-09-01",
+      "all_other": 2829.3,
+      "health_care": 345.7
+    },
+    {
+      "date": "1997-10-01",
+      "all_other": 2919.9,
+      "health_care": 339.1
+    },
+    {
+      "date": "1997-11-01",
+      "all_other": 2953.4,
+      "health_care": 324.6
+    },
+    {
+      "date": "1997-12-01",
+      "all_other": 3067.5,
+      "health_care": 338.5
+    },
+    {
+      "date": "1998-01-01",
+      "all_other": 3135.5,
+      "health_care": 314.5
+    },
+    {
+      "date": "1998-02-01",
+      "all_other": 3034,
+      "health_care": 310
+    },
+    {
+      "date": "1998-03-01",
+      "all_other": 2871.4,
+      "health_care": 302.6
+    },
+    {
+      "date": "1998-04-01",
+      "all_other": 2863.2,
+      "health_care": 292.8
+    },
+    {
+      "date": "1998-05-01",
+      "all_other": 2990.2,
+      "health_care": 294.8
+    },
+    {
+      "date": "1998-06-01",
+      "all_other": 2947.9,
+      "health_care": 312.1
+    },
+    {
+      "date": "1998-07-01",
+      "all_other": 2783.3,
+      "health_care": 314.7
+    },
+    {
+      "date": "1998-08-01",
+      "all_other": 3158.5,
+      "health_care": 300.5
+    },
+    {
+      "date": "1998-09-01",
+      "all_other": 2859.6,
+      "health_care": 309.4
+    },
+    {
+      "date": "1998-10-01",
+      "all_other": 2719.5,
+      "health_care": 305.5
+    },
+    {
+      "date": "1998-11-01",
+      "all_other": 2688,
+      "health_care": 309
+    },
+    {
+      "date": "1998-12-01",
+      "all_other": 2742.6,
+      "health_care": 303.4
+    },
+    {
+      "date": "1999-01-01",
+      "all_other": 2589.4,
+      "health_care": 303.6
+    },
+    {
+      "date": "1999-02-01",
+      "all_other": 2779.3,
+      "health_care": 320.7
+    },
+    {
+      "date": "1999-03-01",
+      "all_other": 2743.5,
+      "health_care": 325.5
+    },
+    {
+      "date": "1999-04-01",
+      "all_other": 2827.1,
+      "health_care": 322.9
+    },
+    {
+      "date": "1999-05-01",
+      "all_other": 2673.4,
+      "health_care": 294.6
+    },
+    {
+      "date": "1999-06-01",
+      "all_other": 2724.9,
+      "health_care": 283.1
+    },
+    {
+      "date": "1999-07-01",
+      "all_other": 2959.3,
+      "health_care": 250.7
+    },
+    {
+      "date": "1999-08-01",
+      "all_other": 2755.9,
+      "health_care": 270.1
+    },
+    {
+      "date": "1999-09-01",
+      "all_other": 2770,
+      "health_care": 257
+    },
+    {
+      "date": "1999-10-01",
+      "all_other": 2977.6,
+      "health_care": 251.4
+    },
+    {
+      "date": "1999-11-01",
+      "all_other": 2988,
+      "health_care": 256
+    },
+    {
+      "date": "1999-12-01",
+      "all_other": 2936.5,
+      "health_care": 251.5
+    },
+    {
+      "date": "2000-01-01",
+      "all_other": 3052.7,
+      "health_care": 259.3
+    },
+    {
+      "date": "2000-02-01",
+      "all_other": 2770,
+      "health_care": 233
+    },
+    {
+      "date": "2000-03-01",
+      "all_other": 3143.5,
+      "health_care": 226.5
+    },
+    {
+      "date": "2000-04-01",
+      "all_other": 3076.3,
+      "health_care": 212.7
+    },
+    {
+      "date": "2000-05-01",
+      "all_other": 3070.3,
+      "health_care": 221.7
+    },
+    {
+      "date": "2000-06-01",
+      "all_other": 2764.9,
+      "health_care": 214.1
+    },
+    {
+      "date": "2000-07-01",
+      "all_other": 2594.9,
+      "health_care": 211.1
+    },
+    {
+      "date": "2000-08-01",
+      "all_other": 2430.8,
+      "health_care": 231.2
+    },
+    {
+      "date": "2000-09-01",
+      "all_other": 2301.3,
+      "health_care": 264.7
+    },
+    {
+      "date": "2000-10-01",
+      "all_other": 1898.9,
+      "health_care": 275.1
+    },
+    {
+      "date": "2000-11-01",
+      "all_other": 1809.2,
+      "health_care": 280.8
+    },
+    {
+      "date": "2000-12-01",
+      "all_other": 1637.9,
+      "health_care": 295.1
+    },
+    {
+      "date": "2001-01-01",
+      "all_other": 1371.2,
+      "health_care": 320.8
+    },
+    {
+      "date": "2001-02-01",
+      "all_other": 1316.5,
+      "health_care": 351.5
+    },
+    {
+      "date": "2001-03-01",
+      "all_other": 774.2,
+      "health_care": 372.8
+    },
+    {
+      "date": "2001-04-01",
+      "all_other": 176.3,
+      "health_care": 397.7
+    },
+    {
+      "date": "2001-05-01",
+      "all_other": -118.6,
+      "health_care": 421.6
+    },
+    {
+      "date": "2001-06-01",
+      "all_other": -217.3,
+      "health_care": 454.3
+    },
+    {
+      "date": "2001-07-01",
+      "all_other": -539.2,
+      "health_care": 483.2
+    },
+    {
+      "date": "2001-08-01",
+      "all_other": -715.2,
+      "health_care": 502.2
+    },
+    {
+      "date": "2001-09-01",
+      "all_other": -1062.1,
+      "health_care": 488.1
+    },
+    {
+      "date": "2001-10-01",
+      "all_other": -1395.5,
+      "health_care": 495.5
+    },
+    {
+      "date": "2001-11-01",
+      "all_other": -1913.4,
+      "health_care": 501.4
+    },
+    {
+      "date": "2001-12-01",
+      "all_other": -2240.4,
+      "health_care": 507.4
+    },
+    {
+      "date": "2002-01-01",
+      "all_other": -2345.7,
+      "health_care": 501.7
+    },
+    {
+      "date": "2002-02-01",
+      "all_other": -2537.6,
+      "health_care": 486.6
+    },
+    {
+      "date": "2002-03-01",
+      "all_other": -2509.2,
+      "health_care": 480.2
+    },
+    {
+      "date": "2002-04-01",
+      "all_other": -2318.5,
+      "health_care": 476.5
+    },
+    {
+      "date": "2002-05-01",
+      "all_other": -2233.3,
+      "health_care": 457.3
+    },
+    {
+      "date": "2002-06-01",
+      "all_other": -2081.6,
+      "health_care": 455.6
+    },
+    {
+      "date": "2002-07-01",
+      "all_other": -2028.1,
+      "health_care": 440.1
+    },
+    {
+      "date": "2002-08-01",
+      "all_other": -1874.6,
+      "health_care": 434.6
+    },
+    {
+      "date": "2002-09-01",
+      "all_other": -1692.3,
+      "health_care": 431.3
+    },
+    {
+      "date": "2002-10-01",
+      "all_other": -1261.6,
+      "health_care": 426.6
+    },
+    {
+      "date": "2002-11-01",
+      "all_other": -959.4,
+      "health_care": 431.4
+    },
+    {
+      "date": "2002-12-01",
+      "all_other": -928.3,
+      "health_care": 410.3
+    },
+    {
+      "date": "2003-01-01",
+      "all_other": -698.4,
+      "health_care": 412.4
+    },
+    {
+      "date": "2003-02-01",
+      "all_other": -718,
+      "health_care": 422
+    },
+    {
+      "date": "2003-03-01",
+      "all_other": -907,
+      "health_care": 420
+    },
+    {
+      "date": "2003-04-01",
+      "all_other": -871.3,
+      "health_care": 428.3
+    },
+    {
+      "date": "2003-05-01",
+      "all_other": -865.4,
+      "health_care": 430.4
+    },
+    {
+      "date": "2003-06-01",
+      "all_other": -894.2,
+      "health_care": 406.2
+    },
+    {
+      "date": "2003-07-01",
+      "all_other": -777,
+      "health_care": 377
+    },
+    {
+      "date": "2003-08-01",
+      "all_other": -785.5,
+      "health_care": 357.5
+    },
+    {
+      "date": "2003-09-01",
+      "all_other": -594.3,
+      "health_care": 344.3
+    },
+    {
+      "date": "2003-10-01",
+      "all_other": -524.2,
+      "health_care": 346.2
+    },
+    {
+      "date": "2003-11-01",
+      "all_other": -459.8,
+      "health_care": 323.8
+    },
+    {
+      "date": "2003-12-01",
+      "all_other": -209.9,
+      "health_care": 333.9
+    },
+    {
+      "date": "2004-01-01",
+      "all_other": -128.7,
+      "health_care": 311.7
+    },
+    {
+      "date": "2004-02-01",
+      "all_other": 84.3,
+      "health_care": 295.7
+    },
+    {
+      "date": "2004-03-01",
+      "all_other": 596.8,
+      "health_care": 308.2
+    },
+    {
+      "date": "2004-04-01",
+      "all_other": 932.1,
+      "health_care": 306.9
+    },
+    {
+      "date": "2004-05-01",
+      "all_other": 1185.6,
+      "health_care": 314.4
+    },
+    {
+      "date": "2004-06-01",
+      "all_other": 1293.9,
+      "health_care": 314.1
+    },
+    {
+      "date": "2004-07-01",
+      "all_other": 1336.9,
+      "health_care": 333.1
+    },
+    {
+      "date": "2004-08-01",
+      "all_other": 1436.2,
+      "health_care": 349.8
+    },
+    {
+      "date": "2004-09-01",
+      "all_other": 1497.4,
+      "health_care": 339.6
+    },
+    {
+      "date": "2004-10-01",
+      "all_other": 1642.5,
+      "health_care": 347.5
+    },
+    {
+      "date": "2004-11-01",
+      "all_other": 1668.8,
+      "health_care": 354.2
+    },
+    {
+      "date": "2004-12-01",
+      "all_other": 1686.3,
+      "health_care": 354.7
+    },
+    {
+      "date": "2005-01-01",
+      "all_other": 1674.2,
+      "health_care": 350.8
+    },
+    {
+      "date": "2005-02-01",
+      "all_other": 1856.7,
+      "health_care": 356.3
+    },
+    {
+      "date": "2005-03-01",
+      "all_other": 1679,
+      "health_care": 335
+    },
+    {
+      "date": "2005-04-01",
+      "all_other": 1774.9,
+      "health_care": 333.1
+    },
+    {
+      "date": "2005-05-01",
+      "all_other": 1644,
+      "health_care": 348
+    },
+    {
+      "date": "2005-06-01",
+      "all_other": 1780,
+      "health_care": 374
+    },
+    {
+      "date": "2005-07-01",
+      "all_other": 2044.9,
+      "health_care": 401.1
+    },
+    {
+      "date": "2005-08-01",
+      "all_other": 2169.1,
+      "health_care": 393.9
+    },
+    {
+      "date": "2005-09-01",
+      "all_other": 2054.7,
+      "health_care": 408.3
+    },
+    {
+      "date": "2005-10-01",
+      "all_other": 1820.9,
+      "health_care": 391.1
+    },
+    {
+      "date": "2005-11-01",
+      "all_other": 2090.6,
+      "health_care": 403.4
+    },
+    {
+      "date": "2005-12-01",
+      "all_other": 2134.2,
+      "health_care": 394.8
+    },
+    {
+      "date": "2006-01-01",
+      "all_other": 2224,
+      "health_care": 422
+    },
+    {
+      "date": "2006-02-01",
+      "all_other": 2273.7,
+      "health_care": 425.3
+    },
+    {
+      "date": "2006-03-01",
+      "all_other": 2438.3,
+      "health_care": 445.7
+    },
+    {
+      "date": "2006-04-01",
+      "all_other": 2261.2,
+      "health_care": 428.8
+    },
+    {
+      "date": "2006-05-01",
+      "all_other": 2147.1,
+      "health_care": 412.9
+    },
+    {
+      "date": "2006-06-01",
+      "all_other": 1986.6,
+      "health_care": 402.4
+    },
+    {
+      "date": "2006-07-01",
+      "all_other": 1849,
+      "health_care": 380
+    },
+    {
+      "date": "2006-08-01",
+      "all_other": 1806.8,
+      "health_care": 383.2
+    },
+    {
+      "date": "2006-09-01",
+      "all_other": 1883.7,
+      "health_care": 390.3
+    },
+    {
+      "date": "2006-10-01",
+      "all_other": 1794.5,
+      "health_care": 407.5
+    },
+    {
+      "date": "2006-11-01",
+      "all_other": 1653.9,
+      "health_care": 409.1
+    },
+    {
+      "date": "2006-12-01",
+      "all_other": 1655.8,
+      "health_care": 434.2
+    },
+    {
+      "date": "2007-01-01",
+      "all_other": 1615.4,
+      "health_care": 429.6
+    },
+    {
+      "date": "2007-02-01",
+      "all_other": 1391.8,
+      "health_care": 435.2
+    },
+    {
+      "date": "2007-03-01",
+      "all_other": 1309.1,
+      "health_care": 436.9
+    },
+    {
+      "date": "2007-04-01",
+      "all_other": 1167.5,
+      "health_care": 469.5
+    },
+    {
+      "date": "2007-05-01",
+      "all_other": 1262.5,
+      "health_care": 480.5
+    },
+    {
+      "date": "2007-06-01",
+      "all_other": 1237.1,
+      "health_care": 495.9
+    },
+    {
+      "date": "2007-07-01",
+      "all_other": 1011.1,
+      "health_care": 503.9
+    },
+    {
+      "date": "2007-08-01",
+      "all_other": 805.2,
+      "health_care": 515.8
+    },
+    {
+      "date": "2007-09-01",
+      "all_other": 750.6,
+      "health_care": 522.4
+    },
+    {
+      "date": "2007-10-01",
+      "all_other": 825.4,
+      "health_care": 506.6
+    },
+    {
+      "date": "2007-11-01",
+      "all_other": 733.6,
+      "health_care": 496.4
+    },
+    {
+      "date": "2007-12-01",
+      "all_other": 659.2,
+      "health_care": 486.8
+    },
+    {
+      "date": "2008-01-01",
+      "all_other": 427.5,
+      "health_care": 491.5
+    },
+    {
+      "date": "2008-02-01",
+      "all_other": 281.5,
+      "health_care": 487.5
+    },
+    {
+      "date": "2008-03-01",
+      "all_other": -9.9,
+      "health_care": 484.9
+    },
+    {
+      "date": "2008-04-01",
+      "all_other": -284.3,
+      "health_care": 477.3
+    },
+    {
+      "date": "2008-05-01",
+      "all_other": -609.6,
+      "health_care": 468.6
+    },
+    {
+      "date": "2008-06-01",
+      "all_other": -817.2,
+      "health_care": 447.2
+    },
+    {
+      "date": "2008-07-01",
+      "all_other": -993.8,
+      "health_care": 446.8
+    },
+    {
+      "date": "2008-08-01",
+      "all_other": -1239.4,
+      "health_care": 437.4
+    },
+    {
+      "date": "2008-09-01",
+      "all_other": -1762.1,
+      "health_care": 423.1
+    },
+    {
+      "date": "2008-10-01",
+      "all_other": -2308.1,
+      "health_care": 424.1
+    },
+    {
+      "date": "2008-11-01",
+      "all_other": -3177.4,
+      "health_care": 428.4
+    },
+    {
+      "date": "2008-12-01",
+      "all_other": -3970.3,
+      "health_care": 422.3
+    },
+    {
+      "date": "2009-01-01",
+      "all_other": -4715.1,
+      "health_care": 403.1
+    },
+    {
+      "date": "2009-02-01",
+      "all_other": -5406.8,
+      "health_care": 395.8
+    },
+    {
+      "date": "2009-03-01",
+      "all_other": -6131.2,
+      "health_care": 366.2
+    },
+    {
+      "date": "2009-04-01",
+      "all_other": -6555.2,
+      "health_care": 337.2
+    },
+    {
+      "date": "2009-05-01",
+      "all_other": -6739.3,
+      "health_care": 354.3
+    },
+    {
+      "date": "2009-06-01",
+      "all_other": -7035.6,
+      "health_care": 343.6
+    },
+    {
+      "date": "2009-07-01",
+      "all_other": -7167,
+      "health_care": 332
+    },
+    {
+      "date": "2009-08-01",
+      "all_other": -7075.7,
+      "health_care": 336.7
+    },
+    {
+      "date": "2009-09-01",
+      "all_other": -6858.9,
+      "health_care": 344.9
+    },
+    {
+      "date": "2009-10-01",
+      "all_other": -6570.7,
+      "health_care": 340.7
+    },
+    {
+      "date": "2009-11-01",
+      "all_other": -5819.8,
+      "health_care": 335.8
+    },
+    {
+      "date": "2009-12-01",
+      "all_other": -5363.8,
+      "health_care": 324.8
+    },
+    {
+      "date": "2010-01-01",
+      "all_other": -4598.6,
+      "health_care": 321.6
+    },
+    {
+      "date": "2010-02-01",
+      "all_other": -3920.3,
+      "health_care": 308.3
+    },
+    {
+      "date": "2010-03-01",
+      "all_other": -2960.4,
+      "health_care": 332.4
+    },
+    {
+      "date": "2010-04-01",
+      "all_other": -2029,
+      "health_care": 327
+    },
+    {
+      "date": "2010-05-01",
+      "all_other": -1116,
+      "health_care": 292
+    },
+    {
+      "date": "2010-06-01",
+      "all_other": -781.3,
+      "health_care": 283.3
+    },
+    {
+      "date": "2010-07-01",
+      "all_other": -518.5,
+      "health_care": 271.5
+    },
+    {
+      "date": "2010-08-01",
+      "all_other": -319.9,
+      "health_care": 262.9
+    },
+    {
+      "date": "2010-09-01",
+      "all_other": -141.4,
+      "health_care": 236.4
+    },
+    {
+      "date": "2010-10-01",
+      "all_other": 312.5,
+      "health_care": 246.5
+    },
+    {
+      "date": "2010-11-01",
+      "all_other": 444.6,
+      "health_care": 247.4
+    },
+    {
+      "date": "2010-12-01",
+      "all_other": 781.7,
+      "health_care": 240.3
+    },
+    {
+      "date": "2011-01-01",
+      "all_other": 814.1,
+      "health_care": 220.9
+    },
+    {
+      "date": "2011-02-01",
+      "all_other": 1134.4,
+      "health_care": 216.6
+    },
+    {
+      "date": "2011-03-01",
+      "all_other": 1214.1,
+      "health_care": 202.9
+    },
+    {
+      "date": "2011-04-01",
+      "all_other": 1248.7,
+      "health_care": 228.3
+    },
+    {
+      "date": "2011-05-01",
+      "all_other": 826.5,
+      "health_care": 234.5
+    },
+    {
+      "date": "2011-06-01",
+      "all_other": 1175.6,
+      "health_care": 245.4
+    },
+    {
+      "date": "2011-07-01",
+      "all_other": 1308.1,
+      "health_care": 268.9
+    },
+    {
+      "date": "2011-08-01",
+      "all_other": 1441.5,
+      "health_care": 268.5
+    },
+    {
+      "date": "2011-09-01",
+      "all_other": 1706.4,
+      "health_care": 296.6
+    },
+    {
+      "date": "2011-10-01",
+      "all_other": 1648.3,
+      "health_care": 284.7
+    },
+    {
+      "date": "2011-11-01",
+      "all_other": 1670.3,
+      "health_care": 270.7
+    },
+    {
+      "date": "2011-12-01",
+      "all_other": 1783.1,
+      "health_care": 274.9
+    },
+    {
+      "date": "2012-01-01",
+      "all_other": 2081.5,
+      "health_care": 327.5
+    },
+    {
+      "date": "2012-02-01",
+      "all_other": 2080.5,
+      "health_care": 371.5
+    },
+    {
+      "date": "2012-03-01",
+      "all_other": 2084.9,
+      "health_care": 380.1
+    },
+    {
+      "date": "2012-04-01",
+      "all_other": 1867.2,
+      "health_care": 360.8
+    },
+    {
+      "date": "2012-05-01",
+      "all_other": 1860.7,
+      "health_care": 368.3
+    },
+    {
+      "date": "2012-06-01",
+      "all_other": 1730.4,
+      "health_care": 351.6
+    },
+    {
+      "date": "2012-07-01",
+      "all_other": 1821.7,
+      "health_care": 343.3
+    },
+    {
+      "date": "2012-08-01",
+      "all_other": 1875.2,
+      "health_care": 338.8
+    },
+    {
+      "date": "2012-09-01",
+      "all_other": 1834.4,
+      "health_care": 338.6
+    },
+    {
+      "date": "2012-10-01",
+      "all_other": 1757.9,
+      "health_care": 358.1
+    },
+    {
+      "date": "2012-11-01",
+      "all_other": 1778.7,
+      "health_care": 356.3
+    },
+    {
+      "date": "2012-12-01",
+      "all_other": 1799.7,
+      "health_care": 386.3
+    },
+    {
+      "date": "2013-01-01",
+      "all_other": 1657.3,
+      "health_care": 353.7
+    },
+    {
+      "date": "2013-02-01",
+      "all_other": 1711.3,
+      "health_care": 325.7
+    },
+    {
+      "date": "2013-03-01",
+      "all_other": 1619.7,
+      "health_care": 321.3
+    },
+    {
+      "date": "2013-04-01",
+      "all_other": 1699.5,
+      "health_care": 348.5
+    },
+    {
+      "date": "2013-05-01",
+      "all_other": 1843.3,
+      "health_care": 320.7
+    },
+    {
+      "date": "2013-06-01",
+      "all_other": 1936.8,
+      "health_care": 329.2
+    },
+    {
+      "date": "2013-07-01",
+      "all_other": 1952.4,
+      "health_care": 281.6
+    },
+    {
+      "date": "2013-08-01",
+      "all_other": 1991,
+      "health_care": 316
+    },
+    {
+      "date": "2013-09-01",
+      "all_other": 2014.8,
+      "health_care": 289.2
+    },
+    {
+      "date": "2013-10-01",
+      "all_other": 2115.7,
+      "health_care": 256.3
+    },
+    {
+      "date": "2013-11-01",
+      "all_other": 2217.5,
+      "health_care": 274.5
+    },
+    {
+      "date": "2013-12-01",
+      "all_other": 2070.1,
+      "health_care": 227.9
+    },
+    {
+      "date": "2014-01-01",
+      "all_other": 2080.7,
+      "health_care": 223.3
+    },
+    {
+      "date": "2014-02-01",
+      "all_other": 1946.6,
+      "health_care": 219.4
+    },
+    {
+      "date": "2014-03-01",
+      "all_other": 2067.2,
+      "health_care": 228.8
+    },
+    {
+      "date": "2014-04-01",
+      "all_other": 2220.8,
+      "health_care": 204.2
+    },
+    {
+      "date": "2014-05-01",
+      "all_other": 2164.5,
+      "health_care": 252.5
+    },
+    {
+      "date": "2014-06-01",
+      "all_other": 2307.9,
+      "health_care": 262.1
+    },
+    {
+      "date": "2014-07-01",
+      "all_other": 2362.2,
+      "health_care": 318.8
+    },
+    {
+      "date": "2014-08-01",
+      "all_other": 2317.2,
+      "health_care": 305.8
+    },
+    {
+      "date": "2014-09-01",
+      "all_other": 2416.3,
+      "health_care": 325.7
+    },
+    {
+      "date": "2014-10-01",
+      "all_other": 2407.5,
+      "health_care": 349.5
+    },
+    {
+      "date": "2014-11-01",
+      "all_other": 2397.4,
+      "health_care": 374.6
+    },
+    {
+      "date": "2014-12-01",
+      "all_other": 2573.3,
+      "health_care": 418.7
+    },
+    {
+      "date": "2015-01-01",
+      "all_other": 2542.1,
+      "health_care": 464.9
+    },
+    {
+      "date": "2015-02-01",
+      "all_other": 2638.6,
+      "health_care": 476.4
+    },
+    {
+      "date": "2015-03-01",
+      "all_other": 2459.1,
+      "health_care": 478.9
+    },
+    {
+      "date": "2015-04-01",
+      "all_other": 2362.3,
+      "health_care": 535.7
+    },
+    {
+      "date": "2015-05-01",
+      "all_other": 2489,
+      "health_care": 536
+    },
+    {
+      "date": "2015-06-01",
+      "all_other": 2306.1,
+      "health_care": 553.9
+    },
+    {
+      "date": "2015-07-01",
+      "all_other": 2367.2,
+      "health_care": 551.8
+    },
+    {
+      "date": "2015-08-01",
+      "all_other": 2310.8,
+      "health_care": 545.2
+    },
+    {
+      "date": "2015-09-01",
+      "all_other": 2149.9,
+      "health_care": 562.1
+    },
+    {
+      "date": "2015-10-01",
+      "all_other": 2197.1,
+      "health_care": 583.9
+    },
+    {
+      "date": "2015-11-01",
+      "all_other": 2154.9,
+      "health_care": 564.1
+    },
+    {
+      "date": "2015-12-01",
+      "all_other": 2160,
+      "health_care": 553
+    },
+    {
+      "date": "2016-01-01",
+      "all_other": 2108.9,
+      "health_care": 533.1
+    },
+    {
+      "date": "2016-02-01",
+      "all_other": 2036.2,
+      "health_care": 542.8
+    },
+    {
+      "date": "2016-03-01",
+      "all_other": 2202.2,
+      "health_care": 536.8
+    },
+    {
+      "date": "2016-04-01",
+      "all_other": 2158.2,
+      "health_care": 499.8
+    },
+    {
+      "date": "2016-05-01",
+      "all_other": 1866.8,
+      "health_care": 495.2
+    },
+    {
+      "date": "2016-06-01",
+      "all_other": 1937.7,
+      "health_care": 500.3
+    },
+    {
+      "date": "2016-07-01",
+      "all_other": 2009.4,
+      "health_care": 519.6
+    },
+    {
+      "date": "2016-08-01",
+      "all_other": 2010.4,
+      "health_care": 525.6
+    },
+    {
+      "date": "2016-09-01",
+      "all_other": 2168.8,
+      "health_care": 523.2
+    },
+    {
+      "date": "2016-10-01",
+      "all_other": 1988.2,
+      "health_care": 497.8
+    },
+    {
+      "date": "2016-11-01",
+      "all_other": 1880.1,
+      "health_care": 494.9
+    },
+    {
+      "date": "2016-12-01",
+      "all_other": 1816.7,
+      "health_care": 514.3
+    },
+    {
+      "date": "2017-01-01",
+      "all_other": 1925.9,
+      "health_care": 492.1
+    },
+    {
+      "date": "2017-02-01",
+      "all_other": 1949,
+      "health_care": 491
+    },
+    {
+      "date": "2017-03-01",
+      "all_other": 1829.3,
+      "health_care": 478.7
+    },
+    {
+      "date": "2017-04-01",
+      "all_other": 1828.7,
+      "health_care": 492.3
+    },
+    {
+      "date": "2017-05-01",
+      "all_other": 2007.2,
+      "health_care": 472.8
+    },
+    {
+      "date": "2017-06-01",
+      "all_other": 1961,
+      "health_care": 475
+    },
+    {
+      "date": "2017-07-01",
+      "all_other": 1783.2,
+      "health_care": 468.8
+    },
+    {
+      "date": "2017-08-01",
+      "all_other": 1814.2,
+      "health_care": 443.8
+    },
+    {
+      "date": "2017-09-01",
+      "all_other": 1627.5,
+      "health_care": 413.5
+    },
+    {
+      "date": "2017-10-01",
+      "all_other": 1680.3,
+      "health_care": 403.7
+    },
+    {
+      "date": "2017-11-01",
+      "all_other": 1787.5,
+      "health_care": 401.5
+    },
+    {
+      "date": "2017-12-01",
+      "all_other": 1742.3,
+      "health_care": 372.7
+    },
+    {
+      "date": "2018-01-01",
+      "all_other": 1630.3,
+      "health_care": 401.7
+    },
+    {
+      "date": "2018-02-01",
+      "all_other": 1794,
+      "health_care": 414
+    },
+    {
+      "date": "2018-03-01",
+      "all_other": 1884.9,
+      "health_care": 425.1
+    },
+    {
+      "date": "2018-04-01",
+      "all_other": 1849.1,
+      "health_care": 395.9
+    },
+    {
+      "date": "2018-05-01",
+      "all_other": 1957.4,
+      "health_care": 404.6
+    },
+    {
+      "date": "2018-06-01",
+      "all_other": 2006.4,
+      "health_care": 370.6
+    },
+    {
+      "date": "2018-07-01",
+      "all_other": 1900.9,
+      "health_care": 347.1
+    },
+    {
+      "date": "2018-08-01",
+      "all_other": 1984.7,
+      "health_care": 373.3
+    },
+    {
+      "date": "2018-09-01",
+      "all_other": 1962.9,
+      "health_care": 387.1
+    },
+    {
+      "date": "2018-10-01",
+      "all_other": 1962.1,
+      "health_care": 415.9
+    },
+    {
+      "date": "2018-11-01",
+      "all_other": 1835.7,
+      "health_care": 409.3
+    },
+    {
+      "date": "2018-12-01",
+      "all_other": 1836,
+      "health_care": 450
+    },
+    {
+      "date": "2019-01-01",
+      "all_other": 1967.2,
+      "health_care": 432.8
+    },
+    {
+      "date": "2019-02-01",
+      "all_other": 1597.5,
+      "health_care": 415.5
+    },
+    {
+      "date": "2019-03-01",
+      "all_other": 1567.5,
+      "health_care": 447.5
+    },
+    {
+      "date": "2019-04-01",
+      "all_other": 1690,
+      "health_care": 481
+    },
+    {
+      "date": "2019-05-01",
+      "all_other": 1398.6,
+      "health_care": 477.4
+    },
+    {
+      "date": "2019-06-01",
+      "all_other": 1377,
+      "health_care": 501
+    },
+    {
+      "date": "2019-07-01",
+      "all_other": 1405.1,
+      "health_care": 511.9
+    },
+    {
+      "date": "2019-08-01",
+      "all_other": 1364.4,
+      "health_care": 527.6
+    },
+    {
+      "date": "2019-09-01",
+      "all_other": 1465.1,
+      "health_care": 541.9
+    },
+    {
+      "date": "2019-10-01",
+      "all_other": 1393.9,
+      "health_care": 539.1
+    },
+    {
+      "date": "2019-11-01",
+      "all_other": 1475.5,
+      "health_care": 574.5
+    },
+    {
+      "date": "2019-12-01",
+      "all_other": 1442.1,
+      "health_care": 542.9
+    },
+    {
+      "date": "2020-01-01",
+      "all_other": 1411,
+      "health_care": 560
+    },
+    {
+      "date": "2020-02-01",
+      "all_other": 1655.7,
+      "health_care": 570.3
+    },
+    {
+      "date": "2020-03-01",
+      "all_other": 207.5,
+      "health_care": 392.5
+    },
+    {
+      "date": "2020-04-01",
+      "all_other": -18329.8,
+      "health_care": -1835.2
+    },
+    {
+      "date": "2020-05-01",
+      "all_other": -16089.8,
+      "health_care": -1488.2
+    },
+    {
+      "date": "2020-06-01",
+      "all_other": -12118.8,
+      "health_care": -1048.2
+    },
+    {
+      "date": "2020-07-01",
+      "all_other": -10779.3,
+      "health_care": -902.7
+    },
+    {
+      "date": "2020-08-01",
+      "all_other": -9511.3,
+      "health_care": -836.7
+    },
+    {
+      "date": "2020-09-01",
+      "all_other": -8828.9,
+      "health_care": -766.1
+    },
+    {
+      "date": "2020-10-01",
+      "all_other": -8275,
+      "health_care": -725
+    },
+    {
+      "date": "2020-11-01",
+      "all_other": -8203.6,
+      "health_care": -730.4
+    },
+    {
+      "date": "2020-12-01",
+      "all_other": -8537.3,
+      "health_care": -708.7
+    },
+    {
+      "date": "2021-01-01",
+      "all_other": -8346.9,
+      "health_care": -821.1
+    },
+    {
+      "date": "2021-02-01",
+      "all_other": -8084.8,
+      "health_care": -828.2
+    },
+    {
+      "date": "2021-03-01",
+      "all_other": -6030.8,
+      "health_care": -632.2
+    },
+    {
+      "date": "2021-04-01",
+      "all_other": 12580,
+      "health_care": 1581
+    },
+    {
+      "date": "2021-05-01",
+      "all_other": 10813.7,
+      "health_care": 1211.3
+    },
+    {
+      "date": "2021-06-01",
+      "all_other": 7423.7,
+      "health_care": 725.3
+    },
+    {
+      "date": "2021-07-01",
+      "all_other": 6954.6,
+      "health_care": 552.4
+    },
+    {
+      "date": "2021-08-01",
+      "all_other": 6069.7,
+      "health_care": 423.3
+    },
+    {
+      "date": "2021-09-01",
+      "all_other": 5683.5,
+      "health_care": 317.5
+    },
+    {
+      "date": "2021-10-01",
+      "all_other": 5846.2,
+      "health_care": 265.8
+    },
+    {
+      "date": "2021-11-01",
+      "all_other": 6256.7,
+      "health_care": 240.3
+    },
+    {
+      "date": "2021-12-01",
+      "all_other": 7051.4,
+      "health_care": 216.6
+    },
+    {
+      "date": "2022-01-01",
+      "all_other": 6886.4,
+      "health_care": 256.6
+    },
+    {
+      "date": "2022-02-01",
+      "all_other": 7131.5,
+      "health_care": 313.5
+    },
+    {
+      "date": "2022-03-01",
+      "all_other": 6790,
+      "health_care": 293
+    },
+    {
+      "date": "2022-04-01",
+      "all_other": 6721.2,
+      "health_care": 314.8
+    },
+    {
+      "date": "2022-05-01",
+      "all_other": 6500.1,
+      "health_care": 358.9
+    },
+    {
+      "date": "2022-06-01",
+      "all_other": 6094.5,
+      "health_care": 443.5
+    },
+    {
+      "date": "2022-07-01",
+      "all_other": 5771.1,
+      "health_care": 538.9
+    },
+    {
+      "date": "2022-08-01",
+      "all_other": 5439.7,
+      "health_care": 608.3
+    },
+    {
+      "date": "2022-09-01",
+      "all_other": 5128.5,
+      "health_care": 682.5
+    },
+    {
+      "date": "2022-10-01",
+      "all_other": 4631.1,
+      "health_care": 735.9
+    },
+    {
+      "date": "2022-11-01",
+      "all_other": 4230.4,
+      "health_care": 781.6
+    },
+    {
+      "date": "2022-12-01",
+      "all_other": 3691.7,
+      "health_care": 834.3
+    },
+    {
+      "date": "2023-01-01",
+      "all_other": 3826.6,
+      "health_care": 943.4
+    },
+    {
+      "date": "2023-02-01",
+      "all_other": 3327.2,
+      "health_care": 913.8
+    },
+    {
+      "date": "2023-03-01",
+      "all_other": 2894.6,
+      "health_care": 924.4
+    },
+    {
+      "date": "2023-04-01",
+      "all_other": 2823.4,
+      "health_care": 928.6
+    },
+    {
+      "date": "2023-05-01",
+      "all_other": 2783.1,
+      "health_care": 947.9
+    },
+    {
+      "date": "2023-06-01",
+      "all_other": 2571.1,
+      "health_care": 950.9
+    },
+    {
+      "date": "2023-07-01",
+      "all_other": 2011.1,
+      "health_care": 959.9
+    },
+    {
+      "date": "2023-08-01",
+      "all_other": 1907.1,
+      "health_care": 991.9
+    },
+    {
+      "date": "2023-09-01",
+      "all_other": 1839.6,
+      "health_care": 995.4
+    },
+    {
+      "date": "2023-10-01",
+      "all_other": 1652.8,
+      "health_care": 984.2
+    },
+    {
+      "date": "2023-11-01",
+      "all_other": 1446.7,
+      "health_care": 1014.3
+    },
+    {
+      "date": "2023-12-01",
+      "all_other": 1514,
+      "health_care": 1001
+    },
+    {
+      "date": "2024-01-01",
+      "all_other": 1264,
+      "health_care": 992
+    },
+    {
+      "date": "2024-02-01",
+      "all_other": 1150.9,
+      "health_care": 1021.1
+    },
+    {
+      "date": "2024-03-01",
+      "all_other": 1296.3,
+      "health_care": 1035.7
+    },
+    {
+      "date": "2024-04-01",
+      "all_other": 1105.2,
+      "health_care": 1049.8
+    },
+    {
+      "date": "2024-05-01",
+      "all_other": 910.8,
+      "health_care": 1042.2
+    },
+    {
+      "date": "2024-06-01",
+      "all_other": 785.5,
+      "health_care": 1029.5
+    },
+    {
+      "date": "2024-07-01",
+      "all_other": 739.7,
+      "health_care": 965.3
+    },
+    {
+      "date": "2024-08-01",
+      "all_other": 586,
+      "health_care": 910
+    },
+    {
+      "date": "2024-09-01",
+      "all_other": 583.1,
+      "health_care": 911.9
+    },
+    {
+      "date": "2024-10-01",
+      "all_other": 453.4,
+      "health_care": 915.6
+    },
+    {
+      "date": "2024-11-01",
+      "all_other": 489.8,
+      "health_care": 886.2
+    },
+    {
+      "date": "2024-12-01",
+      "all_other": 576.3,
+      "health_care": 882.7
+    },
+    {
+      "date": "2025-01-01",
+      "all_other": 371.2,
+      "health_care": 864.8
+    },
+    {
+      "date": "2025-02-01",
+      "all_other": 254.9,
+      "health_care": 817.1
+    },
+    {
+      "date": "2025-03-01",
+      "all_other": 111.6,
+      "health_care": 799.4
+    },
+    {
+      "date": "2025-04-01",
+      "all_other": 162.2,
+      "health_care": 792.8
+    },
+    {
+      "date": "2025-05-01",
+      "all_other": 97.6,
+      "health_care": 792.4
+    },
+    {
+      "date": "2025-06-01",
+      "all_other": -0.8,
+      "health_care": 783.8
+    },
+    {
+      "date": "2025-07-01",
+      "all_other": -24.2,
+      "health_care": 818.2
+    },
+    {
+      "date": "2025-08-01",
+      "all_other": -81.2,
+      "health_care": 796.2
+    },
+    {
+      "date": "2025-09-01",
+      "all_other": -128.6,
+      "health_care": 764.6
+    },
+    {
+      "date": "2025-10-01",
+      "all_other": -268,
+      "health_care": 731
+    },
+    {
+      "date": "2025-11-01",
+      "all_other": -344.1,
+      "health_care": 714.1
+    },
+    {
+      "date": "2025-12-01",
+      "all_other": -570.1,
+      "health_care": 686.1
+    },
+    {
+      "date": "2026-01-01",
+      "all_other": -410,
+      "health_care": 734
+    },
+    {
+      "date": "2026-02-01",
+      "all_other": -529.7,
+      "health_care": 655.7
+    },
+    {
+      "date": "2026-03-01",
+      "all_other": -407.7,
+      "health_care": 680.7
+    },
+    {
+      "date": "2026-04-01",
+      "all_other": -348.8,
+      "health_care": 661.8
+    },
+    {
+      "date": "2026-05-01",
+      "all_other": -268.6,
+      "health_care": 631.6
+    },
+    {
+      "date": "2026-06-01",
+      "all_other": -195.7,
+      "health_care": 609.7
+    },
+    {
+      "date": "2026-07-01",
+      "all_other": -200.4,
+      "health_care": 540.4
+    },
+    {
+      "date": "2026-08-01",
+      "all_other": 49.2,
+      "health_care": 546.8
+    },
+    {
+      "date": "2026-09-01",
+      "all_other": 21.6,
+      "health_care": 501.4
+    },
+    {
+      "date": "2026-10-01",
+      "all_other": 301.1,
+      "health_care": 505.9
+    },
+    {
+      "date": "2026-11-01",
+      "all_other": 289.5,
+      "health_care": 470.5
+    }
+  ],
+  "bridge_dates": [
+    "2025-10-01",
+    "2025-11-01"
+  ]
+}

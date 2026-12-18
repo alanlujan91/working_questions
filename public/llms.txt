@@ -10,7 +10,7 @@ Charts are drawn with JavaScript. Each chart's title, subtitle, source line and 
 - [Can We See the Effects of AI?](https://workingmacro.org/questions/ai-effects/index.html): Aggregate employment has barely moved around major AI launches, while young college graduates face a tougher market whose timing predates generative AI.
 - [How Bad Is the Inflation Situation?](https://workingmacro.org/questions/inflation-control/index.html): Inflation is closer to 3% than 2% on key metrics and is broader than what is consistent with specific supply shocks.
 - [Why Is Everyone Discontented about the Economy and Affordability?](https://workingmacro.org/questions/affordability/index.html): Real wages have fallen over the past year, but even before that, some key elements of modern life have gotten quite unaffordable.
-- [What Is Going on with Interest Rates?](https://workingmacro.org/questions/interest-rates/index.html): The 10-year Treasury yield rose nearly a point in a year. Investors are pricing in higher real rates for years to come. How much of that can we pin on the Fed?
+- [What Is Going on with Interest Rates?](https://workingmacro.org/questions/interest-rates/index.html): The 10-year Treasury yield rose three-quarters of a point in a year. Investors are pricing in higher real rates for years to come. How much of that can we pin on the Fed?
 
 ## Data release briefings
 

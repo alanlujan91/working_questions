@@ -1,0 +1,122 @@
+{
+  "build_id": "build-20261216T235609Z-bd2c",
+  "run_id": "run-20261111T144509Z-bcd2",
+  "reference_month": "2026-09",
+  "built_at": "2026-12-16T23:56:10Z",
+  "run_status": "complete",
+  "rehearsal": false,
+  "run_note": null,
+  "retrieved_utc": "2026-11-11T14:45:09Z",
+  "r_version": "R version 4.4.2 (2024-10-31)",
+  "packages": {
+    "dplyr": "1.2.1",
+    "tidyr": "1.3.2",
+    "jsonlite": "2.0.0",
+    "yaml": "2.3.12"
+  },
+  "code_sha256": {
+    "collections/eci/R/bls_api.R": "c7fae0aecc42d35f2377e9a4efc41ede9a2453ab2fa8bb820765a5970766df2b",
+    "collections/eci/R/calc.R": "64795a84ab4fbeffec4c632fee8a38d3cd3c8c4bd33077552d4931edf9da89a4",
+    "collections/eci/R/charts.R": "2c0aca39919c0ad5ea25ea3ee8529b487e2da6c1ee46c2d3c2c65817f0380505",
+    "collections/eci/R/checks.R": "3f20266824c980620b318067139be5b77b8a03df07f61b0fea602b1e06eeb968",
+    "collections/eci/R/snapshot.R": "2f6e21ce6e31062f9ff44eaf65aa176884cdf7468f64006556ab79952443830d",
+    "collections/eci/charts/eci-four-measures.yml": "58f5696726c78626efbb1f56acc7411a017b1f5c67e02d13635f705ed2e6898e",
+    "collections/eci/charts/eci-health-share.yml": "b34f767a226cbca2da0fbcc115fdfbc0a0d18051790253a4b4cf2654ea6d4212",
+    "collections/eci/charts/eci-health-vs-wages.yml": "b8c68b6a3b5525cc2a25dbe44733e22359ecc2cf5a24bb050db56b2420a95e3e",
+    "collections/eci/charts/eci-incentive-sa.yml": "4150f12463affc7ea6c57c17adf1866e018689279f60cbef0311d95fa428dac2",
+    "collections/eci/charts/eci-long-history.yml": "3df5573fa59f657760e11320c5e66a290ca3881fccddbd2f2c49431cac18c830",
+    "collections/eci/charts/eci-union-yoy.yml": "4e5377f7c2241c6c8fc1870d92e9ae77cbe9fb6f709c264366dff942b092231d",
+    "collections/eci/charts/eci-unrate-cross.yml": "d6ba00d8b99b56849e11a1f45af5cf61fa78d42a2d237272f95879408bb3f159",
+    "collections/eci/charts/eci-wages-vs-cpi-quarterly.yml": "19cb2a31fb9dd0117eb29f879ba775954fdb8436621656c30cd4077885e532ab",
+    "collections/eci/charts/eci-wages-vs-cpi-yoy.yml": "a53a20d04cfd434e3ab87818a1fc4ea008ebc9bb1a9542ea92fbed3718b4f768",
+    "collections/eci/config.yml": "fef2486d6fcae6c2763d49a40130be009830688401f22cc7317052dc20c04fa9",
+    "public/site/renderer.js": "ca28d8326314f68f7319442d35ef0b396af878859d867629f576c72c82bc04bf"
+  },
+  "reference_quarter": "2026 Q3",
+  "results": {
+    "eci-four-measures": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "latest_quarter": "2026 Q3",
+        "wages_private_pct": 3.23861,
+        "wages_civilian_pct": 2.82954,
+        "comp_private_pct": 3.23861,
+        "comp_civilian_pct": 3.23861
+      }
+    },
+    "eci-health-share": {
+      "status": "held",
+      "reason": "Needs the ECEC (Employer Costs for Employee Compensation), a second BLS survey released about a quarter earlier than the ECI, and the contributions are the source's own approximation (03_healthcare.R header comment). Not part of the ECI release; awaits Mike's decision."
+    },
+    "eci-health-vs-wages": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "latest_quarter": "2026 Q3",
+        "health_pct": 6.4,
+        "wages_pct": 3.1,
+        "health_to_wages_ratio": 2.0645
+      }
+    },
+    "eci-incentive-sa": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "latest_quarter": "2026 Q3",
+        "sa_annualized_pct": 3.1961,
+        "baseline_2018_19_pct": 3.00563,
+        "first_observation": "2006-03",
+        "seasonal_version": "1.10.0",
+        "x13binary_version": "1.1.61.2",
+        "adjustment": "seasonal::seas(ts(values, start = c(min(year), 2), frequency = 4)), defaults"
+      }
+    },
+    "eci-long-history": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "latest_quarter": "2026 Q3",
+        "naics_pct": 3.23861,
+        "sic_first": "1980-03",
+        "sic_last": "2005-09",
+        "naics_first": "2001-03",
+        "overlap_quarters": 19
+      }
+    },
+    "eci-union-yoy": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "latest_quarter": "2026 Q3",
+        "nonunion_pct": 3,
+        "union_pct": 4.3
+      }
+    },
+    "eci-unrate-cross": {
+      "status": "held",
+      "reason": "A scatter with a regression line needs a chart type the shared renderer does not have, and the source stitches the frozen SIC 12-month history to the NAICS series at 2002 Q1 with an rbind on date and na.omit(), which has not been verified. It also needs the unemployment rate (LNS14000000). The source title 'This is clearly not a demand shock, and more like a supply one' is an interpretation a scatter against the unemployment rate does not establish."
+    },
+    "eci-wages-vs-cpi-quarterly": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "latest_quarter": "2026 Q3",
+        "wages_pct": 3.23861,
+        "cpi_pct": 4.56234,
+        "wages_minus_cpi_pp": -1.32374
+      }
+    },
+    "eci-wages-vs-cpi-yoy": {
+      "status": "built",
+      "summary": {
+        "latest_observation": "2026-09",
+        "latest_quarter": "2026 Q3",
+        "wages_pct": 3.1175,
+        "cpi_pct": 3.71725,
+        "wages_minus_cpi_pp": -0.59975
+      }
+    }
+  },
+  "build_seconds": 0.6
+}

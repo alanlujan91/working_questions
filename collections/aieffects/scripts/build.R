@@ -249,7 +249,7 @@ panel2 <- bls_all |>
 # Fit log-log model per group on 1994-2019 with Duan smearing factor so predictions target E[u|u_total].
 fit2 <- lapply(names(fig2_map), function(sid) {
   d <- panel2 |> dplyr::filter(series_id == sid) |> dplyr::arrange(date)
-  tr <- d |> dplyr::filter(as.integer(format(date, "%Y")) <= 2019L)
+  tr <- d |> dplyr::filter(dplyr::between(as.integer(format(date, "%Y")), 1994L, 2019L))
   stopifnot(nrow(tr) >= 120L)
   mod <- lm(log(value) ~ log(total_u), data = tr)
   smear <- mean(exp(residuals(mod)))
